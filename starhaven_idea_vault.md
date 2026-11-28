@@ -137,6 +137,7 @@ Something exists that can turn **Void-scarred land back into living land** — n
 - **Unknown Lands link (optional):** *The Long Remembering* (§0j) — a Sarpathi verse speaks of a grove in the east, and the thing that destroyed Aruksha's clan may have come for it. Ties the healing to her clan's death.
 - **Elyndra:** her magic is living growth, and her Heartseed (broken 1058) has never grown back — the grove is the one thing that might regrow it. Keep it as a later beat.
 - **Rule:** slow, costly and limited — it heals ground over years, never a battlefield in a night. Do not let it become a weapon.
+- **Seraphine speeds it up (user idea, 2026-11-29; [Suggested] details).** Seraphine Mire's purification burns the corruption out of the ground; the grove's root is what makes the ground live again. Together they heal one place in weeks instead of years: enough to make Ashveil Hold (Brek Fort) livable again in *Take Back the Walls*, not a whole province. The cost is Seraphine herself: while she is doing it she is not healing anyone, and the healer gap from Ironpass makes that a hard choice. It still never works in a fight.
 
 ### §0n. Zharak is a land neighbour now (map changed 2026-11-28)
 
