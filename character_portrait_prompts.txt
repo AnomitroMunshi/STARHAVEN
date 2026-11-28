@@ -1,7 +1,7 @@
 STARHAVEN — CHARACTER PORTRAIT PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 173   (finished so far: 436)
+Still to generate: 174   (finished so far: 436)
 
 HOW TO USE
 - Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). In Grok pick the portrait / 2:3 aspect.
@@ -14,8 +14,14 @@ Photorealistic dark-fantasy character portrait, cinematic film still, desaturate
 
 
 ########################################################################
-## NEW CHARACTER CARDS  (25)
+## NEW CHARACTER CARDS  (26)
 ########################################################################
+
+=== Emeka Fenhallow ===
+Save as: starhaven_chars_image/emekafenhallow.png
+Type: Watch Officer · Ironpass Forward Post · The Keeper of the Key (The Night Ironpass Lost Its Walls, 1059)
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Emeka Fenhallow, a 19-year-old human watch officer, son of a barge-mender from Bargemouth; dark brown skin, close-cropped hair, a young, tired face streaked with soot and dried blood, red-rimmed eyes. A battered grey Ironpass garrison cloak over light mail, a short sword at his hip, a folded letter tucked in his belt. He holds an old black iron key up in his fist against the dawn sky, arm stretched toward the east. Magic: a faint warm rune-light along the key's bit. Setting: the broken top of a fortress wall at dawn, rubble and a split dwarven tower shield at his feet, far mountains and tiny black towers on the eastern horizon.
 
 === Ironmane Endurance Warhorse ===
 Save as: unitImages/ironmane-endurance.png
