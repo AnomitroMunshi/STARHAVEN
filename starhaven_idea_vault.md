@@ -97,6 +97,8 @@ Rule: do not mirror every Nullborn giant. Starhaven wins by coordination (Soul L
 
 **Take Back the Walls (later arc, 1061–62):** Starhaven takes back Ironpass's outer ring, then goes beyond it and **takes Ashveil Hold** from the Nullborn forward base. The keeper of Brek's key unlocks the great gate — "come back one day, and open the gate" — and goes down into the Ashveil Undercroft (S-rank, "the dead are still trying the doors"). What is down there (Tahira's lamp, the sixty-one) is the emotional payoff; decide the details when the arc is planned. Once Ashveil is retaken, it is the first place §0m's healing could be tried.
 
+- **Renamed Brek Fort (user, 2026-11-29).** When Starhaven takes Ashveil Hold back, it is renamed **Brek Fort** after him. When it happens, update the Atlas card, the map label and the renamed-places memory; old chronicles keep the name Ashveil, because they happened before the rename.
+
 ### §0o. The Last Count — Brek's funeral (agreed 2026-11-29; details [Suggested], confirm when planning)
 
 The user moved the Third Field Army's grief out of *The Night Ironpass Lost Its Walls* into its own arc.
