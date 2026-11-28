@@ -1,7 +1,7 @@
 STARHAVEN — CHARACTER PORTRAIT PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 174   (finished so far: 436)
+Still to generate: 175   (finished so far: 436)
 
 HOW TO USE
 - Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). In Grok pick the portrait / 2:3 aspect.
@@ -14,8 +14,14 @@ Photorealistic dark-fantasy character portrait, cinematic film still, desaturate
 
 
 ########################################################################
-## NEW CHARACTER CARDS  (26)
+## NEW CHARACTER CARDS  (27)
 ########################################################################
+
+=== Ruslan Brightmoor ===
+Save as: starhaven_chars_image/ruslanbrightmoor.png
+Type: Sergeant · Ironpass Wall Guard · The Man Who Locked the Gate (The Night Ironpass Lost Its Walls, 1059)
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Ruslan Brightmoor, a 58-year-old human wall sergeant who has served on the same wall since it was a frontier town; weathered pale skin, a grey close-trimmed beard, deep lines round the eyes, a hard, quiet, grieving face. Scarred grey Ironpass Wall Guard half-plate under a soot-black cloak, a short spear and a round shield on his back. One gauntleted hand rests on a huge iron key turned in the lock of a massive iron-bound gate, his head bowed toward it. Magic: faint rune-light in the gate's ironwork. Setting: a fortress gate-road at night, firelight and smoke through the bars of the gate from the burning ring beyond, ranks of heavy shields behind him.
 
 === Emeka Fenhallow ===
 Save as: starhaven_chars_image/emekafenhallow.png

@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-738 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+739 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -546,6 +546,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ruka Stonebrew | card: Guild & Citizens, Atlas keeper |
 | Rurik Stonedelve | card: Guild & Citizens, Atlas keeper |
 | Rusk | card: Known Names |
+| Ruslan Brightmoor | card: Known Names |
 | Ruzena Kestovar | card: Dummy Legends |
 | Ryn Vael | card: Guild & Citizens, unit commander |
 | Sael Okoye | card: Commander, unit commander |
@@ -772,5 +773,4 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Gerd | The Fall of Ashveil Hold — Ashveil shield-sergeant |
 | Inaya | Zharak Crossing — the well-keeper's daughter, 9, "Well Captain" |
 | Tumelo Stonewake | Zharak Crossing — Varathos giant, blinded at the Seven Wells |
-| Ruslan Brightmoor | The Night Ironpass Lost Its Walls — Wall Guard sergeant who locked the gate on Brek |
 | Halvi | The Night Ironpass Lost Its Walls — Ashveil Reaper (†1059) |
