@@ -238,6 +238,11 @@ The hook: the Kessrin tale *The Rider Who Would Not Dismount* — Khulan waited 
 **Saddlestone Keep → Saddlestone Citadel** (−200, 290, on the Kessrin border; ~90 mi from Bridlewick).
 - 1059: outer ring only, Iva Renn acting warden. 1060: the Last Fare arrive (summer), sign a standing Crown contract and base there — they are the extra numbers under Khulan's Rule. 1061 harvest: Khulan's Raid — the Last Fare bring the Marches farms and Bridlewick families inside; the half-built keep holds. After: the Crown funds the full citadel, Edda Rensh commands, the Last Fare keep their own hall (a wall of passengers' names). By the wiki era it is the south-west's Ironpass. Last Fare cards stay provisional until their chronicle is written.
 
+**Building in parallel (agreed 2026-11-29).** No chronicle just for building a place. Each site gets one short scene inside the arcs it passes through, and the walls going up are also how *Starhaven turns cautious* (§0q) shows.
+- **Skerrow** (chartered 1059, still being built): in the get-ready arc, the harbour chain goes up for the first time and the Lanthorn frigates winter in the new repair berth. Payoff: Karvossan Act 1 (summer 1060) launches from it.
+- **The dunes fort (Zharak, §0n):** ordered at the Winter Council (end 1059), built 1060–61 as a background thread, garrisoned and named by spring 1062. Payoff: the summer 1062 Zharak war, where Starhaven's contingent (§0n) marches out of it. Name and site open; check MP_GEO, MP_NAT and the lanes plus COORDS before placing it, and make an Atlas entry once a story uses it.
+- **Saddlestone** and **Goldwake** stay as planned below.
+
 **North-east fortified city** (map circle, about 145, −166) — the only gap on the Velmora border: nothing between Veynehold (~140 mi) and Ironpass (~285 mi); ~115 mi from the Velmora border and the war-mages' hills; ~275 mi from Starhold. Answers "bare Void borders" and Velmora at the Winter Council; founded 1062 or later. Name, size and date open — no Atlas entry yet.
 
 ### Suggested city (1060 onward): Goldwake(open to chaneg name) 
