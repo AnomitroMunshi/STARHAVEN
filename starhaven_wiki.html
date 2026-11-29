@@ -40739,6 +40739,12 @@ const BALLADS = [
     type:'personal', writtenAt:'Year 1056',
     desc:'For Selene Voss, the Lantern Veil — the healer who held a falling wall at Asterfall so that every refugee beneath it lived. Written the spring after the King rode to Red Orchard Valley without banners, planted a row of young trees, and knelt a long time by the last one. Dren Solm has never said who asked him to write it.',
   },
+  {
+    id:'one-missing', title:"One Missing",
+    file:'Lores/Ballads/One_Is_Missing.mp3',
+    type:'personal', writtenAt:'Year 1059',
+    desc:'For Brek Tane, Field Marshal of the Third Field Army, who held the outer ring of Ironpass alone so three hundred wounded could get through the gate. Dren Solm could not write it; he played it, once, beside the pyre at Ironpass, and the Ironpack\'s four hundred hounds howled at the last verse. Every garrison of the Third sings it now. The chorus is the Third\'s own rule: "Never forward, never back."',
+  },
 ];
 BALLADS.sort((a, b) => (+(a.writtenAt.match(/\d+/) || [9999])[0]) - (+(b.writtenAt.match(/\d+/) || [9999])[0])); // oldest first; same-year songs keep their order
 // ════════════════════════════════════════

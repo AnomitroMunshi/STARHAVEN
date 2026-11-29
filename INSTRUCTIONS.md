@@ -4,7 +4,7 @@
 
 ## What This Project Is
 
-**The Starhaven Chronicles: Sundered Age** is an original high-fantasy universe — a full novel-length story (9 chapters), an interactive HTML wiki, a character encyclopedia, a military unit registry, a world atlas, and 26 original in-universe ballads. It is a personal creative project, not a game or published work.
+**The Starhaven Chronicles: Sundered Age** is an original high-fantasy universe — a full novel-length story (9 chapters), an interactive HTML wiki, a character encyclopedia, a military unit registry, a world atlas, and 31 original in-universe ballads. It is a personal creative project, not a game or published work.
 
 **Core premise:** The story follows Rayden Cale from orphan survivor of a massacre (Year ~1025) through becoming King of Starhaven and building a kingdom. The tone is military/political fantasy — grounded, character-driven, with earned authority rather than chosen-one tropes.
 
@@ -30,7 +30,7 @@
 | `more_charchter_bio.txt` | Detailed character descriptions for AI art generation |
 | `unit_commanders.md` | Commander reference document |
 | `Lores/chapters/` | 9 HTML story chapters (Starhaven_Chapter1–9.html) |
-| `Lores/Ballads/` | 26 MP3 audio ballads by in-universe bard Dren Solm |
+| `Lores/Ballads/` | 31 MP3 audio ballads by in-universe bard Dren Solm |
 | World Map section | The Kingdom plan, drawn from `WORLD.COORDS` (+ MP_GEO / MP_NAT / lanes) — the only map and the source of truth. `Lores/maps/` paintings are old art, not canon. |
 | `Lores/weapons/` | Weapon images for all named weapons |
 | `starhaven_chars_image/` | 70+ character portrait PNGs |
@@ -228,7 +228,7 @@ The unit wiki (`starhaven-unit-wiki.html`) is a filterable registry of every nam
 
 ## Ballads
 
-26 original MP3 ballads by **Dren Solm** (in-universe royal chronicler and "Ironvoice" bard) live in `Lores/Ballads/`. They include battle anthems, nation anthems, and personal ballads (Kira's Door, Nobody, No Dragon Chose Her, etc.). Dren Solm is everywhere and invisible — ink-stained right hand, notebook always in hand, lute always on back.
+31 original MP3 ballads by **Dren Solm** (in-universe royal chronicler and "Ironvoice" bard) live in `Lores/Ballads/`. They include battle anthems, nation anthems, and personal ballads (Kira's Door, Nobody, No Dragon Chose Her, etc.). Dren Solm is everywhere and invisible — ink-stained right hand, notebook always in hand, lute always on back.
 
 ---
 
