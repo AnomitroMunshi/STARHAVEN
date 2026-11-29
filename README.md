@@ -175,7 +175,7 @@ Anti-corruption treatment exists for armour. It is not enough.
 | 👤 **Characters** | 482 cards — portraits, abilities, weapons, relationships, histories |
 | ⚔️ **Army · Unit Wiki · Nullborn Units** | Every unit, friend and foe |
 | 🏰 **Atlas** | 148 locations and 1,000+ places — keepers, lore, *rumours on the boards* |
-| 🗺️ **World Map** | The painted map, and a **Kingdom plan** drawn from real coordinates: every city, fort and village, the border, rivers, mountains, forests, supply lines, distances and search |
+| 🗺️ **World Map** | The **Kingdom plan**, drawn from real coordinates (the only map, and the source of truth): every city, fort and village, the border, rivers, mountains, forests, supply lines, distances and search |
 | 📚 **Compendium** | Nations, peoples, magic, arcane tech, festivals, sports, sayings, coin & prices, trade, noble houses, the **Bestiary** (30 creatures, F → SS+), the Armoury of Legends, mounts, ships, travel, laws, documents, letters, records, and the Guild's **Party Rankings** (50 parties) |
 | ⏳ **Timeline · 🎵 Ballads · 📰 The Starhold Crier** | Dates, songs and the kingdom's newspaper |
 
@@ -219,7 +219,7 @@ starhaven-superlatives.html   The biggest, fastest, oldest, best
 
 Lores/chapters/               The 9 story chapters
 Lores/Ballads/                30 MP3 ballads
-Lores/maps/mapnew.png         The painted world map
+Lores/maps/mapnew.png         Old painted map (art only; not used by the wiki — the Kingdom plan is canon)
 
 starhaven_chars_image/        ~480 character portraits
 starhaven_places_image/       ~650 place images

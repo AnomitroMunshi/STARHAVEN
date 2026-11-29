@@ -31,7 +31,7 @@
 | `unit_commanders.md` | Commander reference document |
 | `Lores/chapters/` | 9 HTML story chapters (Starhaven_Chapter1–9.html) |
 | `Lores/Ballads/` | 26 MP3 audio ballads by in-universe bard Dren Solm |
-| `Lores/maps/map.png` | World map with pan/zoom |
+| World Map section | The Kingdom plan, drawn from `WORLD.COORDS` (+ MP_GEO / MP_NAT / lanes) — the only map and the source of truth. `Lores/maps/` paintings are old art, not canon. |
 | `Lores/weapons/` | Weapon images for all named weapons |
 | `starhaven_chars_image/` | 70+ character portrait PNGs |
 | `unitImages/` | Unit art for the unit wiki |

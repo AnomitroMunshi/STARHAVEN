@@ -341,8 +341,6 @@ a.lore-card:hover{transform:translateY(-2px)}
 .ch-tldr ul{margin:8px 0 2px;padding-left:18px;color:var(--text2);font-size:13.5px;line-height:1.55}
 .ch-tldr li{margin-bottom:5px}
 /* ══ MAP SECTION ══ */
-.map-mode-bar{display:flex;gap:6px;margin-bottom:10px}
-.map-mode-bar .map-btn.active{border-color:var(--gold);color:var(--gold2);background:var(--bg2)}
 #mp-svg{display:block;width:100%;height:100%;cursor:grab;user-select:none}
 #mp-svg.grabbing{cursor:grabbing}
 #mp-svg text{font-family:inherit;paint-order:stroke;stroke:var(--bg3);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
@@ -402,8 +400,6 @@ a.ht-name:hover{text-decoration:underline}
 #mp-svg .mp-pulse{animation:mp-pulse 2.2s ease-out infinite}
 @media (max-width:700px){.mp-timeline input{width:110px}.mp-timeline .mp-k{display:none}}
 .map-viewer-wrap{position:relative;height:calc(100vh - 200px);min-height:400px;background:var(--bg3);border:1px solid var(--border2);border-radius:10px;overflow:hidden;touch-action:none}
-.map-viewer-img{transform-origin:0 0;will-change:transform;cursor:grab;user-select:none;display:block;max-width:none;max-height:none}
-.map-viewer-img.grabbing{cursor:grabbing}
 .map-controls{position:absolute;top:14px;right:14px;display:flex;gap:6px;z-index:10}
 .map-btn{padding:6px 10px;background:rgba(5,6,10,.7);color:var(--text);border:1px solid var(--border3);border-radius:6px;cursor:pointer;font-size:14px;transition:all .14s;backdrop-filter:blur(4px)}
 .map-btn:hover{background:var(--bg2);border-color:var(--gold);color:var(--gold2)}
@@ -749,11 +745,10 @@ a.ht-name:hover{text-decoration:underline}
     <div class="s-hero">
       <p class="s-eyebrow">✦ Starhaven Cartography Office</p>
       <h1 class="s-title">World Map</h1>
-      <p class="s-subtitle">Scroll to zoom · Drag to pan · Switch to the Kingdom plan to see where every city, fort and village lies</p>
+      <p class="s-subtitle">The Kingdom plan — every city, fort and village · Scroll to zoom · Drag to pan</p>
     </div>
     <div class="s-content" style="padding-top:20px">
-      <div class="map-mode-bar"><button class="map-btn active" onclick="mapMode('img',this)">Painted map</button><button class="map-btn" onclick="mapMode('plan',this)">Kingdom plan — every city, fort and village</button></div>
-      <div class="map-viewer-wrap" id="map-plan" style="display:none">
+      <div class="map-viewer-wrap" id="map-plan">
         <svg id="mp-svg"></svg>
         <div class="mp-legend" id="mp-legend"></div>
         <div class="map-controls"><input class="mp-search" id="mp-search" list="mp-names" placeholder="Find a place…"><datalist id="mp-names"></datalist><button class="map-btn" onclick="mpZoom(1.4)" title="Zoom in">+</button><button class="map-btn" onclick="mpZoom(1/1.4)" title="Zoom out">−</button><button class="map-btn" onclick="mpFit()" title="Reset view">⤾</button><button class="map-btn" id="mp-measure-btn" onclick="mpMeasureToggle()" title="Measure the distance between two places">📏</button></div>
@@ -761,15 +756,6 @@ a.ht-name:hover{text-decoration:underline}
         <div class="mp-tip" id="mp-tip"></div>
         <div class="mp-measure-hint" id="mp-measure-hint"></div>
         <div class="mp-info" id="mp-info"></div>
-      </div>
-      <div class="map-viewer-wrap" id="map-viewer">
-        <img id="map-img" class="map-viewer-img" src="Lores/maps/mapnew.png" alt="Starhaven World Map" draggable="false">
-        <div class="map-controls">
-          <button class="map-btn" id="map-zoom-in" title="Zoom in">+</button>
-          <button class="map-btn" id="map-zoom-out" title="Zoom out">−</button>
-          <button class="map-btn" id="map-reset" title="Reset view">⤾</button>
-          <button class="map-btn" onclick="window.open('Lores/maps/mapnew.png','_blank')" title="Open full size">↗</button>
-        </div>
       </div>
     </div>
   </div>
@@ -45303,6 +45289,7 @@ function showSection(id, linkEl) {
   activeSection = id;
   try { sessionStorage.setItem('sh-section', id); } catch (e) {}
   if (!sectionRendered[id]) { renderSection(id); sectionRendered[id] = true; }
+  else if (id === 'map' && MP.items) mpDraw(); // size may have changed while the map was hidden
   window.scrollTo({top:0,behavior:'instant'});
 }
 
@@ -45349,6 +45336,7 @@ function renderSection(id) {
   if (id === 'crier')      crierRender();
   if (id === 'timeline')   timelineRender('all');
   if (id === 'hierarchy')  htRender('command');
+  if (id === 'map')        mpInit(); // the Kingdom plan is the only map
 }
 
 // ════════════════════════════════════════
@@ -45700,12 +45688,6 @@ function mpTip(e, i) {
   if (x + 250 > wrap.width) x -= 270; if (y + 120 > wrap.height) y -= 130;
   t.style.left = x + 'px'; t.style.top = y + 'px';
 }
-function mapMode(m, btn) {
-  document.querySelectorAll('.map-mode-bar .map-btn').forEach(b => b.classList.toggle('active', b === btn));
-  document.getElementById('map-viewer').style.display = m === 'img' ? '' : 'none';
-  document.getElementById('map-plan').style.display = m === 'plan' ? '' : 'none';
-  if (m === 'plan') { if (!MP.items) mpInit(); else mpDraw(); }
-}
 function mpInit() {
   const C = WORLD.COORDS;
   // kingdom-wide, travelling and classified entries have no real spot on the map
@@ -46026,32 +46008,6 @@ ${n[3]}: ${n[4]}</title><circle cx="${x}" cy="${y - fs * 1.6}" r="${3.2 * Math.m
   svg.innerHTML = o.replace('%%HALO%%', halo);
 }
 
-// ════════════════════════════════════════
-//  MAP VIEWER
-// ════════════════════════════════════════
-(function initMap(){
-  const viewer=document.getElementById('map-viewer');
-  const img=document.getElementById('map-img');
-  if(!viewer||!img)return;
-  let scale=1,tx=0,ty=0,dragging=false,ox=0,oy=0,ix=0,iy=0;
-  const min=0.3,max=5;
-  function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
-  function upd(){img.style.transform=`translate(${tx}px,${ty}px) scale(${scale})`;}
-  function zoom(factor,cx,cy){
-    const prev=scale;scale=clamp(scale*factor,min,max);
-    tx-=cx*(scale/prev-1);ty-=cy*(scale/prev-1);upd();
-  }
-  img.addEventListener('mousedown',e=>{e.preventDefault();dragging=true;img.classList.add('grabbing');ox=e.clientX;oy=e.clientY;ix=tx;iy=ty;});
-  window.addEventListener('mousemove',e=>{if(activeSection==='map'&&dragging){tx=ix+(e.clientX-ox);ty=iy+(e.clientY-oy);upd();}});
-  window.addEventListener('mouseup',()=>{if(dragging){dragging=false;img.classList.remove('grabbing');}});
-  viewer.addEventListener('wheel',e=>{e.preventDefault();const r=viewer.getBoundingClientRect();zoom(e.deltaY<0?1.12:0.88,e.clientX-r.left,e.clientY-r.top);},{passive:false});
-  document.getElementById('map-zoom-in').onclick=()=>{const r=viewer.getBoundingClientRect();zoom(1.2,r.width/2,r.height/2);};
-  document.getElementById('map-zoom-out').onclick=()=>{const r=viewer.getBoundingClientRect();zoom(0.8,r.width/2,r.height/2);};
-  document.getElementById('map-reset').onclick=()=>{scale=1;tx=0;ty=0;upd();};
-  img.addEventListener('touchstart',e=>{if(e.touches.length===1){dragging=true;const t=e.touches[0];ox=t.clientX;oy=t.clientY;ix=tx;iy=ty;}},{passive:false});
-  img.addEventListener('touchmove',e=>{if(!dragging||e.touches.length!==1)return;const t=e.touches[0];tx=ix+(t.clientX-ox);ty=iy+(t.clientY-oy);upd();e.preventDefault();},{passive:false});
-  img.addEventListener('touchend',()=>{dragging=false;});
-})();
 
 // ════════════════════════════════════════
 //  BALLAD PLAYER
