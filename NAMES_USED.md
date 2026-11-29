@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-743 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+749 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -132,6 +132,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Cressia Stormdrift | card: Tribes & Clans |
 | Crest Vane | card: Allied Nations, unit commander |
 | Crex | card: Commander, unit commander |
+| Csilla Baranyi | card: Dummy Legends |
 | Custodian: Rhegar Thorne | unit commander |
 | Cyren | card: Guild & Citizens |
 | Cyrus Vexley | card: Court & Scholars, Atlas keeper |
@@ -218,6 +219,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Fizzwick Cogsworth | card: Guild & Citizens, Atlas keeper |
 | Flamewarden Riasa Tem | unit commander |
 | Folake Brine | card: Commander |
+| Folarin Adeyemi | card: Dummy Legends |
 | Fosho Tanachi | card: Commander, unit commander |
 | Frosthold Garrison Forces | unit commander |
 | Garek Tyrant | card: Mercenaries & Legends |
@@ -245,11 +247,13 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Grusha Venk | Atlas keeper |
 | Gunnar Tuskwell | card: Guild & Citizens, Atlas keeper |
 | Gurn Bramblefist | card: Tribes & Clans, unit commander |
+| Ha-eun Seo | card: Dummy Legends |
 | Halbrecht Veyne | card: Known Enemies |
 | Halden Langford | card: Dummy Legends ⚠ shared first name |
 | Halden Quist | card: Court & Scholars ⚠ shared first name |
 | Halderyn Iverath | card: Dummy Legends |
 | Haldis Stonethrow | card: Commander, Atlas keeper |
+| Haldor Rock | card: Dummy Legends |
 | Halima Osei | card: Known Names |
 | Halla Sandvik | card: Known Names |
 | Halvard Embrecht | card: Court & Scholars, Atlas keeper |
@@ -333,6 +337,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Karsh Redspire | card: Tribes & Clans, unit commander |
 | Kaszrek | card: Tribes & Clans, unit commander |
 | Kaveri | card: Court & Scholars |
+| Kavin Selvaraj | card: Dummy Legends |
 | Kazra Tidewall | card: Commander, Atlas keeper |
 | Keldrissa Khorveth | card: Dummy Legends |
 | Keryndal Korvessa | card: Dummy Legends |
@@ -496,6 +501,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Pip Underbough | card: Guild & Citizens, Atlas keeper |
 | Primal Vanguard | unit commander |
 | Priya Arden | card: Guild & Citizens |
+| Prof. Sonku | card: Dummy Legends |
 | Qalvior Dalverin | card: Dummy Legends |
 | Qara the Berserker | card: Dummy Legends |
 | Qasthorin Ysmarin | card: Dummy Legends |

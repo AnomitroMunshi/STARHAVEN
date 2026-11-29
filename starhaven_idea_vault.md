@@ -180,6 +180,35 @@ The user made Varn Ashclaw's farewell its own arc, separate from Brek's funeral.
 - **Leave it open:** whether Starhaven ever reopens is for later arcs.
 - **Wiki note:** the wikis describe the open Starhaven of 1059 (Open Visa, Open Gates Day). Once arcs after 1059 show the change, add short "since 1060" notes to the affected wiki entries. Do not edit them before then.
 
+### §0r. The Winter Council — decisions (user, 2026-11-29; [Suggested] details)
+
+**Three days.** [Suggested] Day 1, the evidence (Ironpass, the healers, the Titans, the "18-minute" boast). Day 2, the arguments (healers home, army mage companies, the Wrought key, the Guardians, the Seal House, the dunes fort, the open door). Day 3, the orders read out like a clerk's list, the new marshal, then Tolliver Quarrow with the refugees and the order for *The Long Remembering*.
+
+**The Third's new Field Marshal (user).** Not an inside promotion after all (this replaces the §0o "promotion from within" line).
+- Gerd (she, acting commander) tells the Council and Kael about him: Brek's best friend and rival from the Ashveil years.
+- His name was found in Brek's field notes. Kael and Nyx wrote to tell him Brek was dead. He lives in the **Windward Reaches** (far east, north of the Jade Coast; the wiki says "little is known", no Starhaven ship has landed) and leads a small mercenary company there.
+- His answer arrives just before the Council: he is coming "to see his idiot rival". [Suggested] He arrives on Day 3 or just after; the Council ends with him on the road.
+- **He is Haldor Rock (user, 2026-11-29):** the dwarf beside Gerd on the inner gate, whom *The Last Count* says "died on the gate". He did not. *The Fall of Ashveil Hold* now has the gate-yard duels and his fall in the courtyard, 40 yards from the gate, with a faint blue light round Doorstone. How he lived, how Brek found out, and why he stayed "dead" are for his arc. Barrier magic with his shield **Doorstone**; his power is revealed later. Card in Dummy Legends with his company **Rock's Five**: Ha-eun Seo (sea-elf pilot, Void-eating blade Tidehunger), Folarin Adeyemi (dark-elf healer, heals from a distance), Csilla Baranyi (wolf-kin tracker, two blades), Kavin Selvaraj (orc grenadier: ordinary, magic and Voidbane grenades from the east), Prof. Sonku (dwarf personal alchemist, never on the battlefield; makes the Voidbane bombs and **Sonku's Tubes**, healing tubes a soldier drinks to heal themselves, famous among adventurers. [Suggested] Later hook: the Council's healer gap, and Starhaven wanting his recipe for its garrison medics). **Later arc:** he arrives with these five. Bora Ironshield still advises.
+- **Canon care:** he has lived where Starhaven has never landed. [Suggested] He went by a foreign ship, says little about it, and the wikis can stay "little is known" because he will not talk. Keep the Reaches a mystery.
+
+**The Wrought's second key (user): Cain and Rhegar.** Cain keeps his own; Rhegar holds the proxy command anchor.
+
+**The Seal House stays near Lumenfield (user).** On purpose: it is next to Zareth Kull's Void Breakers at Lumenfield, and he handles the Void best. The Council argues about Zharak being ~65 mi away and keeps it there anyway.
+
+**The four Guardians are posted out (user; [Suggested] which goes where).** Canon: all four sit in the Grand Marshal's Reserve vault, Rhegar's direct reserve, and need Rayden's authorization. Only four exist.
+- **Stoneward → Ironpass** (already in its third-ring vault; holds one fixed point).
+- **Frostcleave → Frosthold** (its one live use was there, the Wyrm-Mother, 1058).
+- **Magmafall → Lumenfield HQ** (last resort; guards the Seal House, the Void border and the Zharak side).
+- **Stormreach stays at Starhold** (answers approach lanes; the mobile reserve that can still be sent).
+- [Suggested] The real argument: authorization. Rayden was 800 miles away from Ironpass. The Council lets the fort commander plus Rhegar wake a posted Guardian without the King. Rayden agrees first, which tells the room what Ironpass did to him.
+
+**New forts and cities at the Council** (all from §0c and §0h; only ordered or named here):
+- The dunes fort at (258, 358) is ordered; water decides the site; name still open.
+- Saddlestone: "one unfinished fort in the south-west" is raised; the commander's chair stays empty until Edda Rensh.
+- Skerrow: the harbour chain and repair berth are funded.
+- The road survey and water survey are ordered (Renzo's new ministry; the water-finder; Ronan Haldvik recruited). That is what finds Goldwake in 1060.
+- The north-east fortified city (gap on the Velmora border) is raised and put off; founded 1062 or later.
+
 ### §0m. The thing that heals Void-ground (agreed 2026-11-28 — details [Suggested], confirm when planning)
 
 Something exists that can turn **Void-scarred land back into living land** — not fight the Void, but undo its scar after it is gone. It is in the **Elderwood**, and there may be a second one, or its origin, in the **Unknown Lands**. In the far future it can heal Ashveil, the Stormmassif and the Lumenfield's dead ground.
