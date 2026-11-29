@@ -107,7 +107,7 @@ Rule: do not mirror every Nullborn giant. Starhaven wins by coordination (Soul L
 
 **Retaking the outer ring (agreed 2026-11-29, row 5c):** order is the Night → The Last Count (winter 1059) → the Winter Council → the get-ready arc (row 4b, §0q) → the outer-ring retake in **late spring 1060**, before the armies go overseas. Only the outer ring; Ashveil waits for 1061–62.
 - **Step 1, win the underground:** counter-tunnels (Olla Marsh's plans, Bora's method), the new tunnel bells, and Dunmar Underlow underground.
-- **Step 2, blind them:** seal the Forward Post rift gate, and Starhaven's Starshot Rangers kill the Signal Keepers.
+- **Step 2, blind them:** the Forward Post rift gate is already dead (Renzo Fal cut it out of the network on the Night); make sure the Nullborn cannot wake it, and decide whether Renzo rebuilds it after the retake; and Starhaven's Starshot Rangers kill the Signal Keepers.
 - **Step 3, strike by day:** the Void Siege Battery and Cain's cannon for the Titan (the third Titan still sits in the drill yard; the first was killed by the Guardian, the second by Cain, so there is no canon conflict), and the Ironwall walks in last.
 
 **Take Back the Walls (later arc, 1061–62):** from the retaken outer ring, Starhaven goes beyond it and **takes Ashveil Hold** from the Nullborn forward base. The keeper of Brek's key unlocks the great gate — "come back one day, and open the gate" — and goes down into the Ashveil Undercroft (S-rank, "the dead are still trying the doors"). What is down there (Tahira's lamp, the sixty-one) is the emotional payoff; decide the details when the arc is planned. Once Ashveil is retaken, it is the first place §0m's healing could be tried.
