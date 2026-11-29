@@ -42010,7 +42010,7 @@ function chroniclesGetFiltered() {
   }
   // newest first by start year (same rule as the timeline); undated go last
   const start = e => { const y = tlYears(e.year); return y.length ? Math.min(...y) : -Infinity; };
-  return [...list].sort((a, b) => start(b) - start(a));
+  return [...list].sort((a, b) => start(b) - start(a) || tlSeason(b) - tlSeason(a));
 }
 
 function chronicleCard(entry) {
@@ -45309,6 +45309,12 @@ function showSection(id, linkEl) {
 const CHAPTER_EVENTS = [[1031, 1, "The Night of Fire", "Oaksmane orphanage burns; Rayden survives. Sister Marianne dies holding the door."], [1031, 1, "The Execution", "Garrick is executed in the public square. His last word to Rayden: “Live.”"], [1032, 1, "Elira Voss", "Elira finds Rayden half-dead behind the southern tannery and carries him into the storm."], [1034, 1, "Ash and Ember", "After two years of training, Rayden walks into the Westreach Adventurer Guild."], [1036, 1, "Hollowwatch", "Dawnpiercer, the holy ruin. Dorun Graymaw and Korr Vash fall; Rayden carries out the rings."], [1036, 1, "Temporal Frenzy", "At the Temporal Rift, Rayden’s power awakens — and nearly kills him."], [1037, 2, "Lowmere Field and Blackwall Ridge", "The mercenary wars of the borderlands: the Battle of Lowmere Field and the Siege of Blackwall Ridge."], [1038, 2, "The Red Orchard Engagement", "Burning trees and frozen trenches. Rayden tells Selene about a place where nobody needs swords."], [1039, 2, "The Death of Selene Voss", "At Asterfall, Selene shields trapped refugees from a falling wall. All of them live. She does not."], [1039, 2, "Kingsbane and Veynehold", "Rayden takes up Kingsbane; the burning fortress-town of Veynehold falls."], [1040, 3, "The Man Called Kael Varric", "On the eastern roads, Rayden meets Kael. The black-rain ambush; the monastery fire."], [1040, 3, "The Star-Eyed Huntress", "Lyria Valen arrives alone from a dying forest and chooses to stay."], [1041, 3, "Havenfire", "At the Ironmane farm the convoy becomes a settlement: Havenfire, the first people of Starhaven."], [1041, 4, "The Silverfire Trial", "Rayden goes to Vaelmark. Velkan Drake tests him in the Silver Arena."], [1041, 4, "Ash and Silver Fire · The Saint of Ash", "Havenfire is attacked and holds. Seraphine Mire arrives and saves Kael; the Cleansing March begins."], [1042, 5, "The Shadow That Watches", "At Rookthorn, Nyx Ravel tests what Rayden will protect."], [1042, 5, "The Sable Conclave Crisis", "While Rayden is in Rookthorn, Seraphine walks into the Conclave."], [1042, 5, "The Greenveil Catastrophe · Moonfall Lake", "Thorin and Greenveil; Seraphine’s purification at Moonfall Lake."], [1042, 6, "The War of Starhold", "The march on Drevak’s hilltop fortress. Garruk Blackroot falls."], [1042, 6, "The Birth of Starhaven", "Dawn on the hilltop: “Starhaven. Year 1042. The Sundered Age.” The Athenaeum’s first page."], [1043, 7, "The Weight of Building", "Rhegar Thorne arrives; the Athenaeum reaches a hundred members; the Ironmane Fields begin."], [1044, 7, "The Architecture of Balance", "The Null Blades appear in reports; the first rift gate opens; Field Army I forms."], [1045, 7, "The Year the Sky Changed", "A storm dragon lands over Starhold and chooses to stay — Aurelia Vex and Zephyros."], [1046, 7, "What the Sea Carries · The Third Chain", "The Thalassian League’s Admiral-King comes to Starhold; the expedition to the Vrak Isles."], [1047, 8, "Iron and Archive", "Cain Drakhar arrives at Forgehaven."], [1047, 8, "The Western Horizon · Saltmere", "The Golden Coast Federation moves against Saltmere and fails."], [1048, 8, "Karath and the Gift", "The Sultan’s private letter; Karath joins with mammoths and war elephants."], [1048, 8, "The SS+ Dungeon", "The fracture cluster at Lumenfield, classified SS+."], [1048, 8, "The Trial · The Naming", "The Trial of the Eleven, then the Naming, watched from every city at once."], [1049, 9, "The Kingdom in Peacetime", "The railways run; the Dawnfleet’s first review at Saltmere."], [1049, 9, "The Highland War at Greenveil", "The Redspire and the highland clans march on the Greenveil plain; the Greywood answers."], [1049, 9, "What the Mountains Sent", "The Vanari come down from the Titan Highlands — the March of the North."]];
 // Timeline — built only from years already written in CHRONICLES and LOCATIONS
 function tlYears(s) { return (String(s || '').match(/\b1\d{3}\b/g) || []).map(Number); }
+// place inside its year from season words in year/subtitle (Lantern Night is autumn); no season = 0, so same-season ties keep source order
+function tlSeason(c) {
+  const t = ((c && c.year) || '') + ' ' + ((c && c.subtitle) || '');
+  const s = /winter/i.test(t) ? 4 : /autumn|lantern night/i.test(t) ? 3 : /summer/i.test(t) ? 2 : /spring|thaw/i.test(t) ? 1 : 0;
+  return s && /\b(late|last)\b/i.test(t) ? s + 0.5 : s;
+}
 function timelineRender(filter, btn) {
   document.querySelectorAll('#tl-tabs .tab-btn').forEach(b => b.classList.toggle('active', b.dataset.filter === filter));
   const ev = [], undated = [];
@@ -45321,7 +45327,7 @@ function timelineRender(filter, btn) {
     return `<div class="tl-item" onclick="openChronicle('${c.id}')"><span class="lore-card-tag ${m.tag}">${m.label}</span> <b>${c.title}</b><small>${compEsc(c.year || '')}${c.subtitle ? ' · ' + compEsc(c.subtitle) : ''}</small></div>`; };
   let html = '';
   years.forEach(y => {
-    const items = ev.filter(e => e.y === y).sort((a, b) => (b.mark ? 2 : b.ch ? 1 : 0) - (a.mark ? 2 : a.ch ? 1 : 0)).map(e =>
+    const items = ev.filter(e => e.y === y).sort((a, b) => (b.mark ? 2 : b.ch ? 1 : 0) - (a.mark ? 2 : a.ch ? 1 : 0) || tlSeason(a.c) - tlSeason(b.c)).map(e =>
       e.mark ? `<div class="tl-mark">◆ ${e.mark}</div>`
       : e.ch ? `<div class="tl-item tl-chapter" onclick="showSection('story', document.querySelector('.sb-link[data-section=&quot;story&quot;]'))"><span class="lore-card-tag tl-ch-tag">Chapter ${e.ch.n}</span> <b>${e.ch.title}</b><small>${e.ch.note}</small></div>`
       : e.c ? chron(e.c)
