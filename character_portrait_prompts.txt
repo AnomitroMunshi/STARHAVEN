@@ -1,7 +1,7 @@
 STARHAVEN — CHARACTER PORTRAIT PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 175   (finished so far: 436)
+Still to generate: 180   (finished so far: 436)
 
 HOW TO USE
 - Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). In Grok pick the portrait / 2:3 aspect.
@@ -16,18 +16,6 @@ Photorealistic dark-fantasy character portrait, cinematic film still, desaturate
 ########################################################################
 ## NEW CHARACTER CARDS  (27)
 ########################################################################
-
-=== Ruslan Brightmoor ===
-Save as: starhaven_chars_image/ruslanbrightmoor.png
-Type: Sergeant · Ironpass Wall Guard · The Man Who Locked the Gate (The Night Ironpass Lost Its Walls, 1059)
-PROMPT:
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Ruslan Brightmoor, a 58-year-old human wall sergeant who has served on the same wall since it was a frontier town; weathered pale skin, a grey close-trimmed beard, deep lines round the eyes, a hard, quiet, grieving face. Scarred grey Ironpass Wall Guard half-plate under a soot-black cloak, a short spear and a round shield on his back. One gauntleted hand rests on a huge iron key turned in the lock of a massive iron-bound gate, his head bowed toward it. Magic: faint rune-light in the gate's ironwork. Setting: a fortress gate-road at night, firelight and smoke through the bars of the gate from the burning ring beyond, ranks of heavy shields behind him.
-
-=== Emeka Fenhallow ===
-Save as: starhaven_chars_image/emekafenhallow.png
-Type: Watch Officer · Ironpass Forward Post · The Keeper of the Key (The Night Ironpass Lost Its Walls, 1059)
-PROMPT:
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Emeka Fenhallow, a 19-year-old human watch officer, son of a barge-mender from Bargemouth; dark brown skin, close-cropped hair, a young, tired face streaked with soot and dried blood, red-rimmed eyes. A battered grey Ironpass garrison cloak over light mail, a short sword at his hip, a folded letter tucked in his belt. He holds an old black iron key up in his fist against the dawn sky, arm stretched toward the east. Magic: a faint warm rune-light along the key's bit. Setting: the broken top of a fortress wall at dawn, rubble and a split dwarven tower shield at his feet, far mountains and tiny black towers on the eastern horizon.
 
 === Ironmane Endurance Warhorse ===
 Save as: unitImages/ironmane-endurance.png
@@ -287,3 +275,30 @@ Save as: unitImages/goldstorm.png
 PROMPT:
 Photorealistic dark-fantasy creature portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on fur, feathers, scales, hide, armor and tack, sharp focus on the animal, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, the whole animal in three-quarter view, centered and filling most of the frame, no rider unless stated. Realistic animal anatomy and scale. No text, no watermark, no border, no logo. Subject: Goldstorm — The horse Marcus Ironmane quietly set aside for Dresh (Ch7) — golden coat, young and spirited. Setting: Ironmane Fields. Make this animal individual and recognisable — distinctive markings, scars or build — not a generic stock animal.
 
+#############################
+Ironpass chonicles
+#############################
+=== Wairimu Kagwe ===
+Save as: starhaven_chars_image/wairimukagwe.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Wairimu Kagwe — Captain of Brek Tane's personal guard, 3rd Field Army — a tall, broad, very quiet East African human woman in her late thirties, dark skin, close-cropped hair, a calm unreadable face with an old scar along the jaw. Wears very heavy dark steel infantry plate, heavier than standard issue, dented and scraped, with the 3rd Army command-guard marking on the shoulder; an 8-foot formation spear grounded beside her and a big round iron shield on her back. Dust and dried blood on the plate. Setting: the broken outer ring of a mountain fortress at grey dawn, smoke and rubble behind her. Make her individual and recognisable — not a generic soldier.
+
+=== Dagny Strand ===
+Save as: starhaven_chars_image/dagnystrand.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Dagny Strand — Captain of Field Marshal Doran Ashe's elite cavalry guard, 1st Field Army — a lean, weathered Scandinavian human woman around forty, pale wind-burned skin, ash-blonde hair in a tight braid, sharp grey eyes, a wry half-smile. Heavy cavalry plate in 1st Army black and gold with bright command-proximity markings on pauldrons and breastplate so she can be seen at a distance; a cavalry sabre at her hip. Her left leg is splinted and bound over the greave, and she leans on the saddle of a big dark guard charger in heavy barding. Setting: a fortress gate-road at night lit by fires, soldiers moving behind her. Make her individual and recognisable — not a generic knight.
+
+=== Teodora Ruiz ===
+Save as: starhaven_chars_image/teodoraruiz.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Teodora Ruiz — Veil-sensitive scout of a Grey Rite vigil cell, age 23 — a slight Spanish human woman, olive skin, dark hair pulled back severely, large watchful dark eyes with shadows under them, a still and serious face. Wears muted grey field plate with no badge or insignia at all, a grey hood down, a satchel of small clay salve jars and brass sigil tools, a lantern in one hand. Setting: a crowded candle-lit military field hospital at night, rows of wounded soldiers on cots and on the floor behind her, sawdust on the floor. Make her individual and recognisable — not a generic nun or healer.
+
+=== Lusine Avetyan ===
+Save as: starhaven_chars_image/lusineavetyan.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Lusine Avetyan — young Ironpass Wall Guard, age 19, from a goat farm in the mountains — an Armenian human woman, olive skin, thick dark eyebrows, dark hair cut short under a dented open-faced steel helm, a fresh healing cut by one ear, eyes older than her face. Wears the Ironpass Wall Guard's grey steel half-plate and a wall-guard spear in her right hand; her left arm ends above the elbow, the sleeve of her gambeson pinned up neatly. She stands straight. Setting: dawn at a circle of veterans around an old stone and an iron brazier in a fortress courtyard, smoke in the sky. Make her individual and recognisable — not a generic soldier.
+
+=== Isla Crane ===
+Save as: starhaven_chars_image/islacrane.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Isla Crane — a farm girl of fifteen at the siege of Havenfire, Year 1041, who carried water to the gate all night — thin, freckled, brown hair coming loose from a braid, muddy patched farm dress and sturdy boots, a wooden yoke across her shoulders with two heavy water buckets slopping over, face set and frightened and determined. Setting: night inside a wooden palisade farm fortress under attack, firelight, smoke, a broken timber gate in the background with a huge shield-bearer silhouetted in it. Make her individual and recognisable — not a generic peasant.

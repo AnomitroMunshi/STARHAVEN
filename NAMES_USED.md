@@ -774,3 +774,8 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Inaya | Zharak Crossing — the well-keeper's daughter, 9, "Well Captain" |
 | Tumelo Stonewake | Zharak Crossing — Varathos giant, blinded at the Seven Wells |
 | Halvi | The Night Ironpass Lost Its Walls — Ashveil Reaper (†1059) |
+| Wairimu Kagwe | The Night Ironpass Lost Its Walls — captain of Brek Tane's guard |
+| Dagny Strand | The Night Ironpass Lost Its Walls — captain of Doran Ashe's guard |
+| Teodora Ruiz | The Night Ironpass Lost Its Walls — Grey Rite Veil-sensitive scout |
+| Isla Crane | The Havenfire Roll / The Night Ironpass Lost Its Walls — carried water to the gate at Havenfire, 15 (†1041) |
+| Lusine Avetyan | The Night Ironpass Lost Its Walls — Wall Guard, 19, lost her left arm to an Ashfang |
