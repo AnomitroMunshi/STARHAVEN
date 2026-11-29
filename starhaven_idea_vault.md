@@ -139,7 +139,8 @@ The user moved the Third Field Army's grief out of *The Night Ironpass Lost Its 
 - **"The King was helpless."** People say it out loud for the first time: Rayden was eight hundred miles away, could not get there, and could do nothing. Show what that does to him, and to the kingdom that has never once seen him unable to help.
 - **The Eleven swear revenge.** The Pillars decide together to avenge Brek, their comrade. It is the vow that *Take Back the Walls* (§0l) keeps.
 - **Who leads the Third Field Army:** option 1, an inside promotion: the colonel who says "One missing", a dwarf who walked down the mountain from Ashveil with Brek in 1024. **Not decided at the funeral.** The colonel holds the army as acting commander, and the King names the new Field Marshal one to two months later (around or after the Winter Council). New card and name when it is written; check NAMES_USED.md.
-- **Confirmed (2026-11-29):** a promotion from within, such as the senior colonel, with **Bora Ironshield advising**. **Bjorr cannot command the Third.** He returns in spring 1061 in *The Rout She Walked Out Of* as an independent ally.
+- **Confirmed (2026-11-29):** a promotion from within, with **Bora Ironshield advising**.
+- **The new Field Marshal is a man (user, 2026-11-29).** The Second (Clea Halvorsen) and the Fourth (Veyra) are already led by women. **Gerd** (the senior colonel who said "One missing" in *The Last Count*) holds the Third only as **acting commander** until the King names him. Still to decide: who he is (an inside promotion; a new card and name, so check NAMES_USED.md) and how Gerd takes it. [Suggested] She is the one who recommends him. **Bjorr cannot command the Third.** He returns in spring 1061 in *The Rout She Walked Out Of* as an independent ally.
 
 ### §0p. Varn's arc — the family only Kael knew (agreed 2026-11-29; details [Suggested], confirm when planning)
 
