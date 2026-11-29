@@ -247,7 +247,7 @@ The hook: the Kessrin tale *The Rider Who Would Not Dismount* — Khulan waited 
 
 ### Suggested city (1060 onward): Goldwake(open to chaneg name) 
 
-**Site:** The first red-circled area, between Saddlestone Keep and Veilhold Keep, near the Saffron Terraces and the Ashfield road. This spot can connect the farm villages to the frontier keeps and the southern road. Leave the second marked area open for a different future settlement.
+**Site (checked on the Kingdom plan, 2026-11-29): about (−120, 312)**, on the straight line between Saddlestone Keep (−200, 290) and Veilhold Keep (−60, 330), in the emptiest stretch of the south-west: about 90 mi from the nearest place, so no village had to move. Saddlestone 104 mi; Veilhold 78 mi; Bridlewick 115 mi; the Saffron Terraces 143 mi and Ashfield 225 mi (so it is *not* near them, as the old note said; it is the road town between the two keeps); the Kessrin border about 155 mi west. No river near, which fits the buried aqueduct. Add it to WORLD.COORDS and the Atlas once a story uses it. (The old "red-circled area" referred to a marked-up picture, not the plan. The "second marked area" is dropped until someone places it on the plan.)
 
 **Origin:** In 1060, a Crown survey crew begins laying an all-weather route between the frontier posts. A cut into a low ridge opens a sealed gate and reveals the upper streets of a city buried centuries ago. Its old aqueduct failed after an earthquake shifted the underground watercourse; the city was abandoned, not Void-corrupted. Surveyors then find a modest but rich gold-bearing seam beneath its old mint district.
 
