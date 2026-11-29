@@ -38,7 +38,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Ayesha Fael | character | 1 | the-long-winter |
 | Baboon Vanari | unit | 2 | the-long-winter, the-iron-star-open |
 | Bakhyt Ironjaw | character | 1 | the-tied-moot |
-| Bane Crux | character | 1 | iron-sermon-campaign |
+| Bane Crux | character | 2 | iron-sermon-campaign, the-night-ironpass-lost-its-walls |
 | Barek Kade | unit | 4 | the-man-who-arrives-with-the-storm, siege-of-vaeldorum, forty-sails, when-the-thread-breaks |
 | Bastian Orrel | character | 1 | the-long-way-round |
 | Bastion Fang Division | unit | 3 | the-long-winter, the-silent-games, the-night-ironpass-lost-its-walls |
@@ -1292,7 +1292,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 **Units (16):** The Skyspear Valkyries, The Emir's Bronze Guard, Zharak Hill Riders, Well and Caravan Service, Fighting Camelknights, Red Bone Cavalry, Windlance Cavalry, Karath Mammoths, Zafir, Caedran Morveil, Ilyana Sanguinar, Elyndra Valeheart, Marika Goldspear, The Ebon Shieldwall, Duskbow Corps, Moonfang Pack
 
 ### The Night Ironpass Lost Its Walls (Year 1059) · `the-night-ironpass-lost-its-walls`
-**Characters (41):** Aurelia Vex, Bob Vale, Bora Ironshield, Branna Holloway, Brek Stonefall, Brek Tane, Cain Drakhar, Corvane, Doran Ashe, Elysia Nocturne, Emeka Fenhallow, Kael Varric, Kai, Kaida Ironbone, Lyria Valen, Nyx Ravel, Obinna Greyne, Oksana Ashanvil, Olla Marsh, Ottar Deepbar, Petra Allus, Rania Drenn, Rhegar, Rhegar Thorne, Ruka Stonebrew, Ruslan Brightmoor, Senna Ash, Seraphine Mire, Sorvane Nullis, Tamsin Fenn, Thorin Blackroot, Velkan Drake, Veth Sunreach, Zareth Kull, Ravil Okun, Halvi, Wairimu Kagwe, Dagny Strand, Teodora Ruiz, Isla Crane, Lusine Avetyan
+**Characters (42):** Aurelia Vex, Bane Crux, Bob Vale, Bora Ironshield, Branna Holloway, Brek Stonefall, Brek Tane, Cain Drakhar, Corvane, Doran Ashe, Elysia Nocturne, Emeka Fenhallow, Kael Varric, Kai, Kaida Ironbone, Lyria Valen, Nyx Ravel, Obinna Greyne, Oksana Ashanvil, Olla Marsh, Ottar Deepbar, Petra Allus, Rania Drenn, Rhegar, Rhegar Thorne, Ruka Stonebrew, Ruslan Brightmoor, Senna Ash, Seraphine Mire, Sorvane Nullis, Tamsin Fenn, Thorin Blackroot, Velkan Drake, Veth Sunreach, Zareth Kull, Ravil Okun, Halvi, Wairimu Kagwe, Dagny Strand, Teodora Ruiz, Isla Crane, Lusine Avetyan
 
 **Units (24):** Ironwall, The Stoneward Guardian, Grundhammer Forge Team, The Ashveil Reapers, Ironpass Wall Guard, Ironpass Bolt Corps, Ironpass Gate Guard, Ironpass Siege Crew, The Grey Rite, The Greymark, The Ironpack, Sir Obinna Greyne, Brand Order, Ironbolt Batteries, Bastion Fang Division, Void Siege Battery, Revenant Knights, Varn Ashclaw, Iron Tide, Ironframe Corps, DreadMaw, Pyrewing, Mournfang, Zephyros
 
