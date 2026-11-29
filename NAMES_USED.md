@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-741 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+743 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -52,6 +52,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Barek Kade | card: Mercenaries & Legends |
 | Barnaby Thistlewick | card: Court & Scholars, Atlas keeper |
 | Bastian Orrel | card: Court & Scholars |
+| Bastien Osei | card: Known Names |
 | Batu the Banner-Bearer | card: Dummy Legends |
 | Bavresh Durkavan | card: Allied Nations |
 | Bayarmaa Tsend | card: Guild & Citizens, Atlas keeper |
@@ -249,6 +250,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Halden Quist | card: Court & Scholars ⚠ shared first name |
 | Halderyn Iverath | card: Dummy Legends |
 | Haldis Stonethrow | card: Commander, Atlas keeper |
+| Halima Osei | card: Known Names |
 | Halla Sandvik | card: Known Names |
 | Halvard Embrecht | card: Court & Scholars, Atlas keeper |
 | Halvessa Jorvellan | card: Dummy Legends |
@@ -788,3 +790,8 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Phuong Dao | The Last Count — Ashbow Archers corporal |
 | Boldbaatar | The Last Count — Recurve Company rider (the mare's-milk bet) |
 | Pim | The Last Count — six-year-old from Lumenfield who gave the King his mitten |
+| Halima Osei | The Man Who Mended Fences — Varn Ashclaw's partner, cheesemaker (card) |
+| Bastien Osei | The Man Who Mended Fences — Varn's son, 9 (card) |
+| Gethin | The Man Who Mended Fences — Shepherd's Rest wool carter |
+| Zuri | The Man Who Mended Fences — girl of seven who saw Kael first |
+| Abelard | The Man Who Mended Fences — Shepherd's Rest elder, 90 |
