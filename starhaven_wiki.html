@@ -45570,6 +45570,10 @@ const MP_EXTRA = [
    pts:[[345,-95],[485,-133],[540,-82],[548,-12],[470,10],[402,-18],[365,-40]], at:[455,-55]},
   {n:'SULVARRA', sub:'the river kingdom north of the desert kingdoms', river:[[578,72],[566,128],[540,180],[505,214],[470,236],[452,244]], c:'#8c8c8c', ter:'grass', tip:'Sulvarra — 140,000 soldiers; fought Karath in the Ashen Throne War. Karath traders and Starhaven envoys.',
    pts:[[470,92],[545,58],[602,92],[612,190],[605,300],[590,335],[505,322],[430,345],[455,250],[482,150]], at:[540,262]},
+  // far east, beyond the eastern realms: a whole continent nobody has charted (user, 2026-11-29); not the Unknown Lands of the north-east
+  {n:'UNKNOWN CONTINENT', sub:'uncharted · beyond the eastern realms', c:'#8c8c8c', tip:'A coastline seen from far out at sea, beyond the Jade Coast and the Windward Reaches. No Starhaven ship has landed there, and no map shows what is inside. Unknown.',
+   pts:[[1264,-362],[1404,-400],[1657,-405],[1985,-425],[2289,-438],[2213,-299],[2112,-71],[2011,131],[2011,283],[2023,410],[2036,536],[1985,675],[1884,663],[1732,600],[1669,486],[1694,384],[1700,352],[1600,335],[1505,309],[1378,233],[1277,106],[1247,-71],[1252,-274]],
+   islets:[[[1350,262],[1385,250],[1415,268],[1405,300],[1365,305],[1345,285]]], at:[1720,-60]},
 ];
 // the story layer: where the great wars and legends happened (click to read), live threats on the borders, sea lanes and rift links
 const MP_STORY = {
@@ -45902,7 +45906,7 @@ function mpDraw() {
     { const rr = mpRoughSeg([402,428],[455,470]).concat(mpRoughSeg([455,470],[505,520]).slice(1), mpRoughSeg([505,520],[548,580]).slice(1)); const d = 'M' + rr.map(([x, y]) => P(x, y).join(',')).join('L');
       o += `<path d="${d}" fill="none" stroke="#E0A040" stroke-opacity=".35" stroke-width="${9 * sc}" stroke-linecap="round"><title>The Zharak Reach — the trade corridor Karath and Zharak have disputed for three generations</title></path>`;
       if (k > .4) { const [x, y] = P(492, 488); o += `<text x="${x}" y="${y}" font-size="${8.5 * Math.min(1.4, sc)}" fill="#E0A040" font-style="italic" text-anchor="middle" transform="rotate(46 ${x} ${y})" stroke="#0a0c10" stroke-width="2.5" stroke-opacity=".7" paint-order="stroke" style="font-family:Georgia,serif;pointer-events:none">the Zharak Reach</text>`; } }
-    MP_EXTRA.forEach(e => { region({n:[e.n, '', '', e.sub], c:e.c, ter:e.ter}, e.pts);
+    MP_EXTRA.forEach(e => { region({n:[e.n, '', '', e.sub], c:e.c, ter:e.ter}, e.pts); e.islets?.forEach(p => region({n:[e.n, '', '', e.sub], c:e.c, ter:e.ter}, p));
       if (e.river) { const d = pp(e.river), rw = Math.min(1.25, sc); o += `<path d="${d}" fill="none" stroke="#6ab4e6" stroke-opacity=".18" stroke-width="${6 * rw}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#4f9fd8" stroke-width="${2.2 * rw}" stroke-linecap="round"/>`; } });
     // the Saltreach Causeway: a stone sea-bridge to the chain of island forts facing the Southern Continent
     { const [x1, y1] = P(-150, 422), [x2, y2] = P(-150, 466); o += `<path d="M${x1},${y1} L${x2},${y2}" stroke="#a39684" stroke-width="${2.2 * sc}" stroke-dasharray="${3 * sc} ${1.5 * sc}"><title>The Saltreach Causeway — four miles across the strait</title></path>`;
