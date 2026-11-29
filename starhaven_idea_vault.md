@@ -22,8 +22,9 @@ Planning notes only. Nothing here is canon until built and added to the wiki. Ma
 | 4 | Winter 1059 | **The Winter Council** — last of 1059 | **Every** weak point (Sancthaven, the Resonance Corps, too much on a few people, Open Visa, bare Void borders — only Frosthold has its own Void unit, healers only in Sancthaven and with the field armies — no fort but Frosthold (Highfold Mercy) has its own, while Sancthaven healers serve in six allied kingdoms; fix = mage-healer per major fort + non-mage garrison medics + argue a partial recall (Seraphine vs Treasury/Trade), order **Titanbreaker crews** (see §0k), the **open south-east frontier with Zharak** (see §0n), move the Void captures out of Sancthaven to **the Seal House** (built 1060, a dry rise of the Lumenfield plain 10 mi outside Lumenfield HQ, ~100 mi from Sancthaven; no town, river or well near), night, Frostspire, Sorvane's gold, the single Ashen river route, water sources, silver from one mine, one unfinished fort in the south-west, Cain's Vrak designs, succession) | Tolliver Quarrow walks in at the end with news of refugees; the Council also orders **The Long Remembering** ("we do not know what we are fighting") |
 | 5 | Spring 1060 | **The Elderwood Arrives** | The Elderwood has just joined; its southern seal breaks — the first test of the Council's "bare Void borders". Flying-fortress rematch; SKYREACH debuts and Cyrus falls (§0b) | Saoirse Yarrow; Keth'maur / Sera Nullborn; Cyrus's student |
 | 5b | Spring 1060, after the Elderwood joins | **The Long Remembering** — write AFTER the Winter Council (see §0j) | The memory-holders meet at the Humming Spire, Vaelmark, to piece together the Sundering | Tharel Ethen returns (chapter canon); first proof the old songs are true |
-| 5c | Early–mid 1060, after the Winter Council, before the armies go overseas | **Take Back the Outer Ring** (working title) — retake Ironpass's outer ring only (see §0l) | Underground first, then the rift gate and the Signal Keepers, then the day assault; first field test of the Council's fixes (tunnel bells, Titanbreakers) | the Third's new Field Marshal |
-| 6 | Early summer 1060 | **Karvossan War for the Sable Isles, Act 1** | Launched from **Skerrow** (§0h): the Lanthorn Squadron is first in | Orevessa Vhalcenne; Thyrandel Qorvashi; the second opposing Lord |
+| 4b | Winter 1059 → spring 1060, right after the Council | **The get-ready arc** (working title) — training (see §0q) | The Council's orders being built and drilled; the Third Field Army's new marshal earns them; the retake is its final exam | the Third's new Field Marshal; the farm kid |
+| 5c | Late spring 1060 (moved 2026-11-29; dates can move), after the get-ready arc, before the armies go overseas | **Take Back the Outer Ring** (working title) — retake Ironpass's outer ring only (see §0l) | Underground first, then the rift gate and the Signal Keepers, then the day assault; first field test of the Council's fixes (tunnel bells, Titanbreakers) | the Third's new Field Marshal |
+| 6 | Summer 1060 (pushed back for the retake) | **Karvossan War for the Sable Isles, Act 1** | Launched from **Skerrow** (§0h): the Lanthorn Squadron is first in | Orevessa Vhalcenne; Thyrandel Qorvashi; the second opposing Lord |
 | 7 | Midsummer 1060 | **The Wedding** | Between the war's two acts | — |
 | 8 | Late summer 1060 | **Karvossan War, Act 2** | Saltmere's fleet comes up to join | — |
 | 9 | Late summer 1060 | *The Last Fare* (chronicle, with §0f #13 Hob Fennick merged in) | The company escorts a wagon to Saddlestone and stays on a Crown contract | The Last Fare in story |
@@ -84,6 +85,14 @@ Beats:
 Rule: do not mirror every Nullborn giant. Starhaven wins by coordination (Soul Link), target choice (Coordinator kills decided Ashfield), doctrine and legends. Covered already: Ogres / Bone Golems / Null Leviathans (Varathos giants, Glacierwalkers, Hoarbacks, Forest Golems, War Bears, mammoths, elephants, Ironframe), the sky (Ninth Sky, Skyhammer, Skyhunter, Aurora Lancers, Iron Talon), Walking Bastions (Iron Tide now; **SKYREACH** is the long answer, §0b). The **Malgrath-Touched stays unmatched on purpose** — the dread is the point; the long-term hint is in §0j (the pre-Sundering flying fortresses were built to hunt the Void).
 
 **Gap 1 — Titans need a named hero.** Titans DO die in canon, but only to legends and strong mages: Kael + Rayden (Ch3 checkpoint), Rayden alone (Ch4, Kingsbane through the skull; and Ch6, knee then eye), Velkan from the drake with Cinderwake (Ch6), **Kai alone** with a stone spike through the throat (Ch6), Thorin + Garruk on two, then Thorin in dire-bear form (Ch6, eight Titans in all), Drogar + Barek Kade (Greypeak 1059). Most of the Eleven and several commanders can kill one, given time. The gap: ordinary soldiers and forts cannot. The four Guardians are once-per-target, the Void Siege Battery needs dual authorization, Cain's twelve Wrought are classified. Eleven-plus Titans at Ashfield, or one at a fort with no Pillar in it, and the answer runs out. Same root as the Council's "too much rests on a few people".
+- **Every Titan kill so far (checked 2026-11-29):**
+  - Before Starhaven, Lyria alone killed a Grove-Titan (one arrow through the eye; *Elderwood Sovereignty*).
+  - Ch3, Kael + Rayden. Ch4, Rayden. Ch6, Rayden, Velkan, Kai alone, Thorin + Garruk (two), and Thorin.
+  - 1048 Ashfield: Kai's Arcane Artillery Corps, three, eleven seconds at the neck each.
+  - 1059 Greypeak: Drogar (broke the handler's roots) + Edrithal Ulnovar (a rune-iron spike) + Barek Kade (lightning).
+  - 1059 Ironpass: the Stoneward Guardian (its one waking), then Cain (through the collar while Kael held it).
+  - Still alive: Ironpass's third Titan.
+  - Every kill is a legend, Kai's corps or a Guardian; no ordinary unit has ever done it alone. Kai's corps was at Vaelmark on the Ironpass night, which argues for the mage unit in every field army.
 - Shown at: **Ironpass night siege** — the heroes are elsewhere or busy; the first Titan uses up the Guardian release, the next ones walk in.
 - Fixed at: **Winter Council** orders **Titanbreaker crews**, so a Titan no longer needs a Pillar: small mixed teams built round one of Cain's Wrought, a Skybreaker lance fired from the ground (Skyhunter tech, Skymark guidance), Stonemark rune-anchors to pin a leg, a Void Breaker to cut the cord (Zareth's Severance doctrine), and an Arcane Cannon from Kai's corps for the killing shot. Tools and drill, not talent: Kai's lone kill in 1042 was Kai — ordinary soldiers cannot match it, so the crew is built to need nobody special. Only started at the Council; first used in the field later (1060–61). Card only once a story uses them. Forts also get Cain's fort-mounted Titan battery and upgraded Wrought postings (see "Kingdom decisions for the Winter Council").
 
@@ -96,7 +105,7 @@ Rule: do not mirror every Nullborn giant. Starhaven wins by coordination (Soul L
 
 **At Ironpass (The Night Ironpass Lost Its Walls):** Brek and Varn Ashclaw both die. Brek must not go quietly: a long, ferocious last stand on the outer ring — Sixth Hour and Bedrock against more than he can hold, holding the sixth hour so the garrison can fall back to the second ring, Ashveil all over again with him on the wrong side of the gate. He dies on the outer wall **looking east at Ashveil's towers, his hand stretched out toward it**, the key in that hand. Whoever finds him takes the key — **written 2026-11-28: Watch Officer Emeka Fenhallow** (19, Bargemouth), the young officer from the Ashveil coda, found him and keeps it.
 
-**Retaking the outer ring (agreed 2026-11-29, row 5c):** order is the Night → The Last Count (winter 1059) → the Winter Council → the outer-ring retake in **early to mid 1060**, before the armies go overseas. Only the outer ring; Ashveil waits for 1061–62.
+**Retaking the outer ring (agreed 2026-11-29, row 5c):** order is the Night → The Last Count (winter 1059) → the Winter Council → the get-ready arc (row 4b, §0q) → the outer-ring retake in **late spring 1060**, before the armies go overseas. Only the outer ring; Ashveil waits for 1061–62.
 - **Step 1, win the underground:** counter-tunnels (Olla Marsh's plans, Bora's method), the new tunnel bells, and Dunmar Underlow underground.
 - **Step 2, blind them:** seal the Forward Post rift gate, and Starhaven's Starshot Rangers kill the Signal Keepers.
 - **Step 3, strike by day:** the Void Siege Battery and Cain's cannon for the Titan (the third Titan still sits in the drill yard; the first was killed by the Guardian, the second by Cain, so there is no canon conflict), and the Ironwall walks in last.
@@ -104,6 +113,13 @@ Rule: do not mirror every Nullborn giant. Starhaven wins by coordination (Soul L
 **Take Back the Walls (later arc, 1061–62):** from the retaken outer ring, Starhaven goes beyond it and **takes Ashveil Hold** from the Nullborn forward base. The keeper of Brek's key unlocks the great gate — "come back one day, and open the gate" — and goes down into the Ashveil Undercroft (S-rank, "the dead are still trying the doors"). What is down there (Tahira's lamp, the sixty-one) is the emotional payoff; decide the details when the arc is planned. Once Ashveil is retaken, it is the first place §0m's healing could be tried.
 
 - **Renamed Brek Fort (user, 2026-11-29).** When Starhaven takes Ashveil Hold back, it is renamed **Brek Fort** after him. When it happens, update the Atlas card, the map label and the renamed-places memory; old chronicles keep the name Ashveil, because they happened before the rename.
+- **Nerilda Tavrel at Ashveil (user, 2026-11-29; [Suggested] details).** The Last Fare's Lamplighter (Dummy Legend card) joins on a Crown contract in late summer 1060, after the outer-ring retake, so her Void moment is Ashveil in 1061–62.
+  - **Sun Under Stone** lights the dark Undercroft.
+  - **Faultlight** braces the old tunnels; **Daybreak Seam** splits a jammed stone gate.
+  - **Sunwash** clears shallow Void corruption from people and surfaces, so the way in is clean.
+  - Limits, from her card: deep corruption needs sustained light, an active Void source fouls the ground again, and every use drains Noonwick, which needs sunlight to recharge (winter and the deep are hard on her).
+  - She is the walking, everyday cleanser; Seraphine + the grove (§0m) do the deep healing that makes Brek Fort livable.
+  - When a story uses her, move her card out of Dummy Legends.
 - **A statue of Brek (user, 2026-11-29)** at Brek Fort: an Atlas place (POI) with an image prompt in place_image_prompts.txt and his name on the plinth, like the Duke and Thistle statues. [Suggested] It stands at the restored gate, shield up, the key held toward the east.
 
 ### §0o. The Last Count — Brek's funeral (agreed 2026-11-29; details [Suggested], confirm when planning)
@@ -133,6 +149,30 @@ The user made Varn Ashclaw's farewell its own arc, separate from Brek's funeral.
 - **[Suggested] How Varn joined** (his card says it is "a story still to be told"): told by Kael at the kitchen table, as a flashback. The collapsed breach corridor he cleared alone in under a minute, and the audition Kael never told him was one.
 - **[Suggested] The blades:** Kael hands over Ruin and Reckoning. The partner (or child) decides what happens to them; a later story can pay that off.
 - **Rules when writing:** pick the village from the Atlas and check the map first; new names worldwide via NAMES_USED.md; check the partner's pronouns once there is a card and portrait; Kael's voice is few words.
+
+### §0q. The get-ready arc, and Starhaven turning cautious (agreed 2026-11-29; details [Suggested])
+
+**Dates can move (user).** Current plan: the get-ready arc runs from winter 1059 to spring 1060, the outer-ring retake is in late spring 1060, Karvossan Act 1 is in summer, and the Wedding stays at midsummer.
+
+**The get-ready arc (row 4b).** Without it, the Council's fixes appear in the retake already working.
+- **Spine:** the Third Field Army, grieving and newly led. The new marshal (promoted from within, Bora advising) earns the army over the winter.
+- **Threads, one scene each, each with a small cost or failure:**
+  - A farm kid called up under one-person-per-household.
+  - The first tiered Void-training class (Grey Rite / Ashen Guard); someone fails the corruption test.
+  - The Third's first mage company, half-trained Arcanum graduates; Dael Ashe drills "the first cast is defensive".
+  - Titanbreaker crews against a dummy Titan, failing at first.
+  - Counter-tunnels and tunnel bells under Ironpass (Olla Marsh, Bora, Dunmar Underlow).
+  - A Wrought obeying the proxy holder for the first time.
+  - The first carrier and engineer tanks out of the second workshop; the rail siege train loads.
+- **Middle beat:** news of Cyrus's coma (The Elderwood Arrives, spring 1060) reaches the workshops; they go on from his notes.
+- **Ending:** ready enough, not fully ready, so the retake keeps its tension.
+- **Do not repeat *The Silent Games*** (runners, drums, flags); this arc is about the new things.
+
+**Starhaven turns cautious (user, 2026-11-29).** In 1059–61 the kingdom becomes more cautious, less friendly and less open.
+- **Each closing door answers a real wound:** Crown's Shadow → royal schedule secrecy, and Rayden walks the markets less; Shadow Court → Open Visa checks, and gates ask for papers; Thread Breaks → crystal sales abroad limited; Ironpass → one per household serves. Sancthaven calls some healers home from the allied kingdoms; the Westreach question gets a harder answer.
+- **A voice against it:** Serell asked "Is the open door worth one of my women?"; someone should ask the reverse, whether Starhaven is becoming what it left (echo Rayden's "a place where nobody needs swords"). The drafted farm kid can carry it quietly.
+- **Leave it open:** whether Starhaven ever reopens is for later arcs.
+- **Wiki note:** the wikis describe the open Starhaven of 1059 (Open Visa, Open Gates Day). Once arcs after 1059 show the change, add short "since 1060" notes to the affected wiki entries. Do not edit them before then.
 
 ### §0m. The thing that heals Void-ground (agreed 2026-11-28 — details [Suggested], confirm when planning)
 
@@ -170,6 +210,16 @@ Consequences:
   - **Cain's one clear job: a fort-mounted Titan battery,** a fixed version of the cannon he fired at the second-ring gate. It goes to the most exposed forts first (Ironpass). Do not make it a general "better artillery" upgrade, or every later battle gets easy. The Titanbreaker crews (§0k) stay the infantry answer. The Void Siege Battery still needs both Zareth's and Elysia's signatures; the Council can argue about that, but does not change it.
   - **Upgrade the twelve Wrought; do not add more** (the unit wiki says the soul-core cannot be reproduced). Fix Cain as their single point of failure: (1) a **proxy command anchor**, a second key-holder, and who holds it is a Council argument; (2) **more range or limited independent action**, so they no longer freeze on their last order out of range; (3) **posting rules**: in a Titan emergency, one or two Wrought stand at the most exposed fort as the second answer after the Guardian. [Suggested] Beat for the 1060 retake: a Wrought obeys someone other than Cain for the first time.
   - **Cyrus:** he works on this with Cain only from the Council to spring 1060 (his coma, §0b). After that his student and the Engineering faculty carry it on from his notes, and the first fort battery is fired without him.
+- **Siege and artillery (user, 2026-11-29; details [Suggested]).** What exists is mostly mechanical: trebuchets, onagers, many ballistae, Stonethrow. There is one gunpowder unit (the Forgepact Battery, 12 cannon and 8 mortar crews; rival Irondeep has 320 guns), the Arcane Cannon Corps at Vaelmark, and the **Iron Tide** (280–350 tanks, an Arcane Bore Cannon that breaches wall sections at close to medium range; slow; built only by Cain at Forgehaven). The tanks are already the wall-breaker, so there is no new gun foundry for gates.
+  - **Rail siege train:** flatcars carry tanks and heavy trebuchets to a front overnight. Debut in the 1060 outer-ring retake: tanks unload at Ironpass and join the day strike. [Suggested] Cyrus drafts the carriages before his coma, and his student finishes them.
+  - **Voidbane rounds** (from the Stonethrow Corps' compound) for trebuchet shot and Forgepact shells, not tank bolts. The compound is scarce, so it is rationed, which gives stories something to fight over.
+  - **Only Cain can build tanks** (the same weak point as the Wrought): a trained tank-building crew and a second workshop, so the Iron Tide outlives him.
+  - **Tank variants,** few of each and built slowly in the new workshop (about a dozen of a kind by 1061). Names come later via NAMES_USED.md; card only when a story uses one. Ironspine, Cain's command tank, is the existing precedent.
+    - Armoured carrier: gun out, stretchers in, a medic aboard. Fixes the Ironpass healer gap; debut 1060 retake.
+    - Engineer tank: dozer blade, crane, bridging; clears rubble and tows broken tanks. Debut 1060 retake, the drill yard.
+    - Null-emitter tank: Ironspine's void-null emitter on a small run, against Void Mages. 1060 retake or Ashveil.
+    - Mortar tank: a short heavy mortar for indirect fire, which the bore cannon cannot do. Ashveil 1061–62, Zharak 1062.
+  - **Never** a Titan-killer tank, and the Void Siege Battery keeps its two signatures.
 
 ### §0c. The south-west frontier (added 2026-11-23)
 
