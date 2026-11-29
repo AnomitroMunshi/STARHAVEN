@@ -279,7 +279,17 @@ Photorealistic dark-fantasy creature portrait, cinematic film still, desaturated
 Ironpass chonicles
 #############################
 
-=== Bane Crux (regenerate) ===
-Save as: starhaven_chars_image/banecrux.jpg   (replaces the old image; keep the .jpg name so the card link still works)
+
+#############################
+The Last Count
+#############################
+
+=== Gerd ===
+Save as: starhaven_chars_image/gerd.png
 PROMPT:
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Bane Crux, "The Iron Fist", Iron-Marshal of Starhaven's Iron Legion, a 40-year-old human soldier so heavily augmented that steel is fused into his bones. Broad, heavy build, standing square and planted like a wall. Weathered tan skin, full dark beard, long dark braided locks, a flat, calm, unsmiling face, eyes that are bored by danger. Thin steel seams run along his jaw and down his neck where the augmentation meets skin. His right forearm IS the weapon: "Crux's Answer", a heavy short-barrelled arcane cannon built into the arm from elbow to fist, black iron with forged ribs and a faint cold blue glow deep in the muzzle, pointed at the ground. It is part of his arm, not a gun he holds. Both hands wear massive iron-reinforced gauntlets. He wears Cain-forged black iron plate fitted to the augmented frame rather than the body, scuffed and battle-worn, no two plates alike. The left shoulder pauldron is newer than the rest, freshly re-forged with a long welded seam across it where an axe once went in. No helmet. Background: the broken outer ring of a great mountain fortress at grey dawn, smoke, rubble and black stone, a few blurred augmented soldiers in heavy black plate behind him. Mood: quiet, immovable, the first wave that does not get out of the way.
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Gerd — A 71-year-old female dwarf soldier, short and broad, weathered ruddy face, grey braided beard tied with iron rings, grey hair under a battered open-faced dwarven helm, in heavy blackened dwarf-forged plate with a grey Third Field Army mantle, a bearded axe in one hand and a dented round iron shield on her arm. Steady, grieving eyes. Magic: faint old dwarven runes of hold and stand glowing dull gold on the shield rim. Setting: a fortress drill ground in falling snow at dusk, ranks of soldiers blurred behind her.
+
+=== Odvar ===
+Save as: starhaven_chars_image/odvar.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Odvar — A very old male dwarf, tiny and bent, beard gone past white into a clear pale yellow reaching his knees, deep-lined kind face, sharp quartermaster's eyes, in a plain heavy wool coat and scarf, seated in a carried wooden chair with a thick oilcloth-wrapped ledger on his knees and two walking sticks beside him. Magic: a small warm lamp-glow lit by a word, floating near the ledger. Setting: a snowy fortress courtyard at dusk, a pyre's smoke rising behind, soldiers blurred in the background.

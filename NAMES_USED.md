@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-739 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+741 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -223,6 +223,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Garrick Cale | card: Early Years |
 | Garruk Blackroot | card: Commander |
 | Gavel | card: Guild & Citizens |
+| Gerd | card: Known Names |
 | Gideon Fairweather | card: Guild & Citizens, Atlas keeper |
 | Gilbert Lakesby | card: Guild & Citizens, Atlas keeper |
 | Gordin | card: Early Years |
@@ -447,6 +448,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Odile Fenn | card: Guild & Citizens, Atlas keeper |
 | Odo Mossgrove | card: Guild & Citizens, Atlas keeper |
 | Odran Vell | card: Commander |
+| Odvar | card: Known Names |
 | Ögedei Kessir | card: Dummy Legends |
 | Oksana Ashanvil | card: Guild & Citizens |
 | Old Ada Brine | Atlas keeper |
@@ -779,3 +781,10 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Teodora Ruiz | The Night Ironpass Lost Its Walls — Grey Rite Veil-sensitive scout |
 | Isla Crane | The Havenfire Roll / The Night Ironpass Lost Its Walls — carried water to the gate at Havenfire, 15 (†1041) |
 | Lusine Avetyan | The Night Ironpass Lost Its Walls — Wall Guard, 19, lost her left arm to an Ashfang |
+| Haldor | The Last Count — Ashveil shield-wall dwarf beside Gerd, died on the gate (†1024) |
+| Bongani Mthembu | The Last Count — oldest of the sixteen reserve of Brek Tane's guard |
+| Yupanqui Mamani | The Last Count — Third Army pike sergeant (the barrel) |
+| Siaosi Leota | The Last Count — Third Army crossbow sergeant |
+| Phuong Dao | The Last Count — Ashbow Archers corporal |
+| Boldbaatar | The Last Count — Recurve Company rider (the mare's-milk bet) |
+| Pim | The Last Count — six-year-old from Lumenfield who gave the King his mitten |
