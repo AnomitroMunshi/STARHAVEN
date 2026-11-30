@@ -265,12 +265,14 @@
 - **Ironveil Trebuchet Battery** — 75 crew — Commander: Kwame Croft
 - **Stonecast Onager Battery** — 96 crew — Commander: Siege-Captain Renna Oswick
 - **Bastion Fang Division** — unknown — Commander: Rania Drenn
-- **Void Siege Battery** — 8 platforms — Commander: Zareth Kull · Elysia Nocturne
+- **Void Siege Battery** — 8 platforms (3 Ironpass · 3 Lumenfield · 2 reserve; 4 more in production, first two 1061) — Commander: Zareth Kull · Elysia Nocturne
 - **Scorpio Field Batteries** — 375 crew — Commander: Field Artillery Division
 - **Carroballista Corps** — 250 crew — Commander: Field Artillery Division
 - **Polybolus Repeater Corps** — 150 crews — Commander: Field Artillery Division
 - **Arcane Cannon Corps — Vaelmark** — 875 — Commander: Vaelmark Athenaeum · Arcane Artillery Division
 - **The Wrought** — 12 (reserved) — Commander: Cain Drakhar (Direct Command) · Rayden Authorization Required for Deployment
+- **Titanbreaker Crews** — ordered 1059; at most 12 crews, one per Wrought — Commander: Cain Drakhar (design) · posted to Void-border forts
+- **The Fort Titan Battery** — ordered 1059; first battery at Ironpass — Commander: the fort's garrison · Cain Drakhar (design)
 
 ### Engineering
 

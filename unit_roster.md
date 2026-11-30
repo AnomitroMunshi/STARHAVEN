@@ -254,6 +254,8 @@
 | Arcane Cannon Corps — Vaelmark | Arcane Artillery · Variable Output · Mana-Channel Discharge | Artillery | Vaelmark Athenaeum |  |
 | Shield Wall Engineers Corps | Field Fortification Corps | Engineering | Calla Brennick |  |
 | The Wrought | Iron Construct · Forgehaven Origin · Classified | Artillery | Cain Drakhar (Direct Command) |  |
+| Titanbreaker Crews | Anti-Titan Crew · Winter Council Order Seven ⚙️ | Artillery | Cain Drakhar (design) · fort commanders |  |
+| The Fort Titan Battery | Fixed Anti-Titan Gun · Wall-Mounted · Winter Council Order Seven ⚙️ | Artillery | Cain Drakhar (design) · fort garrison |  |
 | Dawnfleet | Warship Fleet | Naval | Starhaven Naval Registry |  |
 | Tidebreaker Corps | Marines · Shore Defense | Naval | Caela Moreau |  |
 | Arcanum Tidewatch | Sea Mages | Naval | Arcanum Secondment |  |

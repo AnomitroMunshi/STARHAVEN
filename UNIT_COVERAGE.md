@@ -2,7 +2,7 @@
 
 Audited 2026-11-24 against all 376 unit cards in the unit wiki (13 rival cards left out) and every chronicle. A unit counts as "appeared" if its name (or its name without "The", or the part after "—") is in a chronicle body or its tags.
 
-- Appeared at least once: **127**
+- Appeared at least once: **129** (incl. the two Winter Council units added 2026-11-30)
 - Never appeared: **236** — of these, 44 are generic army sub-units (field-army line troops, Silver Swan regional detachments, commanders' guards) that appear with their army, not by name.
 
 ## 1. Never appeared — the arc that gives each its moment
@@ -131,6 +131,8 @@ Ironveil Trebuchet Battery, Rampart — Siege Tower Division, Groundbreaker — 
 | The Sanguine Lancers | 2 | The Twilight War; Starborn's World Tour |
 | The Undying Colors | 3 | Lowmere, Again; The Siege of Vael'Dorum; When the Thread Breaks (origin told) |
 | Apothecary Corps | 2 | The Unicorn in the Dark; Lowmere, Again |
+| Titanbreaker Crews | 1 | The Winter Council (ordered; first drill and failure due in the get-ready arc, half-ready test at the outer-ring retake, 1060) |
+| The Fort Titan Battery | 1 | The Winter Council (as "the fort battery"; first fired at Ironpass after Cyrus's coma, 1060) |
 | Stonemark Bulwark | 1 | The Silent Games |
 | The Oath-Axes | 1 | Lowmere, Again |
 | The Stormreach Guardian | 1 | The Aerune Depths |
