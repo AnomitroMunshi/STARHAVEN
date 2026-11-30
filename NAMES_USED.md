@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-753 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+754 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -134,7 +134,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Cressia Stormdrift | card: Tribes & Clans |
 | Crest Vane | card: Allied Nations, unit commander |
 | Crex | card: Commander, unit commander |
-| Csilla Baranyi | card: Dummy Legends |
+| Csilla Baranyi | card: Mercenaries & Legends |
 | Custodian: Rhegar Thorne | unit commander |
 | Cyren | card: Guild & Citizens |
 | Cyrus Vexley | card: Court & Scholars, Atlas keeper |
@@ -214,14 +214,15 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Fennimore Inkley | card: Guild & Citizens, Atlas keeper |
 | Fenrik | card: Known Names |
 | Fenris Grey | card: Commander |
-| Field Artillery Division | unit commander |
+| Field Artillery Division | unit commander ⚠ shared first name |
+| Field Marshal Haldor Rock; Senior Colonel Gerd | Atlas keeper ⚠ shared first name |
 | Finn Ashby | card: Guild & Citizens |
 | Finnian Brookes | card: Guild & Citizens, Atlas keeper |
 | Fiora Greymantle | card: Dummy Legends |
 | Fizzwick Cogsworth | card: Guild & Citizens, Atlas keeper |
 | Flamewarden Riasa Tem | unit commander |
 | Folake Brine | card: Commander |
-| Folarin Adeyemi | card: Dummy Legends |
+| Folarin Adeyemi | card: Mercenaries & Legends |
 | Fosho Tanachi | card: Commander, unit commander |
 | Frosthold Garrison Forces | unit commander |
 | Garek Tyrant | card: Mercenaries & Legends |
@@ -249,13 +250,13 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Grusha Venk | Atlas keeper |
 | Gunnar Tuskwell | card: Guild & Citizens, Atlas keeper |
 | Gurn Bramblefist | card: Tribes & Clans, unit commander |
-| Ha-eun Seo | card: Dummy Legends |
+| Ha-eun Seo | card: Mercenaries & Legends |
 | Halbrecht Veyne | card: Known Enemies |
 | Halden Langford | card: Dummy Legends ⚠ shared first name |
 | Halden Quist | card: Court & Scholars ⚠ shared first name |
 | Halderyn Iverath | card: Dummy Legends |
 | Haldis Stonethrow | card: Commander, Atlas keeper |
-| Haldor Rock | card: Dummy Legends |
+| Haldor Rock | card: Commander |
 | Halima Osei | card: Known Names |
 | Halla Sandvik | card: Known Names |
 | Halvard Embrecht | card: Court & Scholars, Atlas keeper |
@@ -339,7 +340,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Karsh Redspire | card: Tribes & Clans, unit commander |
 | Kaszrek | card: Tribes & Clans, unit commander |
 | Kaveri | card: Court & Scholars |
-| Kavin Selvaraj | card: Dummy Legends |
+| Kavin Selvaraj | card: Mercenaries & Legends |
 | Kazra Tidewall | card: Commander, Atlas keeper |
 | Keldrissa Khorveth | card: Dummy Legends |
 | Keryndal Korvessa | card: Dummy Legends |
@@ -504,7 +505,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Pip Underbough | card: Guild & Citizens, Atlas keeper |
 | Primal Vanguard | unit commander |
 | Priya Arden | card: Guild & Citizens |
-| Prof. Sonku | card: Dummy Legends |
+| Prof. Sonku | card: Mercenaries & Legends |
 | Qalvior Dalverin | card: Dummy Legends |
 | Qara the Berserker | card: Dummy Legends |
 | Qasthorin Ysmarin | card: Dummy Legends |
@@ -805,3 +806,6 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Gethin | The Man Who Mended Fences — Shepherd's Rest wool carter |
 | Zuri | The Man Who Mended Fences — girl of seven who saw Kael first |
 | Abelard | The Man Who Mended Fences — Shepherd's Rest elder, 90 |
+| Eastlamp | place: Third Field Army HQ on the Velhold Grasslands (Atlas notable place, 2026-11-30) |
+| The Eastlamp Yard, The Eastlamp Tower, Eastlamp Depot, The Claw Mess, The Professor's Shed | places: Eastlamp points of interest (Velhold Grasslands, 2026-11-30) |
+| The Listening Shafts, The Floor Watch, The Violet Store | places: Eastlamp (2026-11-30) |

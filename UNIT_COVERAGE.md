@@ -64,6 +64,8 @@ Ironveil Trebuchet Battery, Rampart — Siege Tower Division, Groundbreaker — 
 
 1st Field Army — Heavy Infantry, 3rd Field Army — Heavy Infantry, 2nd Field Army — Medium Infantry, 4th Field Army — Medium Infantry, Desert Sword & Shield Infantry, 2nd Field Army — Light Infantry, 4th Field Army — Light Infantry, Koren's Command Guard, Dawncliff Shore Watch, Sea Cannon Crew, Harbour Chain Guard, 1st Field Army — Heavy Archers, Desert Archers, Royal Archers, 3rd Field Army — Crossbowmen, 4th Field Army — Heavy Crossbowmen, Royal Heavy Cavalry, Silver Swan Cavalry Lance Corps - North, Silver Swan Cavalry Lance Corps - South, Silver Swan Cavalry Lance Corps - East, Silver Swan Cavalry Lance Corps - West, Silver Swan Mounted Crossbowmen - North, Silver Swan Mounted Crossbowmen - South, Silver Swan Mounted Crossbowmen — East, Silver Swan Mounted Crossbowmen — West, Silver Swan Pursuit Riders — East, Silver Swan Pursuit Riders — West, Silver Swan Command & Signal — East, Silver Swan Command & Signal — West, 1st Field Army — Assault Cavalry, Desert Cavalry, 2nd Field Army — Light Cavalry, 1st Field Army — Heavy Spearmen, 3rd Field Army — Heavy Spearmen, 3rd Field Army — Pikemen, 4th Field Army — Halberdiers, Desert Medium Spearmen, Dawncliff Ramships, Doran Ashe — Elite Cavalry Guard, Clea Halvorsen — Elite Cavalry Guard, Brek Tane — Elite Infantry Guard, Veyra Tal — Elite Cavalry Guard, Samir al-Dusk Command Guard, Brokk Graniteborn Command Guard
 
+Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea Cannon Crew (the new arrival checks), Brek Tane — Elite Infantry Guard (a sergeant runs the betting book on the King vs Kavin).
+
 ## 4. Units that have appeared, and where
 
 | Unit | Times | Chronicles |
