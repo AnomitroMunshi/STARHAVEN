@@ -7,3 +7,4 @@ HOW TO USE
 - Size: 1536 x 1024 pixels, horizontal 3:2 (landscape). In Grok pick the landscape / 3:2 aspect.
 - Save each image as PNG into  starhaven_places_image/  with the exact file name shown after "Save as".
 - Places whose image already exists are left out of this file automatically.
+

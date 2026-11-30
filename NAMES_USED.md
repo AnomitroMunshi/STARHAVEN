@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-749 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+753 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -24,6 +24,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Amara Sunvale | card: Guild & Citizens, Atlas keeper |
 | Amaru Lanternhold | card: Allied Nations |
 | Ambrose Tilly | card: Guild & Citizens, Atlas keeper |
+| Anjali Bhatt | card: Known Names |
 | Anwen Tull | card: Guild & Citizens |
 | Arcane Artillery Division | unit commander |
 | Archbow Sylara Evenmere | unit commander |
@@ -51,6 +52,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Bao Harrowsaddle | card: Guild & Citizens, Atlas keeper |
 | Barek Kade | card: Mercenaries & Legends |
 | Barnaby Thistlewick | card: Court & Scholars, Atlas keeper |
+| Bartek | card: Known Names |
 | Bastian Orrel | card: Court & Scholars |
 | Bastien Osei | card: Known Names |
 | Batu the Banner-Bearer | card: Dummy Legends |
@@ -423,6 +425,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Moss Thicket | card: Commander, Atlas keeper |
 | Nadia Ferrow | card: Guild & Citizens, Atlas keeper |
 | Nalani Duskwalk | card: Tribes & Clans |
+| Nandini Bhatt | card: Court & Scholars |
 | Navid Saffrani | card: Guild & Citizens, Atlas keeper |
 | Navresh Kodalvi | card: Allied Nations |
 | Ned Clayborne | card: Guild & Citizens, Atlas keeper |
@@ -664,6 +667,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Tilde Mbatha | card: Known Names |
 | Tobble Oakhart | card: Guild & Citizens, Atlas keeper |
 | Tobin Cress | card: Commander |
+| Tolliver Quarrow | card: Court & Scholars |
 | Tolui of the Red Arrow | card: Dummy Legends ⚠ shared first name |
 | Tolui the Moon-Wolf | card: Dummy Legends ⚠ shared first name |
 | Tomás Rael | card: Commander, Atlas keeper, unit commander |
