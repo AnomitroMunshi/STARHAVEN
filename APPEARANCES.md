@@ -420,7 +420,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Shade Arren | character | 2 | the-long-winter, the-winter-council |
 | Siaosi Leota | character | 1 | the-last-count |
 | Silverchain Mages | unit | 1 | when-the-thread-breaks |
-| Sindri Hammerseal | character | 1 | the-tied-moot |
+| Sindri Hammerseal | character | 2 | the-yard, the-tied-moot |
 | Sir Obinna Greyne | unit | 1 | the-night-ironpass-lost-its-walls |
 | Sira | character | 3 | Chapter 8, Chapter 9, siege-of-vaeldorum |
 | Skreel | character | 1 | Chapter 9 |
@@ -437,7 +437,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Stonecast Onager Battery | unit | 1 | the-silent-games |
 | Stonefang Shamans | unit | 1 | when-the-thread-breaks |
 | Stonemark Bulwark | unit | 2 | the-silent-games, the-tied-moot |
-| Stonemark Holds | character | 8 | Chapter 9, rings-of-dorun-graymaw, the-tunnel-nobody-drew, korr-vashs-talisman, brak-and-the-sixth-ring, siege-of-vaeldorum, when-the-thread-breaks, the-last-count |
+| Stonemark Holds | character | 9 | Chapter 9, rings-of-dorun-graymaw, the-tunnel-nobody-drew, korr-vashs-talisman, brak-and-the-sixth-ring, siege-of-vaeldorum, when-the-thread-breaks, the-yard, the-last-count |
 | Stonethrow Corps | unit | 4 | Chapter 8, two-at-once, the-long-winter, two-walls |
 | Stormcaller Bombards | unit | 1 | forty-sails |
 | Stormriders | unit | 9 | a-wing-length, five-thrones-war, ironbreaker-incident, ashen-throne-war, the-long-winter, the-iron-star-open, the-silent-games, the-crowns-shadow, the-yard |
@@ -1346,7 +1346,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 **Units (3):** Sea Cannon Crew, Caedran Morveil, Elyndra Valeheart
 
 ### The Yard (Year 1059) · `the-yard`
-**Characters (55):** Aurelia Vex, Bob Vale, Brek Stonefall, Brek Tane, Brynhild Voss, Cain Drakhar, Csilla Baranyi, Cyrus Vexley, Dael Ashe, Doran Ashe, Elysia Nocturne, Folarin Adeyemi, Fyodor Lazarev, Gerd, Ha-eun Seo, Haldor Rock, Kaan Torul, Kael Varric, Kai, Kavin Selvaraj, Kazra Tidewall, Lyria Valen, Marcus Ironmane, Nizar al-Jabri, Nyx Ravel, Prof. Sonku, Rashid, Rayden Cale, Renzo Fal, Rhegar, Rhegar Thorne, Senior Colonel Gerd, Senna Ash, Seraphine Mire, Third Field Army, Thorin Blackroot, Velkan Drake, Veyra Tal, Yerlan Abenov, Zareth Kull, Wairimu Kagwe, Haldor, Eastlamp, Levan Beridze, Brynja Hollowmere, Rosa Huaman, Zainab Okafor, Teliane Orvane, Rado Andriamanana, Kanya Srisuk, Henk Lasse, Wendel Haycroft, Imogen Thornwick, Gwenllian Pryce, Iker Etxeberria
+**Characters (57):** Aurelia Vex, Bob Vale, Brek Stonefall, Brek Tane, Brynhild Voss, Cain Drakhar, Csilla Baranyi, Cyrus Vexley, Dael Ashe, Doran Ashe, Elysia Nocturne, Folarin Adeyemi, Fyodor Lazarev, Gerd, Ha-eun Seo, Haldor Rock, Kaan Torul, Kael Varric, Kai, Kavin Selvaraj, Kazra Tidewall, Lyria Valen, Marcus Ironmane, Nizar al-Jabri, Nyx Ravel, Prof. Sonku, Rashid, Rayden Cale, Renzo Fal, Rhegar, Rhegar Thorne, Senior Colonel Gerd, Senna Ash, Seraphine Mire, Sindri Hammerseal, Stonemark Holds, Third Field Army, Thorin Blackroot, Velkan Drake, Veyra Tal, Yerlan Abenov, Zareth Kull, Wairimu Kagwe, Haldor, Eastlamp, Levan Beridze, Brynja Hollowmere, Rosa Huaman, Zainab Okafor, Teliane Orvane, Rado Andriamanana, Kanya Srisuk, Henk Lasse, Wendel Haycroft, Imogen Thornwick, Gwenllian Pryce, Iker Etxeberria
 
 **Units (14):** Ironwall, The Dawnguard, Fighting Camelknights, Ironmane Lancers, The Grasswatch, Recurve Company of the Third, Stormriders, The Grey Rite, Null Blades, The Wrought, Iron Tide, Pyrewing, Grond, Zephyros
 
