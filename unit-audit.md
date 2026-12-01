@@ -128,6 +128,35 @@
 66. Ashbow Archers *(Volume fire · High rate suppression)*
 67. Recurve Company of the Third *(Medium horse archers · Velhold Grassland Riders)*
 68. Stormwatch Aerie *(Skywarden Corps embedded · Mael Cress)*
+- The Lampriders *(144 · light patrols out of Eastlamp along the Velmora border road · added 2026-12-01)*
+
+---
+
+## 5th Field Army — Field Marshal Edda Rensh · Deputy Fyodor Lazarev *(Harvest Doctrine · HQ Goldwake · raised 1060–61, added 2026-12-01)*
+
+- 5th Field Army — Heavy Infantry *(2,500)*
+- 5th Field Army — Medium Infantry *(6,000)*
+- 5th Field Army — Light Infantry *(3,000 · grass skirmishers)*
+- 5th Field Army — Spearmen *(4,000 · anti-cavalry)*
+- 5th Field Army — Crossbowmen *(3,000 · pavise crossbows)*
+- 5th Field Army — Archers *(2,000 · longbow)*
+- 5th Field Army — Heavy Lancers *(600)*
+- 5th Field Army — Light Cavalry *(1,500 · outriders)*
+- 5th Field Army — Bolt Carts *(36 carts · light artillery)*
+- 5th Field Army — Bombard Battery *(12 bombards · heavy artillery)*
+- The Cairn Riders *(60 · special force · deep steppe reconnaissance from Saddlestone)*
+- The Low Tide Company *(80 · special force · night swimmers and boat breakers, Saltreach Causeway)*
+- 5th Field Army — Thunderlock Gunners *(800 · handgunners, trained by the Stonemark Thunderers)*
+- 5th Field Army — Mage Company *(240 · wind-wall, rain-call, earth-shape)*
+- 5th Field Army — Field Healers *(320 · 40 mage-healers, 280 medics)*
+- The Last Fare *(mercenary escort company · Saddlestone · standing Crown contract)*
+- The Pale Dust Company *(36 · Voidbane specialists · Veilmarsh border · 5th only)*
+- The Snare Battery *(24 bolas and net throwers · special artillery · 5th only)*
+- Sunwatch Aerie *(Skywarden Corps, 12 Ashwing riders · Aerie-Captain Wulan Santoso · embedded)*
+- The Undying Colors *(standard bearers · embedded) — banner: gold wheat sheaf crossed by a silver sword on green*
+- Edda Rensh — Dawnplate Guard *(96)*
+- The Southern Frontier Guard *(2,000 · Veilhold Keep · attached · Captain Virel Ashmark)*
+- Attached: The Grasswatch, The Saltreach Garrison, Silver Swan South (rotational)
 
 ---
 
@@ -205,6 +234,8 @@
 
 101. Black Charge *(1,440 · Vespera Drakewynn · Cataphracts · Night raids · 23/23 breakthrough successes)*
 102. Ironmane Lancers *(600 · Captain Dresh Ironmane · Zero cavalry engagements lost)*
+- The Grasswatch *(720 · Saddlestone Keep standing cavalry vs Kessrin horse archers · added 2026-12-01)*
+- The Sandwake Riders *(600: 450 horse, 150 camel · dunes fort facing Zharak · Camel-Master Nizar al-Jabri on loan from Karath · added 2026-12-01)*
 
 ---
 
@@ -250,6 +281,10 @@
 123. Dawnfleet *(240 warships · Dawncliff Sea Fortress)*
 124. Tidebreaker Corps *(Caela Moreau · Shore defense · 3,500 Dawncliff · 1,500 Saltmere)*
 125. Arcanum Tidewatch *(Arcanum Secondment · Sea mages · Weather control + hull warding · Saltmere)*
+- The Tideguard *(100 patrol vessels · Admiral Syra Mael · squadrons in every harbour · added 2026-12-01)*
+- The Gold Quay Guard *(1,600 · Saltmere seawalls, harbour mouth and the Gold Quay · added 2026-12-01)*
+- Forgehaven Coastal Watch *(1,400 · Tidegate harbour and Bargemouth · added 2026-12-01)*
+- The Saltreach Garrison *(900 · Warden Kazra Tidewall · the Saltreach Causeway · added 2026-12-01)*
 
 ---
 

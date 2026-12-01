@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-754 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+772 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -14,6 +14,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Aera Coldwind | card: Commander, unit commander |
 | Agatha Thresh | card: Guild & Citizens, Atlas keeper |
 | Aigerim Bekova | card: Commander |
+| Akosua Boateng | card: Commander |
 | Alder Thornbury | card: Court & Scholars, Atlas keeper |
 | Aldren Hander | card: Court & Scholars, Atlas keeper |
 | Aldric Morne | card: Mercenaries & Legends, Atlas keeper ⚠ shared first name |
@@ -185,6 +186,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Edran Silverhorn | card: Allied Nations |
 | Edric Vargan | card: Dummy Legends |
 | Edrithal Ulnovar | card: Allied Nations |
+| Eero Lahti | card: Commander |
 | Eirathra Veyl Frostborne | card: Allied Nations |
 | Ela Seawall | card: Commander ⚠ shared first name |
 | Ela Voss | card: Commander, Atlas keeper, unit commander ⚠ shared first name |
@@ -201,6 +203,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Emir Zahid al-Morad | card: Known Enemies |
 | Emrys Shorewell | card: Guild & Citizens, Atlas keeper |
 | Engineer Torka Ironwhirl | unit commander |
+| Enkhjin Batsaikhan | card: Commander |
 | Eshvara Ulthavar | card: Dummy Legends |
 | Evaris Ovarith | card: Dummy Legends |
 | Ezrin Quell | card: Guild & Citizens |
@@ -215,7 +218,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Fenrik | card: Known Names |
 | Fenris Grey | card: Commander |
 | Field Artillery Division | unit commander ⚠ shared first name |
-| Field Marshal Haldor Rock; Senior Colonel Gerd | Atlas keeper ⚠ shared first name |
+| Field Marshal Haldor Rock | Atlas keeper ⚠ shared first name |
 | Finn Ashby | card: Guild & Citizens |
 | Finnian Brookes | card: Guild & Citizens, Atlas keeper |
 | Fiora Greymantle | card: Dummy Legends |
@@ -225,6 +228,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Folarin Adeyemi | card: Mercenaries & Legends |
 | Fosho Tanachi | card: Commander, unit commander |
 | Frosthold Garrison Forces | unit commander |
+| Fyodor Lazarev | card: Commander |
 | Garek Tyrant | card: Mercenaries & Legends |
 | Garrick Cale | card: Early Years |
 | Garruk Blackroot | card: Commander |
@@ -286,6 +290,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Hulda Brickhand | card: Guild & Citizens |
 | Hulgar | card: Known Enemies |
 | Hurnevik Sythalen | card: Known Enemies |
+| Hyun-woo Baek | card: Commander |
 | Idris Calloway | card: Guild & Citizens, Atlas keeper |
 | Ilhavri Tessamar | card: Dummy Legends |
 | Ilka \ | card: Guild & Citizens |
@@ -327,6 +332,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Jory Swiftoar | card: Guild & Citizens, Atlas keeper |
 | Josefa Reyne | card: Guild & Citizens, Atlas keeper |
 | Joss Brannoch | card: Court & Scholars, Atlas keeper |
+| Jurgis Valaitis | card: Commander |
 | Kaan Torul | card: Known Enemies |
 | Kadrin Emberforge | card: Known Enemies, unit commander |
 | Kael Varric | card: The Eleven, unit commander |
@@ -439,6 +445,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Nesvarin Edramar | card: Dummy Legends |
 | Ngozi Penhallow | card: Court & Scholars |
 | Nib Quickshear | card: Guild & Citizens, Atlas keeper |
+| Nizar al-Jabri | card: Allied Nations |
 | Nkem Saltvane | card: Guild & Citizens, Atlas keeper |
 | Nkiru Gearhart | card: Guild & Citizens, Atlas keeper |
 | Nnamdi Brightseam | card: Allied Nations |
@@ -460,6 +467,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Odo Mossgrove | card: Guild & Citizens, Atlas keeper |
 | Odran Vell | card: Commander |
 | Odvar | card: Known Names |
+| Ofa Taufa | card: Commander |
 | Ögedei Kessir | card: Dummy Legends |
 | Oksana Ashanvil | card: Guild & Citizens |
 | Old Ada Brine | Atlas keeper |
@@ -505,7 +513,8 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Pip Underbough | card: Guild & Citizens, Atlas keeper |
 | Primal Vanguard | unit commander |
 | Priya Arden | card: Guild & Citizens |
-| Prof. Sonku | card: Mercenaries & Legends |
+| Prof. Sonku | card: Mercenaries & Legends, Atlas keeper ⚠ shared first name |
+| Prof. Sonku; guarded by the Brek Tane Elite Infantry Guard | Atlas keeper ⚠ shared first name |
 | Qalvior Dalverin | card: Dummy Legends |
 | Qara the Berserker | card: Dummy Legends |
 | Qasthorin Ysmarin | card: Dummy Legends |
@@ -581,6 +590,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Selene Voss | card: Early Years |
 | Selin Aurth | card: Court & Scholars |
 | Selka Rennet | card: Commander |
+| Senior Colonel Gerd | Atlas keeper |
 | Senn Aldric | card: Commander, Atlas keeper, unit commander |
 | Senna Ash | card: Court & Scholars, Atlas keeper |
 | Sera Dusk | card: Guild & Citizens ⚠ shared first name |
@@ -657,6 +667,8 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Tharel Ethen | card: Early Years |
 | Tharos Avarakai | card: Mercenaries & Legends |
 | Thessaly Arkwright | card: Mercenaries & Legends |
+| Third Field Army | Atlas keeper ⚠ shared first name |
+| Third Field Army quartermasters | Atlas keeper ⚠ shared first name |
 | Thorin Blackroot | card: The Eleven, unit commander |
 | Thornak Oskiran | card: Dummy Legends |
 | Thornridge Warband | unit commander |
@@ -681,10 +693,12 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Tova | card: Known Names |
 | Troll Tribe | unit commander |
 | Tsegaye Deepwell | card: Allied Nations |
+| Ugo Ferrante | card: Commander |
 | Ulfrid Hammergrip | card: Allied Nations |
 | Ulla Rimefang | card: Guild & Citizens, Atlas keeper |
 | Ulvaris Qadoreth | card: Dummy Legends |
 | Urgran Ashmaw | card: Commander |
+| Uzma Qureshi | card: Commander |
 | Vael | card: Mercenaries & Legends ⚠ shared first name |
 | Vael Dusken | unit commander ⚠ shared first name |
 | Vaela Brightleaf | card: Allied Nations |
@@ -736,14 +750,18 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Wilma Moor | card: Guild & Citizens, Atlas keeper |
 | Wim | card: Known Names |
 | Wisp | card: Guild & Citizens |
+| Wojtek Kral | card: Commander |
 | Wrenna Willowmere | card: Allied Nations, unit commander |
+| Wulan Santoso | card: Commander |
 | Wyld Frostmere | card: Commander, Atlas keeper, unit commander |
 | Wynn Whitestone | card: Guild & Citizens, Atlas keeper |
 | Ximena Mael | card: Commander |
+| Xochitl Ibarra | card: Commander |
 | Yami Holloway | card: Mercenaries & Legends |
 | Yara Mossenwild | card: Guild & Citizens, Atlas keeper |
 | Yaretzi Marchbank | card: Commander, Atlas keeper |
 | Yaroslava Coldhollow | card: Allied Nations |
+| Yerlan Abenov | card: Commander |
 | Yorna Cinderhelm | card: Allied Nations, unit commander |
 | Ysmay Kettlewing | card: Guild & Citizens, Atlas keeper |
 | Ysmerai Ashquorin | card: Dummy Legends |
@@ -809,3 +827,24 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Eastlamp | place: Third Field Army HQ on the Velhold Grasslands (Atlas notable place, 2026-11-30) |
 | The Eastlamp Yard, The Eastlamp Tower, Eastlamp Depot, The Claw Mess, The Professor's Shed | places: Eastlamp points of interest (Velhold Grasslands, 2026-11-30) |
 | The Listening Shafts, The Floor Watch, The Violet Store | places: Eastlamp (2026-11-30) |
+| Nizar al-Jabri | unit wiki — Karath Camel-Master on loan to the Sandwake Riders (2026-12-01) |
+| The Grasswatch, The Sandwake Riders, The Lampriders | units: new cavalry for Saddlestone, the dunes fort and the Velmora gap (2026-12-01) |
+| The Gold Quay Guard, The Tideguard (card), Forgehaven Coastal Watch (card), The Saltreach Garrison (card) | units: harbour defence (2026-12-01); Tideguard, Coastal Watch and Saltreach Garrison were already named in the wiki |
+| Fifth Field Army, Harvest Doctrine, Edda Rensh — Dawnplate Guard, The Southern Frontier Guard (card), the Southern Line, the Frontier Road | army, units and Renzo Fal's southern rail and road (2026-12-01) |
+| The Cairn Riders, The Low Tide Company, Bolt Carts, Bombard Battery, Heavy Lancers (5th Field Army) | 5th Field Army units and special forces (2026-12-01) |
+| Thunderlock Gunners, Mage Company, Field Healers (5th Field Army); The Last Fare (unit card) | 5th Field Army units (2026-12-01) |
+| The Pale Dust Company, The Snare Battery | 5th Field Army special units (2026-12-01) |
+| Sunwatch Aerie, Plains Ashwing, Kestrel (Wulan Santoso's eagle) | 5th Field Army aerie (2026-12-01) |
+| Mirela Doroftei, Andrei Doroftei, Ilie Doroftei | The Yard — Velhold herder recruit (17), her brothers |
+| Levan Beridze | The Yard — sergeant of Brek's guard, Void trace, at Sancthaven |
+| Brynja Hollowmere | The Yard — Stonemark anchor-team dwarf, leg broken by a Wrought |
+| Rosa Huaman | The Yard — Ironpass non-mage garrison medic |
+| Zainab Okafor | The Yard — Velhold fire-mage candidate, burned arm |
+| Teliane Orvane | The Yard — Storm Elf Stormrider hurt on a night flight |
+| Rado Andriamanana | The Yard — Knight-Captain, Relic Wardens company posted to Ironpass |
+| Kanya Srisuk | The Yard — Relic Warden, Void-blood wound under the arm |
+| Henk Lasse | The Yard — First Field Army corporal lost on the Night, freed as a husk |
+| Wendel Haycroft | The Yard — Rootholm grandfather at the Plough & Pigeon (Cradle Grant) |
+| Imogen Thornwick | The Yard — Sancthaven healer called home from the Thalassian League |
+| Gwenllian Pryce | The Yard — Third pikewoman who beat Csilla in the yard |
+| Iker Etxeberria | The Yard — Third heavy-infantry champion, lost to Ha-eun by a line and a half |

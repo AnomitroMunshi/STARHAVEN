@@ -432,7 +432,7 @@ const STARHAVEN_ANIMAL_UNITS = {
           "srcPill": "🏰 Own",
           "armorBadge": "Light",
           "armorClass": "armor-badge a-l",
-          "location": "Velhold Grasslands / 3rd Field Army",
+          "location": "Velhold Grasslands / 3rd Field Army (Recurve Company of the Third, the Lampriders)",
           "army": "Recurve Company of the Third — 3rd Field Army · Brek Tane",
           "total": "500",
           "image": "unitImages/velhold-grassland-horse.png",
@@ -448,6 +448,66 @@ const STARHAVEN_ANIMAL_UNITS = {
               "slot": "Natural",
               "name": "Steppe Endurance Frame",
               "desc": "— Compact, endurance-optimized body for sustained operation across open terrain. Built for the wheel-and-shoot sequence — consistent sustained speed and directional stability during lateral movement, not sprint burst."
+            }
+          ]
+        },
+        {
+          "id": "grasswatch-cross",
+          "data-br": "Animals",
+          "data-src": "new",
+          "name": "Grasswatch Cross",
+          "branch": "Animals",
+          "className": "Border Warhorse · Ironmane–Bridlewick Cross",
+          "subtitle": "· The Grasswatch · Quick off the Mark · Arrow-Steady",
+          "srcPill": "🆕 New",
+          "armorBadge": "Medium",
+          "armorClass": "armor-badge a-m",
+          "location": "Saddlestone Keep — the Kessrin Marches",
+          "army": "The Grasswatch — Grass-Captain Akosua Boateng",
+          "total": "720",
+          "image": "unitImages/grasswatch-cross.png",
+          "imageAlt": "Grasswatch Cross",
+          "notes": "Marcus Ironmane's answer to the Kessrin steppe horse. An Ironmane charger is too heavy to catch a horse archer who turns and runs, and a steppe horse is too light to hit anything. The Cross takes the Ironmane nerve and the Bridlewick horses' speed off the mark: lighter than a charger, quick over a short run, and trained to keep coming while arrows land on the shield in front of it. Bred at Ironmane Fields and finished at Saddlestone, where the young horses learn the Long Grass at night.",
+          "armor": [
+            {
+              "slot": "Barding",
+              "name": "Grass-Dyed Half Barding",
+              "desc": "— Quilted cloth over a steel chest plate and chamfron, dyed the brown-green of dry grass. Covers the chest and head, where arrows land on the approach."
+            },
+            {
+              "slot": "Natural",
+              "name": "Bridlewick Burst",
+              "desc": "— Fast first strides from a standstill; the Cross reaches full gallop before a steppe horse has finished turning."
+            }
+          ]
+        },
+        {
+          "id": "karath-sandrunner",
+          "data-br": "Animals",
+          "data-src": "ally",
+          "name": "Karath Sandrunner",
+          "branch": "Animals",
+          "className": "Desert Warhorse · Karath Bloodline",
+          "subtitle": "· Karath Sultanate · Hard Hooves · Heat-Proof",
+          "srcPill": "🤝 Allied",
+          "armorBadge": "Light",
+          "armorClass": "armor-badge a-l",
+          "location": "Karath Sultanate · the dunes fort (Sandwake Riders)",
+          "army": "Karath Desert Cavalry · bought by the Sandwake Riders",
+          "total": "unknown (450 with the Sandwake)",
+          "image": "unitImages/karath-sandrunner.png",
+          "imageAlt": "Karath Sandrunner",
+          "notes": "The old desert bloodline of the Karath tribes, ridden by Karath's Desert Cavalry. Small hard hooves that do not sink in soft sand, a thin coat, and the endurance to cross the Singing Dunes in a night. Starhaven bought 450 for the Sandwake Riders after its own horses went lame on the sand in the first winter.",
+          "armor": [
+            {
+              "slot": "Natural",
+              "name": "Sand Hooves",
+              "desc": "— Small, hard, wide-set hooves that stay on top of soft sand where a heavier warhorse sinks and breaks down."
+            },
+            {
+              "slot": "Tack",
+              "name": "Light Desert Tack",
+              "desc": "— Bright woven saddle cloth, light bridle and two water skins. No barding; the Sandrunner's armour is its speed."
             }
           ]
         }
@@ -483,6 +543,36 @@ const STARHAVEN_ANIMAL_UNITS = {
               "slot": "Barding",
               "name": "Karath Cavalry Barding",
               "desc": "— Head and neck coverage in Sultanate-pattern iron plate. Flanks unarmored — desert cavalry doctrine prioritizes speed and endurance over protection."
+            }
+          ]
+        },
+        {
+          "id": "karath-riding-camel",
+          "data-br": "Animals",
+          "data-src": "ally",
+          "name": "Karath Riding Camel",
+          "branch": "Animals",
+          "className": "Desert Riding Mount · Archer Camel",
+          "subtitle": "· Karath Sultanate · Two Days Without Water · Frightens Horses",
+          "srcPill": "🤝 Allied",
+          "armorBadge": "Light",
+          "armorClass": "armor-badge a-l",
+          "location": "Karath Sultanate · the dunes fort (Sandwake Riders)",
+          "army": "Karath caravan trade · bought by the Sandwake Riders — camel company under Nizar al-Jabri",
+          "total": "150 with the Sandwake",
+          "image": "unitImages/karath-riding-camel.png",
+          "imageAlt": "Karath Riding Camel",
+          "notes": "Lighter and faster than the Karath War Camel, bred for caravans and riders rather than the shock charge. Starhaven bought 150 for the Sandwake Riders' camel company. From its high saddle an archer shoots over the heads of the horse riders. Horses that have never met a camel panic at its smell, which is the point: the camel company rides in front against the Zharak Hill Riders.",
+          "armor": [
+            {
+              "slot": "Natural",
+              "name": "Desert Frame",
+              "desc": "— Long legs, broad padded feet for soft sand, and enough water in its body for two days in the dunes."
+            },
+            {
+              "slot": "Tack",
+              "name": "High Archer Saddle",
+              "desc": "— Tall wooden saddle with a bow case, quiver and two water skins; the rider sits high enough to shoot over a line of horsemen."
             }
           ]
         },

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starhaven — Where the Units Are</title>
+<style>
+  :root {
+    --bg: #07080B; --panel: #0E1016; --panel2: #12151D; --border: #1C2028; --border2: #242830;
+    --parchment: #E4DCC6; --muted: #8A857A; --faint: #383530; --gold: #C6A03C; --gold-dim: #685218;
+    --sea: #0A1220; --land: #17150F; --land-edge: #5A4A28;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--parchment); font: 14px/1.45 Georgia, 'Times New Roman', serif; overflow: hidden; }
+  button, input { font: inherit; color: inherit; }
+  .top { position: fixed; inset: 0 0 auto 0; height: 56px; display: flex; align-items: center; gap: 14px; padding: 0 16px; background: linear-gradient(#0E1016, #0B0D12); border-bottom: 1px solid var(--border2); z-index: 5; }
+  .top h1 { margin: 0; font-size: 17px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); white-space: nowrap; font-weight: normal; }
+  .top a.back { color: var(--muted); text-decoration: none; font-size: 12px; white-space: nowrap; }
+  .top a.back:hover { color: var(--gold); }
+  .search { position: relative; flex: 1; max-width: 420px; }
+  .search input { width: 100%; padding: 8px 12px; background: var(--panel2); border: 1px solid var(--border2); border-radius: 6px; outline: none; }
+  .search input:focus { border-color: var(--gold-dim); }
+  .results { position: absolute; top: 40px; left: 0; right: 0; max-height: 60vh; overflow: auto; background: var(--panel); border: 1px solid var(--border2); border-radius: 6px; display: none; box-shadow: 0 12px 30px #000a; }
+  .results button { display: flex; width: 100%; gap: 8px; align-items: baseline; text-align: left; padding: 7px 12px; background: none; border: 0; border-bottom: 1px solid var(--border); cursor: pointer; }
+  .results button:hover, .results button.on { background: var(--panel2); }
+  .results small { color: var(--muted); margin-left: auto; font-size: 11px; white-space: nowrap; }
+  .stat { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .stat b { color: var(--parchment); font-weight: normal; }
+  .btn { padding: 6px 12px; background: var(--panel2); border: 1px solid var(--border2); border-radius: 6px; cursor: pointer; white-space: nowrap; font-size: 12px; }
+  .btn:hover { border-color: var(--gold-dim); color: var(--gold); }
+
+  .side { position: fixed; top: 56px; bottom: 0; left: 0; width: 230px; padding: 14px; overflow: auto; background: var(--panel); border-right: 1px solid var(--border2); z-index: 4; }
+  .side h2 { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 14px 0 8px; font-weight: normal; }
+  .side h2:first-child { margin-top: 0; }
+  .chip { display: flex; align-items: center; gap: 8px; width: 100%; padding: 4px 8px; margin: 2px 0; background: none; border: 1px solid transparent; border-radius: 5px; cursor: pointer; text-align: left; font-size: 13px; }
+  .chip:hover { border-color: var(--border2); }
+  .chip .sw { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .chip .n { margin-left: auto; color: var(--muted); font-size: 11px; }
+  .chip.off { opacity: .35; }
+  .side .row { display: flex; gap: 6px; margin-top: 6px; }
+  .side .row .btn { flex: 1; text-align: center; padding: 4px; }
+  .side label { display: flex; gap: 8px; align-items: center; font-size: 13px; margin: 4px 0; cursor: pointer; }
+  .side .hint { color: var(--muted); font-size: 11.5px; margin-top: 16px; line-height: 1.5; }
+
+  #map { position: fixed; top: 56px; bottom: 0; left: 230px; right: 0; background: var(--sea); cursor: grab; touch-action: none; }
+  #map.drag { cursor: grabbing; }
+  #map svg { width: 100%; height: 100%; display: block; }
+  .zoom { position: fixed; right: 16px; bottom: 16px; display: flex; flex-direction: column; gap: 4px; z-index: 3; }
+  .zoom .btn { width: 34px; height: 34px; padding: 0; font-size: 18px; }
+  .marker { cursor: pointer; }
+  .marker:hover .ring, .marker.sel .ring { stroke: var(--gold); stroke-width: 2.5; }
+  .tip { position: fixed; pointer-events: none; background: #0E1016F0; border: 1px solid var(--border2); border-radius: 6px; padding: 7px 10px; font-size: 12px; max-width: 280px; display: none; z-index: 9; }
+  .tip b { color: var(--gold); font-weight: normal; font-size: 13px; }
+
+  .panel { position: fixed; top: 56px; bottom: 0; right: 0; width: 420px; max-width: 100vw; background: var(--panel); border-left: 1px solid var(--border2); transform: translateX(100%); transition: transform .22s ease; z-index: 6; display: flex; flex-direction: column; }
+  .panel.open { transform: none; }
+  .panel header { padding: 14px 16px 10px; border-bottom: 1px solid var(--border2); }
+  .panel header h3 { margin: 0 30px 2px 0; color: var(--gold); font-weight: normal; font-size: 18px; letter-spacing: .04em; }
+  .panel header p { margin: 0; color: var(--muted); font-size: 12px; }
+  .panel .x { position: absolute; top: 10px; right: 10px; width: 30px; height: 30px; background: none; border: 1px solid var(--border2); border-radius: 6px; cursor: pointer; }
+  .panel .x:hover { color: var(--gold); border-color: var(--gold-dim); }
+  .panel .body { overflow: auto; padding: 6px 12px 24px; }
+  .grp { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; margin: 14px 4px 6px; display: flex; align-items: center; gap: 8px; }
+  .grp .sw { width: 8px; height: 8px; border-radius: 50%; }
+  .unit { display: flex; gap: 10px; padding: 8px; border: 1px solid var(--border); border-radius: 7px; margin: 6px 0; background: var(--panel2); }
+  .unit.hl { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold-dim); }
+  .unit .im { width: 54px; height: 72px; flex: none; border-radius: 4px; background: #1a1c22 center/cover no-repeat; display: flex; align-items: center; justify-content: center; color: var(--faint); font-size: 20px; }
+  .unit .tx { min-width: 0; flex: 1; }
+  .unit .nm { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+  .unit .nm a { color: var(--parchment); text-decoration: none; font-size: 14px; }
+  .unit .nm a:hover { color: var(--gold); text-decoration: underline; }
+  .unit .pill { font-size: 10px; padding: 1px 6px; border-radius: 9px; border: 1px solid var(--border2); color: var(--muted); white-space: nowrap; }
+  .unit .pill.mob { color: #9FC0E0; border-color: #2A4058; }
+  .unit .meta { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .unit details { margin-top: 4px; font-size: 12.5px; color: #CFC8B4; }
+  .unit summary { cursor: pointer; color: var(--muted); font-size: 11.5px; }
+  .empty { color: var(--muted); padding: 20px 6px; }
+  @media (max-width: 800px) { .side { display: none; } #map { left: 0; } .stat { display: none; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>Where the Units Are</h1>
+  <div class="search">
+    <input id="q" type="search" placeholder="Find a unit, army, commander or place…" aria-label="Search units" autocomplete="off">
+    <div class="results" id="res" role="listbox"></div>
+  </div>
+  <span class="stat" id="stat"></span>
+  <button class="btn" id="mobileBtn" title="Units that move with the armies or have no fixed base">No fixed base</button>
+  <a class="back" href="starhaven-unit-wiki.html">Unit wiki</a>
+  <a class="back" href="starhaven_wiki.html">Main wiki</a>
+</div>
+
+<aside class="side" aria-label="Filters">
+  <h2>Whose units</h2>
+  <div id="sides"></div>
+  <h2>Branch</h2>
+  <div id="branches"></div>
+  <div class="row"><button class="btn" id="allBr">All</button><button class="btn" id="noBr">None</button></div>
+  <h2>Map</h2>
+  <label><input type="checkbox" id="showPlaces" checked> Other Atlas places</label>
+  <label><input type="checkbox" id="showNations" checked> Neighbouring realms</label>
+  <p class="hint">Scroll or pinch to zoom, drag to move. Click a circle to see who is stationed there. The ring is split by branch. Units that travel with an army are shown at its HQ and marked <i>moves</i>.</p>
+  <p class="hint" id="gen"></p>
+</aside>
+
+<div id="map"><svg id="svg" role="img" aria-label="Map of Starhaven with unit locations"></svg></div>
+<div class="zoom"><button class="btn" id="zin" aria-label="Zoom in">+</button><button class="btn" id="zout" aria-label="Zoom out">−</button><button class="btn" id="zfit" aria-label="Fit kingdom" style="font-size:13px">⤢</button></div>
+<div class="tip" id="tip"></div>
+
+<section class="panel" id="panel" aria-live="polite">
+  <button class="x" id="close" aria-label="Close">✕</button>
+  <header><h3 id="pTitle"></h3><p id="pSub"></p></header>
+  <div class="body" id="pBody"></div>
+</section>
+
+<script src="unit-map-data.js"></script>
+<script>
+const D = UNIT_MAP, $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs = {}, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+
+// ── colours and groups (branch colours match the unit wiki) ──
+const BR = { Infantry:'#C86060', Ranged:'#60C060', Cavalry:'#6090D0', Polearm:'#C0A050', 'Beast Cavalry':'#D08040', Flying:'#8080D8', Magic:'#A060D8', Religious:'#D0C050', Stealth:'#50C0C0', Engineering:'#A0A050', Artillery:'#C07040', Naval:'#40A0C0', Undead:'#8050C0', Vampire:'#C02060', Command:'#C0C050', Support:'#50A0A0', Intelligence:'#9060C0', Animals:'#70B840' };
+const SIDES = [['star', 'Starhaven', '#C6A03C', ['own', 'new', 'gar']], ['ally', 'Allies', '#7FD08A', ['ally']], ['merc', 'Mercenaries', '#D8A060', ['merc']], ['rival', 'Rivals', '#E05A4A', ['rival']]];
+const sideOf = u => (SIDES.find(s => s[3].includes(u.src)) || SIDES[0])[0];
+const places = Object.fromEntries(D.places.map(p => [p.name, p]));
+const miles = p => Math.round(Math.hypot(p.x, p.y) * 1.25);
+
+// ── state ──
+const S = { br: new Set(Object.keys(BR)), side: new Set(SIDES.map(s => s[0])), q: '', sel: null, hl: null, k: 1, cx: 0, cy: 0 };
+const visible = u => S.br.has(u.br) && S.side.has(sideOf(u)) && (!S.q || hay(u).includes(S.q));
+const hayCache = new Map();
+const hay = u => hayCache.get(u) || (hayCache.set(u, [u.n, u.cls, u.army, u.loc, u.p, u.br, u.grp].join(' ').toLowerCase()), hayCache.get(u));
+
+// ── the plan's geography (same hand-drawn coast as the wiki's Kingdom plan) ──
+const mpH = s => [...String(s)].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) >>> 0, 7);
+const RC = {};
+function roughSeg(a, b) {
+  const ka = a[0] + ',' + a[1], kb = b[0] + ',' + b[1];
+  if (ka > kb) return roughSeg(b, a).slice().reverse();
+  const key = ka + '|' + kb; if (RC[key]) return RC[key];
+  let pts = [a, b], hv = mpH(key), A = Math.hypot(b[0] - a[0], b[1] - a[1]) * .14;
+  const rnd = () => ((hv = (Math.imul(hv, 1103515245) + 12345) >>> 0) % 10000) / 10000 - .5;
+  for (let lv = 0; lv < 4; lv++, A *= .5) { const nx = [pts[0]];
+    for (let i = 0; i < pts.length - 1; i++) { const p = pts[i], q = pts[i + 1], dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy) || 1, off = rnd() * A;
+      nx.push([(p[0] + q[0]) / 2 - dy / l * off, (p[1] + q[1]) / 2 + dx / l * off], q); }
+    pts = nx; }
+  return RC[key] = pts;
+}
+const rough = poly => { const out = []; poly.forEach((p, i) => out.push(...roughSeg(p, poly[(i + 1) % poly.length]).slice(0, -1))); return out; };
+const polyD = pts => 'M' + pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L') + 'Z';
+function smooth(pts) {
+  let d = `M${pts[0][0]},${pts[0][1]}`;
+  for (let i = 0; i < pts.length - 1; i++) { const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+    d += ` C${p1[0] + (p2[0] - p0[0]) / 6},${p1[1] + (p2[1] - p0[1]) / 6} ${p2[0] - (p3[0] - p1[0]) / 6},${p2[1] - (p3[1] - p1[1]) / 6} ${p2[0]},${p2[1]}`; }
+  return d;
+}
+
+const svg = $('svg');
+const world = el('g', {}, svg), gNat = el('g', {}, world), gLand = el('g', {}, world), gPlaces = el('g', {}, world), gMark = el('g', {}, world), gLab = el('g', {}, world);
+function drawGeo() {
+  const G = D.geo, geo = G.MP_GEO;
+  // neighbouring realms and map-only lands
+  for (const [n, r] of Object.entries(G.MP_REALM)) {
+    [r.pts, ...(r.islets || [])].forEach(p => el('path', { d: polyD(rough(p)), fill: '#14161A', stroke: '#3A3A3A', 'stroke-width': .8, 'vector-effect': 'non-scaling-stroke' }, gNat));
+  }
+  for (const x of G.MP_EXTRA) [x.pts, ...(x.islets || [])].forEach(p => el('path', { d: polyD(rough(p)), fill: x.c + '18', stroke: x.c + '66', 'stroke-width': .8, 'vector-effect': 'non-scaling-stroke' }, gNat));
+  // Starhaven itself
+  const border = geo.border.map(b => [b[0], b[1]]);
+  el('path', { d: polyD(rough(border)), fill: 'var(--land)', stroke: 'var(--land-edge)', 'stroke-width': 1.4, 'vector-effect': 'non-scaling-stroke' }, gLand);
+  el('path', { d: polyD(rough(G.MP_DUNES)), fill: '#3A2E14', opacity: .55 }, gLand);
+  for (const [x, y, r] of geo.forests) el('circle', { cx: x, cy: y, r, fill: '#1E3A1E', opacity: .5 }, gLand);
+  for (const [x, y, s] of geo.mountains) for (let i = 0; i < 3; i++) { const ox = x + (i - 1) * s * .35, sz = s * (i === 1 ? .5 : .36);
+    el('path', { d: `M${ox - sz},${y + sz * .6}L${ox},${y - sz * .8}L${ox + sz},${y + sz * .6}Z`, fill: '#2A261E', stroke: '#4A4234', 'stroke-width': .6, 'vector-effect': 'non-scaling-stroke' }, gLand); }
+  for (const r of geo.rivers) el('path', { d: smooth(r.p), fill: 'none', stroke: '#3C78A8', 'stroke-width': r.w * .7, 'stroke-linecap': 'round', opacity: .8 }, gLand);
+  for (const [, x, y, rx, ry] of geo.lakes) el('ellipse', { cx: x, cy: y, rx, ry, fill: '#1E4A70', opacity: .85 }, gLand);
+}
+
+// ── labels and markers are redrawn at each zoom so they keep a steady screen size ──
+const TYPE_C = Object.fromEntries(Object.entries(D.geo.MP_T).map(([k, v]) => [k, v.c]));
+function drawLabels() {
+  gLab.textContent = ''; gPlaces.textContent = '';
+  const k = S.k, fs = 12 / k;
+  if ($('showNations').checked) {
+    const hasUnits = new Set(D.units.filter(u => u.p && visible(u)).map(u => u.p));
+    for (const [n, xy] of Object.entries(D.geo.MP_NAT)) if (!hasUnits.has(n)) el('text', { x: xy[0], y: xy[1], 'font-size': 11 / k, fill: '#6F6A60', 'text-anchor': 'middle', 'letter-spacing': .08 / k + 'em' }, gLab).textContent = n.toUpperCase();
+    for (const x of D.geo.MP_EXTRA) el('text', { x: x.at[0], y: x.at[1], 'font-size': 11 / k, fill: x.c + 'AA', 'text-anchor': 'middle' }, gLab).textContent = x.n;
+  }
+  for (const [t, x, y, s] of D.geo.MP_GEO.names) el('text', { x, y, 'font-size': s * .9 / Math.sqrt(k), fill: t === 'STARHAVEN' ? '#5E5030' : '#2C4058', 'text-anchor': 'middle', 'letter-spacing': '.3em' }, gLab).textContent = t;
+  const used = new Set(D.units.filter(u => u.p).map(u => u.p));
+  if ($('showPlaces').checked) for (const p of D.places) {
+    if (used.has(p.name) || p.type === 'nation' || p.type === 'river' || p.type === 'route') continue;
+    const lv = (D.geo.MP_T[p.type] || {}).lv ?? 2;
+    if (lv > (k < 1.6 ? 0 : k < 3.5 ? 1 : 2)) continue;
+    el('circle', { cx: p.x, cy: p.y, r: 2.4 / k, fill: TYPE_C[p.type] || '#777', opacity: .7 }, gPlaces);
+    if (k > 1.3 || lv === 0) el('text', { x: p.x + 4 / k, y: p.y + 3.5 / k, 'font-size': 10 / k, fill: '#8A8476' }, gPlaces).textContent = p.name;
+  }
+}
+function arcPath(r, a0, a1) { const p = a => [Math.cos(a) * r, Math.sin(a) * r], [x0, y0] = p(a0), [x1, y1] = p(a1);
+  return `M${x0},${y0}A${r},${r} 0 ${a1 - a0 > Math.PI ? 1 : 0} 1 ${x1},${y1}`; }
+function drawMarkers() {
+  gMark.textContent = '';
+  const k = S.k, at = {};
+  for (const u of D.units) if (u.p && visible(u)) (at[u.p] = at[u.p] || []).push(u);
+  const list = Object.entries(at).sort((a, b) => b[1].length - a[1].length);
+  let shown = 0;
+  for (const [name, us] of list) {
+    const p = places[name]; if (!p) continue; shown += us.length;
+    const r = (7 + Math.sqrt(us.length) * 3.2) / k, g = el('g', { class: 'marker' + (S.sel === name ? ' sel' : ''), transform: `translate(${p.x},${p.y})`, tabindex: 0, role: 'button', 'aria-label': `${name}: ${us.length} units` }, gMark);
+    el('circle', { r, fill: '#0B0D12', opacity: .92 }, g);
+    const counts = {}; us.forEach(u => counts[u.br] = (counts[u.br] || 0) + 1);
+    let a = -Math.PI / 2; const tot = us.length, w = 4.2 / k;
+    for (const [b, n] of Object.entries(counts).sort((x, y) => y[1] - x[1])) {
+      const da = n / tot * Math.PI * 2;
+      if (tot === n) el('circle', { r: r - w / 2, fill: 'none', stroke: BR[b] || '#888', 'stroke-width': w }, g);
+      else el('path', { d: arcPath(r - w / 2, a + .02, a + da - .02), fill: 'none', stroke: BR[b] || '#888', 'stroke-width': w }, g);
+      a += da;
+    }
+    el('circle', { class: 'ring', r: r + 1.2 / k, fill: 'none', stroke: 'transparent', 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke' }, g);
+    el('text', { 'font-size': (us.length > 9 ? 11 : 12) / k, fill: '#F0E6CC', 'text-anchor': 'middle', dy: '.35em' }, g).textContent = us.length;
+    if (k > .9 || us.length > 10) el('text', { y: r + 12 / k, 'font-size': 11 / k, fill: '#CFC29E', 'text-anchor': 'middle', 'paint-order': 'stroke', stroke: '#07080B', 'stroke-width': 3 / k }, g).textContent = name;
+    g.addEventListener('click', e => { e.stopPropagation(); openPlace(name); });
+    g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openPlace(name); } });
+    g.addEventListener('mousemove', e => showTip(e, name, us));
+    g.addEventListener('mouseleave', hideTip);
+  }
+  const vis = D.units.filter(visible), mob = vis.filter(u => !u.p).length;
+  $('stat').innerHTML = `<b>${shown}</b> units at <b>${list.length}</b> places · <b>${mob}</b> with no fixed base`;
+  $('mobileBtn').textContent = `No fixed base (${mob})`;
+}
+function showTip(e, name, us) {
+  const c = {}; us.forEach(u => c[u.br] = (c[u.br] || 0) + 1);
+  const t = $('tip'), p = places[name];
+  t.innerHTML = `<b>${esc(name)}</b><br>${us.length} unit${us.length > 1 ? 's' : ''}${p.type !== 'nation' ? ' · ' + miles(p) + ' mi from Starhold' : ''}<br><span style="color:var(--muted)">${Object.entries(c).sort((a, b) => b[1] - a[1]).map(([b, n]) => esc(b) + ' ' + n).join(' · ')}</span>`;
+  t.style.display = 'block'; t.style.left = Math.min(innerWidth - 290, e.clientX + 14) + 'px'; t.style.top = (e.clientY + 14) + 'px';
+}
+const hideTip = () => $('tip').style.display = 'none';
+
+// ── view: pan and zoom ──
+const mapEl = $('map');
+function apply() {
+  const w = mapEl.clientWidth, h = mapEl.clientHeight;
+  world.setAttribute('transform', `translate(${w / 2},${h / 2}) scale(${S.k}) translate(${-S.cx},${-S.cy})`);
+}
+function redraw() { apply(); drawLabels(); drawMarkers(); }
+let rz; const redrawSoon = () => { apply(); cancelAnimationFrame(rz); rz = requestAnimationFrame(() => { drawLabels(); drawMarkers(); }); };
+function fit() { const w = mapEl.clientWidth, h = mapEl.clientHeight; S.k = Math.min(w / 820, h / 900); S.cx = 0; S.cy = 0; redraw(); }
+function zoomAt(f, sx, sy) {
+  const w = mapEl.clientWidth, h = mapEl.clientHeight, k2 = Math.min(30, Math.max(.2, S.k * f));
+  if (sx != null) { const wx = S.cx + (sx - w / 2) / S.k, wy = S.cy + (sy - h / 2) / S.k; S.cx = wx - (sx - w / 2) / k2; S.cy = wy - (sy - h / 2) / k2; }
+  S.k = k2; redrawSoon();
+}
+function fly(x, y, k) {
+  const s = { x: S.cx, y: S.cy, k: S.k }, t0 = performance.now(), dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 550;
+  const step = now => { const t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 3);
+    S.cx = s.x + (x - s.x) * e; S.cy = s.y + (y - s.y) * e; S.k = s.k * Math.pow(k / s.k, e); apply();
+    if (t < 1) requestAnimationFrame(step); else { drawLabels(); drawMarkers(); } };
+  requestAnimationFrame(step);
+}
+// centre a place in the part of the map the side panel does not cover
+const flyTo = (p, k) => fly(p.x + (innerWidth > 800 ? 210 / k : 0), p.y, k);
+mapEl.addEventListener('wheel', e => { e.preventDefault(); const b = mapEl.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * .0015), e.clientX - b.left, e.clientY - b.top); }, { passive: false });
+const ptrs = new Map(); let pinch = null, moved = false;
+mapEl.addEventListener('pointerdown', e => { ptrs.set(e.pointerId, [e.clientX, e.clientY]); moved = false; mapEl.classList.add('drag'); if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); } });
+addEventListener('pointermove', e => {
+  if (!ptrs.has(e.pointerId)) return;
+  const [px, py] = ptrs.get(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+  if (ptrs.size === 2 && pinch) { const [a, b] = [...ptrs.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]), r = mapEl.getBoundingClientRect(); zoomAt(d / pinch, (a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top); pinch = d; moved = true; return; }
+  const dx = e.clientX - px, dy = e.clientY - py; if (Math.abs(dx) + Math.abs(dy) > 1) moved = true;
+  S.cx -= dx / S.k; S.cy -= dy / S.k; apply(); hideTip();
+});
+addEventListener('pointerup', e => { ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = null; if (!ptrs.size) { mapEl.classList.remove('drag'); if (moved) { drawLabels(); drawMarkers(); } } });
+svg.addEventListener('click', () => { if (!moved) closePanel(); });
+$('zin').onclick = () => zoomAt(1.4); $('zout').onclick = () => zoomAt(1 / 1.4); $('zfit').onclick = fit;
+addEventListener('resize', redraw);
+
+// ── side panel ──
+function unitHtml(u) {
+  const img = u.img ? `style="background-image:url('${esc(u.img)}')"` : '';
+  return `<div class="unit${S.hl === u.id ? ' hl' : ''}" id="u-${esc(u.id)}">
+    <div class="im" ${img}>${u.img ? '' : '🛡'}</div>
+    <div class="tx">
+      <div class="nm"><a href="starhaven-unit-wiki.html#${encodeURIComponent(u.id)}" target="_blank" rel="noopener">${esc(u.n)}</a>
+        <span class="pill">${esc(u.pill || u.src)}</span>${u.mobile ? '<span class="pill mob" title="' + esc(u.loc) + '">moves</span>' : ''}</div>
+      <div class="meta">${esc(u.cls)}${u.total ? ' · ' + esc(u.total) : ''}</div>
+      <div class="meta">${esc(u.army)}</div>
+      <details><summary>Stationed: ${esc(u.loc || '—')}</summary>${esc(u.notes) || '<i>No notes.</i>'}</details>
+    </div></div>`;
+}
+function listHtml(us) {
+  if (!us.length) return '<p class="empty">No units match the filters here.</p>';
+  const by = {}; us.forEach(u => (by[u.br] = by[u.br] || []).push(u));
+  return Object.entries(by).sort((a, b) => b[1].length - a[1].length).map(([b, xs]) =>
+    `<div class="grp" style="color:${BR[b] || '#aaa'}"><span class="sw" style="background:${BR[b] || '#aaa'}"></span>${esc(b)} · ${xs.length}</div>` + xs.sort((x, y) => x.n.localeCompare(y.n)).map(unitHtml).join('')).join('');
+}
+function openPlace(name, hlId) {
+  S.sel = name; S.hl = hlId || null;
+  const p = places[name], us = D.units.filter(u => u.p === name && visible(u)), all = D.units.filter(u => u.p === name).length;
+  $('pTitle').textContent = name;
+  $('pSub').textContent = (p.type === 'nation' ? 'Foreign realm' : (D.geo.MP_T[p.type] || {}).l || p.type) + (p.type !== 'nation' ? ` · ${miles(p)} mi from Starhold (about ${Math.max(1, Math.round(miles(p) / 40))} days' ride)` : '') + ` · ${us.length}${us.length < all ? ' of ' + all : ''} unit${all > 1 ? 's' : ''}`;
+  $('pBody').innerHTML = listHtml(us);
+  $('panel').classList.add('open'); drawMarkers();
+  if (hlId) { const n = document.getElementById('u-' + hlId); if (n) n.scrollIntoView({ block: 'center' }); }
+}
+function openMobile() {
+  S.sel = null; S.hl = null;
+  const us = D.units.filter(u => !u.p && visible(u));
+  $('pTitle').textContent = 'No fixed base';
+  $('pSub').textContent = `${us.length} units spread across the field armies, on contract, classified, or always on the move`;
+  $('pBody').innerHTML = listHtml(us);
+  $('panel').classList.add('open'); drawMarkers();
+}
+function closePanel() { if (!$('panel').classList.contains('open')) return; $('panel').classList.remove('open'); S.sel = null; S.hl = null; drawMarkers(); }
+$('close').onclick = closePanel; $('mobileBtn').onclick = openMobile;
+addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('res').style.display === 'block') $('res').style.display = 'none'; else closePanel(); } });
+
+// ── filters ──
+function chips() {
+  const vis = u => S.q ? hay(u).includes(S.q) : true;
+  $('sides').innerHTML = SIDES.map(([id, label, c, srcs]) => `<button class="chip${S.side.has(id) ? '' : ' off'}" data-side="${id}" aria-pressed="${S.side.has(id)}"><span class="sw" style="background:${c}"></span>${label}<span class="n">${D.units.filter(u => srcs.includes(u.src) && vis(u)).length}</span></button>`).join('');
+  const counts = {}; D.units.forEach(u => { if (vis(u)) counts[u.br] = (counts[u.br] || 0) + 1; });
+  $('branches').innerHTML = Object.keys(BR).filter(b => D.units.some(u => u.br === b)).sort((a, b) => (counts[b] || 0) - (counts[a] || 0)).map(b => `<button class="chip${S.br.has(b) ? '' : ' off'}" data-br="${esc(b)}" aria-pressed="${S.br.has(b)}"><span class="sw" style="background:${BR[b]}"></span>${esc(b)}<span class="n">${counts[b] || 0}</span></button>`).join('');
+}
+function refresh() { chips(); drawMarkers(); drawLabels(); if (S.sel) openPlace(S.sel, S.hl); else if ($('panel').classList.contains('open')) openMobile(); }
+$('sides').onclick = e => { const b = e.target.closest('[data-side]'); if (!b) return; const id = b.dataset.side; S.side.has(id) ? S.side.delete(id) : S.side.add(id); refresh(); };
+$('branches').onclick = e => { const b = e.target.closest('[data-br]'); if (!b) return; const id = b.dataset.br;
+  if (e.altKey || e.metaKey) { S.br = new Set([id]); } else S.br.has(id) ? S.br.delete(id) : S.br.add(id); refresh(); };
+$('allBr').onclick = () => { S.br = new Set(Object.keys(BR)); refresh(); };
+$('noBr').onclick = () => { S.br = new Set(); refresh(); };
+$('showPlaces').onchange = $('showNations').onchange = drawLabels;
+
+// ── search ──
+let ri = -1;
+function search() {
+  S.q = $('q').value.trim().toLowerCase(); refresh();
+  const box = $('res');
+  if (!S.q) { box.style.display = 'none'; return; }
+  const hits = D.units.filter(u => hay(u).includes(S.q)).sort((a, b) => (b.n.toLowerCase().startsWith(S.q) - a.n.toLowerCase().startsWith(S.q)) || a.n.localeCompare(b.n)).slice(0, 40);
+  box.innerHTML = hits.length ? hits.map((u, i) => `<button data-id="${esc(u.id)}" class="${i === ri ? 'on' : ''}"><span style="color:${BR[u.br] || '#aaa'}">●</span>${esc(u.n)}<small>${esc(u.p || 'no fixed base')}</small></button>`).join('') : '<p class="empty" style="padding:10px 12px">No unit matches.</p>';
+  box.style.display = 'block';
+}
+function pick(id) {
+  const u = D.units.find(x => x.id === id); $('res').style.display = 'none'; if (!u) return;
+  if (!S.br.has(u.br)) S.br.add(u.br); if (!S.side.has(sideOf(u))) S.side.add(sideOf(u)); chips();
+  if (u.p) { const p = places[u.p]; flyTo(p, Math.max(S.k, 2.2)); openPlace(u.p, u.id); }
+  else { openMobile(); S.hl = u.id; $('pBody').innerHTML = listHtml(D.units.filter(x => !x.p && visible(x))); const n = document.getElementById('u-' + id); if (n) n.scrollIntoView({ block: 'center' }); }
+}
+$('q').addEventListener('input', () => { ri = -1; search(); });
+$('q').addEventListener('focus', () => { if (S.q) $('res').style.display = 'block'; });
+$('q').addEventListener('keydown', e => {
+  const bs = [...$('res').querySelectorAll('button')]; if (!bs.length) return;
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); ri = (ri + (e.key === 'ArrowDown' ? 1 : -1) + bs.length) % bs.length; bs.forEach((b, i) => b.classList.toggle('on', i === ri)); bs[ri].scrollIntoView({ block: 'nearest' }); }
+  if (e.key === 'Enter') { e.preventDefault(); pick((bs[ri] || bs[0]).dataset.id); }
+});
+$('res').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) pick(b.dataset.id); });
+document.addEventListener('click', e => { if (!e.target.closest('.search')) $('res').style.display = 'none'; });
+
+$('gen').textContent = `Data built ${D.generated} from the unit wiki, the animal units and the Atlas. Re-run node tools/unit_map.js after adding units.`;
+drawGeo(); chips(); fit();
+// links: starhaven-unit-map.html#u=<unit id> or #p=<place name>
+function fromHash() {
+  const m = decodeURIComponent(location.hash).match(/^#([up])=(.+)$/); if (!m) return;
+  if (m[1] === 'u') pick(m[2]); else if (places[m[2]]) { flyTo(places[m[2]], 2.2); openPlace(m[2]); }
+}
+addEventListener('hashchange', fromHash); fromHash();
+</script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 STARHAVEN — CHARACTER PORTRAIT PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 16   (finished so far: 440)
+Still to generate: 60   (finished so far: 440)
 
 HOW TO USE
 - Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). In Grok pick the portrait / 2:3 aspect.
@@ -12,4 +12,56 @@ HOW TO USE
 HOUSE STYLE (matches existing portraits such as kael.png, veyra.png, kethraBlackfang.png)
 Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo.
 
+########################################################################
+## NEW CHARACTERS — THE FIFTH FIELD ARMY'S COMMANDERS  (9, added 2026-12-01)
+########################################################################
 
+=== Fyodor Lazarev ===
+Save as: starhaven_chars_image/fyodorlazarev.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Fyodor Lazarev — a tall, heavy-shouldered Slavic man of fifty-two with a short grey beard, reading spectacles on a cord round his neck, a worn colonel's coat with thin elbows over a plain mail shirt, a cavalry sabre at his hip, leaning with both hands on a map table covered in road and rail plans and a ledger of companies. Patient, tired, proud and a little sad. Magic: a rune lamp hanging over the table gives steady white light. Setting: a half-built command hall in a newly dug-out frontier town, old buried stone arches visible through scaffolding, a wheat-and-sword banner on the wall.
+
+=== Enkhjin Batsaikhan ===
+Save as: starhaven_chars_image/enkhjinbatsaikhan.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Enkhjin Batsaikhan — a wiry Mongolian-looking woman of thirty-three with wind-cracked cheeks, long black braids under a fur steppe cap, a felt herder's coat over a hidden mail shirt, a short horse bow and a long knife, holding a marked grey stone in one hand beside a small shaggy steppe horse. Watchful, unreadable. Magic: the marked stone in her palm glows with a faint rune. Setting: a lonely grassy rise at dusk beside an old cairn of grey stones, endless grass and far-off campfires on the horizon.
+
+=== Ofa Taufa ===
+Save as: starhaven_chars_image/ofataufa.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Ofa Taufa — a broad, dark-green-skinned orc man of thirty with short tusks, a shaved head and Polynesian-style tattoos of waves and currents down both arms, wearing a close oiled sealskin suit, a hooked cable-knife and a short hatchet at his belt, soaking wet, a small glowing rune stone on a cord at his neck. Grinning, calm. Magic: the rune stone glows faint blue. Setting: under the great stone arches of a sea-causeway at night, black water lapping, low black skiffs tied to the piers, tower lights above.
+
+=== Ugo Ferrante ===
+Save as: starhaven_chars_image/ugoferrante.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Ugo Ferrante — a lean half-elf man of twenty-nine with pointed ears, untidy dark curls, ink-stained fingers and an Arcanum field coat a size too big, holding a plain ash staff topped with a cracked focus-crystal. Nervous laugh lines but focused eyes. Magic: the ground in front of him lifts into a fresh earthen bank as he casts, soil streaming upward. Setting: a farm track at the edge of golden fields under a heavy sky, young mages in field coats behind him.
+
+=== Xochitl Ibarra ===
+Save as: starhaven_chars_image/xochitlibarra.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Xochitl Ibarra — a short, strong Mexican woman of forty-one with black hair in a tight knot, calm brown eyes and strong forearms, in a white field tabard with a red-and-gold wheat badge, stained at the hem, a roll of surgical tools at her belt and a barbed-arrow extractor in one hand. Steady, kind, unshockable. Magic: her other hand glows with soft golden mending light. Setting: a crowded keep courtyard turned field hospital at dusk, litter carts, lanterns and farm families.
+
+=== Wojtek Kral ===
+Save as: starhaven_chars_image/wojtekkral.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Wojtek Kral — a stocky Polish man of thirty-eight with powder-burn freckles on his hands and a quiet face, a brimmed steel morion, padded brigandine with a powder bandolier, a long Forgehaven handgun with a carved stock resting on a forked rest beside him. Calm and precise. Magic: tiny blue spark-damping runes glowing on the paper charges in his bandolier. Setting: a firing line at the edge of a wheat field, white gun smoke drifting, gunners in a row behind him.
+
+=== Hyun-woo Baek ===
+Save as: starhaven_chars_image/hyunwoobaek.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Hyun-woo Baek — a square-jawed Korean man of thirty-five with close-cropped black hair and a long scar across the back of one hand, in full plate under a pale surcoat with a wheat-and-sword badge, holding his closed greathelm under one arm and a twelve-foot lance upright, beside a big grey scarred warhorse in light barding. Patient and immovable. Magic: a faint rune glowing on the lance-head. Setting: behind a hedge of spears at the edge of the Long Grass, heavy lancers waiting in a line behind him.
+
+=== Uzma Qureshi ===
+Save as: starhaven_chars_image/uzmaqureshi.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Uzma Qureshi — a tall, thin Pakistani woman of thirty-six in sealed waxed grey leathers with a pale hood pushed back, a bow on her back, sealed clay dust-pots on her belt and a small ledger chained to it, ink on her fingers, holding up a glass-headed arrow full of pale dust and studying it. Precise, serious. Magic: the pale dust in the arrowhead glimmers faintly white. Setting: the edge of a marsh mist at dusk, reeds and black water, the walls of a keep behind.
+
+=== Eero Lahti ===
+Save as: starhaven_chars_image/eerolahti.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Eero Lahti — a short, broad, old Finnish-looking dwarf of eighty-eight with a grey beard braided into two thick ropes, spectacles, a leather apron and rope-burned palms, holding a knotted measuring cord and a torsion winding key, beside a cart-mounted bolas thrower loaded with iron balls on chains. Gruff and delighted with his machine. Magic: he is cutting a faint glowing rune into the edge of a folded rope net. Setting: a corner of a smoky arsenal workshop with nets hanging from the rafters.
+
+=== Wulan Santoso ===
+Save as: starhaven_chars_image/wulansantoso.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather, feathers and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Wulan Santoso — a small halfling woman of twenty-four with a sun-darkened Southeast Asian face, black hair cropped short under a leather flying cap, flying goggles pushed up on her forehead, a fitted leather flying coat with a gold-and-green army cord on the shoulder, a short horn bow and a quiver of flare-arrows, a polished signal mirror strapped to each wrist. She stands with one hand on the neck of a large tawny-and-white eagle with sharp amber eyes, crouched beside her and taller than she is. Confident, quick, grinning. Magic: one wrist mirror flashes a bright coded beam of sunlight. Setting: a high wooden launch platform at a frontier keep above endless golden grassland at sunrise, a chain of beacon towers running to the horizon.

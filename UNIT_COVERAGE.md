@@ -26,7 +26,10 @@ Fighting Camelknights, Karath Mammoths, War Elephants (50), Karath Desert Chario
 Warblade, Kira's Household
 
 **1060 — Khulan's raid on the harvest (the Kessrin Marches)**  
-Ironmane Charger, Ironmane Endurance Warhorse, Windrunner, Velhold Grassland Horse, Recurve Company of the Third, Starhaven Mammoth Corps, Starhaven War Elephant Corps, War Mammoth, War Elephant, The Requiem Wardens, Drakekin Pyromancers, Bowmen of the Last Hollow, The Doomcleavers, Hammerguard — Cinderhand, The Forgepact Battery, Koa Ashcord, Maren Coldhand
+Ironmane Charger, Ironmane Endurance Warhorse, Windrunner, Velhold Grassland Horse, Recurve Company of the Third, Starhaven Mammoth Corps, Starhaven War Elephant Corps, War Mammoth, War Elephant, The Requiem Wardens, Drakekin Pyromancers, Bowmen of the Last Hollow, The Doomcleavers, Hammerguard — Cinderhand, The Forgepact Battery, Koa Ashcord, Maren Coldhand, The Grasswatch (new 2026-12-01; first raised in the get-ready arc)
+
+**The get-ready arc (winter 1059 → winter 1060–61, two parts)** — new cavalry first raised (vault §0c2). Part one ✅ written 2026-12-01 (`the-yard`): the Lampriders, Grasswatch, Sandwake Riders, Tideguard, Gold Quay Guard, Forgehaven Coastal Watch and Saltreach Garrison now appear; the 5th Field Army only as Fyodor Lazarev's first companies at Sugarbrook (its units get their scenes in part two and Khulan's raid).  
+The Grasswatch, The Sandwake Riders (Camel-Master Nizar al-Jabri on loan from Karath), The Lampriders; harbour defence (new 2026-12-01): The Tideguard, The Gold Quay Guard, Forgehaven Coastal Watch, The Saltreach Garrison (the Tideguard and the Gold Quay Guard also fit the Karvossan War, the Saltreach Garrison already fought in Forty Sails); the 5th Field Army is ordered and starts forming (new 2026-12-01): 5th Field Army — Heavy Infantry, Medium Infantry, Light Infantry, Spearmen, Crossbowmen, Archers, Heavy Lancers, Light Cavalry, Bolt Carts, Bombard Battery, The Southern Frontier Guard, Thunderlock Gunners, Mage Company, Field Healers, The Last Fare (from late summer 1060, at Saddlestone), its special units The Pale Dust Company (Voidbane, Veilmarsh) and The Snare Battery (bolas and nets, Khulan's raid), and its special forces The Cairn Riders (see the raid coming) and The Low Tide Company (a Southern Continent landing). Edda Rensh — Dawnplate Guard comes with her in spring 1061; all of them fight in Khulan's raid
 
 **1060 — The Silver Isle War (at sea, with the allies)**  
 Thalassian First Fleet, Tideborn Transports, Ironmere Veterans, Ironmere Shock Heavy Infantry, Verdant Spearguard, Silverhorn Blades, Willowmere Rangers, Sunspire Battlemages, Ser Corwin Leonhart, Wrenna Willowmere, Rosalind Thornfield, Gurn Bramblefist, Aethran Fangwalker
@@ -133,7 +136,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | The Sanguine Lancers | 2 | The Twilight War; Starborn's World Tour |
 | The Undying Colors | 3 | Lowmere, Again; The Siege of Vael'Dorum; When the Thread Breaks (origin told) |
 | Apothecary Corps | 2 | The Unicorn in the Dark; Lowmere, Again |
-| Titanbreaker Crews | 1 | The Winter Council (ordered; first drill and failure due in the get-ready arc, half-ready test at the outer-ring retake, 1060) |
+| Titanbreaker Crews | 2 | The Winter Council (ordered); The Yard (first drills fail, Rayden plays the Titan, pinned four seconds); half-ready test at the outer-ring retake, spring 1061 |
 | The Fort Titan Battery | 1 | The Winter Council (as "the fort battery"; first fired at Ironpass after Cyrus's coma, 1060) |
 | Stonemark Bulwark | 1 | The Silent Games |
 | The Oath-Axes | 1 | Lowmere, Again |
@@ -171,7 +174,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Ashen Battle Wardens | 1 | The Long Winter |
 | Combat Healers | 1 | The Long Winter |
 | Hollow Order | 1 | The Long Winter |
-| Holy Knights — Exorcist Knights | 1 | The Long Winter |
+| Holy Knights — Exorcist Knights | 2 | The Long Winter; The Yard (escort Levan to Sancthaven); full Void scene due in get-ready part two |
 | Holy Knights — Saintguard | 1 | The Crown's Shadow |
 | The Dusk Corps | 1 | The Crown's Shadow |
 | The Crown Shadows | 1 | The Silent Games |

@@ -4,7 +4,8 @@
 const fs = require('fs');
 const OUT = 'APPEARANCES.md';
 const wiki = fs.readFileSync('starhaven_wiki.html', 'utf8');
-const unitWiki = fs.readFileSync('starhaven-unit-wiki.html', 'utf8');
+// animal units moved to starhaven-animal-units.js; read both
+const unitWiki = fs.readFileSync('starhaven-unit-wiki.html', 'utf8') + fs.readFileSync('starhaven-animal-units.js', 'utf8');
 
 // --- texts: 9 chapters + every chronicle body ---
 const strip = h => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/g, ' ');
