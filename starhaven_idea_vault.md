@@ -253,6 +253,11 @@ Hinted in The Long Remembering, answered later. Never reveal what the Sundering 
 - **The flying fortress "switch" (user, 2026-12-02):** it can become Starhaven's ally. Balance is safe because its targeting sees only Void corruption, never people. [Suggested] It answers to a Vrak voice or key, so the one who turns it is tied to the Reaches Vrak (Cain, if he is Vrak-born): after it hunts SKYREACH and Cyrus falls, Cain turns it. It never takes orders; it stops hunting Starhaven and hunts the Void beside it.
 - **Two sea peoples, the "iron fish" (user, 2026-12-02; corrected):** the **Avarakai Reef Clans** (Matahina; the Skyward Isles, floating islands, far south-west) are NOT allied yet; their law "Help freely given is not a rope" lets them join as free allies [date open]. The **Coral Archipelago** (Reefborn, the Reef Thrones, far south-east between the Nullborn and the world) is allied since 1057. The iron fish belongs to them: **Merithae Coralweft** (graduated to Allied Nations) told it at the Long Remembering. A long iron shape lies in the black trench east of the Great Reef; no coral has grown on it in a thousand years; it hums on still nights; the Nullborn never anchored over it in their two-year occupation; in the black year "one of the great ships did not fly, it swam". She also reports the coral Seraphine grew round the Void-stone under the Crown Reef (1056) grows three times faster and eats the grey (kin to the grove and the eastern Voidbane: "one thing in three places"). Find the iron fish later; it counters Abyss Leviathans and Bone Dreadnoughts. Void only, like the fortress.
 
+- **Citizenship through service (new, 2026-12-02; [Suggested] canon):** before the Winter Council, anyone living in Starhaven long enough simply became a citizen by the founding oath ("I'll stay", hand on the ground). After it, with the checks, Fyodor Lazarev got the Crown to swear Open Visa holders as citizens on the day they sign for three years under Order Three, for the Fifth only, as a trial. Used by Signe Krogh (Ardenhal: the eighth article of the Peace of 1051 returns deserters but not citizens) and Tessara Flint (Golden Coast: the Guild Bond ends only on an oath to another Crown). Whether the trial spreads to all armies is open.
+- **Dummy Legends to introduce in get-ready Part 2 (user, 2026-12-02):** Jorgen Skarde (Dawnguard vice-captain under Daven Holt, berserker), Selim Aydın (bridge-war specialist for the Wardspan and the Saltreach Causeway), Stavros Kallis (Saltmere harbour-intelligence master). Graduate their cards when used.
+
+- **Tharel Ethen joins (user, 2026-12-02):** at the end of The Long Remembering Rayden asks him to stay; he takes the Royal Athenaeum's first Chair of Pre-Sundered Script on a Crown salary, decodes with Velkan, Cain and Ronan, teaches the old writings every Tuesday. Conditions: half of every year in the ruins, and the door at the bottom of the sunken stair off the Thalassian coast (open thread: what is behind it).
+
 ### §0m. The thing that heals Void-ground (agreed 2026-11-28 — details [Suggested], confirm when planning)
 
 Something exists that can turn **Void-scarred land back into living land** — not fight the Void, but undo its scar after it is gone. It is in the **Elderwood**, and there may be a second one, or its origin, in the **Unknown Lands**. In the far future it can heal Ashveil, the Stormmassif and the Lumenfield's dead ground.
@@ -393,6 +398,16 @@ All the elite cavalry is at **Ironmane Fields** (−180, 50) in the west or at S
 - Keep those people rooted in their own regions, with independent goals, expertise and loyalties. Cooperation with Starhaven should not automatically mean joining it; exceptional ability should be specialized, not universal.
 - **Suggested non-combat specialist:** Ronan Haldvik, a field archaeologist from Frostspire, is a world-level researcher with an ongoing role rather than a character created for one arc. He chooses a permanent Starhaven appointment, works closely with Velkan, and retains his Frostspire ties.
 - Check both first and last names against the main and unit wikis before adding any new character. Ronan Haldvik has no first-name or surname collision in either roster; the matches in this file are this proposed entry.
+
+### Aethran Dominion alliance [Ano, deferred]
+
+- **[Suggested]** In a future alliance story, Sera Vayne could commit 96,000 soldiers and 180 combat dragons and begin quarterly joint aerial training with Aurelia Vex.
+- Leave the treaty date, what brings Sera to the table, and what Starhaven promises open until the story is written.
+
+### The Birth of Pyrewing [done]
+
+- The chronicle (`the-birth-of-pyrewing`) uses an undated Aethran hatching record, old Vaelmark in 1033, the first two flights in 1035, and the Blackwall Ridge record in 1037. Filed in 1060.
+- Leave the exact year of the hatching, the dragon side of Pyrewing's ancestry, and the stretches of the Ashen Sea route Liora could not verify open.
 
 ### Water resilience: Winter Council → Goldwake(open to chaneg name) [agreed direction, planning only]
 

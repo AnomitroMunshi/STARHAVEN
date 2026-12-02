@@ -88,7 +88,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Silver Swan Command & Signal — South | 6 | The Unicorn in the Dark; The March of the North; The Naval Expansion Doctrine; The Crossing That Changed the Map; The Siege of Vael'Dorum; Forty Sails |
 | Mercy Riders | 6 | Lowmere, Again; The Siege of Vael'Dorum; The Long Winter; The Iron Star Open; Three Minutes on the Thaw Run; The Crown's Shadow |
 | Torak | 6 | The Twilight War; The Torak Anomaly; The Siege of Vael'Dorum; Forty Sails; The Iron Star Open; The Crown's Shadow |
-| Pyrewing | 6 | The Siege of Vael'Dorum; The Long Winter; The Iron Star Open; The Havenfire Roll; The Tower of Twenty; The Crown's Shadow |
+| Pyrewing | 7 | The Birth of Pyrewing; The Siege of Vael'Dorum; The Long Winter; The Iron Star Open; The Havenfire Roll; The Tower of Twenty; The Crown's Shadow |
 | Zephyros | 6 | Lowmere, Again; The Siege of Vael'Dorum; The Long Winter; The Iron Star Open; The Silent Games; The Crown's Shadow |
 | Silver Swan Pursuit Riders — North | 5 | The March of the North; The Skull That Changes Hands; Korr Vash's Talisman; The Long Winter; The Iron Star Open |
 | Silver Swan Command & Signal — North | 5 | The March of the North; The Skull That Changes Hands; Korr Vash's Talisman; The Long Winter; The Iron Star Open |

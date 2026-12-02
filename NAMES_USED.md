@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-785 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+790 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -332,6 +332,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Jebe the Arrow | card: Dummy Legends ⚠ shared first name |
 | Jebe the Sky-Piercer | card: Dummy Legends ⚠ shared first name |
 | Jeren Cren | card: Court & Scholars, Atlas keeper |
+| Jorgen Skarde | card: Dummy Legends |
 | Jorveth Braveth | card: Dummy Legends |
 | Jory Swiftoar | card: Guild & Citizens, Atlas keeper |
 | Josefa Reyne | card: Guild & Citizens, Atlas keeper |
@@ -598,13 +599,14 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Sela Ashbark | card: Mercenaries & Legends ⚠ shared first name |
 | Sela Ironbone | unit commander ⚠ shared first name |
 | Selene Voss | card: Early Years |
+| Selim Aydın | card: Dummy Legends |
 | Selin Aurth | card: Court & Scholars |
 | Selka Rennet | card: Commander |
 | Senior Colonel Gerd | Atlas keeper |
 | Senn Aldric | card: Commander, Atlas keeper, unit commander |
 | Senna Ash | card: Court & Scholars, Atlas keeper |
 | Sera Dusk | card: Guild & Citizens ⚠ shared first name |
-| Sera Vayne | card: Allied Nations ⚠ shared first name |
+| Sera Vayne | card: Known Names ⚠ shared first name |
 | Sera Voss | unit commander ⚠ shared first name |
 | Seraphine Mire | card: The Eleven, Atlas keeper, unit commander |
 | Serath Ahmd | card: Dummy Legends |
@@ -615,6 +617,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Sever Aldric | card: Commander, unit commander |
 | Shade Arren | card: Commander, unit commander |
 | Shock Infantry Embedded | unit commander |
+| Signe Krogh | card: Mercenaries & Legends |
 | Sigrid Chiselmere | card: Court & Scholars, Atlas keeper |
 | Silver Swan Cavalry Corps | unit commander ⚠ shared first name |
 | Silver Swan Cavalry Corps — Reva Stallforth | unit commander ⚠ shared first name |
@@ -635,6 +638,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Starhaven Crown — Directly Attached to Rayden Cale | unit commander ⚠ shared first name |
 | Starhaven Crown — Independent Royal Overwatch | unit commander ⚠ shared first name |
 | Starhaven Siege Command | unit commander ⚠ shared first name |
+| Stavros Kallis | card: Dummy Legends |
 | Sten Coldhearth | card: Guild & Citizens, Atlas keeper |
 | Stonemark Holds | unit commander |
 | Sub-Unit | unit commander |
@@ -673,6 +677,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Teodoro Ruskin | card: Guild & Citizens, Atlas keeper |
 | Teshara Zynthera | card: Dummy Legends |
 | Tessa Skarne | card: Mercenaries & Legends, Atlas keeper |
+| Tessara Flint | card: Mercenaries & Legends |
 | Thamorin Rethvane | card: Dummy Legends |
 | Thane Langford | card: Dummy Legends |
 | Tharel Ethen | card: Early Years |
@@ -862,3 +867,7 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Gwenllian Pryce | The Yard — Third pikewoman who beat Csilla in the yard |
 | Iker Etxeberria | The Yard — Third heavy-infantry champion, lost to Ha-eun by a line and a half |
 | Teshuran | The Long Remembering — Sarpathi hunter, a name in the verse of the names (eaten, then read back) |
+| Quillby Cross | place: village two miles south of Sugarbrook, the cursed well (The Well at Quillby Cross) |
+| The Second Rope | adventurer party, B-rank, cleared the Tower of Twenty with Signe Krogh (spring 1060) |
+| The Ash Ledger, The Breakers' Company | Ardenhal: register and company of curse-detonators |
+| The Gun Guild, the Guild Bond | Golden Coast Federation engineers' guild and its lifelong bond |

@@ -3,3 +3,4 @@
 - New names: check `NAMES_USED.md` first (refresh with `node tools/names_used.js`; add chronicle-only names to its last section by hand).
 - Who/what appears in which chapter or chronicle: `APPEARANCES.md` (regenerate with `node tools/appearances.js` after new chapters, chronicles or cards).
 - Story: read `STORY_TLDR.md`, not the chapters. Project overview and file map: `INSTRUCTIONS.md`, open only when needed.
+- Writing rules (chronicle style, tone checklist, arc and card steps, names): `WRITING_GUIDE.md`.
