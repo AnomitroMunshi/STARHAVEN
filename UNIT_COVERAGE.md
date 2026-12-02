@@ -137,7 +137,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | The Undying Colors | 3 | Lowmere, Again; The Siege of Vael'Dorum; When the Thread Breaks (origin told) |
 | Apothecary Corps | 2 | The Unicorn in the Dark; Lowmere, Again |
 | Titanbreaker Crews | 2 | The Winter Council (ordered); The Yard (first drills fail, Rayden plays the Titan, pinned four seconds); half-ready test at the outer-ring retake, spring 1061 |
-| The Fort Titan Battery | 1 | The Winter Council (as "the fort battery"; first fired at Ironpass after Cyrus's coma, 1060) |
+| The Fort Titan Battery | 1 | The Winter Council (as "the fort battery"; first fired at the outer-ring retake, spring 1061) |
 | Stonemark Bulwark | 1 | The Silent Games |
 | The Oath-Axes | 1 | Lowmere, Again |
 | The Stormreach Guardian | 1 | The Aerune Depths |

@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-772 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+785 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -94,6 +94,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Brom Hopwood | card: Guild & Citizens, Atlas keeper |
 | Brondrith Thrennox | card: Allied Nations |
 | Brynhild Voss | card: Commander, Atlas keeper, unit commander |
+| Brynja Hollowmere | card: Known Names |
 | Bryony Applewhite | card: Guild & Citizens, Atlas keeper |
 | Caedran Morveil | card: Mercenaries & Legends |
 | Caela Moreau | unit commander |
@@ -254,6 +255,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Grusha Venk | Atlas keeper |
 | Gunnar Tuskwell | card: Guild & Citizens, Atlas keeper |
 | Gurn Bramblefist | card: Tribes & Clans, unit commander |
+| Gwenllian Pryce | card: Known Names |
 | Ha-eun Seo | card: Mercenaries & Legends |
 | Halbrecht Veyne | card: Known Enemies |
 | Halden Langford | card: Dummy Legends ⚠ shared first name |
@@ -292,12 +294,14 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Hurnevik Sythalen | card: Known Enemies |
 | Hyun-woo Baek | card: Commander |
 | Idris Calloway | card: Guild & Citizens, Atlas keeper |
+| Iker Etxeberria | card: Known Names |
 | Ilhavri Tessamar | card: Dummy Legends |
 | Ilka \ | card: Guild & Citizens |
 | Illen | card: Commander, unit commander |
 | Ilsa Garrow | card: Court & Scholars |
 | Ilse Varnholt | card: Court & Scholars, Atlas keeper |
 | Ilyana Sanguinar | card: Mercenaries & Legends, unit commander |
+| Imogen Thornwick | card: Guild & Citizens |
 | Imra Asherby | card: Court & Scholars, Atlas keeper |
 | Independent — Answers to Rayden Cale in Battle | unit commander |
 | Indra Bluehand | card: Guild & Citizens, Atlas keeper |
@@ -340,6 +344,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Kaida Ironbone | card: Commander |
 | Kalea | card: Tribes & Clans |
 | Kane Langford | card: Dummy Legends |
+| Kanya Srisuk | card: Known Names |
 | Kara the Stallion-Tamer | card: Dummy Legends |
 | Karas Flamecrest | card: Tribes & Clans |
 | Karath Sultanate | unit commander |
@@ -374,6 +379,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Leilani Sunmere | card: Court & Scholars, Atlas keeper |
 | Lena Crest | card: Commander |
 | Lev Cray | card: Commander |
+| Levan Beridze | card: Known Names |
 | Leyla al-Amar | card: Guild & Citizens, Atlas keeper |
 | Lian Mistwell | card: Guild & Citizens, Atlas keeper |
 | Lila Thorn | card: Dummy Legends |
@@ -418,12 +424,13 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Mateo Dunewheel | card: Commander, Atlas keeper |
 | Mei Lotusreach | card: Guild & Citizens, Atlas keeper |
 | Mele Fifita | card: Guild & Citizens |
-| Merithae Coralweft | card: Dummy Legends |
+| Merithae Coralweft | card: Allied Nations |
 | Michael Nom | card: Dummy Legends |
 | Mike | card: Guild & Citizens, Atlas keeper |
 | Mira Vorn | card: Allied Nations, unit commander ⚠ shared first name |
 | Mira Voss | card: Commander ⚠ shared first name |
 | Mireille Dunmore | card: Court & Scholars, Atlas keeper |
+| Mirela Doroftei | card: Known Names |
 | Mirova | card: Mercenaries & Legends |
 | Mirren | card: Guild & Citizens, Atlas keeper |
 | Molgrim Coalbeard | card: Allied Nations |
@@ -526,6 +533,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Quentin Reamer | card: Guild & Citizens, Atlas keeper |
 | Quill Tanwick | card: Guild & Citizens, Atlas keeper |
 | Qutlugh the Iron | card: Dummy Legends |
+| Rado Andriamanana | card: Known Names |
 | Rafi al-Sayf | card: Guild & Citizens, Atlas keeper |
 | Rangi Tawhiri | card: Known Names |
 | Rania Drenn | card: Commander, unit commander |
@@ -558,7 +566,9 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Roderic Langford | card: Dummy Legends |
 | Roen | card: Guild & Citizens |
 | Roland Ashguard | card: Mercenaries & Legends |
+| Ronan Haldvik | card: Court & Scholars |
 | Rook Ropewalker | card: Guild & Citizens, Atlas keeper |
+| Rosa Huaman | card: Known Names |
 | Rosalind Thornfield | card: Allied Nations |
 | Rosamund Thistledown | card: Guild & Citizens, Atlas keeper |
 | Roven Greymantle | card: Dummy Legends |
@@ -654,6 +664,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Tavish Morrow | card: Court & Scholars |
 | Tavrika Huurveld | card: Dummy Legends |
 | Teemu Rautio | card: Known Enemies |
+| Teliane Orvane | card: Known Names |
 | Temur Kara | card: Dummy Legends ⚠ shared first name |
 | Temur Spearward | card: Dummy Legends ⚠ shared first name |
 | Tenn | card: Known Names |
@@ -744,6 +755,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Vurd Shatterknee | card: Known Names |
 | Warfare | unit commander |
 | Warqueen Lola Skyward | unit commander |
+| Wendel Haycroft | card: Guild & Citizens |
 | Wenna Voss | card: Commander |
 | Wex | card: Commander, Atlas keeper, unit commander |
 | Willowmere Rangers | unit commander |
@@ -770,6 +782,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Yvaine Coldbrook | card: Court & Scholars, Atlas keeper |
 | Zafir | card: Mercenaries & Legends |
 | Zahra Quell | card: Guild & Citizens, Atlas keeper |
+| Zainab Okafor | card: Known Names |
 | Zareth Kull | card: Commander, Atlas keeper, unit commander ⚠ shared first name |
 | Zareth Kull & Elysia Nocturne | unit commander ⚠ shared first name |
 | Zareth Kull Attachment | unit commander ⚠ shared first name |
@@ -848,3 +861,4 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Imogen Thornwick | The Yard — Sancthaven healer called home from the Thalassian League |
 | Gwenllian Pryce | The Yard — Third pikewoman who beat Csilla in the yard |
 | Iker Etxeberria | The Yard — Third heavy-infantry champion, lost to Ha-eun by a line and a half |
+| Teshuran | The Long Remembering — Sarpathi hunter, a name in the verse of the names (eaten, then read back) |
