@@ -28,6 +28,8 @@ Warblade, Kira's Household
 **1060 — Khulan's raid on the harvest (the Kessrin Marches)**  
 Ironmane Charger, Ironmane Endurance Warhorse, Windrunner, Velhold Grassland Horse, Recurve Company of the Third, Starhaven Mammoth Corps, Starhaven War Elephant Corps, War Mammoth, War Elephant, The Requiem Wardens, Drakekin Pyromancers, Bowmen of the Last Hollow, The Doomcleavers, Hammerguard — Cinderhand, The Forgepact Battery, Koa Ashcord, Maren Coldhand, The Grasswatch (new 2026-12-01; first raised in the get-ready arc)
 
+**Get-ready Part 2 (autumn 1060 → winter 1060–61), new artillery (user, 2026-12-03):** Wall Sweeper Battery (first trials on Ironpass's second ring against the daily climbers, Rania Drenn; standard issue at every fort later), Mirelock Cannons (Forgepact, Colonel Dessa Marrow, two trial guns at Eastlamp; cover a withdrawal at the winter rehearsal, pairs with Haldor's "Open!" doors).
+
 **The get-ready arc (winter 1059 → winter 1060–61, two parts)** — new cavalry first raised (vault §0c2). Part one ✅ written 2026-12-01 (`the-yard`): the Lampriders, Grasswatch, Sandwake Riders, Tideguard, Gold Quay Guard, Forgehaven Coastal Watch and Saltreach Garrison now appear; the 5th Field Army only as Fyodor Lazarev's first companies at Sugarbrook (its units get their scenes in part two and Khulan's raid).  
 The Grasswatch, The Sandwake Riders (Camel-Master Nizar al-Jabri on loan from Karath), The Lampriders; harbour defence (new 2026-12-01): The Tideguard, The Gold Quay Guard, Forgehaven Coastal Watch, The Saltreach Garrison (the Tideguard and the Gold Quay Guard also fit the Karvossan War, the Saltreach Garrison already fought in Forty Sails); the 5th Field Army is ordered and starts forming (new 2026-12-01): 5th Field Army — Heavy Infantry, Medium Infantry, Light Infantry, Spearmen, Crossbowmen, Archers, Heavy Lancers, Light Cavalry, Bolt Carts, Bombard Battery, The Southern Frontier Guard, Thunderlock Gunners, Mage Company, Field Healers, The Last Fare (from late summer 1060, at Saddlestone), its special units The Pale Dust Company (Voidbane, Veilmarsh) and The Snare Battery (bolas and nets, Khulan's raid), and its special forces The Cairn Riders (see the raid coming) and The Low Tide Company (a Southern Continent landing). Edda Rensh — Dawnplate Guard comes with her in spring 1061; all of them fight in Khulan's raid
 
@@ -70,6 +72,10 @@ Ironveil Trebuchet Battery, Rampart — Siege Tower Division, Groundbreaker — 
 Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea Cannon Crew (the new arrival checks), Brek Tane — Elite Infantry Guard (a sergeant runs the betting book on the King vs Kavin).
 
 ## 4. Units that have appeared, and where
+
+*One Step Under Fire* gives Sorin and his Sky Drake the flying role, Kai the Arcane Artillery Corps role, and Dael the countermage safety role. The Ninth Sky riders and artillery mages watch the duel from the benches.
+
+*Two Hours on the Left* shows the First Field Army's heavy infantry, the Warbreakers, the Iron Road Corps and the riders who later became the Dawnlancers. The Dawnlancers' named lances and horse programme belong to the unit formed after the crossing.
 
 | Unit | Times | Chronicles |
 |---|---|---|
@@ -127,7 +133,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Lyss Anven | 2 | The War of the Long Gallop; The Siege of Vael'Dorum |
 | Bramm Calder | 2 | The Factory Shot; Forty Sails |
 | Cassian Silverhorn | 2 | The Unicorn in the Dark; The Crown's Shadow |
-| Iron Road Corps | 2 | The Second Ashen Passage War; The First Hot Meal |
+| Iron Road Corps | 3 | The Second Ashen Passage War; The First Hot Meal; Two Hours on the Left |
 | Bastion Fang Division | 2 | The Long Winter; The Silent Games |
 | The Wrought | 2 | The Twelve; The Siege of Vael'Dorum |
 | Arcanum Tidewatch | 2 | Forty Sails; The Tower of Twenty |
@@ -148,7 +154,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Coldmarch Ironline | 1 | Lowmere, Again |
 | Mountain Skirmishers | 1 | The Long Winter |
 | The Reedwalkers | 1 | The Siege of Vael'Dorum |
-| The Warbreakers | 1 | The Five Thrones War |
+| The Warbreakers | 2 | The Five Thrones War; Two Hours on the Left |
 | IceBreakers | 1 | The Long Winter |
 | The Ashrunners | 1 | The Second Ashen Passage War |
 | Hammerguard — Shieldline | 1 | Lowmere, Again |

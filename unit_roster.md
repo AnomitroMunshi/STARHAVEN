@@ -239,6 +239,7 @@
 | Iron Road Corps | Logistics Corps | Support | Senn Aldric |  |
 | Ironfort War Wagons | Mobile Fortress · Wagon Combat | Artillery | Brokk Graniteborn | Thrak Flintjaw |
 | The Forgepact Battery | Mobile Cannon & Mortar Corps · Joint Stonemark-Starhaven Engineering | Artillery | Rhegar Thorne |  |
+| Mirelock Cannons | Short-Range Field Artillery · Forgepact Trial Detachment | Artillery | Colonel Dessa Marrow |  |
 | Ironbolt Batteries | Fortress Ballista Network · Fixed Battery | Artillery | Fortress Artillery Division |  |
 | Ironveil Trebuchet Battery | Siege Artillery · Long-Range Bombardment | Artillery | Kwame Croft |  |
 | Rampart — Siege Tower Division | Siege Engineering · Tower Assault | Engineering | Brix Holt |  |
@@ -247,6 +248,7 @@
 | Pavise Shield Corps | Siege Cover Infantry · Orc / Half-Orc · NEW | Infantry | Grael Ironwall |  |
 | Ramhead — Battering Ram Division | Siege Engineering · Gate Breach | Engineering | Sora Keld |  |
 | Bastion Fang Division | Fixed Fortification Artillery · Anti-Siege Defense | Artillery | Rania Drenn |  |
+| Wall Sweeper Battery | Garrison Artillery · Close Wall Defense at Every Starhaven Fort | Artillery | Local garrison commanders · Rania Drenn (program oversight) |  |
 | Void Siege Battery | Classified · Void-Class Artillery | Artillery | Zareth Kull |  |
 | Scorpio Field Batteries | Field Artillery · Light Torsion Bolt Thrower | Artillery | Field Artillery Division |  |
 | Carroballista Corps | Field Artillery · Cart-Mounted Mobile Ballista | Artillery | Field Artillery Division |  |

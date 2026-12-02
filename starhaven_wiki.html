@@ -459,6 +459,31 @@ a.ht-name:hover{text-decoration:underline}
 /* ══ EMPTY STATE ══ */
 .empty-state{text-align:center;padding:60px 20px;color:var(--text4);font-size:14px;font-style:italic}
 
+/* ══ CRIER BROADSHEET ══ */
+.crier-paper{--cr-ink:#1d1a16;--cr-rule:#9a8f7a;font-family:Georgia,'Times New Roman',serif}
+.crier-paper .cr-title{color:var(--cr-ink)}
+.crier-cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:22px;font-size:15px}
+.crier-paper .cr-side{border-left:1px solid var(--cr-ink);padding-left:20px;min-width:0}
+.crier-paper .cr-side p{text-align:left}
+.crier-paper .cr-section{margin-bottom:18px}
+.crier-paper .cr-section-title{border-top:2px solid var(--cr-ink);border-bottom:1px solid var(--cr-ink);font-size:13px;font-variant:small-caps;letter-spacing:.12em;line-height:1.4;margin:0 0 9px;padding:4px 0;text-align:center}
+.crier-paper .cr-edition-banner{background:var(--cr-ink);color:#f2e8d3;border:0;letter-spacing:.18em;margin:0;padding:5px}
+.crier-paper .cr-special{border:2px solid var(--cr-ink);border-top:0;padding:0 12px}
+.crier-paper .cr-special article{padding:12px 0}
+.crier-paper .cr-special article+article{border-top:1px solid var(--cr-rule)}
+.crier-paper .cr-headline{font-size:clamp(28px,3vw,40px);line-height:1.03;text-align:center;margin:0 0 10px;overflow-wrap:break-word}
+.crier-paper .cr-special article+article .cr-headline{font-size:27px}
+.crier-paper .cr-dispatch{font-size:12px;font-variant:small-caps;letter-spacing:.1em;line-height:1.2;margin:0 0 5px;text-align:center}
+.crier-paper .cr-cols2{column-count:2;column-gap:20px;column-rule:1px solid var(--cr-rule)}
+.crier-paper .cr-lead{margin-bottom:18px}
+.crier-paper .cr-side .cr-lead .cr-headline{font-size:27px;text-align:left}
+.crier-paper .cr-side .cr-lead .cr-cols2{column-count:1}
+.crier-paper .cr-dropcap{float:left;font-size:43px;line-height:.83;padding:4px 5px 0 0;font-weight:700}
+.crier-paper .cr-copy p:last-child{margin-bottom:0!important}
+.crier-paper .cr-dateline{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;text-align:center}
+.crier-paper .cr-dateline>span:first-child{justify-self:start}
+.crier-paper .cr-dateline>span:last-child{justify-self:end}
+
 /* ══ MOBILE ══ */
 .mobile-nav-btn{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--bg2);border:1px solid var(--border2);border-radius:8px;padding:8px 12px;color:var(--text);cursor:pointer;font-size:14px}
 
@@ -473,11 +498,13 @@ a.ht-name:hover{text-decoration:underline}
 }
 
 @media(max-width:700px){
-  .crier-cols{grid-template-columns:1fr!important}
+  .crier-cols{grid-template-columns:minmax(0,1fr);gap:12px}
   .crier-paper{padding:18px 14px!important}
-  .crier-paper .cr-title{font-size:40px!important}
-  .crier-paper .cr-cols2,.crier-paper .cr-cols3{column-count:1!important}
-  .crier-paper .cr-side{border-left:none!important;padding-left:0!important}
+  .crier-paper .cr-title{font-size:clamp(32px,8vw,40px)!important}
+  .crier-paper .cr-cols2{column-count:1}
+  .crier-paper .cr-side{border-left:0;padding-left:0}
+  .crier-paper .cr-dateline{grid-template-columns:1fr 1fr}
+  .crier-paper .cr-edition-date{grid-column:1/-1;grid-row:1}
   .portrait-img{object-position:50% 12%}
   /* character modal — stack portrait above content */
   .char-modal-overlay{padding:0;align-items:flex-end}
@@ -7473,6 +7500,103 @@ Filed Year 1060.
   },
 
   {
+    id: 'one-step-under-fire',
+    title: "One Step Under Fire",
+    subtitle: "Sorin Vael vs. Kai · the Silver Arena, Vaelmark",
+    type: 'history',
+    year: "Spring 1060",
+    tags: ["Sorin Vael", "Kai", "Dael Ashe", "Vaelmark", "The Silver Arena", "Ninth Sky Corps: Drake Riders", "Sky Drake", "Arcane Artillery Corps", "Aegis Interception", "Fourfold"],
+    excerpt: "Sorin Vael burned an empty stretcher in a drill. Kai asked him to try it again against someone who could fight back. They settled it in the Silver Arena, one rider against one mage.",
+    body: `Sorin Vael burned an empty stretcher in Vaelmark's Silver Arena.
+
+Kai picked up one of its handles. In a real fight, two people would have been holding it and a third would have been lying between them.
+
+The stretcher had crossed under a shield of magic. While the shield stood still, it held. When the people carrying the stretcher moved, the mage let the shield go and cast it again in front of them. Sorin's fire reached the cloth in the time between the two spells.
+
+The mage who had made the shield was young. He belonged to one of the new field army companies. He took off his gloves and offered to try again.
+
+"You've had your turn," Kai said. "Watch mine."
+
+Sorin waited for Kai to give him the same mark to fly at. Kai handed him the burnt handle instead.
+
+"Try to hit me," he said.
+
+—
+
+I. THE MARK
+
+By the time Sorin brought his drake back from the launch platform, the other riders of the Ninth Sky Corps had taken the lower benches. The Arcane Artillery Corps sat across from them. A medic waited at the gate with a bag open on her knee. Sorin would have liked her to shut it.
+
+Dael Ashe walked the line at the edge of the floor with his staff, Quietus. The marks cut into the stone along the wall lit up as he passed. Those marks held the arena's shield. It kept fire and broken stone away from the seats.
+
+Dael pinned a brass disc onto each man's chest. He tapped Kai's with his knuckle.
+
+"A clean touch here wins. Cross the line and you lose. If I put my staff down, both of you stop."
+
+"Him too?" Sorin asked, looking back at the drake.
+
+"I'll tell him in person if you like."
+
+Sorin put one hand on the drake's neck. The animal settled its feet. Kai walked to the middle of the ring, hood up, holding his staff Fourfold across both hands. Sorin had seen him stand like that while things much larger than a drake came at him. He still wanted to see him move.
+
+Dael rang the bell.
+
+—
+
+II. THE DIVE
+
+Sorin climbed until he could see the tops of the bench rails. Then he sent a Skyfire Marker down at Kai's feet. It was a small flame that stuck to where it landed. Kai stepped sideways and brought up a shield. The flame caught on its edge. Sorin could see where Kai was even when he turned into his own smoke.
+
+He came back low. Fire ran down the marks cut into his lance. When the point met the shield, the fire went off all at once. The Flareburst lifted dust from the floor and shook grit out of the empty seats. Kai slid back two steps. The brass on his chest was still clean.
+
+Then Kai struck the floor with Fourfold. A low rib of stone rose where Sorin had planned to pass. He pulled the drake up over it. Ice snapped off Kai's staff a breath later. Sorin caught the pieces in a sheet of fire. Water hit the front rail, and the riders in the first row jumped back together. The woman behind them laughed and pulled her boots up onto the bench.
+
+Sorin went higher. From there he could see the whole floor. The fire mark still burned on the front of Kai's shield. There was room behind it to bring the drake down and reach the brass before Kai turned.
+
+He leaned into the dive. The drake folded its wings. Heat built at the end of the lance and spread back until Sorin felt it through his glove. On a battlefield he would have let it all go. Here he kept only enough fire to strike the floor beside Kai. The blast from the short dive rolled under the shield. Stone split. A piece of it struck Kai above the wrist.
+
+Kai kept his staff in that hand. He set the butt down and the shield rose again. Sorin saw the fire mark come around toward him and thought Kai was turning to meet the lance.
+
+The mark kept moving after Kai stopped.
+
+Kai had pushed the old shield away with the flame still stuck to it. He stood under a fresh one, close to his body. Sorin had followed the wrong light.
+
+Fourfold struck the floor again. A short pillar rose under Kai and carried him up level with the saddle. Sorin pulled on the reins. The drake opened its wings, but Kai was close enough now to reach out with his staff. Sorin saw the wood come in under his lance.
+
+It rang against the brass on his chest.
+
+Dael put Quietus down. Sorin felt the heat leave his lance. The flame on the empty shield went out. When the drake landed, the riders clapped too. They waited until he was down from the saddle before they started.
+
+"Kai," Dael said, and marked the score on his board.
+
+—
+
+III. THE NEXT STEP
+
+The medic wrapped Kai's wrist. He had scraped it badly enough to leave blood on the grip of his staff. Sorin held Fourfold for him while she worked. He could still feel the place where it had touched the brass.
+
+The young mage from the morning was at the gate. He had brought in another stretcher. He set it down and looked from Kai to Sorin.
+
+"Which one of you is teaching us?"
+
+Sorin gave Fourfold back. Kai leaned it against the bench and picked up one end of the stretcher with his good hand. Sorin took the other.
+
+"Make the next shield before you drop the first," Kai told the young mage. "Tell us when it's ready."
+
+"I can try."
+
+The young man put both hands up. A shield came to life over the stretcher. He kept it there while he raised a second one a pace ahead. For a breath the two shields touched. Sorin waited for Kai to call the pace. Kai waited for the mage.
+
+"One step," the young man said.
+
+They took it together.
+
+Classification: Military Record — Training Chronicle.
+Filed Year 1060.
+— Archivist Senna Ash, Starhaven Royal Athenaeum`,
+  },
+
+  {
     id: 'the-cold-room',
     title: "The Cold Room",
     subtitle: "An envoy, a sovereign, and a treaty that took too long",
@@ -8653,11 +8777,114 @@ Filed Year 1056.
   },
 
   {
+    id: 'two-hours-on-the-left',
+    title: "Two Hours on the Left",
+    subtitle: "Eastern Crossing · Aera Coldwind · the birth of the Dawnlancers",
+    type: 'war',
+    year: "Before the First Ashen Passage War, 1048",
+    tags: ["Aera Coldwind", "Clea Halvorsen", "Doran Ashe", "Sever Aldric", "Senn Aldric", "Eastern Crossing", "First Field Army", "Iron Road Corps", "The Warbreakers", "The Dawnlancers", "Dawn Wedge"],
+    excerpt: "The bridge fell at Eastern Crossing. Sever Aldric was on the far bank, and Aera Coldwind had one road left for the wounded. For two hours, no orders reached the women holding the left.",
+    body: `The bridge fell at Eastern Crossing with Sever Aldric and his Warbreakers still on the far bank.
+
+On the near bank, Aera Coldwind had one road left for the wounded. She could see enemy riders coming down the hill toward it.
+
+The Warbreakers had gone first. Aera had watched Sever swing his axe into the enemy line and his soldiers pour through after him. They had opened a way for Doran Ashe's First Field Army. Then the middle of the bridge went into the river. Men on both banks ran down to throw ropes. From her saddle Aera saw a man catch one and pull its owner in after him.
+
+Doran had twenty thousand on the field. The enemy had forty thousand. When the bridge fell, his heavy infantry faced the hill and crowded around his spear. Aera could see his gold lion crest between their helmets. A man went down beside him. Doran pulled him up by his belt and put him back behind a shield.
+
+That was the last Aera saw of the center for nearly two hours.
+
+—
+
+I. THE ROAD
+
+There were women in charge of every group on the left. Aera rode with the nearest. One commander had riders along the ditch. Another had hers on the rise above a low stone wall. The women could see each other's flags when the rain let up. They could see very little else.
+
+Aera sent a runner to Clea Halvorsen. He was to ask whether they should stay by the road or try to reach the broken bridge. She saw him take the bend past the last cart. She never saw him come back.
+
+The Iron Road Corps had turned its empty supply carts around to carry the wounded. At the bend, a girl with a split boot climbed down from one and started walking beside it. There was blood on the sleeve she held against her ribs.
+
+"There's room," Aera said.
+
+"There's a man under the smith's cart. I told him I'd come back."
+
+Aera could just see the cart she meant. It was on its side beyond the wall. One wheel was still turning in the wind.
+
+"Get back in. I'll bring him."
+
+"You don't know which man."
+
+"How many are under it?"
+
+The girl thought about that. Then she climbed in.
+
+A healer riding with the Iron Road Corps set a small stone on the cart rail and spoke a word. The stone lit up. He held it over the girl's sleeve while a driver pulled oilcloth across the cart to keep the rain off her. The light was still there when the cart rounded the bend.
+
+The enemy riders reached the wall before Aera could get to the smith's cart. They came over in ones and twos and struck the rear of her line. She drove the first group back. When another group came, she rode back and did it again.
+
+After an hour, a driver whose wagon had lost a wheel asked Aera whether she was expecting help.
+
+"I sent for it."
+
+"So did I," he said, and went on working the jack.
+
+—
+
+II. THE WEDGE
+
+In the second hour the enemy brought spears down to the wall. Aera could see their captain ride along it and point at the road. The riders who had been coming over a few at a time began to gather behind him. If they reached the bend together, the carts would have nowhere to turn.
+
+The commander at the ditch came to Aera with a cut across her boot. The woman from the rise came down next. The three of them stood where the wall dipped and watched the enemy foot soldiers step aside for their own horses.
+
+"There's room for one horse there," said the woman from the ditch.
+
+"Mine, then," Aera said.
+
+The woman from the rise shook her head. "One horse goes through, they close around it. We come in with you. Each of us a little farther out, so they have to keep giving ground."
+
+They showed the riders with stones on the wall. One stone in front. Two behind. The rest spread wider as the line went back. The riders who could still hold a lance moved up. The rest took the carts.
+
+Aera turned in the saddle and looked at the women behind her. She waited ten beats. One rider pulled her glove tight with her teeth. Another leaned down and said something into her horse's ear. By the time Aera turned back, the enemy captain was coming through the gap.
+
+She met him there. His short spear cut her across the upper arm. The point of her lance caught his shield hard enough to break the shaft. He brought his spear back for another thrust. Aera drew her sword, caught the next blow on the guard, and cut his spear hand. He dropped the weapon and went off the back of his horse.
+
+The next man came at her before she had put her sword right. Then the woman from the ditch was beside her. The woman from the rise came up on the other side. Aera heard more horses behind them. The first ranks on either side of the gap backed off, and the women riding farther out kept the gap open.
+
+The driver with the jack was standing on his repaired wheel when they went through. He shouted loud enough for Aera to hear him over the horses. By the time she could turn to look, he was back in his seat, driving his cart down the road.
+
+—
+
+III. THE LAST CART
+
+Clea found Aera by the overturned smith's cart after two hours. Aera had tied a strip of linen around her arm and was trying to lift one end of the cart. The man underneath was alive. He had spent the last half hour telling anybody who came near that he was fine.
+
+Clea got down. She put a shoulder under the timber, where Aera's arm had given out. Two riders pulled the man free. Clea sent a fresh group to hold the road, then asked Aera who had ordered the charge.
+
+Aera pointed to the other two commanders. One of them was sitting in the mud with her boot off. The other was trying to get the smith to stop apologizing for the weight of his cart.
+
+"Ask them too," Aera said.
+
+The girl with the split boot had talked her driver into coming back. When Aera brought the smith up to the cart, the girl moved her good foot so he could sit down.
+
+"Told you I'd come back," she said.
+
+—
+
+Archive note. Doran held Eastern Crossing for three days. Sever's Warbreakers were cut off for two days and two nights. On the second night an arrow took his left eye. Senn Aldric came over with the first hot food when the bridge was rebuilt. See The First Hot Meal, filed in 1053.
+
+After the battle, Clea asked the women to show her how they had ridden. Later she raised the Dawnlancers. They called the formation they had drawn with stones the Dawn Wedge. Aera rode at its point when the Dawnlancers charged at Ashfield in 1048.
+
+Classification: Military Record — War Chronicle.
+Filed Year 1060.
+— Archivist Senna Ash, Starhaven Royal Athenaeum`,
+  },
+
+  {
     id: 'the-first-hot-meal',
     title: "The First Hot Meal",
     subtitle: "Sever and Senn Aldric",
     type: 'war',
-    year: "Year 1053",
+    year: "Filed Year 1053",
     tags: ["Sever Aldric", "Senn Aldric", "Iron Road Corps", "Eastern Crossing"],
     excerpt: "Sever Aldric breaks enemy lines. His brother Senn feeds the armies that do it. For twenty years, the first hot meal on every battlefield went to Sever's unit. At Eastern Crossing, it didn't arrive.",
     body: `Sever Aldric commands the only unit in Starhaven with no defensive position, no fallback and no plan for failure. When a battle needs an enemy line broken, they send Sever.
@@ -26943,7 +27170,7 @@ Elysia Nocturne came from Starhold, alone, and sat at the far end of the table, 
 
 —
 
-Two more came that nobody had expected.
+Two more came that most of the table had not expected.
 
 The first was a big, fair-haired Frostborn man in a heavy northern coat, with three crates, a set of measuring rods and the look of someone who has been sure all his life that he is in the wrong room. His name was Ronan Haldvik. He was an archaeologist from the Frostspire Dominion who had spent fifteen years mapping the ice-sealed archive passages under the great glacier, and Velkan had hired him that winter, after the Council, to read the old world the way nobody in Starhaven could: not from songs or spells, but from stone.
 
@@ -26962,6 +27189,20 @@ Rayden Cale, who had come up from Starhold the day before with only his two body
 "You haven't."
 
 "No," said Tharel. "We don't."
+
+Velkan Drake had gone quite still, with his pen in the air.
+
+"You know each other," he said. It was not quite a question. Velkan had brought Tharel himself. For eleven years the Athenaeum had been receiving copies of rubbings from old ruins, sent by post from all over the world, careful, beautiful and correct, signed only *T.E., Westreach*. Senna had filed every one. After the Winter Council, Velkan had taken the whole file to the Westreach Adventurers' Guild, found the name behind the initials in a register from 1036, and written to the last address the Guild had, a Moon Elf monastery in the east. The letter had taken four months to find him. Velkan had been rather proud of it.
+
+"Hollowwatch," said Rayden. "Twenty-four years ago. He read the gate. I went through it." He put his hand on Dawnpiercer. "That's where this came from. He's the reason I knew what it was."
+
+Velkan looked at the King, and then at the Moon Elf, and then at the eleven years of rubbings in his memory, all signed with two initials.
+
+"You never mentioned him," he said.
+
+"You never asked," said Rayden. "You were busy setting the arena on fire."
+
+Velkan wrote something down. Senna, reading it upside down, said afterwards that it was *Ask the King more questions*, underlined twice.
 
 He had been the one, twenty-four years before, who knelt by the runes on Hollowwatch's sanctum gate and translated them: *Guardians of the Final Dawn. Those who stand here stand for all.* He had understood first that Hollowwatch was not a dungeon. It was a fortress built to hold something back.
 
@@ -34403,7 +34644,7 @@ const CHARACTERS = [
     abilities:[
       {name:'Arcane Volley Doctrine',type:'active',desc:'Coordinates high-speed battlemage bombardments capable of destroying siege weapons, anti-drake ballistae, and fortified enemy formations through synchronized elemental casting.'},
       {name:'Elemental Shiftcasting',type:'active',desc:'Rapidly alternates between fire, ice, stone, and force-based magic during combat — seamless adaptation against infantry, siege engines, and corrupted entities.'},
-      {name:'Aegis Interception',type:'active',desc:'Generates concentrated arcane barriers powerful enough to intercept artillery impacts and absorb catastrophic battlefield strikes for brief moments.'},
+      {name:'Aegis Interception',type:'active',desc:'Defense. Generates concentrated arcane barriers powerful enough to intercept artillery impacts and absorb catastrophic battlefield strikes for brief moments.'},
       {name:'Stonepiercer Invocation',type:'ultimate',desc:'Summons massive compressed earth lances from beneath the battlefield — capable of impaling large corrupted beasts and Titans outright.'},
       {name:'Counter-Magic Archive', type:'passive', desc:'Carries a memorized archive of counter-spells built over years at Vaelmark. Most hostile casting he faces, he has already seen and already answered once.'},
     ],
@@ -35158,6 +35399,7 @@ const CHARACTERS = [
     weapons:['Emberstave Staff','Rune-channel lance'], abilities:[
       {name:'Cinderwake Lineage',  type:'passive', desc:'Trained directly under Velkan Drake — inherited the Cinderwake school\'s fire-arcane fundamentals without its gravity discipline. Every spell Sorin casts burns hotter and faster than it bends.'},
       {name:'Flareburst Lance',    type:'active',  desc:'Channels arcane fire down the length of his rune-channel lance and releases it as a single concussive burst on contact — built for punching through formation lines from drake-back.'},
+      {name:'Fire Screen',        type:'active',  desc:'Defense. Raises a brief sheet of fire to melt incoming ice while his drake climbs clear. Used against Kai at the Silver Arena in 1060.'},
       {name:'Skyfire Marker',      type:'active',  desc:'Launches a tracking flare of arcane flame that clings to its target and burns a visible trail through the air, letting the entire Ninth Sky Corps converge fire on one point without a spoken order.'},
       {name:'Cataclysm Wing',      type:'ultimate', desc:'Drives his drake into a full burning dive and detonates the gathered arcane fire in a single wide-radius blast at impact — a tool he reserves for when a formation must be broken in one pass, with no second pass coming.'},
     ], quote:'"Velkan taught me to bend. I never could. So he taught me to burn instead."',
@@ -35551,7 +35793,7 @@ const CHARACTERS = [
     bio:'Tall, silver-haired, silver-eyed. Elegant in the way ancient forests are elegant before something kills you inside them. Speaks with the calm precision of someone educated far beyond Westreach frontier life. Moon Elves rarely leave the eastern territories willingly.',
     relationships:[{name:'Rayden Cale',type:'ally',note:'Hollowwatch, 1036; asked him to stay at the Long Remembering, 1060, and pays his salary'},{name:'Velkan Drake',type:'ally',note:'Decodes the pre-Sundering with him; wanted his desk next to his own'},{name:'Cain Drakhar',type:'ally',note:'"He reads their stone. I read their machines."'},{name:'Ronan Haldvik',type:'ally',note:'Measures the stone Tharel reads'},{name:'Senna Ash',type:'ally',note:'Made him teach the old writings at the Athenaeum every Tuesday'},{name:'Lysara Quill',type:'ally'},{name:'Nyssa Veil',type:'ally'},{name:'Selene Voss',type:'ally'}],
     tags:['Hollowwatch Six','Westreach Adventurer Guild','Moon Elf','Royal Athenaeum','The Long Remembering (chronicle)'],
-    background:'Joined the Hollowwatch expedition in Year 1036 because the contract symbols were pre-Sundered. Survived Hollowwatch. Rode with Rayden again on the Temporal Rift expedition with Lysara Quill and Varik Stonevein, and watched Temporal Frenzy manifest: "He accelerated perception itself." He studied Rayden constantly afterward. After Hollowwatch he spent twenty-four years alone finding the other prisons of the old world: a gate in the deep forests of the Moon Elf territories, and a sunken stair off the Thalassian coast that he dived for nine summers, with a door at the bottom he has not yet opened. At the Long Remembering (spring 1060) Rayden asked him to stay. He took the Royal Athenaeum\'s first Chair of Pre-Sundered Script on a Crown salary, decodes the old world with Velkan Drake, Cain Drakhar and Ronan Haldvik, and teaches the old writings to anyone who asks every Tuesday (Velkan lectures on Mondays). His two conditions: half of every year in the ruins, and the sunken stair finished.',
+    background:'Joined the Hollowwatch expedition in Year 1036 because the contract symbols were pre-Sundered. Survived Hollowwatch. Rode with Rayden again on the Temporal Rift expedition with Lysara Quill and Varik Stonevein, and watched Temporal Frenzy manifest: "He accelerated perception itself." He studied Rayden constantly afterward. After Hollowwatch he spent twenty-four years alone finding the other prisons of the old world: a gate in the deep forests of the Moon Elf territories, and a sunken stair off the Thalassian coast that he dived for nine summers, with a door at the bottom he has not yet opened. For eleven of those years he posted copies of his rubbings to the Athenaeum, signed only T.E., Westreach; after the Winter Council Velkan Drake traced the initials through the Westreach Guild register and invited him to the Long Remembering, not knowing that Rayden knew him. At the Long Remembering (spring 1060) Rayden asked him to stay. He took the Royal Athenaeum\'s first Chair of Pre-Sundered Script on a Crown salary, decodes the old world with Velkan Drake, Cain Drakhar and Ronan Haldvik, and teaches the old writings to anyone who asks every Tuesday (Velkan lectures on Mondays). His two conditions: half of every year in the ruins, and the sunken stair finished.',
     achievements:['Survived Hollowwatch','Translated the Guardians of the Final Dawn inscription','Witnessed the first Temporal Frenzy'],
   },
   {
@@ -38663,10 +38905,10 @@ const CHARACTERS = [
     weapons:['Sunbreak — a gilded war-lance with a sunburst vamplate','Gold-and-ivory lancer plate'],
     mount:{name:'Solace',image:'unitImages/solace.png',desc:'A white Dawnrunner stallion from the Ironmane programme.'},
     abilities:[
-      {name:'Dawn Wedge', type:'active', desc:'Rides at the tip of the First Lance. The wedge goes where Sunbreak points.'},
+      {name:'Keep the Gap Open', type:'active', desc:'Defense. Aera holds the opening with the riders on either side of her until the people behind them are through. First used at Eastern Crossing.'},
       {name:'Two Hours', type:'passive', desc:'At Eastern Crossing she was one of the women who held the left flank for two hours. She does not break, and neither does anyone riding behind her.'},
       {name:"Sunbreak Couched", type:'active', desc:"Attack — the gilded war-lance at the tip of the wedge, aimed at the seam between two enemy formations."},
-      {name:"The Dawn Wedge", type:'ultimate', desc:"Eighteen hundred lancers in the wedge invented at Eastern Crossing go through a line like a nail through a board and hold the gap open. Ashfield, 1048."},
+      {name:"The Dawn Wedge", type:'ultimate', desc:"Eighteen hundred lancers follow Sunbreak through a line and hold the gap open. The wedge was invented at Eastern Crossing and used at Ashfield in 1048."},
     ],
     quote:'"Hold the line? We hold the morning."',
     bio:'Pale gold hair in a crown braid, half-elf ears, sharp grey eyes, a lancer\'s shoulders.',
@@ -43558,8 +43800,8 @@ const DUMMY_LEGENDS = [
   {id:'dummy-qalvior-dalverin',name:'Qalvior Dalverin',title:'Solo Legend · Karvossa',category:'Dummy Legends',status:'unknown',age:'Unknown',race:'Vampire',role:'Solo Legend · Mounted Javelin Skirmisher',image:'starhaven_chars_image/dummy-legend-qalvior-dalverin.png',imagePrompt:"A vampire skirmisher riding a massive white-maned lion with a low-profile black-iron breast harness. He wears blackened Karvossan lamellar with worn brass edges, an open-faced helmet and streaming crimson ties. He holds one light throwing javelin and carries two spares in a saddle case. Show rider and lion together in windblown tawny grass under a stormy twilight.",mount:'White-maned lion',color:'#9E4B3F',tags:['Dummy Legends','Karvossa','Solo Legend']},
   {"id": "dummy-vaelric-morvayne", "name": "Vaelric Morvayne", "title": "Solo Legend · Karvossa", "category": "Dummy Legends", "status": "unknown", "age": "Unknown", "race": "Vampire", "role": "Solo Legend · Moonfang Pack Commander", "image": "starhaven_chars_image/dummy-legend-vaelric-morvayne.png", "imagePrompt": "A vampire commander of the Moonfang Pack, with pale skin, ash-white hair, red eyes and visible vampire fangs. Give him a fierce, imposing silhouette with a white wolf-fur mantle, fitted blackened armor with claw-scored gauntlets, and a crimson split sash. His face is recognizably humanoid vampire. Two towering grey werewolves in black iron and tattered crimson stand behind him under a moonlit Karvossan gate, clearly distinct from their commander.", "commands": ["Moonfang Pack"], "color": "#765158", "tags": ["Dummy Legends", "Karvossa", "Solo Legend"]},
   {id:'dummy-drazmera-mavroth',name:'Drazmera Mavroth',title:"Line Field Commander · Frostspire Dominion",category:'Dummy Legends',status:'unknown',age:"Unknown",race:"Stag Beastkin",role:"Field Commander · Rimeguard and Frostlock Line",image:'starhaven_chars_image/dummy-legend-drazmera-mavroth-v3.png',imagePrompt:"Stocky, battle-worn male Stag Beastkin in a windy Frostspire forward camp. Dark cervid face, amber eyes, a healed muzzle scar, and a snapped outer antler tine. Dented steel with a riveted breastplate patch, coarse navy wool, frost-caked gray fur, and a campaign sword. Painterly realism, 3:4 vertical.",commands:['Rimeguard Axe-Bows (4,000)','Frostlock Gunners (1,500)'],weapons:['Campaign sword'],bio:"Drazmera leads 5,500 soldiers in the Winter Guard line under Lord-Marshal Oskari Talvela. He drills the Rimeguard and Frostlocks together so one horn call can bring their axes and gun-halberds to bear even in a whiteout. A snapped outer antler tine and a riveted patch on his breastplate date to a winter rearguard. When the horn carrier went down, Drazmera took the horn himself and called the changeover from the front rank.",color:'#7891A3',tags:['Dummy Legends','Frostspire Dominion','Commander']},
-  {"id":"dummy-sivren-huurveld","name":"Sivren Huurveld","category":"Dummy Legends","status":"unknown","race":"Frostborn","image":"starhaven_chars_image/dummy-legend-huurveld-siblings-v2.png","imagePrompt":"A broad-shouldered, battle-worn 27-year-old Frostborn swordsman with short white hair, a healed split brow, and a patched crimson scarf rides in front of his red-haired archer sister on a giant white wolf with three distinct tails. Dented winter plate, snowy glacier pass, painterly realism, vertical 3:4.","color":"#7891A3","mount":{"name":"Rauht","desc":"A giant white wolf with three tails and a saddle built for two. Sivren and Tavrika ride him together on ground sorties."},"title":"Air-and-Shock Commander · Frostspire Dominion","age":"27","role":"Military Commander · Mounted Swordsman","tags":["Dummy Legends","Frostspire Dominion","Commander","Frostspire Command"],"commands":["Aurora Lancers (800)","Snowwing Riders (60)"],"weapons":["Broad-bladed cavalry sword"],"bio":"At twenty-seven, Sivren already has a crooked nose, a split brow, and a crimson scarf patched by his own hand. He commands the Aurora Lancers and Snowwing Riders under Lord-Marshal Oskari Talvela. As soon as his owl scouts call a pass clear, he takes Rauht through first, sword drawn. He has walked wounded riders down the ice himself, with their weight on his good shoulder and his free hand on the rope.","relationships":[{"name":"Tavrika Huurveld","type":"sister","note":"Shares Rauht's saddle on ground sorties."}]},
-  {"id":"dummy-tavrika-huurveld","name":"Tavrika Huurveld","category":"Dummy Legends","status":"unknown","race":"Frostborn","image":"starhaven_chars_image/dummy-legend-huurveld-siblings-v2.png","imagePrompt":"A broad-shouldered, battle-worn 27-year-old Frostborn swordsman with short white hair, a healed split brow, and a patched crimson scarf rides in front of his red-haired archer sister on a giant white wolf with three distinct tails. Dented winter plate, snowy glacier pass, painterly realism, vertical 3:4.","color":"#A46A62","mount":{"name":"Rauht","desc":"A giant white wolf with three tails and a saddle built for two. Sivren and Tavrika ride him together on ground sorties."},"title":"Mounted Archer · Frostspire Dominion","age":"24","role":"Mounted Archer · Air-and-Shock Detachment","tags":["Dummy Legends","Frostspire Dominion","Frostspire Command","Archer"],"weapons":["Winter recurve bow"],"bio":"Sivren's younger sister rides in Rauht's rear saddle. Tavrika watches the higher slopes while her brother takes the sword into close quarters. She carries the detachment's field signals and can loose from the saddle while Rauht turns.","relationships":[{"name":"Sivren Huurveld","type":"brother","note":"Shares Rauht's saddle on ground sorties."}]},
+  {"id":"dummy-sivren-huurveld","name":"Sivren Huurveld","category":"Dummy Legends","status":"unknown","race":"Frostborn","image":"starhaven_chars_image/dummy-legend-sivren-huurveld.png","imagePrompt":"Vertical photorealistic dark-fantasy solo portrait of Sivren Huurveld, a 27-year-old Frostborn commander with an uncovered face, short white hair, a crooked nose, a healed split brow and a patched crimson scarf. In charcoal winter plate, a fur mantle and white-and-silver feathered backplate wings, he carries his cavalry sword and a blue shield while riding Rauht, his giant three-tailed white wolf, through a snowy mountain pass.","color":"#7891A3","mount":{"name":"Rauht","desc":"A giant white wolf with three tails and a saddle built for two. Sivren and Tavrika ride him together on ground sorties."},"title":"Aurora Lancers Commander · Frostspire Dominion","age":"27","role":"Shock Cavalry Commander · Mounted Swordsman","tags":["Dummy Legends","Frostspire Dominion","Commander","Frostspire Command"],"commands":["Aurora Lancers (800)"],"weapons":["Broad-bladed cavalry sword","Blue cavalry shield"],"bio":"At twenty-seven, Sivren already has a crooked nose, a split brow, and a crimson scarf patched by his own hand. He commands the Aurora Lancers under Lord-Marshal Oskari Talvela. As soon as Tavrika's owl scouts call a pass clear, he takes Rauht through first, sword drawn. He has walked wounded riders down the ice himself, with their weight on his good shoulder and his free hand on the rope.","relationships":[{"name":"Tavrika Huurveld","type":"sister","note":"Shares Rauht's saddle on ground sorties."}]},
+  {"id":"dummy-tavrika-huurveld","name":"Tavrika Huurveld","category":"Dummy Legends","status":"unknown","race":"Frostborn","image":"starhaven_chars_image/dummy-legend-tavrika-huurveld.png","imagePrompt":"Photorealistic dark-fantasy portrait of Tavrika Huurveld, a red-haired 24-year-old Frostborn archer and Snowwing Riders commander, wearing hooded winter plate and leather and carrying a winter recurve bow and quiver. She rides a giant snowy owl with engraved silver brow armor through a snowy mountain pass. Vertical 2:3.","color":"#A46A62","mount":{"name":"Great white owl","desc":"A giant snowy owl of the Snowwing Riders. On ground sorties, Tavrika shares Rauht, a three-tailed white wolf, with Sivren."},"title":"Snowwing Riders Commander · Frostspire Dominion","age":"24","role":"Flying Unit Commander · Mounted Archer","tags":["Dummy Legends","Frostspire Dominion","Frostspire Command","Archer"],"weapons":["Winter recurve bow"],"bio":"Tavrika commands Frostspire's Snowwing Riders under Lord-Marshal Oskari Talvela. Her owl riders scout high passes and carry messages over routes no horse can cross. She coordinates signals with the Aurora Lancers under her brother Sivren and shares Rauht's saddle with him on ground sorties.","relationships":[{"name":"Sivren Huurveld","type":"brother","note":"Shares Rauht's saddle on ground sorties."}],"commands":["Snowwing Riders (60)"]},
   {id:'dummy-elarune-qalmaris',name:'Elarune Qalmaris',title:'Political Lord · Elderwood Sovereignty',category:'Dummy Legends',status:'unknown',age:'226',race:'Moon Elf',role:"Political Lord",image:'starhaven_chars_image/dummy-legend-elarune-qalmaris.png',imagePrompt:"A 226-year-old moon elf noblewoman with pale freckled skin, silver hair pinned in a low braided knot, and a reserved, attentive expression. She wears deep-green layered robes, a silverwood leaf brooch and a dark mantle embroidered in fine silver branches. Three-quarter portrait beside a root-framed opening in an ancient forest council hall, soft overcast daylight and one amber lantern. Regional noble with no crown.",color:'#487357',tags:['Dummy Legends','Elderwood Sovereignty','Lord']},
   {"id": "dummy-caelthir-fernward", "name": "Caelthir Fernward", "title": "Political Lord · Elderwood Sovereignty", "category": "Dummy Legends", "status": "unknown", "age": "Unknown", "race": "Wood Elf", "role": "Political Lord", "image": "starhaven_chars_image/dummy-legend-caelthir-fernward.png", "imagePrompt": "An older male wood elf lord with a warm umber complexion, salt-streaked auburn locs tied at the nape, and deeply lined eyes. Three-quarter portrait in a rain-dark woodland court, one hand on a carved alder balustrade. Layered bark-brown linen under a moss-green mantle, bronze oak-leaf clasps and a narrow amber seal ring, rendered as tactile court clothing. No crown.", "color": "#64704B", "tags": ["Dummy Legends", "Elderwood Sovereignty", "Lord"]},
   {id:'dummy-vessari-veydrith',name:'Vessari Veydrith',title:'Military Commander · Elderwood Sovereignty',category:'Dummy Legends',status:'unknown',age:'91',race:'Wood Elf',role:"Military Commander · Mage",image:'starhaven_chars_image/dummy-legend-vessari-veydrith.png',imagePrompt:"A 91-year-old wood elf mage commander with long loose silver hair, pointed ears, angular features and amber eyes. Full-length commander portrait in a ruined forest archway. Fitted dark leaf-pattern steel pauldrons and bracers frame layered deep plum and charcoal robes with muted green trim. Holds a twisted blackwood staff with two branches cradling a pale luminous crescent, subtle violet sparks and atmospheric forest mist.",color:'#68864F',tags:['Dummy Legends','Elderwood Sovereignty','Commander']},
@@ -45125,6 +45367,7 @@ const ARMIES = [
       'Bolt Corps — fixed-position crossbowmen, bolt lockers pre-stocked on every parapet section',
       'Gate Guard — heaviest garrison infantry, gate complex only, last line of defence',
       'Siege Crew — fixed ballistae and catapult operators, pre-aimed firing arcs on all approaches',
+      'Wall Sweeper Battery — the Siege Crew operates the original four guns on the second ring. The design is now standard at every Starhaven fort.',
     ],
     note:'',
   },
@@ -49922,8 +50165,52 @@ function compExtra(tab) {
 //  THE STARHOLD CRIER — a daily in-world paper (same edition for everyone on a given real day)
 // ════════════════════════════════════════
 const CRIER = {
- "special": [
+ "spring1060": [
+  {
+   "title": "VAELMARK DISPATCH — Kai Wins by One Tap at the Silver Arena",
+   "body": "Vaelmark, spring 1060. Sorin Vael rode his drake in the Silver Arena, and Kai faced him on foot. Dael Ashe gave them each a brass disc to wear on the chest. The first clean hit would win. Kai raised a short pillar of stone and tapped Sorin's disc with his staff. The drake riders waited until Sorin was back on the ground, then joined the cheering. A medic wrapped Kai's wrist. Both men went back to the drill afterward. They took one end each of a stretcher and waited for a young mage to tell them when to move."
+  },
   {"title":"SPECIAL EDITION — THE LONG REMEMBERING: A Giant on the Stairs, a Serpent at the Window, and the Spire Hums at Noon","body":"On the Winter Council's order, Grand Arcanist Velkan Drake and Royal Archivist Senna Ash gathered the keepers of the old world's memory at the top of the Humming Spire in Vaelmark this spring, for three days. The guests included the giant elder Dravan of Varathos, who climbed up the outside of the Spire because the inside stair was too narrow; the Sarpathi huntress Aruksha, whose serpent Kaalahi lay along the ledge outside the east window (students in the square say the Spire looked as if it was wearing a scarf); Matahina, eldest of the Avarakai Reef Clans, carried up all four hundred steps by Tharos Avarakai, protesting; Merithae Coralweft of the Coral Archipelago; Grand-Marshal Durak Stonemark; Song-Elder Aelindra; and, we are told, the King himself, unannounced. On the first afternoon the Spire hummed in broad daylight for about four seconds. All of Vaelmark heard it, including people who stopped hearing it years ago. The Arcanum says no harm was done and that it is looking into it. Longbeard Gram Stons, 213, who was in the room, says he may have started it. Everything said at the table is sealed under dual-key archive authority. Asked whether the meeting found out what the Sundering was, Archivist Ash said: \"No.\" Asked whether it found out anything at all, she said: \"Yes,\" and closed the door."},
+ ],
+ "springNews": {
+  "leads": [
+   ["First Hot Lunches Served at Village Schools", "Village schools began serving hot lunches under the Winter Council's orders. At Millwater, the cooks ran short of bowls before they ran short of soup. Children carried the empty bowls back to the kitchen and went round the line again."],
+   ["Griffin Post Brings Letters Back to the Hill Roads", "Mail that waited through the snow is reaching the hill villages again. The post asks families to leave a dry basket by the door. One sack that came down to Starhold held more letters going out than had gone up all winter."],
+   ["Whales Pass Saltmere on Their Way North", "Crews in Saltmere dipped their flags as the first whales passed the harbour. The fishing boats waited by the quay until the last back had gone under. Then the harbour master had to ask everyone to get out of the way."],
+   ["Spring Repairs Begin at the Unfinished Tower", "Workers at Vaelmark's Unfinished Tower are checking the stairs after the winter rains. Students have been asked to use the lower entrance. They asked when the upper one would open again. The builders said they would put up a notice."],
+   ["Families Bring Their Cradle Grant Forms to Town Hall", "Clerks began checking forms for the new Cradle Grant this spring. Families who need help filling one in can ask at the town hall. One clerk in Goldgate has cleared a low shelf for children who want to watch the stamps go down."],
+   ["Greenveil Brings Out the Seed Trays", "Growers in Greenveil have brought their spring seed trays into the market. A wet morning sent the traders under the trees. By noon the seedlings were in the dry and most of the buyers were standing in the rain."]
+  ],
+  "shorts": [
+   "Paper carts are coming down from Millwater again after the spring rains. The Crier's printers would like the next load to arrive a little drier.",
+   "The first tables for Blossom Week went up at Petalmere. The bakers were ready before the tables were.",
+   "The Lotusmere market asks visitors to keep the paths between the stalls clear. Traders say the ducks have ignored the request.",
+   "Saltmere shipwrights are taking orders for spring repairs. A coat of paint will still have to wait for a dry day.",
+   "Greenveil's growers ask buyers to bring their own pots for young herbs. The market ran out of spare ones on its first wet morning.",
+   "Vaelmark lamp workers ask boat crews to keep clear while they check the lights along the canals.",
+   "Westreach's training yard has moved the morning lesson off the grass. The grass is getting a lesson in how to grow back.",
+   "Frosthold reports water running off its lower roofs. The higher roads still have snow, and the watch has asked people to leave the gates clear.",
+   "Clerks at the school kitchens ask for empty jars. They have plenty of jam and nowhere to put it.",
+   "Dawncliff boat crews are checking their oars before taking passengers out to the Glass Shallows. The gulls are already waiting."
+  ],
+  "notices": [
+   ["Town Hall", "Ask at the town hall if you need help with your Cradle Grant form."],
+   ["School Kitchens", "Cooks wanted for the new school lunches. Ask at your nearest school."],
+   ["Griffin Post", "Leave a dry place for letters when the roads are wet."],
+   ["Saltmere Harbour", "Keep the harbour approach clear when the whales pass."],
+   ["Vaelmark Canal Watch", "Keep to the open side while workers check the canal lights."],
+   ["Frosthold Road Watch", "Ask the watch which high roads are open before you set out."]
+  ],
+  "sports": [
+   "ROWING. Learnstead crews have started practice for the regatta. The first boat home came back without its flag.",
+   "STONEBALL. Rain stopped play in Forgehaven. Both sides said they would have won if it had kept raining.",
+   "SKY RACES. Skyperch riders waited out the morning mist before the first practice run.",
+   "WARDBALL. Two Arcanum teams played a spring practice match. The students on the benches kept score after the referee lost count.",
+   "CHARIOTS. Drivers took the first spring practice slowly. One wheel reached the finish before its cart."
+  ],
+  "places": ["Starhold", "Vaelmark", "Saltmere", "Greenveil", "Goldgate", "Westreach", "Forgehaven", "Sancthaven", "Millwater", "Lotusmere", "Petalmere", "Dawncliff"]
+ },
+ "special": [
   {
    "title": "SPECIAL EDITION — THE WINTER COUNCIL: Seventeen Orders, a Cradle Grant, and a Marshal Nobody Has Met",
    "body": "After three days at the long table in Starhold, the Winter Council has risen. The clerk read the orders aloud for forty minutes. The ones the public needs to know: one person from every household will serve three years, as a soldier, a healer or an engineer, but never a farmer at harvest and never the parent of a child under three. Every family will be paid the new Cradle Grant for each child under ten, and more from the third. Every town gets a midwife-healer, every major fort a mage-healer of its own, and every school is to be free, with a hot meal, like Saint Veyne. Renzo Fal is the new Minister of Roads, Rail and Gates. If the King falls, the Eleven will rule together, and Kael Varric has signed it. The Open Visa stays, with checks. And the Third Field Army has a new Field Marshal, Haldor Rock, a dwarf of Ashveil Hold whom the Third buried in its count thirty-five years ago, and who is, it turns out, alive. At the bottom of the orders, in the Minister of Culture's words, is one more line: We noticed."
@@ -50629,77 +50916,91 @@ const CRIER = {
 
 // "Around the Kingdom": generated events — templates filled with real places and people; new ones join automatically
 const CRIER_EVENTS = {"T": ["A cart of {good} overturned on the road outside {place}. Locals report it was cleared in an hour, and that it smelled wonderful.", "{person} was seen in {place} buying {good}. Nobody asked why. Everybody wondered.", "The watch in {place} reports a quiet week, apart from one goat, which has been returned.", "A wedding in {place} ran so long that the musicians had to be fed twice.", "Children in {place} have started a club for spotting drakes. Membership is free; the drakes have not been told.", "A travelling bard performed in {place} and was asked to stay. He has. Nobody is sure for how long.", "Someone in {place} found an old coin from before the kingdom in a well bucket. It has been handed to the Athenaeum.", "{person} visited {place} and stopped to help a farmer fix a cart wheel. The farmer did not recognise them until afterwards.", "A lost Griffin Post satchel turned up in {place}, three weeks late and full of love letters. All have been delivered.", "The baker in {place} has invented a new bun. Opinion is divided. The bun is selling out anyway.", "A minor dungeon tremor near {place} turned out to be two dwarves arguing in a cellar.", "Lanterns in {place} burned a strange colour for one night. The Arcanum says it was the oil. The town says it was not.", "A herd of {animal} wandered through {place} at dawn and left, very politely, by the main gate.", "{person} has been asked to judge the pie contest in {place}. They have asked to be excused. They have not been excused.", "A new well was dug in {place}. The water is clear, the Ashen Guard tested it, and the plate glows clean.", "The harvest festival in {place} was rained out, so the whole town moved into the barn and kept dancing.", "A mapmaker from the Athenaeum spent a week in {place} and reports that the place is 'exactly where it should be,' which pleased everyone.", "A child in {place} found a lost drake hatchling and fed it porridge. The Ninth Sky Corps has collected it. The child has been given a badge.", "{person} sent a letter of thanks to the people of {place}. It has been nailed to the town notice board, where it will stay.", "A troupe of Karath dancers passed through {place}. The town is still talking about it.", "Two old soldiers in {place} have been arguing about the same battle for thirty years. This week, they agreed. The town is worried.", "A scholar in {place} claims to have taught a raven to count. The raven has declined to perform in public."], "goods": ["Ashfield lentils", "Vinehallow lemons", "Lotusmere rice", "winterwine", "Karath dates", "Kilnbury glass", "Sable salt", "Snowtusk elk cheese", "Forgehaven nails", "Saltmere oysters"], "animals": ["Ironmane horses", "Highgrass sheep", "Snowtusk elk", "wild goats", "Karath camels"]};
-function crierEvents(day, n) {
+function crierEvents(day, n, springPlaces) {
   const r = crierRng(day * 104729 + 3), pick = a => a[Math.floor(r() * a.length)];
-  const places = LOCATIONS.filter(l => ['city', 'capital', 'village', 'naval', 'district', 'fort', 'frontier'].includes(l.type)).map(l => l.name).filter(n => !/Ruins|Contamination|Greyhollow|Wardspan|Stormmassif|Duskwall|Lumenfield HQ|Undervault/.test(n));
+  const places = springPlaces || LOCATIONS.filter(l => ['city', 'capital', 'village', 'naval', 'district', 'fort', 'frontier'].includes(l.type)).map(l => l.name).filter(n => !/Ruins|Contamination|Greyhollow|Wardspan|Stormmassif|Duskwall|Lumenfield HQ|Undervault/.test(n));
   const people = CHARACTERS.filter(c => c.status !== 'deceased' && !/Known Enemies/.test(c.category || '')).map(c => c.name);
+  const templates = springPlaces ? CRIER_EVENTS.T.filter(t => !/\{person\}|harvest/i.test(t)) : CRIER_EVENTS.T;
   const out = [], used = new Set();
-  while (out.length < n && used.size < CRIER_EVENTS.T.length) {
-    const i = Math.floor(r() * CRIER_EVENTS.T.length); if (used.has(i)) continue; used.add(i);
-    out.push(CRIER_EVENTS.T[i].replace('{place}', pick(places)).replace('{person}', pick(people)).replace('{good}', pick(CRIER_EVENTS.goods)).replace('{animal}', pick(CRIER_EVENTS.animals)));
+  while (out.length < n && used.size < templates.length) {
+    const i = Math.floor(r() * templates.length); if (used.has(i)) continue; used.add(i);
+    out.push(templates[i].replace('{place}', pick(places)).replace('{person}', pick(people)).replace('{good}', pick(CRIER_EVENTS.goods)).replace('{animal}', pick(CRIER_EVENTS.animals)));
   }
   return out;
 }
-let crierDay = 0;  // 0 = today, -1 = yesterday ...
+let crierDay = 1;  // 1 = spring 1060 edition, 0 and below = 1059 editions
 function crierRng(seed) { let s = seed % 2147483647; if (s <= 0) s += 2147483646; return () => (s = s * 16807 % 2147483647) / 2147483647; }
 function crierPick(arr, n, r) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, n); }
 function crierRender(step) {
-  if (step) crierDay = Math.min(0, crierDay + step);
+  if (step) crierDay = Math.min(1, crierDay + step);
   const box = document.getElementById('crier-container'); if (!box) return;
-  const day = Math.floor(Date.now() / 864e5) + crierDay;
+  const springEdition = crierDay === 1;
+  const day = Math.floor(Date.now() / 864e5) + Math.min(0, crierDay);
   const d = new Date(day * 864e5), m = d.getUTCMonth();
-  const season = m < 2 || m === 11 ? 'winter' : m < 5 ? 'spring' : m < 8 ? 'summer' : 'autumn';
+  const season = springEdition ? 'spring' : m < 2 || m === 11 ? 'winter' : m < 5 ? 'spring' : m < 8 ? 'summer' : 'autumn';
   const part = ['Early', 'Mid', 'Late'][Math.floor(((m + 1) % 3))];
   const wd = d.toLocaleDateString('en-GB', { weekday: 'long', timeZone: 'UTC' });
   const r = crierRng(day * 7919 + 13);
-  const lead = CRIER.leads[day % CRIER.leads.length];
-  const shorts = crierPick(CRIER.shorts, 5, r), notices = crierPick(CRIER.notices, 3, r), ads = crierPick(CRIER.ads, 4, r);
+  const news = springEdition ? CRIER.springNews : CRIER;
+  const lead = springEdition ? crierPick(news.leads, 1, r)[0] : news.leads[day % news.leads.length];
+  const shorts = crierPick(news.shorts, 5, r), notices = crierPick(news.notices, 3, r), ads = crierPick(CRIER.ads, 4, r);
   const weather = CRIER.weather[season][Math.floor(r() * CRIER.weather[season].length)];
-  const sports = crierPick(CRIER.sports || [], 2, crierRng(day * 31 + 7));
-  // a different chronicle reprinted every day; new chronicles join the rotation automatically
-  const archive = CHRONICLES.length ? CHRONICLES[(day * 37 + 11) % CHRONICLES.length] : null;
+  const sports = crierPick(news.sports || [], 2, crierRng(day * 31 + 7));
+  // Both editions can reprint accounts from 1059 or earlier.
+  const archiveEntries = CHRONICLES.filter(entry => !tlYears(entry.year).some(year => year > 1059));
+  const archive = archiveEntries.length ? archiveEntries[(day * 37 + 11) % archiveEntries.length] : null;
   const e = compEsc;
   // printed broadsheet: cream paper and black ink in every theme
   const INK = '#1d1a16', RED = '#7a1d12', SERIF = "Georgia,'Times New Roman',serif";
-  const P = (t, x = '') => `<p style="font-family:${SERIF};margin:0 0 8px;line-height:1.5;text-align:justify;hyphens:auto;${x}">${t}</p>`;
-  const col = (t, inner) => `<div style="margin-bottom:18px"><p style="font-family:${SERIF};font-variant:small-caps;letter-spacing:.14em;font-weight:700;font-size:13px;text-align:center;border-top:2px solid ${INK};border-bottom:1px solid ${INK};padding:3px 0;margin:0 0 8px">${t}</p>${inner}</div>`;
+  const P = (t, x = '') => `<p style="margin:0 0 8px;line-height:1.45;text-align:left;hyphens:auto;${x}">${t}</p>`;
+  const col = (t, inner) => `<section class="cr-section"><h2 class="cr-section-title">${t}</h2>${inner}</section>`;
   const market = CRIER.market.map(([n, base, unit]) => { const ch = Math.round((r() - 0.5) * 16); const v = base * (1 + ch / 100);
     return `<tr style="border-bottom:1px dotted #9a8f7a"><td style="padding:3px 0">${e(n)}</td><td style="text-align:right;white-space:nowrap;font-family:'Courier New',monospace">${v >= 10 ? Math.round(v) : v.toFixed(1)} ${unit} ${ch > 0 ? '▲' : ch < 0 ? '▼' : '•'}${Math.abs(ch)}%</td></tr>`; }).join('');
   const btn = (txt, step, off) => `<button onclick="crierRender(${step})" ${off ? 'disabled' : ''} style="font-family:${SERIF};font-variant:small-caps;letter-spacing:.08em;background:none;border:1px solid ${INK};color:${INK};padding:2px 10px;cursor:${off ? 'default' : 'pointer'};opacity:${off ? .35 : 1}">${txt}</button>`;
-  const vol = 'XVIII'; // founded 1042, so 1059 is the eighteenth year
+  const volume = springEdition ? 'Vol. XIX · Spring Edition' : `Vol. XVIII · No. ${(day - 19000).toLocaleString()}`;
+  const editionDate = springEdition ? 'Spring · Year 1060' : `${wd}, ${part} ${season[0].toUpperCase() + season.slice(1)}, Year 1059`;
   let html = `<div class="crier-paper" style="background:#f2e8d3;background-image:radial-gradient(ellipse at 20% 0%,rgba(255,255,255,.45),transparent 60%),radial-gradient(ellipse at 100% 100%,rgba(120,90,40,.12),transparent 55%);color:${INK};padding:26px 34px 30px;margin:10px 0 20px;box-shadow:0 2px 14px rgba(0,0,0,.45);border:1px solid #cdbf9f">
     <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:${SERIF};font-size:12px;font-variant:small-caps;letter-spacing:.1em;border-bottom:1px solid ${INK};padding-bottom:4px">
-      <span>Vol. ${vol} · No. ${(day - 19000).toLocaleString()}</span><span>Starhold · Lantern Lane</span><span>Price: One Bit</span></div>
+      <span>${volume}</span><span>Starhold · Lantern Lane</span><span>Price: One Bit</span></div>
     <div style="text-align:center;border-bottom:3px double ${INK};padding:6px 0 4px">
-      <p class="cr-title" style="font-family:'UnifrakturMaguntia','Old English Text MT','Engravers Old English',${SERIF};font-size:66px;line-height:1.05;margin:4px 0 2px;font-weight:400">The Starhold Crier</p>
+      <h1 class="cr-title" style="font-family:'UnifrakturMaguntia','Old English Text MT','Engravers Old English',${SERIF};font-size:66px;line-height:1.05;margin:4px 0 2px;font-weight:400">The Starhold Crier</h1>
       <p style="font-family:${SERIF};font-style:italic;font-size:14px;margin:0 0 4px">“All the news the lamplighters can carry” · Printed on Millwater paper</p></div>
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-family:${SERIF};font-size:13px;border-bottom:1px solid ${INK};padding:5px 0;margin-bottom:16px">
-      <span>${btn('◀ Earlier edition', -1, false)}</span>
-      <span style="font-variant:small-caps;letter-spacing:.08em">${wd}, ${part} ${season[0].toUpperCase() + season.slice(1)}, Year 1059</span>
-      <span>${btn('Later edition ▶', 1, crierDay === 0)}</span></div>`;
-  if (crierDay === 0) html += CRIER.special.map(s => { const [kick, head] = s.title.split(/\s+—\s+/, 2);
-    return `<div style="border:3px solid ${INK};margin-bottom:18px">
-      <p style="background:${INK};color:#f2e8d3;font-family:${SERIF};font-weight:700;letter-spacing:.3em;text-align:center;margin:0;padding:3px 0;font-size:13px">${e(head ? kick : 'EXTRA')} · EXTRA · EXTRA</p>
-      <div style="padding:10px 14px 12px"><p style="font-family:${SERIF};font-weight:700;font-size:28px;line-height:1.1;text-align:center;text-transform:uppercase;margin:4px 0 10px">${e(head || s.title)}</p>
-      <div class="cr-cols3" style="column-count:3;column-gap:22px;column-rule:1px solid #9a8f7a">${P(e(s.body))}</div></div></div>`; }).join('');
-  html += `<div class="crier-cols" style="display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px">
+    <div class="cr-dateline" style="font-size:13px;border-bottom:1px solid ${INK};padding:5px 0;margin-bottom:16px">
+      <span>${btn(springEdition ? '◀ 1059 editions' : '◀ Earlier edition', -1, false)}</span>
+      <span class="cr-edition-date" style="font-variant:small-caps;letter-spacing:.08em">${editionDate}</span>
+      <span>${btn(crierDay === 0 ? 'Spring 1060 ▶' : 'Later edition ▶', 1, springEdition)}</span></div>`;
+  const editionReports = springEdition ? CRIER.spring1060 : crierDay === 0 ? CRIER.special : [];
+  const reports = editionReports.map(s => {
+    const headline = s.title.replace(/^SPECIAL EDITION\s+—\s+/i, '');
+    const dispatch = headline.match(/^(.+? DISPATCH)\s+—\s+(.+)$/i);
+    return `<article>
+      ${dispatch ? `<p class="cr-dispatch">${e(dispatch[1])}</p>` : ''}
+      <h3 class="cr-headline">${e(dispatch ? dispatch[2] : headline)}</h3>
+      <div class="cr-copy cr-cols2">${P(e(s.body))}</div>
+    </article>`;
+  }).join('');
+  const leadArticle = `<article class="cr-lead">
+    <h2 class="cr-headline">${e(lead[0])}</h2>
+    <div class="cr-copy cr-cols2">${P(`<span class="cr-dropcap">${e(lead[1].charAt(0))}</span>${e(lead[1].slice(1))}`)}</div>
+  </article>`;
+  const frontPage = reports ? `<section class="cr-section"><h2 class="cr-section-title cr-edition-banner">Special Reports</h2><div class="cr-special">${reports}</div></section>` : leadArticle;
+  html += `<div class="crier-cols">
     <div>
-      <p style="font-family:${SERIF};font-size:38px;font-weight:700;line-height:1.08;margin:0 0 6px;text-align:center">${e(lead[0])}</p>
-      <p style="font-family:${SERIF};font-style:italic;text-align:center;font-size:13px;margin:0 0 10px;border-bottom:1px solid ${INK};padding-bottom:6px">From our own correspondent</p>
-      <div class="cr-cols2" style="column-count:2;column-gap:22px;column-rule:1px solid #9a8f7a;margin-bottom:18px">${P(`<span style="float:left;font-size:54px;line-height:.85;padding:4px 6px 0 0;font-weight:700">${e(lead[1].charAt(0))}</span>${e(lead[1].slice(1))}`, 'font-size:16px')}</div>
-      ${col('In Brief', `<div class="cr-cols2" style="column-count:2;column-gap:22px;column-rule:1px solid #9a8f7a">${shorts.map(s => P('■ ' + e(s))).join('')}</div>`)}
-      ${col('Around the Kingdom', crierEvents(day, 3).map(s => P('■ ' + e(s))).join(''))}
+      ${frontPage}
+      ${col('In Brief', `<div class="cr-cols2">${shorts.map(s => P('■ ' + e(s))).join('')}</div>`)}
+      ${col('Around the Kingdom', crierEvents(day, 3, springEdition ? news.places : undefined).map(s => P('■ ' + e(s))).join(''))}
       ${col('Public Notices', notices.map(([who, t]) => P(`<b style="font-variant:small-caps">${e(who)}.</b> ${e(t)}`)).join(''))}
       ${archive ? col('From the Archive', `<p style="font-family:${SERIF};font-weight:700;font-size:20px;margin:0 0 2px;cursor:pointer;color:${RED}" onclick="openChronicle('${archive.id}')">${e(archive.title)}</p><p style="font-family:${SERIF};font-style:italic;font-size:12px;margin:0 0 6px">${e(archive.subtitle || '')} · ${e(archive.year || '')}</p>${P(`${e(archive.excerpt || '')} <span style="color:${RED};cursor:pointer;font-style:italic" onclick="openChronicle('${archive.id}')">Continued in the Archive →</span>`)}`) : ''}
     </div>
-    <div class="cr-side" style="border-left:1px solid ${INK};padding-left:20px">
+    <aside class="cr-side">
+      ${reports ? leadArticle : ''}
       ${col('The Weather', P(e(weather), 'font-style:italic'))}
       ${col('This Season', P(CRIER.festivals[season].map(e).join(' · '), 'text-align:center'))}
       ${col('Sporting News', sports.map(s => P(e(s), 'font-size:13px')).join(''))}
       ${col('Market Prices', `<div style="overflow-x:auto"><table style="width:100%;font-family:${SERIF};font-size:13px;border-collapse:collapse">${market}</table></div>`)}
       ${col('Classifieds', `<div style="border:1px solid ${INK};padding:8px 10px">${ads.map(a => P(e(a), 'font-size:12.5px;border-bottom:1px dotted #9a8f7a;padding-bottom:6px')).join('')}</div>`)}
-    </div></div>
-    <p style="font-family:${SERIF};font-size:11px;font-variant:small-caps;letter-spacing:.12em;text-align:center;border-top:3px double ${INK};padding-top:6px;margin:10px 0 0">Printed and published at the Crier Office, Lantern Lane, Starhold · Read aloud on every Crier Wall at lamp-lighting</p>
+    </aside></div>`;
+  html += `<p style="font-family:${SERIF};font-size:11px;font-variant:small-caps;letter-spacing:.12em;text-align:center;border-top:3px double ${INK};padding-top:6px;margin:10px 0 0">Printed and published at the Crier Office, Lantern Lane, Starhold · Read aloud on every Crier Wall at lamp-lighting</p>
   </div>`;
   box.innerHTML = html;
 }

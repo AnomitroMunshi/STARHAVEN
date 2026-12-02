@@ -5129,7 +5129,7 @@
               "total": "60",
               "image": "unitImages/frostspire-snowwing-riders.png",
               "imageAlt": "",
-              "notes": "Field commander: Sivren Huurveld, who also leads the Aurora Lancers. Riders on great white owls, the giant cousins of the Spire Owls. Unlike most owls, the great whites of the ice mountains hunt by day as well as by night — they evolved under the long white days of the far north — so the Snowwing Riders fly dawn patrols as easily as midnight ones, silent either way. They scout, carry messages over passes no horse can cross, and drop frost-flasks on anything that looks up too late. They cannot fly in a blizzard. The owls still steal shiny things, including from their own riders.",
+              "notes": "Field commander: Tavrika Huurveld. Riders on great white owls, the giant cousins of the Spire Owls. Unlike most owls, the great whites of the ice mountains hunt by day as well as by night — they evolved under the long white days of the far north — so the Snowwing Riders fly dawn patrols as easily as midnight ones, silent either way. They scout, carry messages over passes no horse can cross, and drop frost-flasks on anything that looks up too late. They cannot fly in a blizzard. The owls still steal shiny things, including from their own riders.",
               "armor": [
                 {
                   "slot": "Body",
@@ -5279,7 +5279,7 @@
               "total": "800",
               "image": "unitImages/frostspire-aurora-lancers.png",
               "imageAlt": "",
-              "notes": "Field commander: Sivren Huurveld, who also leads the Snowwing Riders. Frostspire's great charge — shock cavalry on mountain horses, short-legged and sure-footed, bred in the ice valleys to gallop up and down slopes that would break a lowland warhorse's legs. The wings are the riders', not the horses': each lancer wears a frame of white-and-silver feathered wings on the backplate, and they hum in the wind of the gallop. Enemies who have heard that sound once never forget it. When the aurora is out, the wings catch its light, and the charge comes down the mountainside glowing green.",
+              "notes": "Field commander: Sivren Huurveld. Frostspire's great charge — shock cavalry on mountain horses, short-legged and sure-footed, bred in the ice valleys to gallop up and down slopes that would break a lowland warhorse's legs. The wings are the riders', not the horses': each lancer wears a frame of white-and-silver feathered wings on the backplate, and they hum in the wind of the gallop. Enemies who have heard that sound once never forget it. When the aurora is out, the wings catch its light, and the charge comes down the mountainside glowing green.",
               "armor": [
                 {
                   "slot": "Body",
@@ -5387,7 +5387,7 @@
               "total": "1",
               "image": "unitImages/frostspire-oskari-talvela.png",
               "imageAlt": "",
-              "notes": "The commander of the Winter Guard in the field: a big, slow-spoken Frostborn soldier who looks forty and has been a marshal for ninety years. His doctrine is one sentence — the cold is on our side, so wait — and he has won more battles by holding a line until the enemy froze than by charging. He likes Starhaven's commanders. He finds them all very young. His field commanders: Drazmera Mavroth holds the line with the Rimeguard Axe-Bows and Frostlock Gunners, and Sivren Huurveld leads the Aurora Lancers and Snowwing Riders.",
+              "notes": "The commander of the Winter Guard in the field: a big, slow-spoken Frostborn soldier who looks forty and has been a marshal for ninety years. His doctrine is one sentence — the cold is on our side, so wait — and he has won more battles by holding a line until the enemy froze than by charging. He likes Starhaven's commanders. He finds them all very young. His field commanders: Drazmera Mavroth holds the line with the Rimeguard Axe-Bows and Frostlock Gunners, Sivren Huurveld leads the Aurora Lancers, and Tavrika Huurveld leads the Snowwing Riders.",
               "armor": [
                 {
                   "slot": "Body",
@@ -14437,9 +14437,54 @@
                     "desc": "— Arcing gunpowder mortar, shorter barrel, high trajectory. Built specifically for fire over walls and into fortified positions where direct-fire cannons have no angle. The arcing-trajectory math is the single largest Vaelmark contribution to the joint design."
                   },
                   {
+                    "slot": "Trial Ammunition",
+                    "name": "Forgepact Smoke Shell",
+                    "desc": "— A mortar shell that lays a short-lived screen of grey smoke across an infantry crossing. Colonel Dessa Marrow assigns the first trials to the existing Forgepact crews at Eastlamp. The infantry picks the crossing and the mortar crew screens it. A crosswind can carry the smoke into allied sightlines, so Marrow makes the crews rehearse the withdrawal under shifting wind before they drill an advance."
+                  },
+                  {
+                    "slot": "Trial Detachment",
+                    "name": "Mirelock Detachment",
+                    "desc": "— Two trial guns at Eastlamp, staffed by Forgepact crews on rotation. See the Mirelock Cannons card for their equipment and field doctrine."
+                  },
+                  {
                     "slot": "Crew Kit",
                     "name": "Cross-Trained Powder Kit",
                     "desc": "— Standard issue to every Forgepact gunner regardless of which weapon they're assigned to that day. Crews rotate between cannon and mortar duty by design — the charter's founding principle was that no gunner specializes in only one half of the partnership."
+                  }
+                ]
+              },
+              {
+                "id": "mirelock-cannons",
+                "data-br": "Artillery",
+                "data-src": "new",
+                "name": "Mirelock Cannons",
+                "branch": "Artillery",
+                "className": "Short-Range Field Artillery · Ground Control",
+                "subtitle": "· Two Trial Guns · Greenveil Binding Sludge · Forgepact Detachment",
+                "srcPill": "🆕 New",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Eastlamp — Training Grounds",
+                "army": "Forgepact Battery — Colonel Dessa Marrow",
+                "total": "2 trial guns · existing Forgepact crews",
+                "image": "unitImages/mirelock-cannons.png",
+                "imageAlt": "Two Mirelock Cannons at Eastlamp with sticky grey-green sludge gripping a trial wagon wheel",
+                "notes": "Colonel Dessa Marrow keeps both Mirelock guns at Eastlamp for trials. Their pots turn firm ground into a sticky mire that grips boots, hooves and wagon wheels. Marrow gives them the rear crossing when infantry has to pull back. The crews leave a clear lane and chalk the way out before they fire. Friendly feet stick as readily as any others. Heavy rain thins the sludge, and a Titan can walk through it.",
+                "armor": [
+                  {
+                    "slot": "Cannon",
+                    "name": "Mirelock Trial Gun",
+                    "desc": "— A short bronze gun on a wheeled oak carriage. Its crew lobs clay pots onto the ground the pursuers have to cross."
+                  },
+                  {
+                    "slot": "Ammunition",
+                    "name": "Greenveil Sludge Pots",
+                    "desc": "— Stoppered clay pots of grey sludge supplied by the Rootcaller Shamans. When the pots break, the sludge clings in strands until the binding fades."
+                  },
+                  {
+                    "slot": "Crew Kit",
+                    "name": "Forgepact Crew Plate and Chalk",
+                    "desc": "— The crews wear their usual battery plate and carry chalk to mark the clear route for withdrawing infantry."
                   }
                 ]
               }
@@ -14865,6 +14910,41 @@
                     "slot": "Ammunition",
                     "name": "Standard & Armor-Piercing Bolt",
                     "desc": "— Standard iron bolt (range: 380 yards), armor-piercing variant (range: 290 yards, designed for heavy armored assault columns and large creature targets). Fire bolt available at Ironpass and Dawncliff."
+                  }
+                ]
+              },
+              {
+                "id": "wall-sweeper-battery",
+                "data-br": "Artillery",
+                "data-src": "gar",
+                "name": "Wall Sweeper Battery",
+                "branch": "Artillery",
+                "className": "Garrison Artillery · Close Wall Defense",
+                "subtitle": "· Standard Issue at Every Starhaven Fort · Anti-Ladder and Anti-Tower",
+                "srcPill": "🏯 Garrison",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "All Starhaven forts · Ironpass Citadel proving site",
+                "army": "Starhaven Fortress Command — Local garrison crews · Ballista-Commander Rania Drenn oversees the program",
+                "total": "One or more fixed guns per fort · local garrison crews",
+                "image": "unitImages/wall-sweeper-battery.png",
+                "imageAlt": "An Ironpass Wall Sweeper prototype with a glowing amber rune above the practice ladders",
+                "notes": "Wall Sweepers are standard issue at every Starhaven fort. Each garrison crews its own guns. The local commander and fortress masons choose the posts according to the walls and the approaches. A small keep can cover its exposed gate approach with one gun. A larger fort needs several to cover separate stretches of wall. The guns point down the outer face, into the strip the upper ballistae can scarcely see. Scatter shot sweeps the ladder heads. Solid shot is held for a tower's boarding bridge.\n\nRania Drenn tested the first four guns on Ironpass's second ring against empty ladders and a wooden practice bridge. An amber rune runs from each gun's cradle into the stone below. If the stone shifts, the rune goes dark and the gun locks. In the first drill Drenn had the masons darken one rune without warning. The crew called for the Wall Guard and left the gun where it sat. Every fort now runs that drill before its crews take the watch.",
+                "armor": [
+                  {
+                    "slot": "Emplacement",
+                    "name": "Wall Sweeper",
+                    "desc": "— Short bronze wall gun cradled in a recessed stone alcove with a clear view down the outer face."
+                  },
+                  {
+                    "slot": "Ammunition",
+                    "name": "Scatter and Solid Shot",
+                    "desc": "— Scatter shot for ladder heads across a stretch of wall. Solid shot for a siege tower's boarding bridge."
+                  },
+                  {
+                    "slot": "Ward",
+                    "name": "Stonebound Rune",
+                    "desc": "— The amber mark stays lit while the cradle and its foundation stone hold together. A dark mark locks the gun until a fortress mason clears it."
                   }
                 ]
               },
