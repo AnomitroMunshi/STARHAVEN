@@ -73,6 +73,8 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 
 ## 4. Units that have appeared, and where
 
+*The Guns That Stay Home* shows the Fifth’s Bombard Battery at its first gun trial. Wojtek Kral and the Thunderlock Gunners secure the range, and Eero Lahti’s Snare Battery crew catches two men fleeing with the drawings.
+
 *One Step Under Fire* gives Sorin and his Sky Drake the flying role, Kai the Arcane Artillery Corps role, and Dael the countermage safety role. The Ninth Sky riders and artillery mages watch the duel from the benches.
 
 *Two Hours on the Left* shows the First Field Army's heavy infantry, the Warbreakers, the Iron Road Corps and the riders who later became the Dawnlancers. The Dawnlancers' named lances and horse programme belong to the unit formed after the crossing.

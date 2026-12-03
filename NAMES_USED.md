@@ -870,4 +870,4 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Quillby Cross | place: village two miles south of Sugarbrook, the cursed well (The Well at Quillby Cross) |
 | The Second Rope | adventurer party, B-rank, cleared the Tower of Twenty with Signe Krogh (spring 1060) |
 | The Ash Ledger, The Breakers' Company | Ardenhal: register and company of curse-detonators |
-| The Gun Guild, the Guild Bond | Golden Coast Federation engineers' guild and its lifelong bond |
+| The Gun Guild, the Guild Bond | Golden Coast Federation engineers' guild and its contract for guild-trained engineers’ work |

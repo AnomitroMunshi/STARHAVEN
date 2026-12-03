@@ -499,6 +499,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | The Shields of Lumenfield | unit | 1 | the-wedding-nobody-announced |
 | The Silver Shields | unit | 1 | lowmere-again |
 | The Skyspear Valkyries | unit | 1 | zharak-crossing |
+| The Snare Battery | unit | 1 | the-guns-that-stay-home |
 | The Stoneward Guardian | unit | 1 | the-night-ironpass-lost-its-walls |
 | The Thread-Runners | unit | 1 | when-the-thread-breaks |
 | The Tideguard | unit | 1 | southern-realms-contact |
@@ -1390,7 +1391,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 ### The Guns That Stay Home (Year 1060) · `the-guns-that-stay-home`
 **Characters (7):** Cain Drakhar, Eero Lahti, Fyodor Lazarev, Renzo Fal, Senna Ash, Tessara Flint, Wojtek Kral
 
-**Units (2):** Tharos Avarakai, Dawnfleet
+**Units (3):** Tharos Avarakai, The Snare Battery, Dawnfleet
 
 ### The Man Who Mended Fences (Year 1059) · `the-man-who-mended-fences`
 **Characters (10):** Bastien Osei, Corrin Woolsey, Halima Osei, Kael Varric, Nyx Ravel, Petra Allus, Senna Ash, Gethin, Zuri, Abelard

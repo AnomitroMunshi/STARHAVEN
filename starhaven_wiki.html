@@ -317,10 +317,25 @@ a.lore-card:hover{transform:translateY(-2px)}
 .ballad-item:hover{border-color:var(--border3)}
 .ballad-play-btn{width:38px;height:38px;border-radius:50%;background:var(--bg3);border:1px solid var(--border3);color:var(--gold2);font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .14s}
 .ballad-play-btn:hover{background:var(--bg4);border-color:var(--gold)}
+.ballad-suno-link{color:var(--gold2);text-underline-offset:3px}
+.ballad-play-btn.ballad-suno-link{text-decoration:none}
+.ballad-item.ballad-item-suno{display:block;padding:0}
+.ballad-suno-summary{display:flex;align-items:center;gap:14px;padding:14px 18px;cursor:pointer;list-style:none;border-radius:9px}
+.ballad-suno-summary::-webkit-details-marker{display:none}
+.ballad-suno-summary:focus-visible{outline:2px solid var(--gold2);outline-offset:-3px}
+.ballad-suno-summary:hover .ballad-play-btn,.ballad-item-suno[open] .ballad-play-btn{border-color:var(--gold);background:var(--bg4)}
+.ballad-suno-toggle{display:flex;align-items:center;gap:8px;color:var(--text2);font-size:12px;flex-shrink:0}
+.ballad-suno-toggle::after{content:'';width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);margin-top:-3px}
+.ballad-item-suno[open] .ballad-suno-toggle::after{transform:rotate(225deg);margin-top:3px}
+.ballad-suno-panel{border-top:1px solid var(--border2);padding:14px 18px 16px 70px}
+.ballad-suno-player{display:block;width:100%;max-width:720px;height:150px;border:0;border-radius:8px;background:var(--bg3)}
+.ballad-suno-panel .ballad-suno-link{display:inline-block;margin-top:8px;font-size:12px}
+@media(max-width:600px){.ballad-suno-panel{padding-inline:14px}.ballad-suno-toggle-label{display:none}}
 .ballad-play-btn.playing{background:rgba(212,168,50,.1);border-color:var(--gold);color:var(--gold2)}
 .ballad-info{flex:1;min-width:0}
-.ballad-title{font-family:'Cinzel',serif;font-size:13px;color:var(--gold2);margin:0 0 2px}
-.ballad-meta{font-size:11px;color:var(--text3);font-style:italic;margin:0;line-height:1.4}
+.ballad-title{display:block;font-family:'Cinzel',serif;font-size:13px;color:var(--gold2);margin:0 0 2px}
+.ballad-meta{display:block;font:italic 11px/1.4 'JetBrains Mono',monospace;color:var(--text3);margin:1px 0 3px}
+.ballad-description{display:block;font-size:12px;color:var(--text2);font-style:italic;line-height:1.5}
 .ballad-audio-wrap{width:200px;flex-shrink:0}
 .ballad-audio-wrap audio{width:100%;border-radius:6px;height:28px}
 /* Global ballad player bar */
@@ -906,7 +921,7 @@ a.ht-name:hover{text-decoration:underline}
       <p class="s-eyebrow">✦ Ballads of Dren Solm · Ironvoice · Starhaven Musical Archive</p>
       <h1 class="s-title">Ballads</h1>
       <p class="s-subtitle">Every documented song — anthems, battle hymns, personal ballads</p>
-      <p class="s-desc">The complete musical archive. Click ▶ to play any track. The player bar at the bottom shows the currently playing piece.</p>
+      <p class="s-desc"><a class="ballad-suno-link" href="https://suno.com/album/fed65d47-f2b2-454f-995d-798274068147" target="_blank" rel="noopener noreferrer">Open the Starhaven album on Suno ↗</a></p>
     </div>
     <div class="s-content">
       <div id="ballads-list" class="ballad-list"></div>
@@ -28142,152 +28157,138 @@ Filed Year 1060.
   {
     id: 'the-guns-that-stay-home',
     title: "The Guns That Stay Home",
-    subtitle: "Solo Legend · Tessara Flint · 1060 · the Gun Guild's best engineer swears to another Crown to own her own work",
+    subtitle: "Solo Legend · Tessara Flint · 1060 · the Fifth’s first gun trial",
     type: 'legend',
     year: "Year 1060",
-    tags: ["Tessara Flint","Fifth Field Army","Fyodor Lazarev","Golden Coast Federation","The Gun Guild","The Golden Current","Saltmere","Tidegate Arsenal","Forgehaven","Wojtek Kral","Eero Lahti","Bombard Battery (Fifth Field Army)","Thunderlock Gunners","Open Visa","Citizenship","Sugarbrook","Goldwake","Southern Line"],
-    excerpt: "Tessara Flint drew the guns that shelled Saltmere in 1047, and the Gun Guild sold them to slavers. In 1060 she found that the only way to own her own work was to stop being Golden Coast.",
-    body: `In the Golden Coast Federation, a gun belongs to the Gun Guild, and so does the engineer who drew it. Tessara Flint drew the guns that shelled Saltmere in 1047. In 1060 she came to Starhaven to build guns that would never be sold, and found out that the only way to own her own work was to stop being Golden Coast.
+    tags: ["Tessara Flint","Fifth Field Army","Fyodor Lazarev","Golden Coast Federation","The Gun Guild","The Golden Current","Saltmere","Tidegate Arsenal","Forgehaven","Wojtek Kral","Eero Lahti","Bombard Battery (Fifth Field Army)","Thunderlock Gunners","The Snare Battery","Sugarbrook","Goldwake","Southern Line"],
+    excerpt: "At the Fifth’s first gun trial, someone steals Tessara Flint’s drawings. By the fourth shot, the thieves have a hostage and Tessara has the only gun that can reach the road.",
+    body: `I. TWO CASES
+
+Tessara Flint found an empty drawing case at the Sugarbrook gun range. According to the Army's own ledger, somebody had signed her plans out while four hundred recruits were waiting to hear her new gun fire.
+
+A short siege gun like hers was called a bombard. The one she had drawn at nineteen could be loaded in half the time of the other guns at sea. The one under the tarp could shoot over ripe wheat without throwing sparks. Whoever had taken the plans could build their own.
+
+The field clerk came running from the rail spur. She had grown up in Saltmere and had a habit of counting things aloud under her breath. Tessara had asked about it on the way down from Forgehaven.
+
+"They put my class in the fish sheds while they fixed our school," the clerk had told her. "You couldn't do sums in your head with all that shouting."
+
+"It was empty when the shell hit."
+
+"It was. We were there the day before."
+
+Now the clerk picked up the empty case and turned it over. There was a purple smudge where the little seal rune should have shone blue.
+
+"I weighed the cases when they came off the flatcar," she said. "Your leather tube was in this one."
+
+"Who signed for it?"
+
+"You did."
+
+Tessara looked at the ledger. The signature was good. The thief had even copied the dot where she rested her pen at the end.
 
 —
 
-I. THE GUNS OF THE GOLDEN CURRENT
+II. THE RELEASE
 
-The Golden Coast Federation is a merchant sea-power on an island in the south-west: a hundred and eighty ships, a thousand counting-houses, and a law for everything. One of its oldest laws is the Guild Bond. An engineer who learns the trade in a Federation guild belongs to that guild for life, and so does everything they ever design. The guild sells the designs to whoever pays. The engineer gets a share and a medal and no say at all.
+Tessara knew where the thief had got the signature. There was a copy in every shop at the Tidegate Arsenal. The person who opened a crate of her parts had to be able to tell a good drawing from a bad copy. She’d spent six weeks in Forgehaven putting that same dot on everything.
 
-Tessara Flint was the best engineer the Gun Guild had trained in fifty years. She was nineteen when she drew the Flint bombard: a short, fat siege gun on a rolling carriage that could be loaded in half the time of anything else afloat, because she had worked out where the powder should sit to burn evenly. The Guild sold it to the Federation's own fleet first.
+Her bench stood between one of Cain Drakhar’s tank shops and a rack of Stonemark war-wagon parts. Her new gun could ride a Southern Line flatcar. Colonel Fyodor Lazarev wanted twelve to guard the south, where a field fire could cost a town its winter bread. The Bolt Carts would go with the infantry. The heavy guns would follow the rails as far as Renzo Fal’s crews could lay them toward Saddlestone.
 
-In 1047 the Federation sent the Golden Current against Saltmere, the Dawnfleet's harbour. Tessara's bombards were on the lead ships. She was not. She was in a workshop on the Golden Coast, three hundred miles away, drawing the next one.
+Wojtek Kral, a Forgehaven gunsmith, had invented the spark-sealed charge for the Thunderlock Gunners. He looked at the gun on her bench for an hour. “Best I’ve seen,” he’d said. “I do hate you a little.”
 
-The attack failed. Starhaven held Saltmere. But in the eleven days before it failed, the Flint bombards shelled the harbour, and the fish market on the quay, and a school on the hill above it, which had been empty, that day, by luck.
+She’d heard the same words from a different gunsmith at nineteen.
 
-She read the reports in the workshop. She read the bit about the school four times.
+The Golden Coast Federation was an island that could put a hundred and eighty ships to sea. The Gun Guild supplied the fleet. Under its Guild Bond, a guild-trained engineer’s work belonged to the Guild. At nineteen Tessara had thought it was enough to draw a good gun and let somebody else decide where it went.
 
-—
+In 1047 the lead ships of the Golden Current had carried her bombards to Saltmere, the Dawnfleet’s harbour. They shelled the town for eleven days. Tessara was three hundred miles away, drawing the next one when the fish market and the school were hit.
 
-II. WHO PAYS
+The Federation made peace, then an alliance. In 1051 the King of Starhaven and Tharos Avarakai freed eleven Avarakai navigators in Saltmere harbour. The free-city slavers had four of her bombards. The Guild had sold the design the year before.
 
-After Saltmere the Federation made peace with Starhaven, and then an alliance, because a merchant power knows when it is cheaper to trade than to fight. Tessara kept working. She was good, and the Guild was proud of her, and she told herself that guns were only tools.
+After that, the Guild Master had called her the best engineer they’d trained in fifty years. It took Tessara nine years from Saltmere to get him to sign her release. He got her share of the old Flint sales, her house and her pension. She left the medal on his desk herself.
 
-In 1051, slavers from the free cities took eleven Avarakai navigators off the Skyward Isles, and the King of Starhaven and Tharos Avarakai freed them in Saltmere harbour. Afterwards the Saltmere harbourmaster sent a list of what had been taken off the slavers' ships to every allied Crown.
+She came to the Tidegate Arsenal that spring on a commission to design a gun for the Fifth. The Guild sent a letter after the Arsenal cast the first test gun under cover. It claimed the new bombard was a revision of the old Flint, whose design the Guild still owned. Its lawyers wanted the drawings to check. If they got a set, they could sell copies while the Federation and Starhaven spent years arguing over the treaty. Another set could end up in the free cities or Zharak.
 
-There were four Flint bombards on the list. The Guild had sold the design to the free cities the year before.
+The Arsenal’s lawyers asked for a side-by-side drawing. Tessara made one. The old Flint went on the left. She crossed it through in red ink and sent the Guild a written list of the differences. She kept the drawing.
 
-Tessara went to the Guild Master and asked to have her name taken off the design.
-
-"Your name is not on the design," said the Guild Master. "The Guild's name is on the design. Yours is on the Bond."
-
-She asked what it would take to end the Bond. He showed her the law. It was one line long, and nobody had used it in a century. The Bond ends on the day an engineer swears an oath to another Crown.
-
-"Nobody does it," said the Guild Master, kindly, "because nobody wants to stop being Golden Coast. You are Golden Coast, Tessara. You have a house and a pension and a medal."
-
-She thought about the school on the hill above Saltmere for nine years.
+The test gun and the finished shop drawings went south under the same tarp. When Tessara got to Sugarbrook, Lazarev put her on the rolls as Engineer-Artillerist of the Fifth. She had asked him for a locked room for the drawings. He’d shown her the only room on the field with a lock. The field clerk was in it, adding up the cost of four hundred pairs of boots. Tessara decided she could look after one case herself. She’d set it beside the crew while the gun came off the flatcar.
 
 —
 
-III. THE OPEN VISA DOESN'T COUNT
+III. THE FOURTH SHOT
 
-In the spring of 1060, she came to Forgehaven on an Open Visa, to the Tidegate Arsenal, where Starhaven builds its tanks, and asked to work.
+Lazarev read the false entry while the bugler called the recruits up to the rope.
 
-The Arsenal took her within the hour. They had heard of the Flint bombard. The Winter Council had ordered a Fifth Field Army for the south, and the Fifth needed guns: a heavy Bombard Battery, twelve guns, to be moved by the new Southern Line railway, and light Bolt Carts that could keep up with infantry. Nobody in Starhaven had ever built a field bombard. Cain Drakhar's people built tanks and Titan-killers. The Stonemark dwarves built war wagons. Here was the woman who had drawn the best siege gun on the sea.
+“The return wagon,” said the clerk. “It took the tools back to the rail spur. They’d have had room for a case.”
 
-She drew for six weeks. The Fifth's bombard: shorter than her old one, lighter, on a carriage that would fit a Southern Line flatcar, with a sealed breech so that it threw no sparks, because the Fifth would fight in front of the harvest and could not set the wheat on fire. Wojtek Kral, the Forgehaven gunsmith who had invented the spark-sealed charge for the Thunderlock Gunners, looked at her drawings for an hour and then said it was the best gun he had ever seen and that he hated her a little.
+“Bring back the driver,” said Lazarev. “Take two of the range detail.”
 
-Then a letter came to the Arsenal from the Gun Guild of the Golden Coast, very politely.
+She went down the lane. Lazarev sent runners to close the other roads and moved the recruits off the lane and up behind the gun. If the thief was among the crowd, Tessara couldn’t pick them out. Half the people there wore work aprons like hers.
 
-*The designs made by Guild Engineer Tessara Flint during her residence in Starhaven are the property of the Gun Guild under the Guild Bond, which the Federation's treaty of alliance with Starhaven recognises. The Guild will be glad to license them to the Crown of Starhaven at the usual rate, and to other buyers as it sees fit.*
+A mile away, on a bare hill above the road, the quartermasters had put up a mock Kessrin camp. There was a straw corral, a command tent and a horse-tail standard. They had cleared the hill and shut the road for four shots.
 
-Other buyers.
+Tessara laid the gun herself. Behind her, a recruit asked how much wheat would burn if the first round went wrong. Somebody said, “Yours, with any luck.”
 
-The Arsenal's lawyers read the treaty. The letter was right. An Open Visa gave her the right to live and work in Starhaven. It did not stop her being a Golden Coast engineer under a Golden Coast Bond, and everything she drew in Forgehaven belonged to the Guild just as much as everything she had drawn at home. The Guild could sell the Fifth's gun to anyone. To the free cities. To Zharak. To whoever paid.
+The first shot took the standard-pole clean off. The breech threw no sparks. One of the recruits crouched to look at the grass under the gun. Then he slapped the ground with both hands and started yelling for everybody to look.
 
-Tessara put the letter down on her drawing board and sat looking at it until the lamps were lit.
+Eero Lahti said something in dwarvish that made Wojtek take a sudden interest in his boots. Eero had spent forty years making net winches for the Saltmere fishermen. The Snare Battery had brought a new thrower. Eero wanted to see if the gun’s blast would set off the rune that opened its net.
 
-—
+Tessara put the second shot through the straw corral and the third through the command tent. Then Wojtek touched her shoulder.
 
-IV. AN OATH TO ANOTHER CROWN
+The return wagon had come back into view on the road below the hill. It was going hard, away from the closed spur. Tessara saw one of the range men in the ditch. The other stumbled out from behind a hedge with blood running down his sleeve.
 
-It was Wojtek who told her about Sugarbrook.
+A woman’s boot kicked up above the wagon board. A man caught it and forced it down. The field clerk wore boots with white stitching. She’d been mending one on the flatcar.
 
-"Lazarev's raising the Fifth," he said. "He talked the Crown into a new rule. Anyone on an Open Visa who signs for three years under Order Three gets sworn a citizen the day they sign, not after. He wanted more recruits." He looked at her. "It's an oath to another Crown."
+A third man came out of the drainage ditch below the gun. He wore a carter’s apron and carried a long knife. He ran straight for the gun crew.
 
-"I'm an engineer, not a soldier."
+Eero got between him and the breech with his winding key in both hands. The man slashed at his face. Eero caught the blade on the iron and drove him back two steps. On the third the man grabbed Eero’s left hand and brought the knife down across it. Tessara heard the bones go before she saw the blood.
 
-"Order Three says soldier, healer or engineer," said Wojtek. "You'd be the Fifth's engineer. You'd be building your own gun for your own army. And on the day you sign, the Bond ends, and the drawings are yours." He shrugged. "Then you give them to the Crown. For the Fifth. For defence. And nobody else ever gets them."
+Eero hit him under the jaw with the key. The man went over on his back with two teeth loose in his mouth. He reached for the knife again. Wojtek rested the end of a Thunderlock on his knuckles.
 
-She took the train south the next morning, with her drawings in a leather tube on her back.
+“Leave it there,” he said.
 
-—
+The wagon was still on the road. Tessara could see the leather drawing tube now, tied behind the driver. There was still a loaded gun under her hand. A shot into the wagon would break everything in it.
 
-V. SUGARBROOK
+A white boot struck the board again.
 
-Colonel Fyodor Lazarev looked at the drawings first and the engineer second, which she liked.
+Tessara let the wagon go past the mark on her sight. She swung the gun up toward the bare bank in front of the camp. A fall of earth there would fill the road ahead of the horses.
 
-"Twelve of these," he said. "On the Southern Line. To Saddlestone in a day, when the line is finished."
+“That bare patch,” she told the crew. “Bring it down ahead of the horses.”
 
-"When the line is finished," said Tessara.
+Her crew shot high into the bank. It came down across the road, burying the bottom of the mock camp and throwing up a wall of dirt. The driver hauled back. One of the horses went down on a knee. Both men jumped and ran for the field.
 
-"Renzo Fal says by harvest next year. I say the year after." He put the drawings down. "Why are you here? The Arsenal would pay you three times what the Fifth can."
+Eero had his left hand tucked under his arm. He pointed with the key. His crew swung the thrower round and loosed. The rune in the net weights flashed as they spread. The men made it to the edge of the wheat before the net took their feet out from under them.
 
-She told him about the school on the hill above Saltmere, and the four guns on the slavers' ships, and the one line of Federation law.
+The Thunderlock Gunners came up with weapons level and held their fire. Lazarev sent two ranks of recruits down behind them. One rank took the prisoners. The other got the horses clear of the traces. The clerk sat up in the wagon on her own. Someone beside Tessara cheered. A second voice called for a healer. Then all four hundred seemed to be shouting both at once.
 
-Lazarev was quiet for a while.
-
-"I need to see one fire," he said at last. "Before I swear you. Not because I doubt you. Because four hundred recruits out there have never seen a gun, and I want them to see what they'll be standing in front of."
+Tessara sat on the trail of the gun with her head in her hands.
 
 —
 
-VI. THE RANGE
+IV. IN INK
 
-The Arsenal had built the first one, the test gun, in secret, because Tessara had asked them to. It came down to Sugarbrook on a flatcar on the half-finished spur, under a tarpaulin, and Wojtek Kral and Eero Lahti, the Tidegate engineer who was building the Fifth's Snare Battery, came with it, because neither of them could stand not to see.
+The plans came back with one corner of the leather tube chewed through. The clerk had bitten through the thong that held the tube shut. She’d been about to throw the drawings out the back when the man saw what she was doing. The gash across her palm needed stitches. Eero had two broken fingers and a cut across the back of his hand. It left a scar from knuckle to wrist. He asked the healer to set the fingers round his winding key. She put the key on a shelf where he could see it.
 
-They set it up on the old drill field south of the town, facing a hill a mile away where Lazarev's quartermasters had piled a mock Kessrin camp: tents, a corral of straw horses, and a pole with a Kessrin horse-tail standard on top.
+The clerk had seen the carters change the seals at the spur. One of the carters had a second receipt in his pocket, with the same copied signature and a place to deliver the tube. The space for the buyer’s name was blank. Tessara never learned who’d paid them.
 
-Tessara did not let the gun crew fire it. She laid it herself.
+That evening she sat down with the clerk to write the first range report. There were boxes for rounds fired, damage to equipment and names of the injured. There was nowhere to say what had been in the wagon when they fired.
 
-She stood behind it for a long minute with her eyes half shut, the way an archer stands. She was doing sums. The wind, the weight of the shot, the cold of the morning, the slope of the hill. Then she turned the elevating screw two and a half turns, and the traverse a hand's width left, and stepped back.
+“Were you afraid I’d throw them out?” the clerk asked.
 
-"Fire," she said.
+“I couldn’t see what you were doing. I could see your boot.”
 
-The gun went off with a sound the recruits felt in their teeth. There was no flash at the breech and no sparks on the grass, not one, and four hundred farm children who had been told that guns set wheat on fire looked down at the grass and then at each other.
+The clerk started to write. Tessara waited until she’d put down where the wagon was and who had been in it. Then she signed.
 
-A mile away, the Kessrin standard on its pole disappeared.
+Tessara wrote two letters afterwards. One told the Gun Guild where the gun could be seen and invited its engineers to watch it fire for themselves. The other gave the finished drawings and the gun to the Crown for the Fifth. The deed barred the Crown from selling, licensing or giving them to any other crown, company or city. Lazarev sat in the Treasury’s waiting room in Starhold until it signed. It took a day.
 
-Not the camp. Not the tents. The pole. She had aimed at the pole.
+The Guild sent a long letter a month later. It said it was disappointed. Tessara pinned it next to the drawing of her old bombard, which she had crossed through in red ink.
 
-There was a long silence. Then Eero Lahti said a word in dwarvish that Wojtek later refused to translate, and the recruits started cheering, and did not stop for some time.
+There are twelve Flints at Goldwake now. The Fifth calls Tessara its Engineer-Artillerist and lists her as a Solo Legend, an Army specialist sent where she is needed. She goes out whenever the Bombard Battery moves. She lays the first shot at every practice. The battery has yet to set a field alight.
 
-"Second shot," said Lazarev, very calmly, because he was a colonel. "The camp, this time."
+She goes to Saltmere once a year on the anniversary of the Golden Current. She stands outside the school gate. When the windows are open, she can hear the children doing their sums.
 
-She put the second shot through the middle of the straw corral, and the third through the command tent, and the fourth into the ground in front of the camp so that the earth thrown up buried the rest, "because," she said, "sometimes you want them to stop, not die." Then she sat down on the gun's trail and put her head in her hands, and nobody bothered her for a while.
+They count out loud.
 
-—
-
-VII. THE OATH, AND THE LETTER
-
-Lazarev swore her on the gun, with her hand flat on the cold barrel, because she asked to be sworn there and not on the ground. She said the only words the oath has ever had: "I'll stay." He wrote it in the ledger with the time.
-
-That evening she wrote two letters.
-
-The first went to the Gun Guild of the Golden Coast. It was one line long, the same length as the law. *Under the Guild Bond, article one, the Bond of Engineer Tessara Flint ended at nine o'clock this morning on her oath to the Crown of Starhaven; all her drawings since are her own.* She signed it with her new rank, Engineer-Artillerist of the Fifth Field Army.
-
-The second went to the Crown, with the drawings. It gave the Fifth's bombard to the Kingdom of Starhaven, free, on one condition, written into the gift: it was never to be sold, licensed or given to any other Crown, company or city, for any price, ever. The Treasury, which hates gifts with conditions, signed it in a day, because Fyodor Lazarev went to Starhold and sat in the Treasury's waiting room until it did.
-
-The Gun Guild wrote back a month later. The letter was very long and very polite and said, in a great many words, that the Guild was disappointed.
-
-Tessara pinned it to the wall of her workshop, next to the drawing of the first Flint bombard, which she still keeps, with a line drawn through it in red ink.
-
-—
-
-VIII. THE FIFTH'S GUNS
-
-The Fifth Field Army's Bombard Battery has twelve guns now. They are all hers. They have never set a field on fire. The gunners call them Flints, and Tessara has stopped asking them not to.
-
-She lives at Goldwake, in a workshop beside the Fifth's gun park, and goes out with the battery whenever it moves. She is on the Fifth's rolls as a Solo Legend, because she is not really a gunner and not really an officer and not really anything else either. She lays the first shot of every battery practice herself, and the recruits still stop to watch.
-
-Once a year, on the anniversary of the Golden Current, she takes the train to Saltmere and walks up the hill above the harbour to the school, which is full of children now. She does not go in. She stands at the gate for a while and listens to them. Then she goes back to work.
-
-Classification: Solo Legend Record — Fifth Field Army (compiled from the Fifth Field Army's muster ledger at Sugarbrook, the Tidegate Arsenal's drawing register, the Crown's deed of gift for the Fifth's bombard, and the correspondence of the Gun Guild of the Golden Coast Federation with the Arsenal).
+Classification: Solo Legend Record — Fifth Field Army (compiled from the Sugarbrook range report, the Fifth Field Army’s muster ledger, the Tidegate Arsenal’s drawing register, the Crown’s deed of gift and the Gun Guild’s correspondence).
 Filed Year 1060.
 — Archivist Senna Ash, Starhaven Royal Athenaeum`,
   },
@@ -43760,7 +43761,7 @@ const CHARACTERS = [
   {"id":"islacrane","base":"Havenfire","name":"Isla Crane","title":"Havenfire Water Carrier","role":"Farm Girl · Defender of Havenfire","status":"deceased","age":"15 (Year 1041)","tags":["Known Names","Havenfire","Ironpass","The Havenfire Roll","The Night Ironpass Lost Its Walls","The Night Ironpass Lost Its Walls (chronicle)"],"bio":"A farm girl who hauled water to the gate throughout the siege of Havenfire in 1041.","relationships":[{"name":"Brek Stonefall","type":"ally","note":"Distracted the creature at the gate long enough for him to strike"}],"background":"Threw her water buckets to distract the creature at the gate, giving Brek Stonefall time to land a spear thrust. The creature killed her as it fell. Her name is read on the Havenfire Roll.","category":"Known Names","race":"Human","color":"#6E6A60","image":"starhaven_chars_image/islacrane.png"},
   {"id":"gerd","base":"Eastlamp","name":"Gerd","title":"Senior Colonel and Deputy of the Third Field Army","category":"Known Names","status":"alive","age":"71 (Year 1059)","race":"Dwarf","role":"Senior Colonel · 3rd Field Army · deputy to Field Marshal Haldor Rock (acting commander after Brek Tane until he came)","image":"starhaven_chars_image/gerd.png","color":"#7A5A3A","tags":["Known Names","3rd Field Army","Ashveil Hold","The Fall of Ashveil Hold","The Fall of Ashveil Hold (chronicle)","The Last Count","The Last Count (chronicle)","Still Here","Still Here (chronicle)"],"weapons":["Shield-sergeant’s bearded axe, the haft wrapped in old Ashveil leather","Round iron shield, dented from 1024 and never replaced"],"abilities":[{"name":"Longer Than a Wedding","type":"active","desc":"Attack — short, flat axe-strokes over the rim of the shield, the same stroke for hours, never tired, never hurried."},{"name":"Four to the Left","type":"active","desc":"Defense — closes the seam beside her before the soldier next to her has finished falling. She has stood four places to the left of the same dwarf for thirty-five years."},{"name":"Walked Down","type":"passive","desc":"One of the four hundred who came down from Ashveil. The Third Field Army steadies when it hears her voice, because it is the voice that has called its count every night since 1044."},{"name":"One Crash","type":"ultimate","desc":"The salute of Ashveil: the whole line beats its shields once, all together. Her own people hear that the gate still stands; the enemy hears that it is not going to move."}],"quote":"\"Count complete, sir. One missing.\"","bio":"Iron-grey braids, short even for a dwarf, and the only person in the Third Field Army who ever told Brek Tane he was talking too long.","relationships":[{"name":"Brek Tane","type":"liege","note":"Stood four places to his left from the inner gate of Ashveil to the day he died"},{"name":"Odvar","type":"ally","note":"The quartermaster who kept the count after Brenna"},{"name":"Wairimu Kagwe","type":"ally","note":"Lit his pyre with her, holding the torch together"},{"name":"Bora Ironshield","type":"ally","note":"Advises the Third while its next Field Marshal is chosen"},{"name":"Haldor Rock","type":"commander","note":"Stood beside her on the inner gate of Ashveil; she told his wedding joke for him every year for thirty-five years, thinking him dead. His letter reached the Winter Council, 1059, and she recommended him for the Third. When he walked into Ironpass at the evening count she broke his nose, then held on to him. He took the Third only with her as his deputy, in writing."}],"background":"A shield-sergeant on the inner gate of Ashveil Hold in 1024, who joked on the worst night of her life that she had been to weddings longer than six hours. She walked down the mountain with the column, served twenty years without walls, and came to Starhold in 1044 with the four hundred. Senior colonel of the Third Field Army by 1059. Two days after the Night Ironpass Lost Its Walls, she called the army's count and turned to an empty place. She holds the Third as acting commander until the King names a new Field Marshal. Haldor Rock came home that winter; she is his deputy now, and still calls the count.","imagePrompt":"A 71-year-old dwarf WOMAN soldier, clearly female, NO beard and no facial hair, smooth weathered ruddy cheeks, a strong square jaw, deep laugh-lines round the eyes, short and very broad. Long iron-grey hair in two thick warrior braids bound with small iron rings, falling over her shoulders from under a battered open-faced dwarven helm. Heavy blackened dwarf-forged plate with a grey Third Field Army mantle, a bearded axe in one hand and a dented round iron shield on her arm. Steady, grieving eyes. Magic: faint old dwarven runes of hold and stand glowing dull gold on the shield rim. Setting: a fortress drill ground in falling snow at dusk, ranks of soldiers blurred behind her."},
   {"id":"signe-krogh","base":"Goldwake","name":"Signe Krogh","title":"The Well · Curse Detonator","category":"Mercenaries & Legends","status":"alive","age":"22 (Year 1060)","race":"Human (Ardenhal-born)","role":"Solo Legend · Fifth Field Army · former Breaker of Ardenhal's Ash Ledger · adventurer","color":"#6A6A7A","tags":["Mercenaries & Legends","Solo Legend","Fifth Field Army","Ardenhal","Curse Detonator","The Tower of Twenty","The Well at Quillby Cross (chronicle)"],"weapons":["Her bare hands","Grey gloves, worn even in summer"],"abilities":[{"name":"Detonate","type":"active","desc":"Attack — pulls a curse out of whatever holds it (a well, a trap, a rope, a crown of stones) and lets it go somewhere else all at once, like a keg of powder."},{"name":"Pull It Off Them","type":"active","desc":"Defense — draws a curse off a whole party at once through anything that ties them together; at the Tower of Twenty she pulled the Keeper's count off six climbers up their rope."},{"name":"The Grey Lines","type":"passive","desc":"Every curse she holds leaves a grey line on her skin. Nineteen by 1060. In Ardenhal, Breakers are dead by thirty. She counts them."},{"name":"Give It Back","type":"ultimate","desc":"Turns a curse on its own maker: she put the Tower of Twenty's whole count back into the Keeper's crown and the crown blew apart. She can hold the small grey curses of the Void for a few seconds, never the living Void."}],"quote":"\"I'll stay.\"","bio":"Twenty-two, fair hair cropped short, grey gloves, a fresh grey line on her neck she never lets anyone look at. Laughs easily. Never said where she was from, until she had to.","relationships":[{"name":"Fyodor Lazarev","type":"commander","note":"Swore her a citizen at the well at Quillby Cross, an hour and a half before Ardenhal's officer reached Goldgate"},{"name":"Veyra Tal","type":"ally","note":"Wrote the Peace of 1051; answered Ardenhal's second letter about her personally, in four lines"}],"background":"Found at fourteen in Ardenhal when she pulled a curse out of her brother's hand, and written into the Ash Ledger: the Crown's curse-detonators, the Breakers' Company, sent into cursed ground for life. Ran at nineteen, crossed the western sea to Starhaven on an Open Visa and became a Goldgate adventurer. In spring 1060 she cleared the Tower of Twenty with the B-rank party the Second Rope, the first party since the Wall-Climbers to clear all twenty floors and the first without a Pillar. In summer 1060 Ardenhal asked for her back under the eighth article of the Peace of 1051, with one day left on her visa; she signed for the Fifth Field Army at Sugarbrook, lifted an eleven-year Kessrin curse off the well at Quillby Cross, and was sworn a citizen on the spot. The recruits call her the Well.","achievements":["Cleared the Tower of Twenty with the Second Rope (spring 1060)","Lifted the Kessrin curse on the well at Quillby Cross (1060)"],"image":"starhaven_chars_image/signekrogh.png"},
-  {"id":"tessara-flint","base":"Goldwake","name":"Tessara Flint","title":"Engineer-Artillerist of the Fifth","category":"Mercenaries & Legends","status":"alive","age":"34","race":"Human (Golden Coast-born)","role":"Solo Legend · Engineer-Artillerist · Fifth Field Army (Bombard Battery)","color":"#8A6A3A","tags":["Mercenaries & Legends","Solo Legend","Fifth Field Army","Golden Coast Federation","Engineer","Artillery","The Guns That Stay Home (chronicle)"],"weapons":["The Flint bombard, the Fifth's spark-sealed field gun","A brass sighting quadrant","A leather tube of drawings"],"abilities":[{"name":"First Shot","type":"active","desc":"Attack — lays the gun herself, does the sums with her eyes half shut, and hits a standard-pole a mile off with the first shot."},{"name":"Bury Them","type":"active","desc":"Defense — puts a shot into the ground in front of an enemy line so the thrown earth buries their advance: sometimes you want them to stop, not die."},{"name":"No Sparks","type":"passive","desc":"Her sealed breech throws no flash and no sparks; the Fifth fights in front of the harvest and has never set a field on fire."},{"name":"Twelve Flints","type":"ultimate","desc":"The whole Bombard Battery fires on her solution at once, twelve guns brought up the Southern Line on flatcars."}],"quote":"\"Sometimes you want them to stop, not die.\"","bio":"Thirty-four, dark hair tied up with a pencil through it, powder-grey fingers, a quadrant on a cord round her neck. Sits on the gun's trail after every practice with her head in her hands, and nobody bothers her.","relationships":[{"name":"Fyodor Lazarev","type":"commander","note":"Swore her on the barrel of her own gun; sat in the Treasury's waiting room until it signed her gift"},{"name":"Wojtek Kral","type":"ally","note":"Told her about the oath; says her gun is the best he has seen and he hates her a little"},{"name":"Eero Lahti","type":"ally","note":"Came to Sugarbrook to watch the first shot"}],"background":"The Gun Guild of the Golden Coast Federation's best engineer in fifty years. Drew the Flint bombard at nineteen; it shelled Saltmere for the Golden Current in 1047, and in 1051 the Guild's copies turned up on the slavers' ships at Saltmere. Under the Federation's Guild Bond everything she designed belonged to the Guild, and the Bond ends only on an oath to another Crown. Came to the Tidegate Arsenal on an Open Visa in spring 1060 to draw a spark-free field bombard for the Fifth; when the Guild claimed the drawings, she signed for the Fifth at Sugarbrook and was sworn a citizen, then gave the gun to the Crown on condition it is never sold to anyone. Every year she stands at the gate of the school on the hill above Saltmere.","achievements":["Designed the Fifth Field Army's spark-sealed bombard (1060)","Gave it to the Crown never to be sold"],"image":"starhaven_chars_image/tessaraflint.png"},
+  {"id":"tessara-flint","base":"Goldwake","name":"Tessara Flint","title":"Engineer-Artillerist of the Fifth","category":"Mercenaries & Legends","status":"alive","age":"34","race":"Human (Golden Coast-born)","role":"Solo Legend · Engineer-Artillerist · Fifth Field Army (Bombard Battery)","color":"#8A6A3A","tags":["Mercenaries & Legends","Solo Legend","Fifth Field Army","Golden Coast Federation","Engineer","Artillery","The Guns That Stay Home (chronicle)"],"weapons":["The Flint bombard, the Fifth's spark-sealed field gun","A brass sighting quadrant","A leather tube of drawings"],"abilities":[{"name":"First Shot","type":"active","desc":"Attack — lays the gun herself, does the sums with her eyes half shut, and hits a standard-pole a mile off with the first shot."},{"name":"Bury Them","type":"active","desc":"Defense — puts a shot into the ground in front of an enemy line so the thrown earth buries their advance: sometimes you want them to stop, not die."},{"name":"No Sparks","type":"passive","desc":"Her sealed breech throws no flash and no sparks; the Fifth fights in front of the harvest and has never set a field on fire."},{"name":"Twelve Flints","type":"ultimate","desc":"The whole Bombard Battery fires on her solution at once, twelve guns brought up the Southern Line on flatcars."}],"quote":"\"Sometimes you want them to stop, not die.\"","bio":"Thirty-four, dark hair tied up with a pencil through it, powder-grey fingers, a quadrant on a cord round her neck. Sits on the gun's trail after every practice with her head in her hands, and nobody bothers her.","relationships":[{"name":"Fyodor Lazarev","type":"commander","note":"Put her on the Fifth’s rolls at Sugarbrook and sat in the Treasury’s waiting room until it signed her gift"},{"name":"Wojtek Kral","type":"ally","note":"Held a carter at gunpoint during the Sugarbrook trial; says her gun is the best he has seen and he hates her a little"},{"name":"Eero Lahti","type":"ally","note":"Stopped an attacker at the breech at Sugarbrook and had his crew net the men fleeing with her drawings"}],"background":"The Gun Guild of the Golden Coast Federation's best engineer in fifty years. Drew the Flint bombard at nineteen; it shelled Saltmere for the Golden Current in 1047, and in 1051 the Guild's copies turned up on the slavers' ships at Saltmere. She bought a release from the Guild Bond with her house, pension and share of the old Flint sales. The Tidegate Arsenal commissioned her to draw a spark-free field bombard for the Fifth in spring 1060. At the Sugarbrook trial, her crew stopped a theft of the finished drawings. She gave the gun and its drawings to the Crown on condition they stay in Starhaven. Every year she stands at the gate of the school on the hill above Saltmere.","achievements":["Designed the Fifth Field Army's spark-sealed bombard (1060)","Gave it to the Crown never to be sold"],"image":"starhaven_chars_image/tessaraflint.png"},
   {"id":"mirela-doroftei","base":"Eastlamp","name":"Mirela Doroftei","title":"The Recruit Who Hit the Field Marshal","category":"Known Names","status":"alive","age":"17 (Year 1059)","race":"Human","role":"Recruit · 3rd Field Army (one-per-household call-up, 1059)","color":"#7A8A5A","tags":["Known Names","3rd Field Army","Velhold Grasslands","The Yard","The Yard (chronicle)"],"weapons":["A short horse bow","A practice hammer, in the Yard"],"mount":{"name":"Smoke","desc":"Her grey Velhold grassland mare. Bites."},"abilities":[{"name":"Colt-Breaker's Tap","type":"active","desc":"Attack — walks round her opponent like a nervous horse in a pen, talking low about nothing, and strikes only when they stop watching. It got her one hit on Haldor Rock."},{"name":"Knows How to Fall","type":"active","desc":"Defense — a herder's daughter who has been thrown by every colt on the grass; she rolls, gets up and is back on her feet before the next blow."},{"name":"Count at a Glance","type":"passive","desc":"Counts a herd of three hundred, or a company in the dark, at a glance."},{"name":"M and H","type":"ultimate","desc":"Once, in front of the whole Third, she did what no recruit had done. Every recruit who saw it fights a little braver."}],"quote":"\"Are we turning into what we left?\"","bio":"Seventeen, wind-burned, dark hair in a herder's braid, a recruit's grey coat too big for her. From a Velhold herding family; volunteered under Order Three so her brother could keep the horses.","relationships":[{"name":"Haldor Rock","type":"commander","note":"Tapped him on the helm in the Yard, first recruit to do it; M and H on the wall"},{"name":"Ilie Doroftei","type":"family","note":"Her little brother; she promised him her letters on the wall"},{"name":"Andrei Doroftei","type":"family","note":"Her elder brother, the horse-breaker; she went so he could stay"}],"background":"Called up under the Winter Council's one-per-household order in winter 1059 and sent to Eastlamp. Knocked down in the Yard every morning for half a year, then in high summer 1060 tapped Field Marshal Haldor Rock on the helm with a colt-breaker's trick her brother taught her. He chalked M and H on the wall. She asked him the question the kingdom was asking: whether Starhaven is turning into what it left.","image":"starhaven_chars_image/mireladoroftei.png"},
   {"id":"levan-beridze","base":"Eastlamp","name":"Levan Beridze","title":"Brek's Sergeant","category":"Known Names","status":"alive","age":"40s","race":"Human","role":"Sergeant · Brek Tane — Elite Infantry Guard · 3rd Field Army","color":"#5A5A6A","tags":["Known Names","3rd Field Army","Brek Tane — Elite Infantry Guard","The Yard","The Yard (chronicle)"],"weapons":["Heavy infantry shield","Practice mace (Yard)","Haldor Rock's stick of chalk"],"abilities":[{"name":"Shield-Rim Drive","type":"active","desc":"Attack — steps forward for the first time in a fight, shield first, everything behind it, and drives the rim in under the arm. Cracked Haldor Rock's rib with it."},{"name":"Brek's Quarter-Turn","type":"active","desc":"Defense — does not move his feet; turns a quarter-step on his heel and the shield is already there."},{"name":"Carried Him In","type":"passive","desc":"One of the fifty-four of Brek's guard who came home. Carried the last wounded man through the second-ring gate on a shield, and was first out at dawn to bring Brek back."},{"name":"Hold","type":"ultimate","desc":"Sets his feet and becomes the place the line forms on. He does not give ground."}],"quote":"\"Brek made us hold. Sir.\"","bio":"A big, quiet man from the eastern hills, slow-moving, with very large hands. Still Brek's man, in his bones.","relationships":[{"name":"Brek Tane","type":"liege","note":"Carried him back from the outer wall"},{"name":"Haldor Rock","type":"commander","note":"Fought him every morning (L and H, eleven to four); took his chalk to Sancthaven and owes him a rematch"},{"name":"Wairimu Kagwe","type":"commander","note":"His captain"}],"background":"Refused Haldor's Yard as 'brawling like children', then fought him every morning anyway. The Grey Rite's test at Eastlamp found a Void trace in him from wiping Brek's face on the Night; Elysia caught it early. Sent to Sancthaven for a long cleansing in spring 1060 with Haldor's chalk in his hand and two Exorcist Knights beside him. The guard raised their shields for him, silent: in the Third the crash is only for the dead, and he is coming back.","image":"starhaven_chars_image/levanberidze.png"},
   {"id":"brynja-hollowmere","base":"Ironpass Citadel","name":"Brynja Hollowmere","title":"Anchor-Team Dwarf","category":"Known Names","status":"alive","age":"60s (young for a dwarf)","race":"Dwarf (woman, no beard)","role":"Anchor team · Titanbreaker Crews (Stonemark engineers)","color":"#6A5A4A","tags":["Known Names","Titanbreaker Crews","Stonemark Holds","The Yard","The Yard (chronicle)"],"weapons":["A rune-hammer","Stonemark rune-anchors and chain"],"abilities":[{"name":"Rune-Stake","type":"active","desc":"Attack — drives a binding-rune stake into stone with three blows of the rune-hammer."},{"name":"Kneel to the Side","type":"active","desc":"Defense — the rule written after her: the anchor team kneels at the side of the leg, never in front."},{"name":"Stonemark Hands","type":"passive","desc":"Can feel through the hammer whether stone will hold a stake."},{"name":"Chain Across","type":"ultimate","desc":"Her team gets the chain round a Titan's leg and holds it from turning, for the seconds the crew needs."}],"quote":"\"I didn't get my stake in.\"","bio":"A young Stonemark dwarf woman with her braids pinned up under a leather cap and a rune-hammer in her fist.","relationships":[{"name":"Cain Drakhar","type":"commander","note":"Designed the crews"},{"name":"Rosa Huaman","type":"ally","note":"Set her leg in four minutes"},{"name":"Rayden Cale","type":"ally","note":"Pushed the Wrought's foot off her and took the blame"}],"background":"On the eleventh Titanbreaker drill against the King in spring 1060, a Wrought turning to hold him stepped on her leg and broke both bones of the shin. She bit her fist and did not scream. The drill rule changed because of her. Walking again by autumn.","image":"starhaven_chars_image/brynjahollowmere.png"},
@@ -45760,6 +45761,48 @@ const BALLADS = [
     type:'battle', writtenAt:'Year 1038',
     desc:'The oldest of the documented ballads. The engagement that Dren Solm witnessed firsthand — the one that made him understand what kind of songs needed to exist.',
   },
+  {
+    id:'first-in-the-field', title:"First in the Field",
+    type:'battle', writtenAt:'',
+    sunoUrl:'https://suno.com/s/Lc61sys2yGB7eI3f',
+    sunoEmbed:'https://suno.com/embed/3f193344-568d-43ba-9666-57ea32af071b',
+    desc:'Dren Solm’s march for Doran Ashe’s 1st Field Army follows the ranks from winter drills at Starhold to the road through Ironpass. The whole company sings “The First goes in. None goes alone.”',
+  },
+  {
+    id:'on-the-double', title:"On the Double",
+    type:'battle', writtenAt:'',
+    sunoUrl:'https://suno.com/song/4fafc0d6-404a-45e1-884b-6a0801215d18',
+    sunoEmbed:'https://suno.com/embed/4fafc0d6-404a-45e1-884b-6a0801215d18',
+    desc:'Dren Solm’s marching anthem for Clea Halvorsen’s 2nd Field Army. The Northern Slingers set the pace, the Coldmarch Ironline keeps it, and the Dawnlancers bring in the horns. The ranks answer “On the double!” with “SECOND, MARCH!”',
+  },
+  {
+    id:'the-wall-is-in-the-soldiers', title:"The Wall Is in the Soldiers",
+    type:'battle', writtenAt:'',
+    sunoUrl:'https://suno.com/song/61260141-9930-4828-b7d1-6a0c4e497c36',
+    sunoEmbed:'https://suno.com/embed/61260141-9930-4828-b7d1-6a0c4e497c36',
+    desc:'Dren Solm’s shield-beat march for Brek Tane’s Third Field Army. It remembers the twenty years after Ashveil fell, when the Third carried its name without a fortress. On the call “Third Army!” the ranks strike their shields and answer “Hold! Hold!”',
+  },
+  {
+    id:'still-here-march', title:"Still Here",
+    type:'battle', writtenAt:'',
+    sunoUrl:'https://suno.com/song/2d582c77-33d3-4075-87b6-1da3576cb1f8',
+    sunoEmbed:'https://suno.com/embed/2d582c77-33d3-4075-87b6-1da3576cb1f8',
+    desc:'Dren Solm’s Eastlamp march for the Third Field Army under Haldor Rock. Two halves of the ranks answer “Still here!” across the drumbeat, echoing the Lampriders as they pass their signal from hill to hill.',
+  },
+  {
+    id:'send-the-fourth', title:"Send the Fourth",
+    type:'battle', writtenAt:'',
+    sunoUrl:'https://suno.com/song/cdb0cb14-166e-4bac-b2c7-788b3c509933',
+    sunoEmbed:'https://suno.com/embed/cdb0cb14-166e-4bac-b2c7-788b3c509933',
+    desc:'Dren Solm’s marching anthem for Veyra Tal’s Fourth Field Army, Starhold’s mobile reserve. The ranks chant their motto, “Every front. Every terrain. Every hour.” The rap calls out the riders, supply crews, and medics who keep the Fourth moving.',
+  },
+  {
+    id:'the-fields-first', title:"The Fields First",
+    type:'battle', writtenAt:'',
+    sunoUrl:'https://suno.com/song/5eb34549-34b5-48e3-aa3c-55f776e9f7fa',
+    sunoEmbed:'https://suno.com/embed/5eb34549-34b5-48e3-aa3c-55f776e9f7fa',
+    desc:'A village march for Edda Rensh’s Fifth Field Army out of Goldwake. Fiddle, wooden spoons, and field drums carry the army’s motto, “The fields first. Then the walls.”',
+  },
   // ── Personal Ballads ─────────────────────
   {
     id:'nobody', title:"Nobody",
@@ -45816,6 +45859,13 @@ const BALLADS = [
     file:'Lores/Ballads/martyrs-hymn.mp3',
     type:'hymn', writtenAt:'Year 1043',
     desc:'Sung at the memorial wall in Starhaven. One verse per year of the founding. Seraphine Mire approved it for official Athenaeum use in Year 1045.',
+  },
+  {
+    id:'raise-the-lanterns', title:"Raise the Lanterns",
+    type:'festival', writtenAt:'',
+    sunoUrl:'https://suno.com/song/54920a54-e68b-4dc1-9dc0-09fa8f6e9fb6',
+    sunoEmbed:'https://suno.com/embed/54920a54-e68b-4dc1-9dc0-09fa8f6e9fb6',
+    desc:'Dren Solm’s festival song for the Eleven. The verses name the Pillars, and the people of Starhold sing back as lanterns go up from the heights to the roads below.',
   },
   {
     id:'climbed-the-giant-festival', title:"Climbed the Giant (Festival Version)",
@@ -49106,27 +49156,53 @@ function balladsRender() {
         <h2 class="sub-hdr-title" style="color:${color}">${typeLabels[type]}</h2>
         <span class="sub-hdr-cnt">${group.length}</span>
       </div>`;
-    group.forEach((b, i) => {
-      const num = html.split('ballad-item').length; // running number
+    group.forEach(b => {
+      const sunoLink = b.sunoUrl ? `<a class="ballad-suno-link" href="${b.sunoUrl}" target="_blank" rel="noopener noreferrer">Open on Suno ↗</a>` : '';
+      const info = `
+          <span class="ballad-info">
+            <span class="ballad-title">${b.title}</span>
+            <span class="ballad-meta">
+              <span style="color:${color};font-weight:600">${b.type.toUpperCase()}</span>
+              ${b.writtenAt ? ' · ' + b.writtenAt : ''}
+              ${b.file || b.sunoEmbed || b.sunoUrl ? '' : ' · Recording unavailable'}
+            </span>
+            ${b.desc ? `<span class="ballad-description">${b.desc}</span>` : ''}
+          </span>`;
+      if (!b.file && b.sunoEmbed) {
+        html += `
+          <details class="ballad-item ballad-item-suno" id="bitem-${b.id}" name="ballad-suno">
+            <summary class="ballad-suno-summary">
+              <span class="ballad-play-btn" aria-hidden="true">▶</span>
+              ${info}
+              <span class="ballad-suno-toggle"><span class="ballad-suno-toggle-label">Player</span></span>
+            </summary>
+            <div class="ballad-suno-panel">
+              <template><iframe class="ballad-suno-player" src="${b.sunoEmbed}" title="Play ${b.title}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></template>
+              ${sunoLink}
+            </div>
+          </details>`;
+        return;
+      }
       html += `
         <div class="ballad-item" id="bitem-${b.id}">
           ${b.file
             ? `<button class="ballad-play-btn" id="bplay-${b.id}" onclick="playBallad('${b.id}')" title="Play ${b.title}">▶</button>`
-            : '<button class="ballad-play-btn" disabled aria-label="Recording unavailable">♪</button>'}
-          <div class="ballad-info">
-            <p class="ballad-title">${b.title}</p>
-            <p class="ballad-meta" style="font-size:11px;color:var(--text3);font-family:'JetBrains Mono',monospace;margin:1px 0 3px">
-              <span style="color:${color};font-weight:600">${b.type.toUpperCase()}</span>
-              ${b.writtenAt ? ' · ' + b.writtenAt : ''}
-              ${b.file ? '' : ' · Recording unavailable'}
-            </p>
-            ${b.desc ? `<p style="font-size:12px;color:var(--text2);margin:0;font-style:italic;line-height:1.5">${b.desc}</p>` : ''}
-          </div>
+            : b.sunoUrl ? '' : '<button class="ballad-play-btn" disabled aria-label="Recording unavailable">♪</button>'}
+          ${info}
+          ${b.file ? '' : sunoLink}
         </div>`;
     });
   });
 
   list.innerHTML = html;
+  list.querySelectorAll('.ballad-item-suno').forEach(card => {
+    const template = card.querySelector('template');
+    card.addEventListener('toggle', () => {
+      const player = card.querySelector('iframe');
+      if (card.open && !player) template.after(template.content.cloneNode(true));
+      if (!card.open && player) player.remove();
+    });
+  });
 }
 
 // ════════════════════════════════════════
@@ -50182,6 +50258,7 @@ const CRIER = {
    ["Greenveil Brings Out the Seed Trays", "Growers in Greenveil have brought their spring seed trays into the market. A wet morning sent the traders under the trees. By noon the seedlings were in the dry and most of the buyers were standing in the rain."]
   ],
   "shorts": [
+   "Sugarbrook: Tessara Flint took a standard-pole off its hill from a mile away with the Fifth’s new bombard. The recruits inspected the grass for scorch marks and found none.",
    "Paper carts are coming down from Millwater again after the spring rains. The Crier's printers would like the next load to arrive a little drier.",
    "The first tables for Blossom Week went up at Petalmere. The bakers were ready before the tables were.",
    "The Lotusmere market asks visitors to keep the paths between the stalls clear. Traders say the ducks have ignored the request.",
