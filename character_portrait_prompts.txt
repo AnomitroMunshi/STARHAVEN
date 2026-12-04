@@ -15,8 +15,3 @@ Photorealistic dark-fantasy character portrait, cinematic film still, desaturate
 ########################################################################
 ## NEW CHARACTERS
 #######################################################################
-
-=== Dinara Nurlan (REDO: now a Null-Hunter captain of the Runebreakers, not a battlemage) ===
-Save as: starhaven_chars_image/dinaranurlan.png (replace the old one)
-PROMPT:
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: A 31-year-old human Runebreaker captain, lean and composed, with warm light-brown skin, dark almond-shaped eyes, high cheekbones and straight black hair cut short at the jaw. A fresh white scar on her right cheek and her left hand bound in linen, half-closed. She wears dark Runebreaker suppression plate with small grey Null-Stone fragments set at every joint, a hooded Null-weave cloak, and a helm with an amber visor pushed up off her face. A Silence Bolt crossbow hangs low at her right hip from a cross-body leather sling. Her right hand steadies the stock and her bandaged left hand hangs free. She stands in a burning harbour street at night, red droplets falling around her like rain. Magic: faint grey shimmer where the Null-Stone in her plate thins the air around her, a dim amber glow inside the raised visor, and drops of blood falling as red rain at the edge of that shimmer.
