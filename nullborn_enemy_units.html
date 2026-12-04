@@ -70,6 +70,9 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
 .stat-val{font-family:"Cinzel",serif;font-size:10px;color:var(--ink-dim);width:32px;text-align:right;flex-shrink:0}
 .stats-wrap{padding:4px 0 10px}
 .cmd-card{background:var(--panel2);border:1px solid var(--commander-dim,#A08020);border-top:3px solid var(--commander);border-radius:10px;padding:20px 24px;margin-bottom:14px}
+.cmd-card:has(.cmd-portrait){display:flow-root}
+.cmd-portrait{display:block;width:clamp(150px,25%,230px);height:auto;float:right;margin:0 0 14px 20px;border-radius:6px}
+@media(max-width:620px){.cmd-portrait{float:none;width:min(100%,300px);margin:0 auto 14px}}
 .cmd-name{font-family:"Cinzel",serif;font-size:18px;font-weight:700;color:var(--commander);letter-spacing:.05em;margin-bottom:2px}
 .cmd-title{font-family:"Cinzel",serif;font-size:11px;color:var(--ink-dim);letter-spacing:.1em;margin-bottom:12px}
 .cmd-desc{font-size:15px;line-height:1.75;color:#C8C0A0;margin-bottom:12px}
@@ -97,6 +100,7 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
 </div>
 <div class="toc">
   <a href="#commanders">Commanders</a>
+  <a href="#unconfirmed">Unconfirmed</a>
   <a href="#heavy-inf">Heavy Infantry</a>
   <a href="#medium-inf">Medium Infantry</a>
   <a href="#light-inf">Light Infantry</a>
@@ -139,6 +143,7 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
 <div class="cmd-card" style="border-color:#6A0F14;border-top-color:var(--blood)">
   <div class="cmd-name" style="color:var(--blood-text)">GRATH'UEL THE UNBOUND</div>
   <div class="cmd-title">Eastern Flank Commander · Former Orc General · Void-Augmented Beyond Return · Twelve Feet</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/grathuel-the-unbound.png" alt="A towering orc with a grown iron arm and a black anchor-maul outside Ironpass" width="1024" height="1536" loading="lazy" decoding="async">
   <div class="cmd-desc">A former orc general whose corruption augmentation has crossed the threshold that most Void-touched soldiers never survive — not because their bodies fail but because their identity fails first. Grath'Uel retained the general. His tactical awareness is intact. His patience is intact. What the Void took was every limit he previously accepted about what he was willing to do to win.<br><br>Twelve feet. Void-plate grown directly into his skin over five years of immersion. His weapon is what remained of his original war maul after five years of corruption contact — something neither maul nor anchor, weighing approximately what a small siege engine weighs, swung with the ease of a man who stopped noticing the weight some time ago.<br><br>Commands the eastern flank from the front. His soldiers don't move without him — the eastern cluster's Coordinator defers to his direct orders. The eastern flank is the most disciplined sector in the army because Grath'Uel's attention is always there. He was neutralized at Ashfield in 1048, his arm taken by the King. He returned at Ironpass in the first week of winter 1059 with an arm of Void-iron grown in its place, roaring for the King. The King was not there. Brek Tane broke the iron arm off at the joint, and he withdrew one-armed again. He will return. Corruption-augmented beings at his saturation level do not remain neutralized.</div>
   <div class="cmd-quote">"He moved through his formation with the particular patience of someone who had never once needed to rush toward anything."</div>
   <div class="cmd-tags"><span class="tag t-blood">12 Feet · Void-Plate Grown</span><span class="tag t-blood">Eastern Flank · Front Command</span><span class="tag t-special">Void Anchor-Maul</span><span class="tag t-void">Post-Threshold Corruption</span></div>
@@ -147,6 +152,7 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
 <div class="cmd-card" style="border-color:#3020A0;border-top-color:#8040FF">
   <div class="cmd-name" style="color:#A070FF">SERA NULLBORN</div>
   <div class="cmd-title">Void Mage Corps Commander · Mobile Position · Former Human Archmage · Identity Partially Retained · Current Location Unknown</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/sera-nullborn.png" alt="A human archmage in a dark coat casting crimson Void bolts among ruined arches" width="1024" height="1536" loading="lazy" decoding="async">
   <div class="cmd-desc">Corruption has not degraded Sera Nullborn's intelligence. It removed every hesitation around it. She was an archmage of the second tier — capable, disciplined, ambitious. The Void agreed with her self-assessment completely and then removed the self doing the assessing.<br><br>What remained is a mage of exceptional capability operating without ethical constraint. Her Void-bolt barrages produce twelve-mage synchronized strike equivalent from a single caster. She moves constantly in irregular patterns that resist predictive targeting. She recalibrated her entire corps around Runebreaker density within four minutes of the first exchange at Ashfield.<br><br>She escaped the Ashfield encirclement through dimensional fold before the wings closed. Nyx Ravel has two cells tracking her current position. They have not reported back in six days.</div>
   <div class="cmd-tags"><span class="tag t-void">Void Archmage</span><span class="tag t-special">12-Mage Equivalent Solo</span><span class="tag t-fly">Dimensional Fold Escape</span><span class="tag t-blood">Location Unknown</span><span class="tag t-half">Identity Retained</span></div>
 </div>
@@ -154,6 +160,7 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
 <div class="cmd-card" style="border-color:#202030;border-top-color:#404060">
   <div class="cmd-name" style="color:#C0C8E0">THE PALE GENERAL</div>
   <div class="cmd-title">Center-Rear · Unidentified Race · Void-Crystal Encased · Network Architect · Contained — Ongoing</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/the-pale-general.png" alt="A faceless figure encased in pale crystal and holding a folded document" width="1024" height="1536" loading="lazy" decoding="async">
   <div class="cmd-desc">Race unidentified. Entirely encased in Void-crystal growth — visible only as a silhouette that does not move like a biological form. Did not move for four hours and forty-nine minutes at Ashfield. When it finally moved, it targeted the Resonance Corps node cluster — not the main line, not any conventional tactical target. The Soul Link itself.<br><br>The Pale General is the Nullborn host's strategic intelligence — responsible for the Coordinator network architecture, the wyvern adaptation, the lane-system learning in the first contact hour. It was carrying a document when Zareth Kull's Seal Order contained it. Velkan Drake read the document for six minutes and sealed the chamber from the outside. Rhegar created a new classification that night. It currently contains one entry.<br><br>Status: Contained. Zareth and Velkan are working on what the containment means and how long it holds.</div>
   <div class="cmd-tags"><span class="tag t-void">Network Architect</span><span class="tag t-alien">Unknown Race · Crystal Encased</span><span class="tag t-special">Soul Link Counter-Frequency</span><span class="tag t-corrupt">Contained — Ongoing</span></div>
 </div>
@@ -161,6 +168,7 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
 <div class="cmd-card" style="border-color:var(--blood2);border-top-color:var(--blood)">
   <div class="cmd-name" style="color:#FF6060">KETH'MAUR THE FLAYED</div>
   <div class="cmd-title">Western Flank Commander · Former Human Gladiator Champion · Void-Membrane Skin · 47 Wins Undefeated Before Corruption</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/kethmaur-the-flayed.png" alt="A lean gladiator with a dark scarred Void membrane and worn arena armor" width="1024" height="1536" loading="lazy" decoding="async">
   <div class="cmd-desc">Once the champion of the Sundered Age colosseum circuit — forty-seven sanctioned fights, retired undefeated, volunteered for a border incursion during the Void's early reach because retirement bored him. The corruption found a body that had spent thirty years being optimized for killing and made very few changes.<br><br>The changes it did make: his skin shed entirely during deep immersion and was replaced by Void-membrane — absorbing kinetic impact rather than transmitting it. Conventional blades produce surface cuts that close within eight seconds. Crushing weapons work better. He knows this and fights at close range regardless, because close range is where he has always been comfortable.<br><br>Tall, lean, scarred in ways that predate his corruption and in ways that postdate it. The pre-corruption scars are straight. The post-corruption scars are not straight in the way that self-healing Void-membrane is not precise about the direction it closes. Commands the western flank cavalry and the Blood Orc vanguard. Treats the engagement timeline as personal.</div>
   <div class="cmd-tags"><span class="tag t-blood">Western Flank</span><span class="tag t-special">Void-Membrane Skin — 8s Close</span><span class="tag t-heavy">Former Gladiator · 47-0</span><span class="tag t-half">Partial Identity Retained</span></div>
 </div>
@@ -168,18 +176,147 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
 <div class="cmd-card" style="border-color:#4A2060;border-top-color:#9040C0">
   <div class="cmd-name" style="color:#D080FF">VASHARA OF THE SECOND DEATH</div>
   <div class="cmd-title">Mage Liaison Commander · Formerly Elven · Void Resurrection x2 · Died at Vrak Isles — Walked Back Out Six Weeks Later</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/vashara-of-the-second-death.png" alt="An unarmed elven figure in dark robes on a wet island causeway" width="1024" height="1536" loading="lazy" decoding="async">
   <div class="cmd-desc">Vashara died at the Vrak Isles engagement fourteen months ago. Not almost died. Died — confirmed by Starhaven medical assessment, body recovered, death recorded in the official register. She returned six weeks later walking out of a Void-saturation zone sealed as unrecoverable. The Void's resurrection capability is not widely understood. Vashara is the most documented case in Starhaven's intelligence files.<br><br>She is the Nullborn host's liaison between the Void mage battalions and the Coordinator network — coordinating the timing of mage strikes with network-directed infantry advances to produce the two-stage assault pattern Cassia Vayne identified at Ashfield. Full corruption at elven retention stage: the elongated form, the grace repurposed. She moves beautifully and is terrible because of it. Carries no weapon. Does not need one.</div>
   <div class="cmd-tags"><span class="tag t-void">Mage-Network Liaison</span><span class="tag t-corrupt">Void Resurrection Confirmed x2</span><span class="tag t-alien">Elven — Corrupted Grace</span><span class="tag t-special">Two-Stage Assault Architect</span></div>
 </div>
 
 <div class="cmd-card" style="border-color:#3A2000;border-top-color:#A05000">
   <div class="cmd-name" style="color:#E09040">BORRAK STONECROWN</div>
-  <div class="cmd-title">Titan Handler · Former Stonemark Dwarven Engineer · 60% Corrupted · Void-Bone Interface Hands · Walks Among Them</div>
-  <div class="cmd-desc">The only being in the Nullborn host who can walk among the Void Titans without being incidentally destroyed by their movement and maintain the sustained signal contact required to give them direction. The Titans predate the Coordinator architecture and retain enough residual will to resist pure signal direction. Borrak provides the hybrid — an organic handler who interfaces directly with the Titan signal channels through Void-bone growth that has replaced his original hands over 60% corruption progression.<br><br>Formerly a master engineer at the Stonemark Holds. His dwarven structural knowledge translated directly to understanding Titan physiology — he knows exactly where each Titan's corruption growth has weakened its original form and where it has reinforced it. He knows which ones survived Ashfield and what was changed in the process. Starhaven does not. This asymmetry is the specific advantage Rhegar cannot close until the next engagement provides data.</div>
+  <div class="cmd-title">Titan Handler · Former Stonemark Dwarven Engineer · 60% Corrupted · Void-Bone Interface Hands · Deceased</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/borrak-stonecrown.png" alt="A stocky dwarf engineer with Void-bone hands beside an enormous Titan" width="1024" height="1536" loading="lazy" decoding="async">
+  <div class="cmd-desc">Borrak was the only member of the Nullborn host who could walk among the Void Titans safely and maintain the signal contact needed to direct them. The Titans predate the Coordinator network and retain enough will to resist its signals. Borrak communicated with them directly through the Void-bone growth that replaced his hands.<br><br>A former master engineer at the Stonemark Holds, Borrak knew where corruption had weakened or reinforced each Titan's body. He also knew which Titans had survived Ashfield and how they had changed, giving him an advantage over Rhegar.<br><br>Drogar Stonefang killed him at Greypeak in late autumn 1059. He used Stonebreaker to sever Borrak's Void-bone roots from the Titan's neck, and Borrak fell from its shoulder into the gorge.</div>
   <div class="cmd-tags"><span class="tag t-titan">Titan Handler · 11 Units</span><span class="tag t-half">60% Corrupted</span><span class="tag t-special">Void-Bone Interface Hands</span><span class="tag t-beast">Former Stonemark Engineer</span></div>
 </div>
 
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#B02020">
+  <div class="cmd-name" style="color:#D0D0D8">NODAR KORDATHI — THE UNCHAINED</div>
+  <div class="cmd-title">Commander of the Branded Host · Void-Sworn · Former Golden Coast Pit Champion</div>
+  <div class="cmd-desc">Won his freedom in the Golden Coast fighting pits, found that nobody would hire a branded man as an equal, and took the Void's offer of command instead. He chose the corruption himself and brought every branded fighter, debtor and runaway who would follow. Any soldier who carries the red eagle pit brand can hear his voice across a battlefield. He wants walls more than people: he means to show the branded that walls can fall. Planned for the later attack on Starhold. His pit-sister Rin Blackreed has come north to kill him.</div>
+  <div class="cmd-tags"><span class="tag t-void">Void-Sworn</span><span class="tag t-heavy">The Branded Host</span><span class="tag t-special">Brand Call</span></div>
+</div>
+
+
+<!-- field commanders (added 2026-12-04) -->
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#8C5A3C">
+  <div class="cmd-name" style="color:#8C5A3C">HRAFNKEL THE BOLTED</div>
+  <div class="cmd-title">Castellan of the Outer Ring · Former Hobgoblin Drillmaster · Bolted to the Wall</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/hrafnkel-the-bolted.png" alt="A scarred hobgoblin in rusted plate with iron bolts through his boots on a broken fortress wall" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc">A hobgoblin drillmaster before the Void took him. Since the Night Ironpass Lost Its Walls he holds the outer ring. He had iron bolts driven through his boots into the wall-walk, so he cannot step back even if he wanted to. The Void lets him unbolt only to move forward.<br><br>Every evening he calls a count over the outer ring, the same way the Third Field Army counts on the second ring, and the Nullborn answer him. The garrison on the second ring hears it every night. He copied the count after hearing &quot;One missing&quot; at Brek Tane's funeral, and nobody knows if he means it as mockery or if he does not understand what it is for.<br><br><b>Where they come in:</b> Boss of Take Back the Outer Ring (spring 1061): the day assault has to cut him off his wall, section by section. Gerd wants to be the one to stop his count.</div>
+  <div class="cmd-quote">&quot;Answer when I call. Everyone answers.&quot;</div>
+  <div class="cmd-tags"><span class="tag t-blood">Ironpass Outer Ring</span><span class="tag t-heavy">Graveplate Orcs · Tuskhorn</span><span class="tag t-special">The Evening Count</span><span class="tag t-void">Will Not Step Back</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#6E7A4C">
+  <div class="cmd-name" style="color:#6E7A4C">MOTHER CHITTRA</div>
+  <div class="cmd-title">Tunnel Commander · Sumpkin Matriarch · She Hears the Bells</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/mother-chittra.png" alt="An old grey ratfolk matriarch with long glowing whiskers holding a hooked lamp in a flooded tunnel" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc">An old Sumpkin ratfolk matriarch, grey-furred and half-blind, whose whiskers grew long with Void growth. She commands everything that digs: the Sumpkin Lamplifters, the Void Burrowers and the Hollow Crawlers. She can hear a pick through thirty feet of rock.<br><br>She learned the rhythm of Petra Allus's rune-bells on the Night and now rings her own false bells under Ironpass, so the counter-tunnel crews cannot tell a real alarm from hers. She is never far from water; her Sumpkin move through flooded culverts where nobody else can follow.<br><br><b>Where they come in:</b> Step one of Take Back the Outer Ring: the underground war. Cren Voss's Void Hounds hunt her tunnels; Dunmar Underlow is the one who can tell her bells from Petra's. Smoke and dry heat drive her people out.</div>
+  <div class="cmd-quote">&quot;Ring, little bell. Ring for Mother.&quot;</div>
+  <div class="cmd-tags"><span class="tag t-void">Underground</span><span class="tag t-special">Sumpkin · Burrowers · Crawlers</span><span class="tag t-blood">Copies the Tunnel Bells</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#7A5A8C">
+  <div class="cmd-name" style="color:#7A5A8C">ANKUSH THE GOAD</div>
+  <div class="cmd-title">Titan Handler · Former Vanari Titan-Keeper · Replaced Borrak Stonecrown</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/ankush-the-goad.png" alt="A Void-corrupted ape-kin warrior riding the neck of a giant Titan with a hooked iron staff" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc">A Vanari who was once a Titan-keeper on the Thunder Steps, like Aranyak. Aranyak believes a Titan should be calmed until it kneels. Ankush believed it should be ridden. The Void gave him the chance. He took Borrak Stonecrown's place after Greypeak and now rides the third Titan at Ironpass, his hooked staff sunk in its neck.<br><br>Aranyak knows his real name and will not say it. The Vanari count him as dead. If the Goad is torn out of the Titan's neck, the Titan does not know who it belongs to for a few breaths.<br><br><b>Where they come in:</b> Walk North: Aranyak refuses to talk about him, which is the first hint. Take Back the Outer Ring: Shrinkhal holds the third Titan by hand and chain while Ankush rides it, so the fight is Vanari against Vanari on a Titan's back.</div>
+  <div class="cmd-quote">&quot;You kneel them. I ride them. Which of us is the keeper?&quot;</div>
+  <div class="cmd-tags"><span class="tag t-void">Titan Handler</span><span class="tag t-special">The Goad</span><span class="tag t-blood">Vanari Turncoat</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#8C6E3C">
+  <div class="cmd-name" style="color:#8C6E3C">ASENA THE KENNEL-MOTHER</div>
+  <div class="cmd-title">Beast-Master · Former Wolf-Kin Kennel-Keeper · She Opens the Pens</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/asena-the-kennel-mother.png" alt="A Void-corrupted wolf-kin woman with a bone whistle among chained beasts at night" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc">A wolf-kin woman who kept kennels before the Void. Now she is the one who opens the pens. When a battle starts, she blows her nine-hole bone whistle and the Void Mutts and Gloom Screechers come out in waves.<br><br>Every pack answers a different note. She treats the beasts tenderly and the soldiers they kill as food. Sudden bright light scatters her Mutts; if her whistle breaks, the packs turn on whoever is nearest, Nullborn included.<br><br><b>Where they come in:</b> First seen the night before the day assault in Take Back the Outer Ring, letting the packs loose on the second ring. Then any war arc where the Void releases beasts. Starhaven's beast handlers (War Hyena and Dire Wolf crews) would love to hear her whistle up close.</div>
+  <div class="cmd-quote">&quot;Go on, my loves. Go eat.&quot;</div>
+  <div class="cmd-tags"><span class="tag t-void">The Packs</span><span class="tag t-special">Bone Whistle</span><span class="tag t-blood">Mutts · Screechers · Hounds</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#A0603C">
+  <div class="cmd-name" style="color:#A0603C">FARROKH THE RECKONER</div>
+  <div class="cmd-title">Siege Master · Former Drakari Siege-Scholar · Counts Every Throw</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/farrokh-the-reckoner.png" alt="A Void-corrupted dragonkin scholar with numbers carved into his scales beside a siege engine" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc">A Drakari siege-scholar who wrote books on throwing stones over walls before the Void. He commands the Flesh Trebuchets, the Bone Mortars and the Void Ballista Batteries. He has cut his range tables into his own scales so he never has to look anything up.<br><br>He counts every throw out loud and never misses the same way twice. He admires good walls the way other people admire paintings. He has written to Starhaven engineers by name, polite letters asking how their walls were built.<br><br><b>Where they come in:</b> Held back for the final battle. Before that, only his letters: one reaches Cain Drakhar or the Iron Road Corps and turns out to be a range-finding trick.</div>
+  <div class="cmd-quote">&quot;Four hundred and twelve. Adjust left. Four hundred and thirteen.&quot;</div>
+  <div class="cmd-tags"><span class="tag t-blood">Siege Corps</span><span class="tag t-special">Range Tables in His Scales</span><span class="tag t-void">Final Battle</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#8C4C6E">
+  <div class="cmd-name" style="color:#8C4C6E">MABLI SOFTVOICE</div>
+  <div class="cmd-title">Head of Psychological Warfare · Former Halfling Nursemaid · Keeper of the Many-Mouthed</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/mabli-softvoice.png" alt="A small Void-corrupted halfling woman in a nursemaid apron singing softly in the dark" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc">A halfling nursemaid before the Void. She commands the Echo Sirens, the Fear Heralds and the Nightmare Weavers, and she keeps the Many-Mouthed, which follows her like a large dog. She sings it to sleep.<br><br>She speaks gently to everyone, enemy soldiers included. She teaches the Many-Mouthed whose voices to use: mothers for young soldiers, children for old ones. She cannot bear silence; a camp that keeps quiet discipline at night confuses her work.<br><br><b>Where they come in:</b> At the Starhold attack she is only a voice behind the Many-Mouthed; nobody sees her. Bálint's rule &quot;answer only what you can see&quot; is aimed at her without anyone knowing it. She appears in person in the final battle.</div>
+  <div class="cmd-quote">&quot;Hush now. Your mother is calling you. Go to her.&quot;</div>
+  <div class="cmd-tags"><span class="tag t-void">Psychological Warfare</span><span class="tag t-special">Keeper of the Many-Mouthed</span><span class="tag t-blood">Lullabies</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#5A6E8C">
+  <div class="cmd-name" style="color:#5A6E8C">JABARI KESTRANE</div>
+  <div class="cmd-title">Hero-Hunter Chief · Former Half-Elf Bounty Hunter · Keeps the Ledger</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/jabari-kestrane.png" alt="A Void-corrupted half-elf hunter with a rift-edged spear reading a ledger of names" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc">A half-elf bounty hunter who took the Void's pay because it offered the biggest bounties in the world: Starhaven's legends. He leads the Rift Blades and the Hero Hunter Corps. He keeps a ledger of every legend he means to kill, with their habits, horses and weak sides.<br><br>Before the Void he worked the bounty boards of the Kingdom's cities, Efua Redbrush's board in Goldgate among them. She remembers him: he still owes her a favour, and one of the roses on her arm is his. He crosses names out only when the body is confirmed.<br><br><b>Where they come in:</b> A small chronicle first: his ledger is found, and the legends read what he wrote about them (comedy and fear at once). Then the final battle, where he goes for one legend in particular.</div>
+  <div class="cmd-quote">&quot;Everyone has a price. Yours is just very high.&quot;</div>
+  <div class="cmd-tags"><span class="tag t-void">Hero Hunter Corps</span><span class="tag t-special">The Ledger</span><span class="tag t-blood">Rift Blades</span><span class="tag t-heavy">Hunts Legends</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#4C6E5A">
+  <div class="cmd-name" style="color:#4C6E5A">MANDLA THE GATEBOUND</div>
+  <div class="cmd-title">Holder of Ashveil Hold · Former Troll · Never Leaves the Gate</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/mandla-the-gatebound.png" alt="A huge Void-corrupted troll sitting in a ruined dwarven gate with an iron gate-bar" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc">A huge troll who holds Ashveil Hold, the Nullborn forward base beyond Ironpass. He sits in the great gate and has not left it in years. His troll body heals what the Void breaks and the Void regrows what the troll body loses, so he is hard to kill in either way.<br><br>He holds the gate Brek Tane locked in 1024 and uses one of its old gate-bars as a club. He will not go down into the Ashveil Undercroft and will not let his garrison open it; something down there still tries the doors, and even he listens.<br><br><b>Where they come in:</b> Boss of Take Back the Walls (1061–62). Brek's key opens the gate he sits in. Fire and sunlight (Nerilda Tavrel's Sun Under Stone) stop his healing.</div>
+  <div class="cmd-quote">&quot;Nobody comes in. Nobody goes down.&quot;</div>
+  <div class="cmd-tags"><span class="tag t-void">Ashveil Hold</span><span class="tag t-heavy">Regenerates</span><span class="tag t-special">Will Not Open the Undercroft</span></div>
+</div>
+
 </div><!-- /commanders -->
+<div class="void-divider"></div>
+
+<!-- UNCONFIRMED COMMANDERS (added 2026-12-04) -->
+<div class="section" id="unconfirmed">
+<div class="section-header"><span class="section-icon">❔</span><div><div class="section-title" style="color:var(--commander)">Unconfirmed: Commanders Beyond the Map</div><div class="section-desc">Rumours only. No name, race or face confirmed. What Starhaven has heard, and from whom.</div></div></div>
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#5C7A4C;border-style:dashed">
+  <div class="cmd-name" style="color:#5C7A4C">THE WEEDED ONE <span style="font-size:.6em;opacity:.7">(UNCONFIRMED)</span></div>
+  <div class="cmd-title">Windward Reaches · Rumour · Source: Prof. Sonku (half-said); Keoni Slowstone knows more</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/rumour-the-weeded-one.png" alt="A dark figure at the center of rings of pale Voidbane plants" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc"><b>What was heard:</b> Prof. Sonku once said the Voidbane fields in the Reaches are planted in rings, and that &quot;you do not plant a fence for nothing&quot;. Asked what the fence is for, he called it &quot;the weeded one&quot; and changed the subject. Keoni Slowstone went quiet when he heard the name.<br><br><b>Best guess:</b> Something in the Reaches the Vrak have kept penned for a very long time, perhaps since before the Sundering. The Voidbane is the fence. If the rings fail, it walks.<br><br><b>Where it comes in:</b> The Reaches story told with The Elderwood Arrives (vault §0s). Keep it unseen until then; the first proof could be a Voidbane shipment that stops coming.</div>
+  <div class="cmd-tags"><span class="tag t-void">Unconfirmed</span><span class="tag t-special">Windward Reaches</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#7A6A4C;border-style:dashed">
+  <div class="cmd-name" style="color:#7A6A4C">THE WICK-TAKER <span style="font-size:.6em;opacity:.7">(UNCONFIRMED)</span></div>
+  <div class="cmd-title">Windward Reaches · Rumour · Source: Rock's Five (overheard at Eastlamp); Haldor Rock will not talk</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/rumour-the-wick-taker.png" alt="A hooded silhouette at the end of a jetty with extinguished lanterns" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc"><b>What was heard:</b> At Eastlamp a sergeant heard Ha-eun Seo and Csilla Baranyi arguing about &quot;the Wick-Taker&quot; over a lamp that had gone out. Haldor ended the talk with one look. Rock's Five carry Voidbane shells because of whatever their company fought in the Reaches.<br><br><b>Best guess:</b> A Void commander Haldor's mercenary company fought in the Reaches, and maybe did not beat. Lamps go out where it has been. Haldor may owe it something, or it may owe him.<br><br><b>Where it comes in:</b> Any Haldor or Rock's Five chronicle can drop one more piece. Full story if the armies ever sail Ha-eun's sea road to the Reaches.</div>
+  <div class="cmd-tags"><span class="tag t-void">Unconfirmed</span><span class="tag t-special">Windward Reaches</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#4C7A6E;border-style:dashed">
+  <div class="cmd-name" style="color:#4C7A6E">THE QUIET GUEST <span style="font-size:.6em;opacity:.7">(UNCONFIRMED)</span></div>
+  <div class="cmd-title">Jade Coast Principalities · Rumour · Source: Shen Wuyan (tomb-warden); Thalassian captains</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/rumour-the-quiet-guest.png" alt="A seated shadow behind a silk screen while courtiers bow" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc"><b>What was heard:</b> Thalassian captains say one Jade Coast court sends a tribute ship out every spring that comes back lighter than it left. Shen Wuyan follows grave goods stolen from Jade Coast tombs, and some carry a small Void mark under the glaze. The princes call it &quot;the guest&quot; and never say more.<br><br><b>Best guess:</b> A Void commander living as a guest inside a prince's court, paid off to stay quiet. It may be why the princes &quot;do not share&quot;.<br><br><b>Where it comes in:</b> Shen Wuyan's story (stolen grave goods to Saltmere, Karvossan War Act 2) brings the first proof to Starhaven. A Jade Coast arc later.</div>
+  <div class="cmd-tags"><span class="tag t-void">Unconfirmed</span><span class="tag t-special">Jade Coast Principalities</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#4C6A7A;border-style:dashed">
+  <div class="cmd-name" style="color:#4C6A7A">THE STRUCK NAME <span style="font-size:.6em;opacity:.7">(UNCONFIRMED)</span></div>
+  <div class="cmd-title">Tidewater Confederacy (waters off it) · Rumour · Source: A Thalassian captain's chart</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/rumour-the-struck-name.png" alt="A Thalassian sea chart with a name obscured by heavy ink strokes" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc"><b>What was heard:</b> An old Thalassian chart of the far-east waters south of the Jade Coast has one name written over the sea and crossed out in heavy ink, with a note: &quot;Do not anchor. Do not answer.&quot; The captain who owned the chart would not say who wrote it.<br><br><b>Best guess:</b> Nobody knows if it is a commander, a place or a ship. Thalassian captains steer wide of those waters.<br><br><b>Where it comes in:</b> Pure seed. The chart can turn up in any sea story (the Silver Isle War, the Reefborn story) and wait for an arc.</div>
+  <div class="cmd-tags"><span class="tag t-void">Unconfirmed</span><span class="tag t-special">Tidewater Confederacy (waters off it)</span></div>
+</div>
+
+<div class="cmd-card" style="border-color:#3A3A44;border-top-color:#3C6A8C;border-style:dashed">
+  <div class="cmd-name" style="color:#3C6A8C">THE DEEP CALLER <span style="font-size:.6em;opacity:.7">(UNCONFIRMED)</span></div>
+  <div class="cmd-title">The seas off the Nullborn Empire · Rumour · Source: The Reefborn of the Coral Archipelago</div>
+  <img class="cmd-portrait" src="starhaven_chars_image/rumour-the-deep-caller.png" alt="A vast underwater shadow surrounded by Abyss Leviathans" width="1024" height="1536" loading="lazy" decoding="async" onerror="this.remove()">
+  <div class="cmd-desc"><b>What was heard:</b> The Reefborn say the Abyss Leviathans did not all go to the Void on their own. Something in the deep sang them down, one by one, in their own old names. The Reefborn call it the Deep Caller and do not sing near the water at night.<br><br><b>Best guess:</b> A Nullborn sea commander over the Abyss Leviathans and Bone Dreadnoughts. If the Reefborn still remember the leviathans' names, they could sing them back.<br><br><b>Where it comes in:</b> The Reefborn alliance story (vault §0k, gap 2): Starhaven asks King Taneo Reefcrown for help against the leviathans, and the answer leads to the Deep Caller.</div>
+  <div class="cmd-tags"><span class="tag t-void">Unconfirmed</span><span class="tag t-special">The seas off the Nullborn Empire</span></div>
+</div>
+
+</div><!-- /unconfirmed -->
 <div class="void-divider"></div>
 
 <!-- HEAVY INFANTRY -->
@@ -249,6 +386,22 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
   <div class="card-body">Cold-blooded empire predating the Vrak. Already pain-resistant, already caste-subordinated before corruption. Corruption removed the thermal ceiling and grew obsidian-glyph scale-plate. Quickscale skirmishers screen; temple-bound brute caste serves as mobile siege platforms. Counter: sustained fire or cold-weather timing — the ceiling was extended, not erased.</div>
   <div class="stats-wrap"><div class="stat-row"><span class="stat-label">Pain Res.</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:93%;background:#A01820"></div></div><span class="stat-val">93</span></div><div class="stat-row"><span class="stat-label">Cold Vuln.</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:70%;background:#7020C0"></div></div><span class="stat-val">70</span></div></div>
   <div class="card-tags"><span class="tag t-blood">Full Corrupt</span><span class="tag t-beast">Reptilian Phalanx</span><span class="tag t-special">Pain-Immune Caste</span><span class="tag t-titan">Temple-Bound Brutes</span></div>
+</div>
+
+<div class="card blood-card" id="graveplate-orcs" onclick="M('Graveplate Orcs','Full Corruption · Strength Unconfirmed · Breach Defense','The Graveplate companies were orc gate guards before immersion. Void growth has knitted salvage iron into their shoulders and forearms, around the same joints they used to brace gate bars. At a halt, the violet seams extend into their shadows and pin them to the ground. A shield strike that should throw the front rank back travels through the shadows into the stone instead. Their crescent axes stay low until the anchor releases, and every release opens a moment in which they can be moved. The Coordinator calls the release by rank, keeping at least one rank anchored while the next steps forward. Veil Watch observers report that uneven light breaks up the anchors where two shadows cross.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-graveplate-orcs.jpg" alt="A tusked Graveplate Orc in black iron with violet seams, holding a crescent axe" width="1024" height="1536" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🪓</div><div><div class="card-name" style="color:var(--blood-text)">Graveplate Orcs</div><div class="card-sub">Full Corruption · Strength Unconfirmed · Breach Defense</div></div></div>
+  <div class="card-body">Former orc gate guards whose armor anchors them to their own shadows. They hold breaches and advance one rank at a time. Crossing shadows can break the anchor.</div>
+  <div class="card-tags"><span class="tag t-blood">Full Corrupt</span><span class="tag t-heavy">Heavy Infantry</span><span class="tag t-special">Shadow Anchors</span></div>
+</div>
+
+
+<div class="card void-card" id="branded-host" onclick="M('The Branded Host','Void-Sworn · Strength Unconfirmed · Heavy Infantry · Commander Nodar Kordathi','Grey plate, grey cloaks, red eyes, and red eagle banners. The red eagle was the brand burned into pit fighters on the Golden Coast. Nodar Kordathi put it on their flags. The Host is made of branded fighters, debtors and runaways from many lands who chose the Void themselves, because it was the first master that treated them as soldiers. The runes on their banners are the names of the pits and debt-houses they came from. They march in silence and do not stop for their own wounded. STORY HOOKS: planned to attack Starhold in a later arc, with the Many-Mouthed. Some of them only joined to get away from a master and still answer to their old names. A soldier who calls one by name may stop him for a moment.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-branded-host-fullbody.png" alt="Grey-armored knights with glowing red eyes marching under red eagle banners" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🦅</div><div><div class="card-name" style="color:var(--void-text)">The Branded Host</div><div class="card-sub">Void-Sworn · Strength Unconfirmed · Heavy Infantry · Commander Nodar Kordathi</div></div></div>
+  <div class="card-body">Void-Sworn branded fighters and runaways under Nodar Kordathi. Silent, grey, red-eyed. Planned for the attack on Starhold.</div>
+  <div class="stats-wrap"><div class="stat-row"><span class="stat-label">Armor</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:80%;background:#A01820"></div></div><span class="stat-val">80</span></div><div class="stat-row"><span class="stat-label">Threat</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:85%;background:#7020C0"></div></div><span class="stat-val">85</span></div></div>
+  <div class="card-tags"><span class="tag t-void">Void-Sworn</span><span class="tag t-heavy">Heavy Infantry</span><span class="tag t-special">Starhold Assault</span></div>
 </div>
 
 </div></div><!-- /heavy -->
@@ -326,6 +479,13 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
   <div class="card-tags"><span class="tag t-half">Partial Corrupt</span><span class="tag t-half">Mercenary</span><span class="tag t-blood">Morale Variable</span></div>
 </div>
 
+<div class="card corrupt-card" id="sumpkin-lamplifters" onclick="M('Sumpkin Lamplifters','Full Corruption · Strength Unconfirmed · Ward Suppression','The Sumpkin are ratfolk whose Lamplifter companies haunt the culverts under warded settlements. Void growth along their whiskers bends toward the hum of an active ward. A Lamplifter can draw that hum into a stolen iron ward-lantern, leaving a dead stretch in the ward line while the lantern burns violet. The lantern must stay close to the ward and cracks under the strain after a few minutes. Veil Watch patrols have learned to look below street level when a ward goes dark: if violet light is still showing through a drain, the lantern is still close enough to find.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-sumpkin-lamplifters.jpg" alt="A ratfolk Lamplifter in patched armor holding a violet ward-lantern in a flooded passage" width="1024" height="1536" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🏮</div><div><div class="card-name" style="color:var(--corrupt)">Sumpkin Lamplifters</div><div class="card-sub">Full Corruption · Strength Unconfirmed · Ward Suppression</div></div></div>
+  <div class="card-body">Ratfolk scouts that follow ward magic through culverts and draw it into iron lanterns. Each stolen light leaves a gap in the ward line for a few minutes.</div>
+  <div class="card-tags"><span class="tag t-corrupt">Full Corrupt</span><span class="tag t-beast">Ratfolk</span><span class="tag t-void">Ward Suppression</span></div>
+</div>
+
 </div></div><!-- /light -->
 <div class="void-divider"></div>
 
@@ -362,6 +522,15 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
   <div class="card-body">Already fielded, unlike the Malgrath-Touched Titan. Sit inside Soul Link radius and drain bandwidth — degrade Bob Vale's response time the longer they live. No kill-window bonus, just restored speed once all are dead in a radius. Resonance Corps now flags lag itself as early warning.</div>
   <div class="stats-wrap"><div class="stat-row"><span class="stat-label">Signal Drain</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:80%;background:#7020C0"></div></div><span class="stat-val">80</span></div></div>
   <div class="card-tags"><span class="tag t-void">Void Grown</span><span class="tag t-special">Soul Link Drain</span><span class="tag t-alien">Fielded — Not Reserve</span></div>
+</div>
+
+
+<div class="card blood-card" id="ozrund-hollowanvil" onclick="M('Ozrund Hollowanvil, the Hornwright','Full Corruption · 1 · Void-Iron Seeder','A dwarf rune-smith taken by the Void in its early years. The horns are his old war helm: Void growth pushed it through his skull and it never came off. He walks behind the Bloodwall Vanguard and hammers seed-iron into their plate. That is why their armor grows after every fight. Kill him and the plate stops growing, though it does not shrink. No dwarf hold has ever claimed him as one of theirs. Borrak Stonecrown knows which hold he came from and has never said. STORY HOOKS: his old rune-marks can still be read on Bloodwall plate, and a dwarf who reads them could learn his real name. He has been seen standing over the dead of the shield line at the end of a fight, as if counting them.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-ozrund-hollowanvil-fullbody.png" alt="A short, broad dwarf with curled horns, a grey beard and a heavy forge hammer, standing beside a tall doorway" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">⚒</div><div><div class="card-name" style="color:var(--blood-text)">Ozrund Hollowanvil, the Hornwright</div><div class="card-sub">Full Corruption · 1 · Void-Iron Seeder</div></div></div>
+  <div class="card-body">Corrupted dwarf rune-smith who seeds the Bloodwall Vanguard's plate so it keeps growing. Kill him and the plate stops growing. No hold claims him.</div>
+  <div class="stats-wrap"><div class="stat-row"><span class="stat-label">Threat</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:82%;background:#7020C0"></div></div><span class="stat-val">82</span></div><div class="stat-row"><span class="stat-label">Armor</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:74%;background:#A01820"></div></div><span class="stat-val">74</span></div></div>
+  <div class="card-tags"><span class="tag t-blood">Full Corrupt</span><span class="tag t-special">Unique · Boss</span><span class="tag t-heavy">Feeds Bloodwall Plate</span></div>
 </div>
 
 </div></div><!-- /special -->
@@ -422,6 +591,15 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
   <div class="card-tags"><span class="tag t-half">Partial Corrupt</span><span class="tag t-void">Ground Corruption</span><span class="tag t-special">Resists Magic Counter</span></div>
 </div>
 
+
+<div class="card half-card" id="tuskhorn-banner-hosts" onclick="M('Tuskhorn Banner-Hosts','Half Corruption · Strength Unconfirmed · Shock Infantry','A boar-kin highland clan from beyond Ironpass that the Void took whole, villages and all. They are only half corrupted. They still march under their own clan banners, but the old sign on each banner has burned into a Void star. They fight in clan groups of four, with axes, spiked clubs and boar-spears, and charge at the sound of their chief\'s horn. They still obey the horn. STORY HOOKS: the horn call has never changed, and a scout who learned it could stop a charge, or start one at the wrong moment. Some of them still wear the skulls of their own grandparents on their belts, which is a clan custom, not a Nullborn one.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-tuskhorn-banner-hosts-fullbody.png" alt="Four horned boar-kin warriors in scrap plate under ragged Void-star banners on a ruined battlefield" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🐗</div><div><div class="card-name" style="color:var(--half)">Tuskhorn Banner-Hosts</div><div class="card-sub">Half Corruption · Strength Unconfirmed · Shock Infantry</div></div></div>
+  <div class="card-body">Half-corrupted boar-kin clan that still marches under its own banners and still charges at its chief's horn. Learn the horn and you can turn the charge.</div>
+  <div class="stats-wrap"><div class="stat-row"><span class="stat-label">Shock</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:84%;background:#A01820"></div></div><span class="stat-val">84</span></div><div class="stat-row"><span class="stat-label">Threat</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:70%;background:#7020C0"></div></div><span class="stat-val">70</span></div></div>
+  <div class="card-tags"><span class="tag t-half">Partial Corrupt</span><span class="tag t-beast">Boar-Kin</span><span class="tag t-special">Horn Signals</span></div>
+</div>
+
 </div></div><!-- /half -->
 <div class="void-divider"></div>
 
@@ -471,6 +649,23 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
   <div class="card-top"><div class="card-icon">🐕</div><div><div class="card-name" style="color:var(--blood-text)">Corruption Hounds — Ashfangs</div><div class="card-sub">Half Corruption · 8,000 · Counter-Ironpack</div></div></div>
   <div class="card-body">Bred to detect Ironpack whistle frequencies. Handler command = targeting beacon. Ironpack switched to secondary channels. Ashfangs are targeting a frequency Ironpack no longer uses. Sela isn't telling them.</div>
   <div class="card-tags"><span class="tag t-beast">Corrupted Hound</span><span class="tag t-half">Half Corrupt</span><span class="tag t-special">Frequency Hunter — Outdated</span></div>
+</div>
+
+
+<div class="card void-card" id="void-mutts" onclick="M('Void Mutts','Void Grown · Packs of Hundreds · Released in War','Hunting beasts bred inside the Void and released in waves at the start of a battle. About two and a half metres at the shoulder, four and a half long with the tentacles. Striped feelers on the back, a mouth full of curved teeth and a feeding tentacle. They are not commanded after release: they run at the nearest warm bodies, and they go for the wounded first, so the field hospitals are in danger. Their single large eye cannot bear sudden light. Flare-lamps scatter a pack. STORY HOOKS: the Void can let them loose during any war arc. A chronicle about medics holding a hospital tent against a pack would show them well.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-void-mutts-fullbody.png" alt="A four-legged predator with striped tentacles, a glowing red eye and a fanged mouth" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🐕</div><div><div class="card-name" style="color:var(--void-text)">Void Mutts</div><div class="card-sub">Void Grown · Packs of Hundreds · Released in War</div></div></div>
+  <div class="card-body">Void-bred pack hunters released in waves when a battle starts. Uncontrolled once loose; they go for the wounded first. Sudden light scatters them.</div>
+  <div class="stats-wrap"><div class="stat-row"><span class="stat-label">Speed</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:88%;background:#7020C0"></div></div><span class="stat-val">88</span></div><div class="stat-row"><span class="stat-label">Threat</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:72%;background:#A01820"></div></div><span class="stat-val">72</span></div></div>
+  <div class="card-tags"><span class="tag t-void">Void Grown</span><span class="tag t-beast">Pack Beast</span><span class="tag t-special">Released in War</span></div>
+</div>
+
+<div class="card void-card" id="gloom-screechers" onclick="M('Gloom Screechers','Void Grown · Hundreds · Released in War · Sonic','Bat-winged apes with glowing red spikes down the spine and a long bladed tail. They are released with the Void Mutts. Their screech is high enough to crack lantern glass and make horses bolt, and it breaks up formations before the Mutts arrive. The red spikes pulse together when a group is about to scream. STORY HOOKS: a good opening for a night battle: every lamp on the wall shatters at once.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-gloom-screechers-fullbody.png" alt="A bat-winged black ape with glowing red spikes and a bladed tail" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🦇</div><div><div class="card-name" style="color:var(--void-text)">Gloom Screechers</div><div class="card-sub">Void Grown · Hundreds · Released in War · Sonic</div></div></div>
+  <div class="card-body">Bat-winged apes released with the Mutts. Their screech cracks lantern glass and scatters horses. Watch for the red spikes pulsing together.</div>
+  <div class="stats-wrap"><div class="stat-row"><span class="stat-label">Disruption</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:86%;background:#7020C0"></div></div><span class="stat-val">86</span></div><div class="stat-row"><span class="stat-label">Threat</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:60%;background:#A01820"></div></div><span class="stat-val">60</span></div></div>
+  <div class="card-tags"><span class="tag t-void">Void Grown</span><span class="tag t-beast">Sonic</span><span class="tag t-special">Released in War</span></div>
 </div>
 
 </div></div><!-- /beasts -->
@@ -539,6 +734,15 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
   <div class="card-top"><div class="card-icon">💀</div><div><div class="card-name" style="color:var(--blood-text)">Bone Golems — Risen Architecture</div><div class="card-sub">Void Constructed · 500 · 18 Feet · Composite Remains</div></div></div>
   <div class="card-body">Built from battlefield dead — multiple soldiers fused into one. Soldiers recognize components at close range. Senna Ash redacted the testimony. Dismemberment kills it. Relic Wardens: most effective counter, spiritually and tactically.</div>
   <div class="card-tags"><span class="tag t-void">Void Constructed</span><span class="tag t-titan">18 Feet</span><span class="tag t-special">Composite Battlefield Remains</span></div>
+</div>
+
+
+<div class="card void-card" id="many-mouthed" onclick="M('The Many-Mouthed','Void Grown · Very Few · Siege Horror · Reserve','A pale, wet body the size of a barn on four thick limbs, with five long necks. Each neck ends in a human head: the heads of people it took. The heads still speak in their own voices. It walks into a town at night and calls people out by name, in the voices of their neighbours. Seen once, at a dead village beyond Ironpass. The Coordinators keep it in reserve. STORY HOOKS: planned for the later attack on Starhold, beside the Branded Host. It works best on people who answer voices they cannot see, which is why the Starstone Guard\'s castellan, Bálint Orvecz, has spent his life training soldiers not to.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-many-mouthed-fullbody.png" alt="A pale many-necked creature with human heads looming over a village at night" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🗣</div><div><div class="card-name" style="color:var(--void-text)">The Many-Mouthed</div><div class="card-sub">Void Grown · Very Few · Siege Horror · Reserve</div></div></div>
+  <div class="card-body">Five necks, five human heads that speak in the voices of the people it took. It calls townsfolk out by name at night. Held in reserve for the attack on Starhold.</div>
+  <div class="stats-wrap"><div class="stat-row"><span class="stat-label">Terror</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:95%;background:#7020C0"></div></div><span class="stat-val">95</span></div><div class="stat-row"><span class="stat-label">Threat</span><div class="stat-bar-bg"><div class="stat-bar-fill" style="width:90%;background:#A01820"></div></div><span class="stat-val">90</span></div></div>
+  <div class="card-tags"><span class="tag t-void">Void Grown</span><span class="tag t-alien">Reserve — Not Yet Fielded</span><span class="tag t-special">Voice Lure</span></div>
 </div>
 
 </div></div><!-- /monsters -->

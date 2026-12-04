@@ -25,9 +25,9 @@ Planning notes only. Nothing here is canon until built and added to the wiki. Ma
 | ✅ 5b | Spring 1060, after the Elderwood joins | **The Long Remembering** ✅ DONE (`the-long-remembering`) — write AFTER the Winter Council (see §0j) | The memory-holders meet at the Humming Spire, Vaelmark, to piece together the Sundering | Tharel Ethen returns (chapter canon); first proof the old songs are true |
 | 4b | Winter 1059 → winter 1060–61 (at least 1.2 years, user 2026-12-01), in **two parts**, other 1060 arcs happen between them | **The get-ready arc** (working title) — training (see §0q) | The Council's orders being built and drilled; the Third Field Army's new marshal earns them; the retake is its final exam | the Third's new Field Marshal; the farm kid |
 | 5c | **Early spring 1061** (moved 2026-12-01 so the get-ready arc can run 1.2 years), before the Rout and before the armies go overseas | **Take Back the Outer Ring** (working title) — retake Ironpass's outer ring only (see §0l) | Underground first, then the rift gate and the Signal Keepers, then the day assault; first field test of the Council's fixes (tunnel bells, Titanbreakers) | the Third's new Field Marshal |
-| 6 | Summer 1060 (pushed back for the retake) | **Karvossan War for the Sable Isles, Act 1** | Launched from **Skerrow** (§0h): the Lanthorn Squadron is first in | Orevessa Vhalcenne; Thyrandel Qorvashi; the second opposing Lord |
+| ✅ 6 | Summer 1060 (pushed back for the retake) | **Karvossan War for the Sable Isles, Act 1** ✅ DONE (`the-short-night`, 2026-12-04; Ilyana commands, Rayden "a sword", Rhegar chief of staff; Sorvane's dead walk the seabed; the Ilyana–Sorvane crack healed by Rayden, Sorvane owed one grave in Karvossa; Kasimir Lenhart dies; Thyrandel retreats at dawn) | Launched from **Skerrow** (§0h): the Lanthorn Squadron is first in | Orevessa Vhalcenne; Thyrandel Qorvashi; the second opposing Lord = **Mircea Draganov** (harbour lord, passed the Velmora crystal); Dobrava, Vukasin, Taavi Saar; Qalvior Dalverin |
 | 7 | Midsummer 1060 | **The Wedding** | Between the war's two acts | — |
-| 8 | Late summer 1060 | **Karvossan War, Act 2** | Saltmere's fleet comes up to join | — |
+| 8 | Late summer 1060 | **Karvossan War, Act 2** [Suggested, agreed in outline 2026-12-04] — while everyone is at the Wedding, Thyrandel hits the money instead of the islands (gold convoys and the Concession); the big sea battle is his last stand; Shen Wuyan follows stolen grave goods to Saltmere (how the Free Lords pay sellswords, the trail leads to Mircea; first hint of the Quiet Guest); Efua Redbrush's bounty on Mircea's agent (Rin takes it); Ilyana judges Mircea and Vukasin at the Crimson Court before all five Lords; Thyrandel yields rather than dies; Orevessa survives, smiling; Sorvane names his grave (and why he kept a Sanguinar bride 300 years); the Velmora link stays open | Saltmere's fleet comes up to join | — |
 | 9 | Late summer 1060 | *The Last Fare* (chronicle, with §0f #13 Hob Fennick merged in) | The company escorts a wagon to Saddlestone and stays on a Crown contract | The Last Fare in story |
 | 10 | Autumn 1060 | *The Ice Carts* (§0f #9) | Tolliver's first field story; follows the refugees toward the Silver Isle | — |
 | 11 | Late spring 1061 (after the retake) | **The Rout She Walked Out Of** | Bjorr and the Bearkin; ends with Edda Rensh named Field Marshal of the new 5th Field Army (HQ Goldwake; Saddlestone is hers) | — |
@@ -260,6 +260,49 @@ Hinted in The Long Remembering, answered later. Never reveal what the Sundering 
 
 - **Tharel Ethen joins (user, 2026-12-02):** at the end of The Long Remembering Rayden asks him to stay; he takes the Royal Athenaeum's first Chair of Pre-Sundered Script on a Crown salary, decodes with Velkan, Cain and Ronan, teaches the old writings every Tuesday. Conditions: half of every year in the ruins, and the door at the bottom of the sunken stair off the Thalassian coast (open thread: what is behind it).
 
+### §0t. Cards from the image batch, open threads (user decisions 2026-12-04; details [Suggested])
+
+All of these are Dummy Legends, bestiary entries or Nullborn cards with placeholder images. Prompts are in character_portrait_prompts.txt and bestiary_image_prompts.txt.
+
+**Haruka Velisandre** (moon elf rune-binder, the Arcanum) [Suggested]: a short chronicle, comic on top and cold underneath. She tried to bind a page in the Unwritten Archive and was banned. One page in her Folding Codex is now blank on both sides and very cold, and she will not open it. Something from the Archive is on that page. When Pip the lamp-fairy's contract runs out at midsummer, Pip leaves, and in the dark the blank page opens. Haruka has to go back to the Archive and ask The Index to take it back. Good for showing everyday magic: bottled weather, paper spells, a fairy who complains in writing.
+
+**Bahadur Qassar, the Red Hand** (user: Nessa Korrath's bodyguard and executioner; very strong; a huge fight in the future) [Suggested story]:
+1. First seen one step behind Nessa Korrath at a Zharak audience. He says almost nothing. He takes a blow meant for her and does not move.
+2. The Tariq thread: after Tariq Sefan changed sides in the winter of 1059, Nessa gave Bahadur his name. Tariq is alive in Starhold. Reveal later that Bahadur reached Tariq's bread stall, bought bread, and left. Nobody knows why, Nessa included.
+3. The huge fight, on the Zharak front (the Singing Dunes or the Zharak Reach): Bahadur calls out a Starhaven champion by name before the battle (Public Sentence). The opponent is still to decide. It must take a great Starhaven fighter at full strength, last a long time, and leave both badly hurt. Do not kill him cheaply.
+4. Possible ending: if Nessa falls, no one can give Bahadur orders, and he could go anywhere.
+
+**Bálint Orvecz** (user: castellan of the Starstone Guard): the Starstone Guard is now defined as the company that holds Starhold's walls and gates, named after the Starstone Crater. The City Watch keeps the streets. It is one of the seven Dawnless Days units listed further down this vault and is not yet in the unit wiki; make its unit card when the Starhold attack arc is planned.
+
+**The attack on Starhold** (user: the many-headed thing and the grey army attack Starhold in later arcs): the Many-Mouthed (it calls people out at night in the voices of the people it took) and the Branded Host (Void-Sworn branded fighters under Nodar Kordathi, user: Nodar is Nullborn now). Bálint defends the walls; his rule "answer only what you can see" is the counter to the Many-Mouthed. Rin Blackreed fights Nodar on the walls. Place it after the current arc order in §0; confirm when planning.
+
+**The Starhold attack is not the final battle (user, 2026-12-04).** Keep it small: Nodar and the Branded Host, the Many-Mouthed, Bálint and the Starstone Guard, Rin. The final battle comes later and is where most of the Nullborn commanders show up.
+
+**Nullborn field commanders (user asked for more commanders, 2026-12-04; cards in Known Enemies and on the Nullborn page; details [Suggested]).** Drevak and his Six stay as the top tier. Under them:
+- Hrafnkel the Bolted (hobgoblin): castellan of the outer ring, bolted to the wall, calls a mock evening count. Boss of Take Back the Outer Ring.
+- Mother Chittra (Sumpkin ratfolk): the tunnels; rings false tunnel bells. Step one of the retake, against Cren Voss's Void Hounds and Dunmar Underlow.
+- Ankush the Goad (Vanari): new Titan handler after Borrak, rides the third Titan. Aranyak won't say his name (Walk North); Shrinkhal fights him at the retake.
+- Asena the Kennel-Mother (wolf-kin): releases the Void Mutts and Gloom Screechers with a bone whistle. First the night before the retake's day assault, then any war arc.
+- Farrokh the Reckoner (Drakari): siege master. Final battle; before that only his polite letters to Starhaven engineers.
+- Mabli Softvoice (halfling nursemaid): psychological warfare, keeps the Many-Mouthed. Only a voice at Starhold; in person at the final battle.
+- Jabari Kestrane, the Name-Taker (half-elf): hero hunters, keeps a ledger of legends. A small chronicle when the ledger is found; the final battle.
+- Mandla the Gatebound (troll): holds Ashveil Hold's gate, will not open the Undercroft. Boss of Take Back the Walls.
+
+**Rumoured commanders beyond the map (user, 2026-12-04: rumour cards only; Known Enemies + Nullborn page "Unconfirmed" section; details [Suggested]).** The wikis still say "little is known" about the far east, so these stay rumours: no real name, race or face until an arc reveals them.
+- The Weeded One (Windward Reaches): the Voidbane fields are planted in rings round it; Sonku half-said it, Keoni knows. Reveal with the Reaches story (§0s).
+- The Wick-Taker (Windward Reaches): what Haldor's company fought; lamps go out where it has been. Pieces in any Rock's Five chronicle.
+- The Quiet Guest (Jade Coast): a Void "guest" in a prince's court, paid off; why the princes do not share. First proof via Shen Wuyan.
+- The Struck Name (Tidewater waters): a crossed-out name on a Thalassian chart, "Do not anchor. Do not answer." Pure seed.
+- The Deep Caller (seas off the Nullborn Empire): sang the Abyss Leviathans down by their old names. The Reefborn alliance story (§0k gap 2).
+
+**Void Mutts and Gloom Screechers** (user: the Void can release them during war): pack beasts and screeching bat-apes let loose in waves at the start of battles. Use them in any war arc. Their weak points are sudden light (Mutts) and the red spikes pulsing before a scream (Screechers).
+
+**Keoni Slowstone** (user: from the Windward Reaches, knows Prof. Sonku): Sonku knew him in the Reaches and still calls him "the boy". Keoni knows what the Crescent Warden is. Natural tie-in if Rock's Five ever sail Ha-eun's sea road to the Reaches.
+
+**Dune Kite Riders** (user: a flying regiment of Karath): unit card added (karath-dune-kite-riders, 120 riders). They cannot fly in still dawn air, and Zharak knows it.
+
+**Others waiting for a story:** Shen Wuyan (Jade Coast tomb-warden, follows stolen grave goods to Saltmere), Florencia Dathorin (Mardovan Dathorin's runaway daughter, comedy), Anselmo Pardal (bird-seller), Ligaya Brightladle (road cook), Efua Redbrush (Goldgate tavern and bounty board), the Fourfist (escaped the pits the night Nodar was freed).
+
 ### §0m. The thing that heals Void-ground (agreed 2026-11-28 — details [Suggested], confirm when planning)
 
 Something exists that can turn **Void-scarred land back into living land** — not fight the Void, but undo its scar after it is gone. It is in the **Elderwood**, and there may be a second one, or its origin, in the **Unknown Lands**. In the far future it can heal Ashveil, the Stormmassif and the Lumenfield's dead ground.
@@ -463,6 +506,10 @@ Checked against the unit wiki's HQ field and the Kingdom plan map (2026-11-24).
 - **Revised Twilight War / Vashara climax:** Rayden does not personally fight Vashara. His commander-in-chief (identity to establish in drafting) engages her in full melee. Ilyana Sanguinar, Elyndra Valeheart and Seraphine Mire defeat Vashara together and kill her; Rayden does not land the killing blow. Update the existing Twilight War chronicle to match when writing the story.
 
 ### §0f. Chronicle ideas waiting (agreed 2026-11-24)
+
+**Walk North** [Suggested order] — After the fall of Ironpass’s outer ring, a Starhaven party walks nine days north from Greenveil to ask the Vanari how they deal with Titans. At the Kneeling Titan on the Thunder Steps, the party meets Aranyak, who can bring a Void-driven Titan to its knees alive. Sarang meets the party next at the Storm Galleries, where a Vanari guide is required. Give him a crossing to rig so the party sees how a TreeRunner makes a path an army can use.
+
+Keep Shrinkhal a rumour until the Ironpass outer-ring retake in early spring 1061. Rayden invokes the alliance and Rudra sends him alone to hold the third Titan by hand and chain at the first wall while the crews finish the kill.
 
 **One Step Under Fire [done]** — spring 1060 (`one-step-under-fire`). Sorin and Kai fight one-on-one at the Silver Arena after a stretcher drill fails. Dael judges. Kai wins, then both help the field mage try the drill again. Open thread: whether the new field companies can keep moving wounded under cover under real fire.
 

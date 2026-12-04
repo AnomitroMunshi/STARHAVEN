@@ -7,6 +7,8 @@ Audited 2026-11-24 against all 376 unit cards in the unit wiki (13 rival cards l
 
 ## 1. Never appeared — the arc that gives each its moment
 
+**Karvossan War, Act 1 (the Sable Isles, summer 1060)** — ✅ written 2026-12-04 (`the-short-night`). First appearances: Lanthorn Squadron, Sealstone Harbor Watch, The Doomcleavers. Also used: the Crimson Court five, Dawnguard, Black Charge, Crown Shadows, Hammerguard Shieldline, Oath-Axes, Longmark, Reedwalkers, Swiftwake Scouts, Tidebreaker Corps, Tideguard, Gold Quay Guard, and Sorvane's Skeleton Infantry, Revenant Knights, Bone Chariots and Undead Guard. Left for Act 2: Saltmere's fleet, Preserved Dead Legions, Shen Wuyan, Efua Redbrush. The Marine Boarding Corps is Thalassian, so the Tidebreakers boarded instead.
+
 **When the Thread Breaks (Greypeak, north-west)** — ✅ written 2026-11-27 (`when-the-thread-breaks`). All below now appear except the four marked ⏭ (they do not fit Greypeak; move them to a later arc).  
 Blackfang Shieldguards, Red-Skinned Troll Tribe, Avalanche Breakers, Ogre Brutes, Hyena Riders, Bull War Riders, Half-Orc Barbarians, Blue Skinned Orc Clan, Redspire Clan, Ancestor Guard, Mountain Berserkers, Ashpaw Volunteers, Goblin Skirmishers & Archers, Hobgoblin Warbow Corps, Goblin Ambush Crossbows, Stonefang Shamans, Kraag Half-Ear, Vurd Shatterknee, Hammerers, Longbeards (Stonemark), Quarrelers, Thunderers, Kuku Gunriders, Mountain Engineers, Ironfort War Wagons, Gram Stons, ⏭ Vanari Elites, ⏭ Beastmen Berserkers of the East, The Thread-Runners, Vale's Voice, Projection Crystal Relay Operators, Rhoswen Halloway, War Hyena, Ironhorn War Bull, War Boar, ⏭ War Bear, The Gauntlet Army, ⏭ Snowtusk War Elk
 
@@ -41,6 +43,80 @@ Ironveil Trebuchet Battery, Rampart — Siege Tower Division, Groundbreaker — 
 
 **The Tied Moot (1054, Stonemark civil war)** — ✅ written 2026-11-27 (`the-tied-moot`): Ironbreakers (Stonemark), Stonemark Bulwark, Longbeards (Stonemark), Gram Stons, Brak Graymaw, Thunderers, Kuku Gunriders, Mountain Engineers, The Ironwhirl Squadron (first flight), The Forgepact Battery (first war), Groundbreaker — Tunnel Assault Corps, Redtunnel Corps, Tunnel-Voice Rusk, Runebreakers, Redspire Clan, Kraag Half-Ear, The Skyspear Valkyries (walked the contract), and the ten new Tied Moot units.  
 
+## 1b. Image-batch cards (added 2026-12-04): none has appeared yet
+
+Units, villains, Dummy Legends and beasts made from the user's image batch (placeholder images; story threads in vault §0t). Arcs are [Suggested] fits from the §0 order; "not planned" means it needs an arc of its own. Check this list when outlining any arc.
+
+| Card | Kind / where | Suggested arc |
+|---|---|---|
+| **Nullborn** | | |
+| Nodar Kordathi, the Unchained | Nullborn commander (ex-Golden Coast pit champion) | Seen once from afar in Take Back the Outer Ring (spring 1061); main fight in the Starhold attack (not planned) |
+| The Branded Host | Nullborn heavy, Void-Sworn under Nodar | The Starhold attack (not planned) |
+| The Many-Mouthed | Nullborn monster, held in reserve | The Starhold attack (not planned); only rumours before it |
+| Ozrund Hollowanvil, the Hornwright | Nullborn special, corrupted dwarf, seeds Bloodwall plate | Take Back the Outer Ring (spring 1061) or Take Back the Walls (Ashveil Hold) |
+| Tuskhorn Banner-Hosts | Nullborn half-corrupted boar-kin | Take Back the Outer Ring (spring 1061) |
+| Hrafnkel the Bolted | Nullborn field commander, castellan of the outer ring | Take Back the Outer Ring (boss) |
+| Mother Chittra | Nullborn field commander, tunnels | Take Back the Outer Ring, underground phase |
+| Ankush the Goad | Nullborn field commander, Titan handler (Vanari) | Walk North (hinted); Take Back the Outer Ring vs Shrinkhal |
+| Asena the Kennel-Mother | Nullborn field commander, beast-master | Take Back the Outer Ring (night before the assault); later war arcs |
+| Farrokh the Reckoner | Nullborn field commander, siege master | The final battle (letters before it) |
+| Mabli Softvoice | Nullborn field commander, psy-war, keeps the Many-Mouthed | A voice only at the Starhold attack; the final battle |
+| Jabari Kestrane, the Name-Taker | Nullborn field commander, hero hunters | A ledger chronicle; the final battle |
+| Mandla the Gatebound | Nullborn field commander, holds Ashveil Hold | Take Back the Walls (boss) |
+| The Weeded One (rumour) | Unconfirmed, Windward Reaches | The Reaches story (with The Elderwood Arrives) |
+| The Wick-Taker (rumour) | Unconfirmed, Windward Reaches | Hints in any Rock's Five chronicle; a Reaches arc |
+| The Quiet Guest (rumour) | Unconfirmed, Jade Coast | Shen Wuyan's story (Karvossan War Act 2); a Jade Coast arc |
+| The Struck Name (rumour) | Unconfirmed, Tidewater waters | Not planned (a chart in any sea story) |
+| The Deep Caller (rumour) | Unconfirmed, seas off the Nullborn Empire | The Reefborn alliance story (not planned) |
+| Void Mutts | Nullborn beasts, released in waves at the start of a battle | Take Back the Outer Ring (first use); any later Void war arc (The Elderwood Arrives, the Starhold attack) |
+| Gloom Screechers | Nullborn beasts, scream breaks lanterns | With the Void Mutts; best at night (Take Back the Outer Ring, the Starhold attack) |
+| **Allied units** | | |
+| Dune Kite Riders | Karath flying regiment (unit wiki `karath-dune-kite-riders`) | A Zharak-front arc with Bahadur's fight (not planned) |
+| The Starstone Guard (no unit card yet) | Starhold's wall-and-gate company, Bálint commands | Cameo on Starhold's walls at The Wedding (midsummer 1060); main role in the Starhold attack |
+| **Dummy Legends** | | |
+| Bálint Orvecz | Castellan of the Starstone Guard, Starhold | The Wedding (cameo); the Starhold attack (lead) |
+| Rin Blackreed, the Last Pit-Sister | Nodar's former pupil, wants him dead | Introduce before the Starhold attack (a free-standing chronicle); fights Nodar there |
+| Bahadur Qassar, the Red Hand | Vizier Nessa Korrath's bodyguard and executioner | A Zharak-front arc (not planned); the Tariq reveal can come earlier in any Starhold chronicle |
+| Haruka Velisandre | Moon elf rune-binder, the Arcanum | Free-standing chronicle at midsummer 1060 (Pip leaves, the blank page opens) |
+| Keoni Slowstone | Tortoise beastkin from the Windward Reaches, knows Prof. Sonku | Any Reaches trip (not planned); knows what the Crescent Warden is |
+| Florencia Dathorin, the Scarlet Knight | Mardovan Dathorin's runaway daughter (comedy) | *The Last Fare* (late summer 1060): she tries to join the all-women company |
+| Ligaya Brightladle (+ Lady Trufflebelly) | Road cook | *The Last Fare* or *The Ice Carts* (road stories) |
+| Anselmo Pardal | Bird-seller of the Kingdom's Roads | *The Ice Carts* or *Beacon Night* |
+| Efua Redbrush | Fox beastkin, the Vixen's Tap, Goldgate; bounty board | Karvossan War (Goldgate harbour side) or free-standing; Rin could take a bounty from her board |
+| Shen Wuyan, the Grave-Wheel | Jade Coast tomb-warden | Karvossan War Act 2 (follows stolen grave goods to Saltmere) |
+| **Bestiary** | | |
+| Skullmantle (S) | Heart of the Greywood | The Elderwood Arrives (spring 1061) |
+| The Crescent Warden (SS) | Windward Reaches, unconfirmed | With Keoni on a Reaches trip (not planned) |
+| Fourfist (A) | Golden Coast pits | Rin's or Nodar's backstory (escaped the night Nodar was freed) |
+| Rimequill (A) | The Frostrun | *The Ice Carts* if the road goes north; else not planned |
+| Ribgrazer (B) | The Bone Reach | Not planned |
+| Dune Kite (B) | Singing Dunes | With the Dune Kite Riders |
+
+## 1c. Cards made 2026-11-28 → 12-03 that no story has used yet (checked 2026-12-04)
+
+Every other card made in those days has already appeared (APPEARANCES.md) or is listed in section 1. Arcs are [Suggested] unless the vault already says so.
+
+| Card | Kind / where | Arc |
+|---|---|---|
+| Aranyak | Vanari Solo Legend, Kneeling Titan, Thunder Steps | *Walk North* (vault §0f, already planned) |
+| Sarang | Vanari Solo Legend, Storm Galleries guide | *Walk North* (vault §0f, already planned) |
+| Shrinkhal | Vanari Solo Legend, the Chained Warrior | A rumour until Take Back the Outer Ring (spring 1061), where he holds the third Titan (vault §0f) |
+| Graveplate Orcs | Nullborn, breach defence (ex-orc gate guards) | Take Back the Outer Ring: they hold the breach |
+| Sumpkin Lamplifters | Nullborn ratfolk, drain wards from culverts | Take Back the Outer Ring, underground phase (the tunnel bells) |
+| Northern Slingers | 2nd Field Army, first-strike slingers | The Rout She Walked Out Of (2nd/4th Army) |
+| Southern Slingers | 5th Field Army, Saddlestone | Get-ready Part 2; Khulan's Raid |
+| Jorgen Skarde · Selim Aydın · Stavros Kallis | Dummy Legends | Get-ready Part 2 (vault §0s, user 2026-12-02) |
+| Akosua Boateng | Grass-Captain, the Grasswatch | Get-ready Part 2; Khulan's Raid |
+| Jurgis Valaitis | Sand-Captain, Sandwake Riders, the dunes fort | Get-ready Part 2; the Zharak-front arc with Bahadur |
+| Enkhjin Batsaikhan | Captain, the Cairn Riders | Khulan's Raid (they see it coming) |
+| Uzma Qureshi | Captain, the Pale Dust Company | Get-ready Part 2 (Voidbane, Veilmarsh) |
+| Hyun-woo Baek · Ugo Ferrante · Xochitl Ibarra | 5th Field Army lancers, mages, healers | Get-ready Part 2; Khulan's Raid |
+| Wulan Santoso | Sunwatch Aerie, Skywarden Corps (5th) | Get-ready Part 2; Khulan's Raid |
+| Ofa Taufa | Captain, the Low Tide Company | The Silver Isle War (a Southern Continent landing) |
+| Bellthroat (A, bestiary) | Lumenfield frontier watchtowers | Bálint Orvecz's backstory (20 years hunting them) |
+| Gallhorn (C, bestiary) | Greenveil marshes | *Walk North* (sets out from Greenveil) or The Elderwood Arrives |
+| Kilnback (B, bestiary) | Old brick kilns outside Forgehaven | Not planned |
+
 ## 2. Unique units — the ones nobody else in the world has
 
 | Unit | Appeared | Its limelight |
@@ -59,7 +135,7 @@ Ironveil Trebuchet Battery, Rampart — Siege Tower Division, Groundbreaker — 
 | Bowmen of the Last Hollow | never | The Kessrin raid — the only unit Kael exempted from melee |
 | The Grey Rite | twice | Take It Alive |
 | The Unbroken Line | once | The Kessrin raid — the Long Gallop veterans on open grass again |
-| The Longmark | twice | When the Thread Breaks ✅ (blinded the Bonecage Cyclops) |
+| The Longmark | 3 times | When the Thread Breaks ✅ (blinded the Bonecage Cyclops); The Short Night ✅ (Kwasi and Zaid, the frigate forecastle) |
 | Warband of the Dawnplate | never | Founded in The Rout She Walked Out Of |
 | Drakekin Pyromancers | never | The Kessrin raid — fire in the Long Grass |
 | The Skyspear Valkyries | never | Zharak Crossing — the free company at the highest bid |
@@ -81,17 +157,23 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 
 | Unit | Times | Chronicles |
 |---|---|---|
+| Lanthorn Squadron | 1 | The Short Night (first in through the fog; Commodore Taavi Saar) |
+| Sealstone Harbor Watch | 1 | The Short Night (chain up, sank a raider at Skerrow) |
+| The Doomcleavers | 1 | The Short Night (Assay House yard; Fosho Tanachi wounded) |
+| The Tideguard | 2 | The Yard; The Short Night |
+| The Gold Quay Guard | 2 | The Yard; The Short Night |
+| Skeleton Infantry · Revenant Knights · Sable Bone Chariots · Arch-Necromancer's Undead Guard | 2 | The Night Ironpass Lost Its Walls; The Short Night (the Sea Road, the ridge road; Sir Obinna Greyne) |
 | Arcane Cannon Corps — Vaelmark | 18 | The Twelve; The Verse Oren Kept; The Orchestra That Got Off at the Wrong Stop; A Rail Through Winter; What the Grandmothers Say; The Girl Who Sang to the Grid; The Lantern and the Lens; Grond and the Skybridges … |
-| The Dawnguard | 16 | Two at Once; The War of the Long Gallop; The Orchard; The Girl at the Gate; The Twilight War; The Gate; The Five Thrones War; Lowmere, Again … |
+| The Dawnguard | 17 | Two at Once; The War of the Long Gallop; The Orchard; The Girl at the Gate; The Twilight War; The Gate; The Five Thrones War; Lowmere, Again …; The Short Night |
 | White Capuchin — Bob Vale | 13 | The Trial of the Eleven; The Invisible Threads; The Portrait of Nyx Ravel; Three Days in a Tent; The Five Thrones War; The Naval Expansion Doctrine; The Giants of Varathos; The Siege of Vael'Dorum … |
-| Dawnfleet | 10 | The King Under the Reef; The Five Thrones War; The Naval Expansion Doctrine; The Crossing That Changed the Map; The Giants of Varathos; The Siege of Vael'Dorum; Forty Sails; The Tower of Twenty … |
+| Dawnfleet | 11 | The King Under the Reef; The Five Thrones War; The Naval Expansion Doctrine; The Crossing That Changed the Map; The Giants of Varathos; The Siege of Vael'Dorum; Forty Sails; The Tower of Twenty …; The Short Night |
 | Ironwall | 9 | The Twilight War; The Five Thrones War; The Ironbreaker Incident; Lowmere, Again; The Siege of Vael'Dorum; The Long Winter; The Silent Games; The Tower of Twenty … |
 | Caedran Morveil | 9 | The War of the Long Gallop; The Girl at the Gate; The Twilight War; The Gate; The Grove; The Aerune Depths; Lowmere, Again; The Long Winter … |
 | Stormriders | 8 | A Wing-Length; The Five Thrones War; The Ironbreaker Incident; The Ashen Throne War; The Long Winter; The Iron Star Open; The Silent Games; The Crown's Shadow |
 | Null Blades | 8 | The Ashen Throne War; The Smell of Ash; Lowmere, Again; The Siege of Vael'Dorum; Forty Sails; The Silent Games; The Tower of Twenty; The Shadow Court |
 | Elyndra Valeheart | 8 | The War of the Long Gallop; The Twilight War; The Gate; The Grove; The Aerune Depths; Lowmere, Again; The Long Winter; The Crown's Shadow |
 | Iron Tide | 8 | The Twelve; The Second Ashen Passage War; Cain's Birthday; The Iron Sermon; The Factory Shot; The Siege of Vael'Dorum; Forty Sails; The Havenfire Roll |
-| Black Charge | 6 | The Night Ride; The Twilight War; The Five Thrones War; The Giants of Varathos; Lowmere, Again; The Crown's Shadow |
+| Black Charge | 7 | The Night Ride; The Twilight War; The Five Thrones War; The Giants of Varathos; Lowmere, Again; The Crown's Shadow; The Short Night |
 | Silver Swan Pursuit Riders — South | 6 | The Unicorn in the Dark; The March of the North; The Naval Expansion Doctrine; The Crossing That Changed the Map; The Siege of Vael'Dorum; Forty Sails |
 | Silver Swan Command & Signal — South | 6 | The Unicorn in the Dark; The March of the North; The Naval Expansion Doctrine; The Crossing That Changed the Map; The Siege of Vael'Dorum; Forty Sails |
 | Mercy Riders | 6 | Lowmere, Again; The Siege of Vael'Dorum; The Long Winter; The Iron Star Open; Three Minutes on the Thaw Run; The Crown's Shadow |
@@ -115,8 +197,8 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Brak Graymaw | 3 | The Rings of Dorun Graymaw; The Sixth Ring; The Silent Games |
 | Stonethrow Corps | 3 | Two at Once; The Long Winter; Two Walls |
 | Pavise Shield Corps | 3 | The Twilight War; The Siege of Vael'Dorum; The Iron Star Open |
-| Tidebreaker Corps | 3 | Forty Sails; The Tower of Twenty; The Crown's Shadow |
-| Moonfang Pack | 3 | The Twilight War; The Iron Star Open; Starborn's World Tour |
+| Tidebreaker Corps | 4 | Forty Sails; The Tower of Twenty; The Crown's Shadow; The Short Night |
+| Moonfang Pack | 4 | The Twilight War; The Iron Star Open; Starborn's World Tour; The Short Night |
 | Black Bastions | 2 | Lowmere, Again; The Siege of Vael'Dorum |
 | The Silver Shields | 2 | Lowmere, Again; The Siege of Vael'Dorum |
 | The Frostcleave Guardian | 2 | The Aerune Depths; The Long Winter |
@@ -139,15 +221,15 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Bastion Fang Division | 2 | The Long Winter; The Silent Games |
 | The Wrought | 2 | The Twelve; The Siege of Vael'Dorum |
 | Arcanum Tidewatch | 2 | Forty Sails; The Tower of Twenty |
-| Swiftwake Scouts | 2 | Forty Sails; The Tower of Twenty |
-| The Ebon Shieldwall | 2 | The Twilight War; Starborn's World Tour |
-| The Sanguine Lancers | 2 | The Twilight War; Starborn's World Tour |
+| Swiftwake Scouts | 3 | Forty Sails; The Tower of Twenty; The Short Night |
+| The Ebon Shieldwall | 3 | The Twilight War; Starborn's World Tour; The Short Night |
+| The Sanguine Lancers | 3 | The Twilight War; Starborn's World Tour; The Short Night |
 | The Undying Colors | 3 | Lowmere, Again; The Siege of Vael'Dorum; When the Thread Breaks (origin told) |
 | Apothecary Corps | 2 | The Unicorn in the Dark; Lowmere, Again |
 | Titanbreaker Crews | 2 | The Winter Council (ordered); The Yard (first drills fail, Rayden plays the Titan, pinned four seconds); half-ready test at the outer-ring retake, spring 1061 |
 | The Fort Titan Battery | 1 | The Winter Council (as "the fort battery"; first fired at the outer-ring retake, spring 1061) |
 | Stonemark Bulwark | 1 | The Silent Games |
-| The Oath-Axes | 1 | Lowmere, Again |
+| The Oath-Axes | 2 | Lowmere, Again; The Short Night |
 | The Stormreach Guardian | 1 | The Aerune Depths |
 | The Stoneward Guardian | 1 | The Aerune Depths |
 | The Magmafall Guardian | 1 | The Aerune Depths |
@@ -155,11 +237,11 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | The Ember Company | 1 | Lowmere, Again |
 | Coldmarch Ironline | 1 | Lowmere, Again |
 | Mountain Skirmishers | 1 | The Long Winter |
-| The Reedwalkers | 1 | The Siege of Vael'Dorum |
+| The Reedwalkers | 2 | The Siege of Vael'Dorum; The Short Night |
 | The Warbreakers | 2 | The Five Thrones War; Two Hours on the Left |
 | IceBreakers | 1 | The Long Winter |
 | The Ashrunners | 1 | The Second Ashen Passage War |
-| Hammerguard — Shieldline | 1 | Lowmere, Again |
+| Hammerguard — Shieldline | 2 | Lowmere, Again; The Short Night |
 | The Shields of Lumenfield | 1 | The Wedding Nobody Announced |
 | Vanari TreeRunners | 1 | The Kneeling Titan |
 | The Longmark | 1 | The Factory Shot |
@@ -185,7 +267,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Holy Knights — Exorcist Knights | 2 | The Long Winter; The Yard (escort Levan to Sancthaven); full Void scene due in get-ready part two |
 | Holy Knights — Saintguard | 1 | The Crown's Shadow |
 | The Dusk Corps | 1 | The Crown's Shadow |
-| The Crown Shadows | 1 | The Silent Games |
+| The Crown Shadows | 2 | The Silent Games; The Short Night |
 | Ranger Companies | 1 | The Long Winter |
 | The Ironpack | 1 | The Siege of Vael'Dorum |
 | Bjorr Runebane | 1 | Worldsplitter |
@@ -203,9 +285,9 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Marine Boarding Corps | 1 | Forty Sails |
 | Cinderwake Fireships | 1 | Forty Sails |
 | Stormcaller Bombards | 1 | Forty Sails |
-| Revenant Knights | 1 | The Siege of Vael'Dorum |
-| The Nightlance Cohort | 1 | The Twilight War |
-| Duskbow Corps | 1 | The Twilight War |
+| Revenant Knights | 2 | The Siege of Vael'Dorum; The Short Night |
+| The Nightlance Cohort | 2 | The Twilight War; The Short Night |
+| Duskbow Corps | 2 | The Twilight War; The Short Night |
 | The Shadow Court | 1 | The Shadow Court |
 | Veil Hunters | 1 | The Long Winter |
 | Veil Seers | 1 | The Long Winter |

@@ -1,7 +1,7 @@
 STARHAVEN — CHARACTER PORTRAIT PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 60   (finished so far: 440)
+Still to generate: 0   (finished so far: 460)
 
 HOW TO USE
 - Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). In Grok pick the portrait / 2:3 aspect.
@@ -15,3 +15,23 @@ Photorealistic dark-fantasy character portrait, cinematic film still, desaturate
 ########################################################################
 ## NEW CHARACTERS
 #######################################################################
+
+=== Mircea Draganov (Harbour Lord of Karvossa, Known Enemies) ===
+Save as: starhaven_chars_image/mircea-draganov.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a vampire lord in his apparent forties, broad and heavy-set, close-cropped black hair going grey at the temples, a short dark beard, pale skin with a faint grey cast, heavy-lidded amused garnet eyes. He wears a long dark-green and black merchant-lord coat with a high collar, black-iron harbour-master keys on a chain at his belt and many rings. He stands on a stone quay at twilight, black-sailed ships behind him. Magic: rune lamps glowing along the harbour wall, and a faint red glint moving in his signet ring as if something inside it were awake.
+
+=== Dobrava (alpha of the Moonfang Pack, Karvossa) ===
+Save as: starhaven_chars_image/dobrava-werewolf.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a huge grey female werewolf in upright bipedal form, broad-shouldered and heavy, with a wolf head and long humanoid arms ending in clawed hands, a white scar across her muzzle, her left ear torn and folded down, thick wet grey fur, pale amber eyes, fresh blood on her shoulder, wearing worn Moonfang leather straps and crimson cloth, standing on wet black rock at the mouth of an old mine tunnel at night. Other wolves out of focus in the dark behind her. Magic: a shuttered rune lamp beside her burning strangely dim, its light thinning into the tunnel as if something down there were drinking it.
+
+=== Vukasin (alpha of the Hollowfang, captured) ===
+Save as: starhaven_chars_image/vukasin-werewolf.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a huge black-furred bipedal werewolf, heavier than most of his kind, with a grey wolf muzzle, broad humanoid shoulders and clawed hands, heavy scars across the chest, a crushed foreleg and broken ribs bound in dirty linen, sitting chained on the stone floor of a cellar with iron rings in the walls. Yellow eyes, proud, beaten and calm. Magic: faint pale runes glowing on the iron chain links where they bind him.
+
+=== Taavi Saar (Commodore of the Lanthorn Squadron) ===
+Save as: starhaven_chars_image/taavisaar.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a 52-year-old human naval commodore, lean and weathered, light brown skin, grey stubble, short grey hair, fresh burn scars down the left side of his face and neck, in a dark blue Dawnfleet coat with brass buttons and a salt-stained collar, a cutlass at his hip, standing at the rail of a frigate at night in thick fog. Magic: a bright rune-lamp burning steady on the mast behind him in the wind, and seven more small lamp-lights like stars in the fog beyond.

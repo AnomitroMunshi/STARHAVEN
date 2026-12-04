@@ -1,10 +1,40 @@
 STARHAVEN — BESTIARY IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 0
+Still to generate: 6
 
 HOW TO USE
 - Size: 1536 x 1024, landscape 3:2.
 - Save each image as JPG into  starhaven_bestiary/  with the exact file name after "Save as".
   The wiki's Compendium > Bestiary tab already points at these files.
+
+=== Ribgrazer ===
+Save as: starhaven_bestiary/ribgrazer.jpg
+PROMPT:
+Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A shaggy blue-grey grazer bigger than a bull, with two long tusks that curve forward like scythes and short horns above, grinding at the white rib of a dead dragon in a valley of giant bones beyond the Wardspan, snow on the ground.
+
+=== Fourfist ===
+Save as: starhaven_bestiary/fourfist.jpg
+PROMPT:
+Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A four-armed black ape heavier than a war horse, frayed pit ropes knotted round its body and a tally cut into one shoulder, smashing a bronze bell on a cliff above an empty fighting pit at night.
+
+=== Rimequill ===
+Save as: starhaven_bestiary/rimequill.jpg
+PROMPT:
+Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A low, heavy beast covered in spear-long quills of clear ice over a dark hide, jaw full of white teeth, shaking its back and throwing frozen quills across a white plain beyond the Wardspan.
+
+=== Dune Kite ===
+Save as: starhaven_bestiary/dunekite.jpg
+PROMPT:
+Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A gold-brown sand ray as wide as a cart, with a long barbed tail and a row of small dark eyes along the front of its wings, gliding low over the Singing Dunes on hot wind with sand streaming behind it.
+
+=== The Crescent Warden ===
+Save as: starhaven_bestiary/thecrescentwarden.jpg
+PROMPT:
+Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A figure as tall as three men with glossy black hide veined in blue light, golden crescent horns and a spotless white waist-cloth, holding a great axe, standing on a stone landing under ruined towers that float above a far-eastern shore. Seen from the deck of a passing ship.
+
+=== Skullmantle ===
+Save as: starhaven_bestiary/skullmantle.jpg
+PROMPT:
+Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A wolf-shaped giant three times a man's height, walking upright, bark-black fur growing in hard scales, its face a bare wolf skull with red eyes deep in the sockets, standing among huge ancient trees in the dark heart of the Greywood.
 
