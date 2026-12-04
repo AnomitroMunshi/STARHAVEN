@@ -838,6 +838,7 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 
 | Name | Story |
 |---|---|
+| Dinara Nurlan | The Short Night — Mage-Captain, Ninth Sky Battlemages (beat a rebel blood-mage) |
 | Ifeoma | The Short Night — windlass-keeper's daughter, 11, Skerrow |
 | Chidinma | The Short Night — Ifeoma's mother, weigh-clerk, Concession Assay House |
 | Kasimir Lenhart | The Short Night — captain, Ebon Shieldwall (dies) |

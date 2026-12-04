@@ -7,7 +7,7 @@ Audited 2026-11-24 against all 376 unit cards in the unit wiki (13 rival cards l
 
 ## 1. Never appeared — the arc that gives each its moment
 
-**Karvossan War, Act 1 (the Sable Isles, summer 1060)** — ✅ written 2026-12-04 (`the-short-night`). First appearances: Lanthorn Squadron, Sealstone Harbor Watch, The Doomcleavers. Also used: the Crimson Court five, Dawnguard, Black Charge, Crown Shadows, Hammerguard Shieldline, Oath-Axes, Longmark, Reedwalkers, Swiftwake Scouts, Tidebreaker Corps, Tideguard, Gold Quay Guard, and Sorvane's Skeleton Infantry, Revenant Knights, Bone Chariots and Undead Guard. Left for Act 2: Saltmere's fleet, Preserved Dead Legions, Shen Wuyan, Efua Redbrush. The Marine Boarding Corps is Thalassian, so the Tidebreakers boarded instead.
+**Karvossan War, Act 1 (the Sable Isles, summer 1060)** — ✅ written 2026-12-04 (`the-short-night`). First appearances: Lanthorn Squadron, Sealstone Harbor Watch, The Doomcleavers. Also used: Ashen Guard Combat Healers and Mercy Riders, a Grey Rite Vigil Cell (checked the miners out of the Old Shafts), a half-company of Ninth Sky Battlemages / Countermages (the fire-pot ward; Dinara Nurlan's duel), the Crimson Court five, Dawnguard, Black Charge, Crown Shadows, Hammerguard Shieldline, Oath-Axes, Longmark, Reedwalkers, Swiftwake Scouts, Tidebreaker Corps, Tideguard, Gold Quay Guard, and Sorvane's Skeleton Infantry, Revenant Knights, Bone Chariots and Undead Guard. Left for Act 2: Saltmere's fleet, Preserved Dead Legions, Shen Wuyan, Efua Redbrush. The Marine Boarding Corps is Thalassian, so the Tidebreakers boarded instead.
 
 **When the Thread Breaks (Greypeak, north-west)** — ✅ written 2026-11-27 (`when-the-thread-breaks`). All below now appear except the four marked ⏭ (they do not fit Greypeak; move them to a later arc).  
 Blackfang Shieldguards, Red-Skinned Troll Tribe, Avalanche Breakers, Ogre Brutes, Hyena Riders, Bull War Riders, Half-Orc Barbarians, Blue Skinned Orc Clan, Redspire Clan, Ancestor Guard, Mountain Berserkers, Ashpaw Volunteers, Goblin Skirmishers & Archers, Hobgoblin Warbow Corps, Goblin Ambush Crossbows, Stonefang Shamans, Kraag Half-Ear, Vurd Shatterknee, Hammerers, Longbeards (Stonemark), Quarrelers, Thunderers, Kuku Gunriders, Mountain Engineers, Ironfort War Wagons, Gram Stons, ⏭ Vanari Elites, ⏭ Beastmen Berserkers of the East, The Thread-Runners, Vale's Voice, Projection Crystal Relay Operators, Rhoswen Halloway, War Hyena, Ironhorn War Bull, War Boar, ⏭ War Bear, The Gauntlet Army, ⏭ Snowtusk War Elk
@@ -176,7 +176,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Black Charge | 7 | The Night Ride; The Twilight War; The Five Thrones War; The Giants of Varathos; Lowmere, Again; The Crown's Shadow; The Short Night |
 | Silver Swan Pursuit Riders — South | 6 | The Unicorn in the Dark; The March of the North; The Naval Expansion Doctrine; The Crossing That Changed the Map; The Siege of Vael'Dorum; Forty Sails |
 | Silver Swan Command & Signal — South | 6 | The Unicorn in the Dark; The March of the North; The Naval Expansion Doctrine; The Crossing That Changed the Map; The Siege of Vael'Dorum; Forty Sails |
-| Mercy Riders | 6 | Lowmere, Again; The Siege of Vael'Dorum; The Long Winter; The Iron Star Open; Three Minutes on the Thaw Run; The Crown's Shadow |
+| Mercy Riders | 7 | Lowmere, Again; The Siege of Vael'Dorum; The Long Winter; The Iron Star Open; Three Minutes on the Thaw Run; The Crown's Shadow; The Short Night |
 | Torak | 6 | The Twilight War; The Torak Anomaly; The Siege of Vael'Dorum; Forty Sails; The Iron Star Open; The Crown's Shadow |
 | Pyrewing | 7 | The Birth of Pyrewing; The Siege of Vael'Dorum; The Long Winter; The Iron Star Open; The Havenfire Roll; The Tower of Twenty; The Crown's Shadow |
 | Zephyros | 6 | Lowmere, Again; The Siege of Vael'Dorum; The Long Winter; The Iron Star Open; The Silent Games; The Crown's Shadow |
@@ -209,7 +209,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | The Kodandin | 2 | The March of the North; The Long Winter |
 | Iron Reavers | 2 | The Second Ashen Passage War; The Ashen Throne War |
 | Highfold Mercy | 2 | The Long Winter; Three Minutes on the Thaw Run |
-| The Grey Rite | 2 | The Long Winter; Forty Sails |
+| The Grey Rite | 3 | The Long Winter; Forty Sails; The Short Night |
 | The Runebreakers | 3 | The Second Ashen Passage War; The Five Thrones War; When the Thread Breaks |
 | Holy Knights — Dawn Templars | 2 | The Long Winter; The Crown's Shadow |
 | Yami Holloway | 2 | The Twice-Returned; The Siege of Vael'Dorum |
@@ -262,7 +262,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Skyhammer | 1 | The Siege of Vael'Dorum |
 | The Ironwhirl Squadron | 1 | The Silent Games |
 | Ashen Battle Wardens | 1 | The Long Winter |
-| Combat Healers | 1 | The Long Winter |
+| Combat Healers | 2 | The Long Winter; The Short Night |
 | Hollow Order | 1 | The Long Winter |
 | Holy Knights — Exorcist Knights | 2 | The Long Winter; The Yard (escort Levan to Sancthaven); full Void scene due in get-ready part two |
 | Holy Knights — Saintguard | 1 | The Crown's Shadow |

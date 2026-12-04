@@ -45,6 +45,7 @@ In the hand-off, say how each item is covered, and say plainly which ones a stor
 4. **Choose armies deliberately.** Don't default to the Eleven's personal armies. Use Rayden's forces, Rhegar's Command units, the field armies, garrisons, artillery, navy, the Grey Rite, the Ashen Guard… and say in the story why that force was sent.
 5. **Unit sizes:** a unit's wiki total is its paper strength. Abroad, units go as detachments unless it's a large-scale war abroad. At home they can fight at full strength. Honour guards, bodyguards and hired companies go whole.
 6. **Battles at a fort:** read its Atlas card (population, military) and every unit stationed there. Every army there must appear, or the story says why not.
+6b. **Healers, mages and Void units always go (user, 2026-12-04; Winter Council order Six).** Every war and every army sent out takes three things: mage-healers and medics (Ashen Guard Combat Healers, Mercy Riders, field surgeons, or the army's own Field Healers); battlemages (the field army's own mage company, under Dael Ashe's exams, or from the heavy reserve: Ninth Sky Battlemages, Kai's Arcane Artillery Corps); and a Void-specialist unit (a Grey Rite Vigil Cell, Runebreakers, Veil Hunters, Ashen Exorcists, whichever fits). Give each a scene and say why that one was picked. The mages' first cast is defensive.
 7. **Respect doctrine limits.** For example, the Guardians wake once, against a single target.
 8. **Solo legends:** use several, each matched to the enemy their kit counters.
 9. **Use the setting:** real Atlas places, terrain, weather and landmarks. Check the map first (see §8).
@@ -71,6 +72,7 @@ In the hand-off, say how each item is covered, and say plainly which ones a stor
 ## 6. Characters and peoples
 
 - **Pronouns:** check the card (and the portrait) before writing. Nyx Ravel and Sorvane Nullis are he. Aruksha and Kaalahi are she. Renzo Fal is she.
+- **Vampires and werewolves are hard to kill (user, 2026-12-04):** ordinary wounds close in a breath. They die to silver, beheading, the heart, fire, or (vampires only) the sun. Starhaven soldiers who fight them carry silver: bolts, rounds, washed blades, studded hammers. Karvossa's own weapons are silver-free, so Starhaven's silver stays on its own side of a shared line.
 - **Dwarves are warriors:** rune-forged plate, named rune weapons, lords fight at the front, oaths, grudges, shield-walls, gyrocopters and guns. Use Warhammer III archetypes only, never its names. **Women dwarves have no beards.**
 - **Races by place:** read the Compendium → Peoples → "Who lives where" table before image prompts. The kingdom is mixed, so no all-human casts.
 - **Magic is everyday:** give places and scenes a natural touch of magic (mana lamps, rune doors, mages at ordinary jobs). "Magic and science, but medieval": iron, brass, stone, runes, crystal, never modern-looking.
