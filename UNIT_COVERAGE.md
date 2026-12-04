@@ -7,7 +7,7 @@ Audited 2026-11-24 against all 376 unit cards in the unit wiki (13 rival cards l
 
 ## 1. Never appeared — the arc that gives each its moment
 
-**Karvossan War, Act 1 (the Sable Isles, summer 1060)** — ✅ written 2026-12-04 (`the-short-night`). First appearances: Lanthorn Squadron, Sealstone Harbor Watch, The Doomcleavers. Also used: Ashen Guard Combat Healers and Mercy Riders, a Grey Rite Vigil Cell (checked the miners out of the Old Shafts), a half-company of Ninth Sky Battlemages / Countermages (the fire-pot ward; Dinara Nurlan's duel), the Crimson Court five, Dawnguard, Black Charge, Crown Shadows, Hammerguard Shieldline, Oath-Axes, Longmark, Reedwalkers, Swiftwake Scouts, Tidebreaker Corps, Tideguard, Gold Quay Guard, and Sorvane's Skeleton Infantry, Revenant Knights, Bone Chariots and Undead Guard. Left for Act 2: Saltmere's fleet, Preserved Dead Legions, Shen Wuyan, Efua Redbrush. The Marine Boarding Corps is Thalassian, so the Tidebreakers boarded instead.
+**Karvossan War, Act 1 (the Sable Isles, summer 1060)** — ✅ written 2026-12-04 (`the-short-night`). First appearances: Lanthorn Squadron, Sealstone Harbor Watch, The Doomcleavers. Also used: Ashen Guard Combat Healers and Mercy Riders, a Grey Rite Vigil Cell (checked the miners out of the Old Shafts), Rhegar's own Drakekin Pyromancers (first appearance: pulled the fire out of the fire-pots, burned the blood-mage) and Runebreaker Null-Hunters (Dinara Nurlan's duel), the Crimson Court five, Dawnguard, Black Charge, Crown Shadows, Hammerguard Shieldline, Oath-Axes, Longmark, Reedwalkers, Swiftwake Scouts, Tidebreaker Corps, Tideguard, Gold Quay Guard, and Sorvane's Skeleton Infantry, Revenant Knights, Bone Chariots and Undead Guard. Left for Act 2: Saltmere's fleet, Preserved Dead Legions, Shen Wuyan, Efua Redbrush. The Marine Boarding Corps is Thalassian, so the Tidebreakers boarded instead.
 
 **When the Thread Breaks (Greypeak, north-west)** — ✅ written 2026-11-27 (`when-the-thread-breaks`). All below now appear except the four marked ⏭ (they do not fit Greypeak; move them to a later arc).  
 Blackfang Shieldguards, Red-Skinned Troll Tribe, Avalanche Breakers, Ogre Brutes, Hyena Riders, Bull War Riders, Half-Orc Barbarians, Blue Skinned Orc Clan, Redspire Clan, Ancestor Guard, Mountain Berserkers, Ashpaw Volunteers, Goblin Skirmishers & Archers, Hobgoblin Warbow Corps, Goblin Ambush Crossbows, Stonefang Shamans, Kraag Half-Ear, Vurd Shatterknee, Hammerers, Longbeards (Stonemark), Quarrelers, Thunderers, Kuku Gunriders, Mountain Engineers, Ironfort War Wagons, Gram Stons, ⏭ Vanari Elites, ⏭ Beastmen Berserkers of the East, The Thread-Runners, Vale's Voice, Projection Crystal Relay Operators, Rhoswen Halloway, War Hyena, Ironhorn War Bull, War Boar, ⏭ War Bear, The Gauntlet Army, ⏭ Snowtusk War Elk
@@ -117,6 +117,21 @@ Every other card made in those days has already appeared (APPEARANCES.md) or is 
 | Gallhorn (C, bestiary) | Greenveil marshes | *Walk North* (sets out from Greenveil) or The Elderwood Arrives |
 | Kilnback (B, bestiary) | Old brick kilns outside Forgehaven | Not planned |
 
+## 1d. Cards from The Short Night (2026-12-04): first used there, next arc
+
+Arcs are [Suggested] unless the vault says so.
+
+| Card | Kind / where | Next arc |
+|---|---|---|
+| Mircea Draganov | Known Enemies, Karvossan harbour lord (passed the Velmora crystal) | Karvossan War Act 2: judged at the Crimson Court (vault row 8) |
+| Orevessa Vhalcenne | Known Enemies, Karvossan Political Lord, clean on paper | Karvossan War Act 2 (survives, smiling); later Karvossan politics |
+| Thyrandel Qorvashi | Known Enemies, Karvossan Military Commander, Fordhook | Karvossan War Act 2: last sea battle, yields to Ilyana |
+| Vukasin | Known Enemies (captured), Hollowfang alpha | Karvossan War Act 2: Ilyana's judgment |
+| Dobrava | Allied Nations, Moonfang Pack alpha | The Wedding (honour guard); Karvossan War Act 2 |
+| Qalvior Dalverin | Allied Nations, Karvossan outrider on a lion | Karvossan War Act 2 (the convoy raids) |
+| Taavi Saar | Commander, Lanthorn Squadron, Skerrow | Karvossan War Act 2 (gold convoys, with Saltmere's fleet) |
+| Dinara Nurlan | Known Names, Null-Hunter captain (Runebreakers) | Any arc with enemy casters: Take Back the Outer Ring (Nullborn casters), the Starhold attack |
+
 ## 2. Unique units — the ones nobody else in the world has
 
 | Unit | Appeared | Its limelight |
@@ -137,7 +152,7 @@ Every other card made in those days has already appeared (APPEARANCES.md) or is 
 | The Unbroken Line | once | The Kessrin raid — the Long Gallop veterans on open grass again |
 | The Longmark | 3 times | When the Thread Breaks ✅ (blinded the Bonecage Cyclops); The Short Night ✅ (Kwasi and Zaid, the frigate forecastle) |
 | Warband of the Dawnplate | never | Founded in The Rout She Walked Out Of |
-| Drakekin Pyromancers | never | The Kessrin raid — fire in the Long Grass |
+| Drakekin Pyromancers | once | The Short Night ✅ (fire-pots, the blood-mage); the Kessrin raid — fire in the Long Grass |
 | The Skyspear Valkyries | never | Zharak Crossing — the free company at the highest bid |
 | Sable Conclave undead | once | The night siege of Ironpass — Sorvane's dead that need no light |
 
@@ -210,7 +225,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Iron Reavers | 2 | The Second Ashen Passage War; The Ashen Throne War |
 | Highfold Mercy | 2 | The Long Winter; Three Minutes on the Thaw Run |
 | The Grey Rite | 3 | The Long Winter; Forty Sails; The Short Night |
-| The Runebreakers | 3 | The Second Ashen Passage War; The Five Thrones War; When the Thread Breaks |
+| The Runebreakers | 4 | The Second Ashen Passage War; The Five Thrones War; When the Thread Breaks; The Short Night (Null-Hunters) |
 | Holy Knights — Dawn Templars | 2 | The Long Winter; The Crown's Shadow |
 | Yami Holloway | 2 | The Twice-Returned; The Siege of Vael'Dorum |
 | Mirova | 2 | The Smell of Ash; The Siege of Vael'Dorum |
