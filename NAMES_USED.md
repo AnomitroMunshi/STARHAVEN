@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-821 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+822 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -164,6 +164,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Dessa Marrow | card: Commander |
 | Deven Ashkari | card: Guild & Citizens, Atlas keeper |
 | Dilnoza Vantreth | card: Commander |
+| Dinara Nurlan | card: Known Names |
 | Direct Reserve | unit commander |
 | Distributed Pool | unit commander |
 | Dmitri Tinhammer | card: Guild & Citizens, Atlas keeper |
@@ -838,7 +839,6 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 
 | Name | Story |
 |---|---|
-| Dinara Nurlan | The Short Night — Mage-Captain, Ninth Sky Battlemages (beat a rebel blood-mage) |
 | Ifeoma | The Short Night — windlass-keeper's daughter, 11, Skerrow |
 | Chidinma | The Short Night — Ifeoma's mother, weigh-clerk, Concession Assay House |
 | Kasimir Lenhart | The Short Night — captain, Ebon Shieldwall (dies) |
