@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-906 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+907 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -320,6 +320,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Harlan Stane | card: Commander, Atlas keeper |
 | Haruka Velisandre | card: Dummy Legends |
 | Haruto Ishikawa | card: Commander, unit commander |
+| Hasini Perera | card: Court & Scholars |
 | Hask Greymane | card: Guild & Citizens |
 | Hekla Torfadóttir | card: Commander |
 | Helna Ironmane | card: Court & Scholars, Atlas keeper |
@@ -1011,4 +1012,6 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Dune Kite Riders | Zharak Emirates flying regiment (unit wiki) |
 | Dowry, Widowmoon, The Grave-Wheel, Old Auditor | Florencia Dathorin's sword; Rin Blackreed's axe; Shen Wuyan's wheel and vulture |
 | The Weeded One, The Wick-Taker, The Quiet Guest, The Struck Name, The Deep Caller | Rumoured Nullborn commanders (Known Enemies, Unconfirmed; nullborn_enemy_units.html) |
-| Fogwake, Keepsake | Taavi Saar's old-world cutlass and Zara Malik's hook-and-cell-iron axe (The Man in the Captain's Cabin, 1060); planned delving-leave items still unwritten: Wardlight, Debtcollector, Rimehide, Coldwitness, Giantsloan, Mournlight, Eightfold (vault §0u) |
+| Fogwake, Keepsake, Wardlight | Taavi Saar's old-world cutlass; Zara Malik's hook-and-cell-iron axe; Mahsa Karimi's staff on loan from the Unwritten Archive (1060); planned delving-leave items still unwritten: Debtcollector, Rimehide, Coldwitness, Giantsloan, Mournlight, Eightfold (vault §0u) |
+| The Drowned Warden, The Glass Echo, Dune Mother, Old Stalker, Bone Bull, The Bristle King | Bestiary field and zone bosses (added 2026-12-05) |
+| The Yokehorn, Sootwake, The Last Ferrier, The Borrowed Shroud, The Passwife, The Cisternback, Chainwake, The Bell Reaper, The Widow Below, The Blue Hush | Bestiary beasts added by the user (2026-12-05) |

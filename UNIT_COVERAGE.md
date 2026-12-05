@@ -94,6 +94,22 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Rimequill (A) | The Frostrun | *The Ice Carts* if the road goes north; else not planned |
 | Ribgrazer (B) | The Bone Reach | Not planned |
 | Dune Kite (B) | Singing Dunes | With the Dune Kite Riders |
+| The Drowned Warden (B, zone boss) | Hulk in the Fog | ✅ The Man in the Captain's Cabin (relieved 1060) |
+| The Glass Echo (A, zone boss) | Unwritten Archive, fifth-level side gallery | ✅ One Level a Year (cracked 1060) |
+| Dune Mother (A, field boss) | Deep Singing Dunes | [Suggested] A Sandwake Riders story while the dunes fort is built (get-ready Part 2) |
+| Old Stalker (A, field boss) | Deep Veilmarsh | [Suggested] A Veilhold patrol chronicle (Southern Frontier Guard) |
+| Bone Bull (A, field boss) | The Bone Reach | [Suggested] *The Ice Carts* if the road goes north; else not planned |
+| The Bristle King (B, field boss) | Velmora north-east hills | [Suggested] A Picket Scouts chronicle (the stormglass glow) |
+| The Yokehorn (B) | Ruined toll gates, the Bone Reach | [Suggested] *Eleven Weeks* (delving leave #4, the trek past the Wardspan) |
+| The Passwife (A) | Winter passes beyond the Wardspan | [Suggested] *Eleven Weeks* (a voice from her sack on the way to the Rimeheart Caves) |
+| Chainwake (S) | The Bone Reach | [Suggested] *Eleven Weeks*, heard and seen only (chain echoes in a storm), no fight |
+| Sootwake (B) | Abandoned watchfires, the Void Front | [Suggested] *Take Back the Outer Ring* (spring 1061) |
+| The Bell Reaper (A) | Ashveil Hold bell tower | [Suggested] *Take Back the Walls* (row 14b, 1061–62) |
+| The Cisternback (B) | Zharak Reach ravines | [Suggested] Get-ready Part 2, the dunes fort and the Karath camels (with Dune Mother) |
+| The Last Ferrier (C) | Veilmarsh ferry crossings | [Suggested] A free-standing Veilhold / Southern Frontier Guard chronicle (with Old Stalker) |
+| The Borrowed Shroud (C) | Burial grounds around Veilhold Keep | [Suggested] Same Veilhold chronicle |
+| The Widow Below (A) | Lower galleries, Thornwall Vaults | Not planned; a possible delving-leave #8 |
+| The Blue Hush (A) | Fog banks off the Windward Reaches | [Suggested] *The Elderwood Arrives* / the Windward Reaches story (spring 1061) |
 
 ## 1c. Cards made 2026-11-28 → 12-03 that no story has used yet (checked 2026-12-04)
 
@@ -344,3 +360,5 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Veil Hunters | 1 | The Long Winter |
 | Veil Seers | 1 | The Long Winter |
 | DreadMaw | 1 | Tarin Learns to Ride |
+
+**Delving leave (autumn 1060), One Level a Year** — ✅ written 2026-12-05 (`one-level-a-year`). Captains: Mahsa Karimi (Third's Battlemage Company), Ugo Ferrante (Fifth's Mage Company), Wen Jie Lau (Runebreakers). New card: Hasini Perera (Court & Scholars; civilian, no skills pass).
