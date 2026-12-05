@@ -108,7 +108,7 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | The Cisternback (B) | Zharak Reach ravines | [Suggested] Get-ready Part 2, the dunes fort and the Karath camels (with Dune Mother) |
 | The Last Ferrier (C) | Veilmarsh ferry crossings | [Suggested] A free-standing Veilhold / Southern Frontier Guard chronicle (with Old Stalker) |
 | The Borrowed Shroud (C) | Burial grounds around Veilhold Keep | [Suggested] Same Veilhold chronicle |
-| The Widow Below (A) | Lower galleries, Thornwall Vaults | Not planned; a possible delving-leave #8 |
+| The Widow Below (A) | Lower galleries, Thornwall Vaults (Guild-sealed A-rank zone under the D-rank vaults) | Not planned; a possible delving-leave #8 |
 | The Blue Hush (A) | Fog banks off the Windward Reaches | [Suggested] *The Elderwood Arrives* / the Windward Reaches story (spring 1061) |
 
 ## 1c. Cards made 2026-11-28 → 12-03 that no story has used yet (checked 2026-12-04)
