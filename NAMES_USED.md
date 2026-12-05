@@ -1002,6 +1002,6 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Ironmere City, Saltkeel, Brinholt, Hollowcrag Keep (the Grey Galleries), Roland's Bridge, The Greymarch Studs, The Redvein Mines, The Tarnbeck | Ironmere Kingdom places and river (Atlas + Kingdom plan) |
 | Starstone Guard | Starhold's wall-and-gate company (castellan Bálint Orvecz); unit card not made yet |
 | The Branded Host, The Many-Mouthed, Void Mutts, Gloom Screechers | Nullborn units on nullborn_enemy_units.html |
-| Dune Kite Riders | Karath Sultanate flying regiment (unit wiki) |
+| Dune Kite Riders | Zharak Emirates flying regiment (unit wiki) |
 | Dowry, Widowmoon, The Grave-Wheel, Old Auditor | Florencia Dathorin's sword; Rin Blackreed's axe; Shen Wuyan's wheel and vulture |
 | The Weeded One, The Wick-Taker, The Quiet Guest, The Struck Name, The Deep Caller | Rumoured Nullborn commanders (Known Enemies, Unconfirmed; nullborn_enemy_units.html) |

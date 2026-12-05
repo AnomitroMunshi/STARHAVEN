@@ -70,8 +70,9 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | The Deep Caller (rumour) | Unconfirmed, seas off the Nullborn Empire | The Reefborn alliance story (not planned) |
 | Void Mutts | Nullborn beasts, released in waves at the start of a battle | Take Back the Outer Ring (first use); any later Void war arc (The Elderwood Arrives, the Starhold attack) |
 | Gloom Screechers | Nullborn beasts, scream breaks lanterns | With the Void Mutts; best at night (Take Back the Outer Ring, the Starhold attack) |
+| **Rival units** | | |
+| Dune Kite Riders | Zharak Emirates flying regiment | A Zharak-front arc with Bahadur's fight (not planned) |
 | **Allied units** | | |
-| Dune Kite Riders | Karath flying regiment (unit wiki `karath-dune-kite-riders`) | A Zharak-front arc with Bahadur's fight (not planned) |
 | The Starstone Guard (no unit card yet) | Starhold's wall-and-gate company, Bálint commands | Cameo on Starhold's walls at The Wedding (midsummer 1060); main role in the Starhold attack |
 | **Dummy Legends** | | |
 | Bálint Orvecz | Castellan of the Starstone Guard, Starhold | The Wedding (cameo); the Starhold attack (lead) |

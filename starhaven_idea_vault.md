@@ -299,7 +299,7 @@ All of these are Dummy Legends, bestiary entries or Nullborn cards with placehol
 
 **Keoni Slowstone** (user: from the Windward Reaches, knows Prof. Sonku): Sonku knew him in the Reaches and still calls him "the boy". Keoni knows what the Crescent Warden is. Natural tie-in if Rock's Five ever sail Ha-eun's sea road to the Reaches.
 
-**Dune Kite Riders** (user: a flying regiment of Karath): unit card added (karath-dune-kite-riders, 120 riders). They cannot fly in still dawn air, and Zharak knows it.
+**Dune Kite Riders** — a Zharak Emirates flying regiment of 120 riders. Their mounts cannot lift off in still dawn air.
 
 **Others waiting for a story:** Shen Wuyan (Jade Coast tomb-warden, follows stolen grave goods to Saltmere), Florencia Dathorin (Mardovan Dathorin's runaway daughter, comedy), Anselmo Pardal (bird-seller), Ligaya Brightladle (road cook), Efua Redbrush (Goldgate tavern and bounty board), the Fourfist (escaped the pits the night Nodar was freed).
 
