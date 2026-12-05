@@ -49,6 +49,7 @@ In the hand-off, say how each item is covered, and say plainly which ones a stor
 7. **Respect doctrine limits.** For example, the Guardians wake once, against a single target.
 8. **Solo legends:** use several, each matched to the enemy their kit counters.
 9. **Use the setting:** real Atlas places, terrain, weather and landmarks. Check the map first (see §8).
+9b. **Field bosses roam (user, 2026-12-05).** Field bosses and other open-country beasts in the Bestiary are not kept in dungeons. Any arc or chronicle that passes through their ground can have one attack: a column on the road, a camp, a patrol, a caravan, a ship. Check the Bestiary entry for where it lives, how it fights and its weakness, and let the fight cost something. Zone bosses stay in their dungeons.
 10. **Check a unit's earlier appearances** before giving it an origin story.
 11. **Timeline check** against chapter dates and other chronicles. Then fix every card or lore line the arc contradicts ("never tested", garrison sizes…).
 12. **Allies:** don't add allies the user has rejected.

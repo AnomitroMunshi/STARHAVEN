@@ -1,7 +1,7 @@
 STARHAVEN — NOTABLE PLACES IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 10
+Still to generate: 11
 
 HOW TO USE
 - Size: 1536 x 1024 pixels, horizontal 3:2 (landscape). In Grok pick the landscape / 3:2 aspect.
@@ -188,3 +188,22 @@ Magic: magic is real and everyday in this world — faint violet glow from the s
 People: the two guards, the old alchemist and the big dwarf with the second key. A real mix of races: broad dwarf soldiers (men bearded, women without beards), humans, half-elves, a tusked orc, a beastkin, a halfling.
 Who lives here: nobody lives here; guarded by the Brek Tane Elite Infantry Guard.
 Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Old Toll Gates ===
+Save as: starhaven_places_image/theoldtollgates.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — The Bone Reach   Kind: Ruins · old-world road
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Old Toll Gates — broken stone gatehouses across an ancient road in the Bone Reach, a valley in the far north where dragons have gone to die.
+Composition: a row of three ruined gatehouses of huge grey blocks straddling a worn stone road, their lintels fallen and lying across the road; behind them the valley opens up, full of giant dragon ribcages like cathedral arches and skulls the size of houses, half-buried in moss and snow.
+Camera angle: from the road, a little below the nearest gate, looking up the valley through the gap where its lintel was.
+Details to include: the ground under one fallen lintel licked clean and pale with salt; deep paired scrapes on the stone where something braced to lift it; pebbles scattered on the road; old wheel grooves in the paving; a coil of rope and a lantern left by a Wardspan crew at the edge of the road.
+Lighting and time of day: grey northern afternoon, low cloud on the ridges, one warm lantern glow.
+Mood: still, watchful, very old.
+Magic: magic is real and everyday in this world — faint old runes on the gate stones still glowing a dull blue under the frost; a crew's small warding lamp hanging from a pole. Never portals or rift gates.
+People: two or three small figures of a Wardspan crew far off on the road, giving the gates a wide berth. A mix of races: a dwarf woman without a beard, a human, a beastkin tracker.
+Who lives here: nobody; Ribgrazer herds and Wardspan crews pass through.
+Environment: thin snow and moss, wind through the dragon ribs, a dry cold.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any beast in view.
