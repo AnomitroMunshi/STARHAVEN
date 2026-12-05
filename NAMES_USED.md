@@ -1011,3 +1011,4 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Dune Kite Riders | Zharak Emirates flying regiment (unit wiki) |
 | Dowry, Widowmoon, The Grave-Wheel, Old Auditor | Florencia Dathorin's sword; Rin Blackreed's axe; Shen Wuyan's wheel and vulture |
 | The Weeded One, The Wick-Taker, The Quiet Guest, The Struck Name, The Deep Caller | Rumoured Nullborn commanders (Known Enemies, Unconfirmed; nullborn_enemy_units.html) |
+| Fogwake, Keepsake | Taavi Saar's old-world cutlass and Zara Malik's hook-and-cell-iron axe (The Man in the Captain's Cabin, 1060); planned delving-leave items still unwritten: Wardlight, Debtcollector, Rimehide, Coldwitness, Giantsloan, Mournlight, Eightfold (vault §0u) |

@@ -132,7 +132,7 @@ Arcs are [Suggested] unless the vault says so.
 | Vukasin | ✅ Judged in The Long Night: guards the Hollowfang coast alone for ten years | Something comes to that coast |
 | Dobrava | ✅ The Long Night (the Hollowfang now run under her for ten years) | Black Charge vs Moonfang full-moon race (from the Wedding) |
 | Qalvior Dalverin | ✅ The Long Night (cameo; the lion was sick) | Any later Crimson Court war |
-| Taavi Saar | ✅ The Long Night (the lamp feint north) | The Silver Isle War |
+| Taavi Saar | ✅ The Long Night (the lamp feint north); ✅ The Man in the Captain's Cabin (delving leave, Fogwake) | The Silver Isle War |
 | Dinara Nurlan | Known Names, Null-Hunter captain (Runebreakers) | Any arc with enemy casters: Take Back the Outer Ring (Nullborn casters), the Starhold attack |
 
 ## 1e. Sub-unit captains with portraits (added 2026-12-05): ✅ marks the nine used in The Long Night
@@ -141,7 +141,7 @@ Arcs are [Suggested] unless the vault says so.
 
 | Captains | Army (base) | Suggested arc |
 |---|---|---|
-| ✅ Zara Malik, Ailsa MacRae, Nikos Stavrou, Oluwaseun Bello, Tomasi Vainikolo | Tidebreaker Corps (Dawncliff Sea Fortress) | Used in The Long Night (2026-12-05). Next: the Silver Isle War |
+| ✅ Zara Malik, Ailsa MacRae, Nikos Stavrou, Oluwaseun Bello, Tomasi Vainikolo | Tidebreaker Corps (Dawncliff Sea Fortress) | Used in The Long Night (2026-12-05); Zara and Ailsa also in The Man in the Captain's Cabin (delving leave, Zara's Keepsake). Next: the Silver Isle War |
 | ✅ Arkady Volkov, Laleh Sadeghi | Starhaven Command (Starhold) | Used in The Long Night. Next: Take Back the Outer Ring |
 | Magnus Ödegaard (Black Bastions), Sadia Siddiqui (Ember Company) | Starhaven Command (Starhold) | Take Back the Outer Ring |
 | ✅ Fatou Diallo | Ashen Guard (Sancthaven) | Used in The Long Night. Next: The Elderwood Arrives |

@@ -101,3 +101,10 @@ In the hand-off, say how each item is covered, and say plainly which ones a stor
 
 - **Starhaven turns cautious.** Each closing door answers a real wound: Open Visa checks, the King's secret schedule, crystal sales limited, one per household serves. A voice should ask the reverse question: is Starhaven becoming what it left? Leave it open.
 - **"Ready enough, not fully ready."** The Council's fixes are shown being built and failing before they work.
+- **The kingdom in motion (user, 2026-12-05).** Every chronicle set in 1060 up to get-ready Part 2 shows 1–3 short background beats of the build-up, even when the story is about something else. Pick ones that fit the place and the date, and show a cost or a hitch. Use only beats the vault has decided (§0q, §0c2):
+  - armies changing bases: the Third settling into Eastlamp; companies of the Fourth marching south to Goldwake; Ironmane Fields riders posted to Saddlestone
+  - the Fifth forming under acting commander Fyodor Lazarev (farm recruits, short of sergeants)
+  - building: Renzo Fal's Southern Line from Sugarbrook (falling behind) and the Frontier Road; the new rift gates; Ironpass's military gate in the second ring; the dunes fort; Karath camels for the Sandwake Riders
+  - the cautious kingdom: papers checked twice, Open Visa checks, one-per-household call-up notices, fewer foreign crystals
+  - the Nullborn climbing Ironpass's second ring every day
+  Good places for them: a commander's desk, a station, a quay, a tavern, a letter, the reason a unit is or isn't available.
