@@ -9,37 +9,37 @@
 | Unit | Commander / Captain |
 |---|---|
 | Ironwall | Kael Varric |
-| Black Bastions | Rhegar |
+| Black Bastions | Bastion-Captain Magnus Ödegaard (under Rhegar Thorne) |
 | Stonemark Bulwark | Brokk Graniteborn |
 | Sentinel Guards | — (none named) |
 | Ironmere Veterans | King Aldric Vorn |
 | Ironmere Shock Heavy Infantry | General Mira Vorn |
 | Ancestor Guard | Drogar Stonefang |
 | The Silver Shields | Rhegar |
-| The Oath-Axes | Rhegar |
+| The Oath-Axes | Oath-Captain Arkady Volkov (under Rhegar Thorne) |
 | The Dawnguard | Captain Daven Holt · Rayden Cale |
-| 1st Field Army — Heavy Infantry | Doran Ashe |
-| 3rd Field Army — Heavy Infantry | Brek Tane |
+| 1st Field Army — Heavy Infantry | Colonel Ifor Bevan (under Doran Ashe) |
+| 3rd Field Army — Heavy Infantry | Colonel Kwabena Owusu (under Haldor Rock) |
 | Ironbreakers (Stonemark) | Brokk Graniteborn |
-| 2nd Field Army — Medium Infantry | Clea Halvorsen |
-| 4th Field Army — Medium Infantry | Veyra Tal |
+| 2nd Field Army — Medium Infantry | Colonel Malia Kahale (under Clea Halvorsen) |
+| 4th Field Army — Medium Infantry | Colonel Chiara Benedetti (under Veyra Tal) |
 | Desert Sword & Shield Infantry | Sultan Rashid |
-| The Ember Company | Rhegar |
-| 2nd Field Army — Light Infantry | Clea Halvorsen |
+| The Ember Company | Ember-Captain Sadia Siddiqui (under Rhegar Thorne) |
+| 2nd Field Army — Light Infantry | Colonel Tiago Carvalho (under Clea Halvorsen) |
 | Coldmarch Ironline | Clea Halvorsen |
-| 4th Field Army — Light Infantry | Veyra Tal |
-| Mountain Skirmishers | Wyld Frostmere |
+| 4th Field Army — Light Infantry | Captain Wahid Noorzai (under Veyra Tal) |
+| Mountain Skirmishers | Captain Solveig Kaldmark (under Wyld Frostmere) |
 | Warden Infantry | Dena Veil |
 | Hammerers (Stonemark) | Brokk Graniteborn |
-| The Reedwalkers | Rhegar Thorne |
+| The Reedwalkers | Reed-Captain Laleh Sadeghi (under Rhegar Thorne) |
 | The Warbreakers | Sever Aldric |
 | Icebreakers | Wyld Frostmere |
-| Glaive Formation Corps | Koren Ashveil |
-| Longblade Strike Corps | Koren Ashveil |
+| Glaive Formation Corps | Glaive-Captain Haruto Ishikawa (under Koren Ashveil) |
+| Longblade Strike Corps | Blade-Captain Chiyo Takeda (under Koren Ashveil) |
 | Koren's Command Guard | Koren Ashveil |
 | The Ashrunners | Vael Dusken |
-| Grundhammer Forge Team | Torvan Grund |
-| The Ironhold Guard | Torvan Grund |
+| Grundhammer Forge Team | Forge-Captain Hrefna Anvilsong (under Torvan Grund) |
+| The Ironhold Guard | Guard-Captain Urzog Blackmaul (under Torvan Grund) |
 | Longbeards (Stonemark) | Brokk Graniteborn |
 | **The Doomcleavers** | **Commander Fosho Tanachi · Rhegar Thorne** |
 | **Stormreach Guardian** | **Custodian: Rhegar Thorne · Rayden Cale Authorization Required** |
@@ -56,11 +56,11 @@
 | **IceBreakers** | **Wyld Frostmere** |
 | **The Ashveil Reapers** | **Grand Standing Army (Kael Varric Doctrine)** |
 | **The Gauntlet Army** | **War-Elder Vrakas Stonehide** |
-| **Northern Militia** | **Frosthold Garrison Forces** |
+| **Northern Militia** | Militia-Captain Maja Frostvik (under Wyld Frostmere) |
 | **Ironpass Wall Guard** | **Ironpass Garrison** |
 | **Ironpass Gate Guard** | **Ironpass Garrison** |
 | **Dawncliff Shore Watch** | **Dawncliff Garrison** |
-| **Harbour Chain Guard** | **Dawncliff Garrison** |
+| **Harbour Chain Guard** | Chain-Captain Kerensa Mallory |
 | **Woodborn Guardians** | **Thorin Blackroot** |
 | **Stoneclaw Brutes** | **Thorin Blackroot** |
 | **Koa Ashcord** | **Rhegar Thorne Reserve** |
@@ -115,26 +115,26 @@
 | **Bowmen of the Last Hollow** | **Captain Brennick Stane · Rhegar Thorne** |
 | Moonveil Wardens | Lyria Valen |
 | Starshot Rangers | Lyria Valen |
-| Command Elimination Squadron | Archbow Sylara Evenmere |
-| The Fang-Stalkers | Archbow Sylara Evenmere |
-| The Spell-Enders | Archbow Sylara Evenmere |
-| The Scatter-Shot | Archbow Sylara Evenmere |
-| The Far-Walkers | Archbow Sylara Evenmere |
+| Command Elimination Squadron | Squadron-Captain Elarion Ves (under Sylara Evenmere) |
+| The Fang-Stalkers | Stalker-Captain Nimeriel Ashbough (under Sylara Evenmere) |
+| The Spell-Enders | Captain Faelan Quillmoss (under Sylara Evenmere) |
+| The Scatter-Shot | Captain Lirae Dawnfeather (under Sylara Evenmere) |
+| The Far-Walkers | Captain Iselde Clearbrook (under Sylara Evenmere) |
 | The Evenmere Guard | Sylara Evenmere |
-| 1st Field Army — Heavy Archers | Doran Ashe |
-| 2nd Field Army — Archers | Clea Halvorsen |
+| 1st Field Army — Heavy Archers | Captain Henrik Sjöberg (under Doran Ashe) |
+| 2nd Field Army — Archers | Captain Meenakshi Raghunathan (under Clea Halvorsen) |
 | Desert Archers | Sultan Rashid |
 | Royal Archers | — (none named) |
-| Ashbow Archers | Brek Tane |
+| Ashbow Archers | Captain Samira Haddad (under Haldor Rock) |
 | Warden Archers | Lyria Valen |
 | Goblin Skirmishers & Archers | Grik |
 | Hobgoblin Warbow Corps | Grik |
 | Goblin Ambush Crossbows | Grik |
 | The Slingers | Clea Halvorsen |
-| **Dawnbow Archers** | **Koren Ashveil** |
+| **Dawnbow Archers** | Bow-Captain Mihaela Popescu (under Koren Ashveil) |
 | **Ironpass Bolt Corps** | **Ironpass Garrison** |
-| **3rd Field Army — Crossbowmen** | **Brek Tane** |
-| **4th Field Army — Heavy Crossbowmen** | **Veyra Tal** |
+| **3rd Field Army — Crossbowmen** | **Colonel Stojan Radović (under Haldor Rock)** |
+| **4th Field Army — Heavy Crossbowmen** | Colonel Ludmila Horáková (under Veyra Tal) |
 | **Jade Crossbow Corps** | **Distributed Pool (All Field Armies · Rhegar Thorne Allocation)** |
 | **Lyss Anven** | **Small-Scale Warfare** |
 | **Willowmere Rangers** | **Ranger-Captain Wrenna Willowmere** |
@@ -156,7 +156,7 @@
 | The Depth — Third Lance | Aera Coldwind |
 | The Dawnrunner Stable | Aera Coldwind |
 | Royal Heavy Cavalry | — (none named) |
-| Radiant Cavaliers | Brynhild Voss |
+| Radiant Cavaliers | Knight-Captain Gaspard Levesque (under Brynhild Voss) |
 | Fighting Camelknights | Sultan Rashid |
 | Ironmane Lancers | Dresh Ironmane |
 | The Closing Wings | Rhegar · Commander Ravza Dorn |
@@ -176,10 +176,10 @@
 | **Silver Swan Pursuit Riders — South** | **Silver Swan Cavalry Corps — Reva Stallforth** |
 | **Silver Swan Pursuit Riders — East** | **Silver Swan Cavalry Corps — Reva Stallforth** |
 | **Silver Swan Pursuit Riders — West** | **Silver Swan Cavalry Corps — Reva Stallforth** |
-| **1st Field Army — Assault Cavalry** | **Doran Ashe** |
+| **1st Field Army — Assault Cavalry** | Colonel Bayram Aksoy (under Doran Ashe) |
 | **Windlance Cavalry** | **Irae Duskwind** |
-| **Recurve Company of the Third** | **Brek Tane** |
-| **2nd Field Army — Light Cavalry** | **Clea Halvorsen** |
+| **Recurve Company of the Third** | **Captain Oyunchimeg (under Haldor Rock)** |
+| **2nd Field Army — Light Cavalry** | Captain Aziz Rahimov (under Clea Halvorsen) |
 | **Hyena Riders** | **Drokha Bloodtusk · Highland Coalition** |
 | **Bull War Riders** | **Drokha Bloodtusk · Highland Coalition** |
 | **Desert Cavalry** | **Karath Sultanate** |
@@ -189,11 +189,11 @@
 
 | Unit | Commander / Captain |
 |---|---|
-| 1st Field Army — Heavy Spearmen | Doran Ashe |
-| 3rd Field Army — Heavy Spearmen | Brek Tane |
+| 1st Field Army — Heavy Spearmen | Colonel Thandiwe Ngcobo (under Doran Ashe) |
+| 3rd Field Army — Heavy Spearmen | Colonel Ruairí Ó Dálaigh (under Haldor Rock) |
 | Ironveil Spear Corps | Drel Voss |
-| 3rd Field Army — Pikemen | Brek Tane |
-| 4th Field Army — Halberdiers | Veyra Tal |
+| 3rd Field Army — Pikemen | Colonel Dariusz Kowalczyk (under Haldor Rock) |
+| 4th Field Army — Halberdiers | Colonel Joon-ho Park (under Veyra Tal) |
 | Ironveil Spear Corps — Halberdiers | Drel Voss |
 | Desert Medium Spearmen | Sultan Rashid |
 | Fang Order | Order Master Cray |
@@ -207,15 +207,15 @@
 |---|---|
 | The RootFang | Thorin Blackroot |
 | Dire Wolf Handler Corps | — (Primal Vanguard) |
-| Snowtusk Cavalry | Wyld Frostmere |
+| Snowtusk Cavalry | Tusk-Captain Torleif Isfjord (under Wyld Frostmere) |
 | Great Elk — Forest Elk Cavalry | — (Greenveil Defense Forces) |
-| Silver Moon Elk Riders | Lyria Valen |
+| Silver Moon Elk Riders | Elk-Captain Ithrien Moonvale (under Lyria Valen) |
 | War Bear Corps | Thorin Blackroot |
 | Mosshorn Rhino Corps | Thorin Blackroot |
 | Thornfang Cat Corps | Thorin Blackroot |
 | Forest Golems | Thorin Blackroot |
 | Starhaven Mammoth Corps | Sultan Rashid (gifted) |
-| Starhaven War Elephant Corps | Helna Ironmane |
+| Starhaven War Elephant Corps | Mahout-Captain Sanjeev Pillai (under Helna Ironmane) |
 | Karath Mammoths | Sultan Rashid |
 | War Elephants | Sultan Rashid |
 | The Ashstride Warband | Veth Sunreach |
@@ -225,7 +225,7 @@
 | The Aethran Colossi | Riva Trid |
 | **Polar Bear Riders** | **Wyld Frostmere** |
 | **Highfold Mercy** | **Ela Voss** |
-| **Frosthold Void Company** | **Zareth Kull & Elysia Nocturne** (training) |
+| **Frosthold Void Company** | Void-Captain Ansgar Ruud (under Wyld Frostmere) |
 | **Fenrik** | **Thorin Blackroot** |
 | **War Elephants (50)** | **Sultan Rashid** |
 | **Kuku Gunriders** | **Brokk Graniteborn · Captain Torvald Redcrest** |
@@ -259,7 +259,7 @@
 |---|---|
 | Arcane Artillery Corps | Arch-Battlemage Kai |
 | Ashen Battle Wardens | Commander Lena Crest |
-| Combat Healers | Seraphine Mire |
+| Combat Healers | Healer-Captain Fatou Diallo (under Seraphine Mire) |
 | Mercy Riders | Seraphine Mire |
 | Ashen Exorcists | Captain Tomás Rael |
 | Resonance Corps | Bob Vale |
@@ -268,7 +268,7 @@
 | Projection Crystal Relay Operators | Bob Vale |
 | The Runebreakers | Cassia Vayne |
 | The Null-Hunters | Cassia Vayne |
-| The Rune-Shield Guard | Cassia Vayne |
+| The Rune-Shield Guard | Shield-Captain Wiebke Brandl (under Cassia Vayne) |
 | Silverchain Mages | — (mercenary, none named) |
 | **Drakekin Pyromancers** | **Flamewarden Riasa Tem · Velkan Drake (Patron)** |
 | Hollow Order | Order Master Illen |
@@ -301,7 +301,7 @@
 | The Dusk Corps | Vera Ashborne |
 | The Crown Shadows | Commander Kira Voss |
 | The Greymark | Nyx Ravel |
-| Ranger Companies | Wyld Frostmere |
+| Ranger Companies | Ranger-Captain Tormod Hvit (under Wyld Frostmere) |
 | The Ironpack | Sela Ironbone |
 | **Picket Scouts** | **Captain Iva Renn · Rhegar Thorne** |
 | Rootcaller Shamans | Thorin Blackroot |
@@ -328,7 +328,7 @@
 | Ironveil Trebuchet Battery | Kwame Croft |
 | Rampart — Siege Tower Division | Tower-Marshal Brix Holt |
 | **Ironpass Siege Crew** | **Ironpass Garrison** |
-| **Sea Cannon Crew** | **Dawncliff Garrison** |
+| **Sea Cannon Crew** | Gun-Captain Ruben Dijkstra |
 | **Orvin Slate** | **Field Artillery Division** |
 | **Stonecast Onager Battery** | **Siege-Captain Renna Oswick** |
 | **Bastion Fang Division** | **Rania Drenn** |
@@ -395,7 +395,7 @@
 | The Undying Colors | Sael Okoye |
 | Doran Ashe — Elite Cavalry Guard | Doran Ashe |
 | Clea Halvorsen — Elite Cavalry Guard | Clea Halvorsen |
-| Brek Tane — Elite Infantry Guard | Brek Tane |
+| Brek Tane — Elite Infantry Guard | Captain Wairimu Kagwe (under Haldor Rock) |
 | Veyra Tal — Elite Cavalry Guard | Veyra Tal |
 | Samir al-Dusk Command Guard | Samir al-Dusk |
 | Brokk Graniteborn Command Guard | Brokk Graniteborn |

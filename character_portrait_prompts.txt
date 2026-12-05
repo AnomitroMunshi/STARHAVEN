@@ -1,17 +1,417 @@
-STARHAVEN — CHARACTER PORTRAIT PROMPTS (for Grok image generation)
+STARHAVEN — CHARACTER PORTRAIT PROMPTS (for ChatGPT image generation)
 ========================================================================
 
-Still to generate: 0   (finished so far: 461)
+Still to generate: 74   (finished so far: 461)
 
 HOW TO USE
-- Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). In Grok pick the portrait / 2:3 aspect.
-- Save each image into  starhaven_chars_image/  using the filename shown after "Save as"; if saving as JPG, change only .png to .jpg.
-  PNG and JPG are both accepted; the character page tries the alternate extension if needed.
-- Every prompt already includes the shared house style below. If Grok drifts, paste the style line again.
+- Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). Ask ChatGPT for a tall portrait image (1024x1536).
+- Start every new ChatGPT chat by pasting the whole "RULES FOR CHATGPT" block below once, then paste one prompt at a time.
+- Save each image into  starhaven_chars_image/  using the filename shown after "Save as" (.png or .jpg both work; the page tries the other one).
+- Every prompt already includes the shared house style below. If ChatGPT drifts, paste the style line again.
 
 HOUSE STYLE (matches existing portraits such as kael.png, veyra.png, kethraBlackfang.png)
 Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo.
 
+RULES FOR CHATGPT (paste this block once at the start of each chat)
+------------------------------------------------------------------------
+You are painting character portraits for a dark-fantasy kingdom called Starhaven. For every prompt I send:
+1. Make ONE image of ONE character, tall portrait 1024x1536, in the house style above: photorealistic, cinematic, moody. Never anime, cartoon, chibi or 3D-toy style.
+2. The race in the prompt decides the body and face. Keep every race feature the prompt names, even small ones (ears, tusks, horns, scales, fur pattern, eye shape). Do not turn a non-human into a human with a costume.
+3. Race features:
+   - Human: an ordinary human. Follow the skin tone, age and features in the prompt.
+   - Dwarf: about 4 ft tall, very broad and heavy, big hands, thick limbs. Men have long braided beards. Dwarf WOMEN NEVER have beards or stubble; they have braided hair and broad, strong faces.
+   - Wildblood (wood) dwarf: a dwarf with bark-brown skin that has a slightly woody texture; beard braided with cord, teeth or leaves.
+   - Elf / wood elf / moon elf / storm elf: tall and slender, long pointed ears, ageless face. Moon elves are pale with silver hair; wood elves have warm skin and leaf-green or amber eyes; storm elves have grey skin with a faint blue sheen.
+   - Half-elf / half moon elf: mostly human, with shorter slightly pointed ears.
+   - Orc / highland orc: big and heavy, green or grey-green skin, strong lower tusks, heavy brow.
+   - Half-orc: human-shaped and strong, green-tinged or grey-green skin, small lower tusks.
+   - Goblin: about 3 ft tall, green-grey skin, long pointed ears, big eyes, sharp nose.
+   - Halfling: about 3.5 ft tall, human-like with a child's height and an adult's face, often bare feet.
+   - Drakari / half-Drakari: tall and lean, amber-gold eyes with vertical slit pupils, faint bronze dragon-scale patterning at temples, jaw and neck.
+   - Shadekin: deep grey-charcoal skin, large dark-adapted eyes, a still, unreadable face.
+   - Half-celestial: human, with a faint golden sheen on the skin and a soft inner light in the eyes.
+   - Stonehide beastman: huge, grey stone-like hide, heavy brow, small tusks, braided mane.
+4. Beastkin (animal-folk) come in THREE looks. The prompt tells you which; follow it exactly:
+   a) Light: a human face and body with the animal's ears, tail and eyes (for example hare ears, cat ears and slit pupils, deer ears and small antlers, fawn spots on the cheeks).
+   b) Furred face: the animal's head and fur (goat face, horns and beard; lynx or snow-leopard face; otter face) on an upright person's body with hands.
+   c) Full beast build: a big, heavy animal-headed body covered in fur or bristles (lion with mane, boar with snout and tusks).
+   Bird-kin (falcon, hawk, owl, osprey) have a feathered head and face, raptor eyes, a beak-like hooked nose, taloned fingers and real working wings on the back.
+   Never draw bear-kin.
+5. Clothing is real, practical armour and field gear for the job in the prompt. Nothing revealing, no fan-service poses, no bare midriffs or cleavage armour. Women wear the same kind of armour as men.
+6. Faces look like real, distinct people: different face shapes, noses, eyes and ages. Do not give everyone the same pretty face. Keep scars, grey hair, wrinkles and weight when the prompt names them.
+7. Show the "Magic:" line as a small, subtle glow or effect, and the "Setting:" line as a softly blurred background.
+8. No text, letters, logos, watermarks, borders or frames in the image.
+
 ########################################################################
 ## NEW CHARACTERS
 #######################################################################
+
+=== Kwabena Owusu (Colonel of the Third’s Heavy Infantry) ===
+Save as: starhaven_chars_image/kwabenaowusu.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, very broad Black man of about 50, dark brown skin, shaved head, a close-cropped grey beard, calm heavy-lidded eyes. Heavy blackened dwarf-forged plate with a grey Third Field Army mantle, a big tower shield on his arm and an eight-foot spear upright in his fist. Magic: faint dull-gold rune lines along the shield rim. Setting: a fortress drill yard in grey morning light, a ring of shield soldiers blurred behind him.
+
+=== Ruairí Ó Dálaigh (Colonel of the Third’s Heavy Spearmen) ===
+Save as: starhaven_chars_image/ruairiodalaigh.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean, rangy pale Irish man of about 44, red-brown hair going grey, freckles, a twice-broken nose, a quick lopsided grin. Heavy plate and mail under a grey Third Field Army tabard, a heavy war spear over his shoulder, a kite shield on his back. Magic: a faint warm glow from a small rune-stone tied to the spear socket. Setting: a long column of spearmen on a muddy road at dusk, banners blurred behind.
+
+=== Dariusz Kowalczyk (Colonel of the Third’s Pikemen) ===
+Save as: starhaven_chars_image/dariuszkowalczyk.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A big half-orc man of about 48, grey-green skin, small tusks, a shaved head with a long black topknot, a calm, patient face. Steel half-plate with a grey Third Field Army tabard, an eighteen-foot pike upright beside him, a falchion at his hip. Behind him, at the back of a block of pikes, an old weathered wooden barrel standing empty. Magic: faint runes of steadiness glowing on the pike butt-cap. Setting: a grassland drill field under a grey sky.
+
+=== Stojan Radović (Colonel of the Third’s Crossbowmen) ===
+Save as: starhaven_chars_image/stojanradovic.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A broad dwarf man of about 160 who looks fifty, a forked black beard shot with grey and bound in iron rings, a scarred bald head, a crossbowman’s squint. Heavy dwarf plate with a grey Third Field Army mantle, a huge rune-braced heavy crossbow held across his body, a bolt case at his hip. Magic: faint blue runes along the crossbow’s steel bow. Setting: a fortress wall walk at dusk, a line of crossbowmen behind standing shields.
+
+=== Samira Haddad (Captain of the Ashbow Archers) ===
+Save as: starhaven_chars_image/samirahaddad.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A wiry, quick half-elf woman of about 38, olive skin, slightly pointed ears, black hair in a tight braid under a dark scarf, sharp dark eyes, ink-stained fingers. Light padded and leather armour with a grey Third Field Army tabard, an ash longbow in her hand, two full quivers. Magic: faint ember-glow on her arrow fletchings. Setting: a line of archers on a grassy rise, a sky full of arrows behind her.
+
+=== Oyunchimeg (Captain of the Recurve Company of the Third) ===
+Save as: starhaven_chars_image/oyunchimeg.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A small, tough Mongolian woman of about 34, wind-burned brown face, high cheekbones, two long black braids, a fur-trimmed riding cap. Lamellar armour over a padded deel-style coat, a short deep-curved horn bow in hand, a saber at her hip, a quiver at her thigh, sitting a small dun grassland horse. Magic: a faint wind stirring the grass around the horse’s hooves. Setting: open rolling grassland under a huge sky, riders circling in the distance.
+
+=== Mahsa Karimi (Battle-Captain of the Third’s Battlemages) ===
+Save as: starhaven_chars_image/mahsakarimi.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, composed half-Drakari woman of about 41, light brown skin, amber-gold vertical-slit pupils, a faint draconic scale texture at her temples and jaw, short dark hair greying at the temples, a burn-scarred left hand, a dry, patient face. Dark grey battlemage coat over light mail with a Third Field Army badge, warded steel gauntlets, a rune-iron staff. Magic: a faint shimmering ward of pale gold light curving over her raised hand. Setting: a grassy exam field with a low stone wall, a line of young candidates blurred behind her.
+
+=== Ifor Bevan (Colonel of the First’s Heavy Infantry) ===
+Save as: starhaven_chars_image/iforbevan.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A square-built pale Welsh man of about 51, grey at the temples, short beard, weathered face. Full steel plate with the First Field Army's colours, a heater shield on his arm, a longsword drawn and lowered. Magic: faint gold runes on the shield boss. Setting: a muddy field at dawn, a long line of shields behind him.
+
+=== Thandiwe Ngcobo (Colonel of the First’s Heavy Spearmen) ===
+Save as: starhaven_chars_image/thandiwengcobo.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, lean Zulu woman of about 45, deep brown skin, short tight locs, a scar across her chin. Steel half-plate over mail with the First Field Army's colours, a long heavy spear upright, an oval shield on her back. Magic: faint white sparks along the spearhead. Setting: a grass field in wind, a hedge of spears behind her.
+
+=== Henrik Sjöberg (Captain of the First’s Heavy Archers) ===
+Save as: starhaven_chars_image/henriksjoberg.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A big-shouldered half-orc man of about 40, grey-green skin, small lower tusks, a blond braid, a broken nose, heavy forearms. Padded jack and mail with the First Field Army's colours, a huge longbow in hand, a quiver of heavy arrows. Magic: faint pale-blue glow on the arrow tips. Setting: a hillside line of archers behind sharpened stakes, grey sky.
+
+=== Bayram Aksoy (Colonel of the First’s Assault Cavalry) ===
+Save as: starhaven_chars_image/bayramaksoy.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A big, heavy-shouldered lion beastkin man of about 43, tawny fur, a thick dark mane braided with gold rings, amber eyes, a broad lion's face. Heavy cavalry plate with the First Field Army's colours, a lance upright, sitting a huge barded warhorse. Magic: faint embers trailing from the horse's hooves. Setting: a cavalry line on a ridge at sunrise.
+
+=== Malia Kahale (Colonel of the Second’s Medium Infantry) ===
+Save as: starhaven_chars_image/maliakahale.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A broad-shouldered, quick half-orc woman of about 39, olive-green skin, small lower tusks, black hair tied up high, a wide grin. Light scale armour with the Second Field Army's green, a short spear and round shield, mid-stride. Magic: faint green wind around her boots. Setting: a column jogging up a hill road.
+
+=== Tiago Carvalho (Colonel of the Second’s Light Infantry) ===
+Save as: starhaven_chars_image/tiagocarvalho.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A wiry, tanned Portuguese man of about 36, curly dark hair, thin moustache. Leather and light mail with the Second Field Army's green, javelins on his back, a buckler. Magic: faint green shimmer of a stealth charm on his cloak. Setting: rocky scrubland, skirmishers crouched behind him.
+
+=== Ulrik Lund (Colonel of the Second’s Coldmarch Ironline) ===
+Save as: starhaven_chars_image/ulriklund.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A huge red-bearded Danish man of about 54, pale wind-burned skin, ice-blue eyes. Fur-lined plate with the Second Field Army's green, a bearded axe and iron-rimmed shield. Magic: frost-runes glowing faint blue on the shield. Setting: a snowbound mountain pass, a line of shields in falling snow.
+
+=== Meenakshi Raghunathan (Captain of the Second’s Archers) ===
+Save as: starhaven_chars_image/meenakshiraghunathan.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A slim Tamil woman of about 34, dark skin, long black braid, kohl-ringed eyes. Light leather and mail with the Second Field Army's green, a recurve bow drawn. Magic: faint green light on the arrow fletching. Setting: a line of archers advancing across a meadow.
+
+=== Ezra Ben-Ami (Captain of the Second’s The Slingers) ===
+Save as: starhaven_chars_image/ezrabenami.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A small halfling man of about 31, about three and a half feet tall, olive skin, curly black hair, a cheerful gap-toothed grin, bare feet. Light leathers in the Second Field Army's green, a sling whirling over his head, pouches of shot at his belt. Magic: one stone glowing like an ember in the sling. Setting: a rocky slope, a loose line of slingers.
+
+=== Aziz Rahimov (Captain of the Second’s Light Cavalry) ===
+Save as: starhaven_chars_image/azizrahimov.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean, sun-dark Uzbek man of about 38, short black beard. Quilted riding coat over mail with the Second Field Army's green, a saber at his hip, a short bow, on a fast steppe horse. Magic: dust swirling unnaturally behind the horse. Setting: open plain at dusk, riders behind.
+
+=== Chiara Benedetti (Colonel of the Fourth’s Medium Infantry) ===
+Save as: starhaven_chars_image/chiarabenedetti.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A small, fierce Italian woman of about 42, olive skin, short dark curls. Steel half-plate with the Fourth Field Army's violet, a sword and kite shield. Magic: faint violet runes on the shield. Setting: a city street with barricades.
+
+=== Wahid Noorzai (Captain of the Fourth’s Light Infantry) ===
+Save as: starhaven_chars_image/wahidnoorzai.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall markhor goat beastkin man of about 37, a furred goat's face in dark brown fur, a long grey goat beard, pale green eyes with horizontal pupils, long drooping ears, great twisting corkscrew horns, a humanoid body. Steel plate with gold trim and the Fourth Field Army's violet under a mountain cloak, a long crossbow. Magic: faint violet glow on the crossbow sight. Setting: a rocky ridgeline above a valley.
+
+=== Ludmila Horáková (Colonel of the Fourth’s Heavy Crossbowmen) ===
+Save as: starhaven_chars_image/ludmilahorakova.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A short, stocky dwarf woman of about 158, clearly female, no beard, grey-blonde hair in a crown of braids, a square jaw, spectacles on a cord. Heavy mail and plate with the Fourth Field Army's violet, a windlass crossbow, a painted pavise beside her. Magic: faint violet runes on the crossbow's steel bow. Setting: a line of pavises on a hill.
+
+=== Joon-ho Park (Colonel of the Fourth’s Halberdiers) ===
+Save as: starhaven_chars_image/joonhopark.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean, calm half-elf man of about 44, pale skin, short black hair, slightly pointed ears, narrow dark eyes, a thin scar over one eyebrow. Steel plate with the Fourth Field Army's violet, a halberd upright. Magic: faint violet edge-glow on the halberd blade. Setting: a block of halberdiers on a road.
+
+=== Ithrien Moonvale (Elk-Captain of the Silver Moon Elk Riders) ===
+Save as: starhaven_chars_image/ithrienmoonvale.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall moon elf woman who looks about 35, pale skin, silver-grey eyes, long silver braid, pointed ears. Moonweave leather in dark green, a bow in hand, riding a huge silver moon elk with pale antlers. Magic: faint moonlight glow on the elk's antlers. Setting: a misty night forest.
+
+=== Sefaya Windhollow (Wing-Captain of the War Griffin Riders) ===
+Save as: starhaven_chars_image/sefayawindhollow.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A slight storm elf woman who looks about 30, storm-grey skin with a faint blue sheen, cropped white hair, bright blue eyes. Light blue scale armour, a storm lance, mounted on a great war griffin. Magic: small lightning crackling on the lance tip. Setting: above dark storm clouds.
+
+=== Fatou Diallo (Healer-Captain of the Combat Healers) ===
+Save as: starhaven_chars_image/fatoudiallo.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, calm Senegalese woman of about 46, very dark skin, close-cropped grey hair. Pale ash-grey armour with purification sigils at every joint, the Sealed Ashen Helm held under one arm, a healer's staff and a glowing censer. Magic: soft white-gold light from her free hand. Setting: a field hospital tent at night.
+
+=== Ghorm Stonehide (Fist-Captain of the Iron Fist Battalions) ===
+Save as: starhaven_chars_image/ghormstonehide.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A huge grey-hided beastman of about 40, heavy brow, small tusks, braided mane. Leather and plate harness, massive iron gauntlets. Magic: faint rune-light in the gauntlet knuckles. Setting: a dusty training ground.
+
+=== Ruusa Brambleclaw (Grapple-Captain of the Grapple Corps) ===
+Save as: starhaven_chars_image/ruusabrambleclaw.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean lynx beastkin woman of about 33, tufted ears, spotted tawny fur, amber eyes, crooked grin. Leather harness, wrapped hands. Magic: faint amber glow in her eyes. Setting: a sand-floored wrestling ring.
+
+=== Borvash Stonehide (Heavy-Captain of the Stonehide Heavies) ===
+Save as: starhaven_chars_image/borvashstonehide.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. An enormous scarred beastman of about 52, dark grey hide, broken tusk, one milky eye. Stone-coloured heavy plate, spiked gauntlets. Magic: faint cracks of light in the armour. Setting: a rocky battlefield, a fallen beast behind him.
+
+=== Hekla Torfadóttir (Rider-Captain of the North Detachment) ===
+Save as: starhaven_chars_image/heklatorfadottir.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, fair Icelandic woman of about 41, wind-burned cheeks, a pale blonde braid, very blue eyes. Fur-lined mail with a silver swan badge on the chest, a lance upright, sitting a heavy grey Coldblood draft-cross warhorse. Magic: thin frost spreading along the lance tip. Setting: a snowy mountain road at dawn, mounted riders behind her.
+
+=== Omar Benali (Rider-Captain of the East Detachment) ===
+Save as: starhaven_chars_image/omarbenali.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean Moroccan man of about 39, sun-dark skin, a neat black beard, a white head-cloth wrapped round his helmet, a quick smile. Light mail with a silver swan badge, a lance, on a slender Sandhoof desert horse. Magic: a shimmer of heat-haze bending around the horse. Setting: dry open plain at noon, riders blurred in the haze.
+
+=== Margaux Marchand (Rider-Captain of the West Detachment) ===
+Save as: starhaven_chars_image/margauxmarchand.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A slim deer beastkin woman of about 37, a human face with pale freckled skin and soft fawn spots along her cheekbones, large dark eyes, long auburn hair, long furred deer ears, short velvet antlers. Mail and a green forest cloak with a silver swan badge, a lance, on a dark bay forest-cross horse. Magic: green leaves swirling behind. Setting: the edge of a pine forest on a hillside road.
+
+=== Andres Dimaculangan (Rider-Captain of the South Detachment) ===
+Save as: starhaven_chars_image/andresdimaculangan.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A compact Filipino man of about 35, brown skin, short black hair, a gold earring, a wide smile. Polished light plate trimmed in purple and silver with a silver swan badge, a lance, on a fast chestnut Lumenfield Runner. Magic: faint golden light in the horse's mane. Setting: sunlit grain fields at dawn.
+
+=== Nilufar Saidova (Lance-Captain of The Wings) ===
+Save as: starhaven_chars_image/nilufarsaidova.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A small, fierce Tajik woman of about 32, pale gold skin, dark eyes, long black braids, a sabre scar on her left cheek. Heavy cavalry plate in Dawnlancer colours, a lance, on an armoured warhorse. Magic: faint gold light on the lance pennon. Setting: a line of heavy cavalry at dawn.
+
+=== Rasmus Kask (Lance-Captain of The Depth) ===
+Save as: starhaven_chars_image/rasmuskask.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, pale Estonian man of about 40, sandy hair, a long jaw, calm grey eyes. Heavy cavalry plate in Dawnlancer colours, a lance resting on his shoulder, on a big warhorse. Magic: faint dawn light along his armour. Setting: a reserve line of cavalry waiting on a low hill.
+
+=== Grigor Sargsyan (Engineer-Captain of the Breach Engineers) ===
+Save as: starhaven_chars_image/grigorsargsyan.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A short, burly dwarf man of about 138, a thick black beard tucked into his belt, heavy eyebrows, a big nose, stone dust on his face and beard. Heavy leather and plate, an iron mantlet slung on his back, a pick in his fist. Magic: faint orange runes on the pick head. Setting: a broken fortress wall in smoke.
+
+=== Adwoa Mensah (Surgeon-Captain of the Medical Surge Teams) ===
+Save as: starhaven_chars_image/adwoamensah.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, strong Ghanaian woman of about 41, dark brown skin, a patterned headscarf under an open helmet. Leather armour with red bands, a surgeon's kit at her hip, kneeling by a wounded soldier. Magic: a soft white healing glow from her hands. Setting: smoke and rubble inside a breach.
+
+=== Kunal Mehta (Reader-Captain of the Reading Corps) ===
+Save as: starhaven_chars_image/kunalmehta.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A slim falcon beastkin man of about 34, slate-grey feathers with dark streaks swept back from a sharp face, dark falcon eyes ringed with yellow, a dark "moustache" stripe below the eyes, long grey wings folded at his back, taloned fingers holding a notebook. Light leathers, a spyglass on a cord. Magic: faint lines of gold light tracing patterns over the notebook page. Setting: hovering above a hillside over a battle.
+
+=== Lucía Paredes (Dash-Captain of the Medical Dash Teams) ===
+Save as: starhaven_chars_image/luciaparedes.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A small, quick hare beastkin woman of about 30, a human face with warm olive skin and freckles, amber eyes, long dark-brown hair, two long upright brown hare ears with pale insides, a small white tail. Practical buttoned leather medic's jerkin and trousers with red cross bands, a much-mended medical satchel, a light shield on her arm, mid-leap. Magic: faint glow trailing from her boots. Setting: a battlefield at a run, dust and banners.
+
+=== Arkady Volkov (Oath-Captain of The Oath-Axes) ===
+Save as: starhaven_chars_image/arkadyvolkov.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A huge highland orc man of about 47, grey-green skin, heavy lower tusks, a shaved scarred scalp, highland clan tattoos on his neck, a scar through one eyebrow, small black eyes. Plate armour, a great axe held across his body, an iron oath-ring on his thumb. Magic: faint red oath-runes glowing on the axe head. Setting: a stone fortress courtyard.
+
+=== Sadia Siddiqui (Ember-Captain of The Ember Company) ===
+Save as: starhaven_chars_image/sadiasiddiqui.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A wiry Pakistani woman of about 50, grey hair cut short, brown skin, a scar across her nose. Medium plate where every piece is different and repaired, a sword and shield. Magic: faint embers drifting around her. Setting: a river crossing at dusk.
+
+=== Magnus Ödegaard (Bastion-Captain of the Black Bastions) ===
+Save as: starhaven_chars_image/magnusodegaard.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A massive dwarf man of about 186, very broad and short, a long grey beard in three braids bound with iron rings, deep-set blue eyes under a heavy brow, a broad flat nose. Extremely heavy blacksteel plate, a tower shield taller than he is and a warhammer. Magic: faint pale runes on the shield face. Setting: a battle line of black-armoured soldiers.
+
+=== Laleh Sadeghi (Reed-Captain of The Reedwalkers) ===
+Save as: starhaven_chars_image/lalehsadeghi.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A slim Persian woman of about 38, olive skin, green eyes, dark hair tied back. A dark waxed linen-and-leather field wrap, no metal, a light spear and a hide shield. Magic: thin mist curling round her knees. Setting: waist-deep in a reed marsh at dawn.
+
+=== Sanjeev Pillai (Mahout-Captain of the Starhaven War Elephant Corps) ===
+Save as: starhaven_chars_image/sanjeevpillai.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A Wildblood dwarf man of about 182, short and dense, bark-brown skin with an organic texture, a long white beard braided with cord, calm dark eyes. Light armour, an ankus in hand, riding high on an armoured war elephant. Magic: faint gold sigils on the elephant's armour. Setting: a dusty plain with more elephants behind.
+
+=== Wiebke Brandl (Shield-Captain of The Rune-Shield Guard) ===
+Save as: starhaven_chars_image/wiebkebrandl.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, lean Drakari woman of about 43, amber-gold vertical-slit pupils, faint bronze dragon-scale patterning at her temples, jaw and neck, blonde hair tied back, a square face. Plate armour, a large rune-shield on her arm. Magic: blue runes glowing on the shield as a spell breaks against it. Setting: a shield wall in a fortress yard.
+
+=== Wen Jie Lau (Inspector-Captain of the Cassia's Investigative Division) ===
+Save as: starhaven_chars_image/wenjielau.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A neat, small goblin man of about 40, green-grey skin, long pointed ears with a silver ring in one, big yellow eyes behind round glasses, a sharp nose. A long grey coat with many pockets, a rune-lens held to his eye. Magic: faint threads of light showing the traces of old spells. Setting: a ruined battlefield after a fight.
+
+=== Haruto Ishikawa (Glaive-Captain of the Glaive Formation Corps) ===
+Save as: starhaven_chars_image/harutoishikawa.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean Japanese man of about 42, short black hair, a thin beard. Light armour, an Ashveil glaive held in polearm guard. Magic: faint dawn light along the glaive blade. Setting: a training yard at sunrise, five-soldier cells behind him.
+
+=== Chiyo Takeda (Blade-Captain of the Longblade Strike Corps) ===
+Save as: starhaven_chars_image/chiyotakeda.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A slim Japanese woman of about 38, long black hair tied up high, sharp dark eyes. Light armour, a Starhaven longblade drawn and lowered. Magic: faint light running along the blade edge. Setting: a misty courtyard at dawn.
+
+=== Mihaela Popescu (Bow-Captain of the Dawnbow Archers) ===
+Save as: starhaven_chars_image/mihaelapopescu.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean hawk beastkin woman of about 35, red-brown feathers swept back from her face, a cream chest barred with brown, fierce amber hawk eyes, a hooked beak-like nose, broad red-tailed wings half-spread. Light leathers, a longbow drawn. Magic: faint gold light on the arrow tip. Setting: perched on a high wall at dawn.
+
+=== Urzog Blackmaul (Guard-Captain of The Ironhold Guard) ===
+Save as: starhaven_chars_image/urzogblackmaul.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A big half-orc man of about 46, green-grey skin, small tusks, shaved head, a broken nose. Plate armour, a heavy mace and a push-shield. Magic: faint runes on the mace head. Setting: a drill yard with a line of braced shields.
+
+=== Hrefna Anvilsong (Forge-Captain of the Grundhammer Forge Team) ===
+Save as: starhaven_chars_image/hrefnaanvilsong.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A short, broad dwarf woman of about 140, ruddy cheeks, thick red braids, clearly female, no beard, soot on her face. Plate armour, a named mace with a carved head and a forge hammer at her belt. Magic: forge-glow in the mace runes. Setting: a portable field forge.
+
+=== Elarion Ves (Squadron-Captain of the Command Elimination Squadron) ===
+Save as: starhaven_chars_image/elarionves.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall elf man who looks about 40, pale skin, long dark hair, green eyes, pointed ears. Silverleaf green leathers, an ancient elven longbow drawn. Magic: a silver glow on the arrow tip. Setting: a forest edge above a battlefield.
+
+=== Nimeriel Ashbough (Stalker-Captain of The Fang-Stalkers) ===
+Save as: starhaven_chars_image/nimerielashbough.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lithe elf woman who looks about 32, tanned skin, auburn braids, amber eyes, pointed ears. Hunter's leathers, a heavy hunting bow with a broadhead arrow. Magic: faint amber glow in her eyes. Setting: a dark forest with huge claw marks on the trees.
+
+=== Faelan Quillmoss (Captain of The Spell-Enders) ===
+Save as: starhaven_chars_image/faelanquillmoss.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A slim elf man who looks about 38, silver-blonde hair, grey eyes, pointed ears, ink-stained fingers. Silverleaf greens, a bow with a rune-carved arrow nocked. Magic: blue runes glowing on the arrow shaft. Setting: a hilltop under a stormy sky.
+
+=== Lirae Dawnfeather (Captain of The Scatter-Shot) ===
+Save as: starhaven_chars_image/liraedawnfeather.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A small elf woman who looks about 28, golden hair, freckles, pointed ears. Light leathers, a short bow, a full quiver. Magic: golden sparks trailing from her arrows. Setting: an open field with a line of archers.
+
+=== Iselde Clearbrook (Captain of The Far-Walkers) ===
+Save as: starhaven_chars_image/iseldeclearbrook.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall wood elf woman who looks about 36, warm brown skin, short silver hair, leaf-green eyes, long pointed ears, fine leaf-like markings at her temples. A green cloak, a longbow. Magic: faint mist around her feet. Setting: a ridge at dawn, far ahead of an army.
+
+=== Elif Demir (Signal-Captain of the Signal Corps) ===
+Save as: starhaven_chars_image/elifdemir.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A slim Shadekin woman of about 36, deep grey-charcoal skin, large dark-adapted eyes, dark hair tied back, quick fingers, a calm unreadable face. Dark light-absorbing leathers, a small signal drum on her hip, one hand raised in a signal. Magic: a faint pulse of light from the drum. Setting: night, soldiers in shadow.
+
+=== Shaevra Nightsong (Scout-Captain of the Dusk Scouts) ===
+Save as: starhaven_chars_image/shaevranightsong.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A half moon elf woman who looks about 30, pale skin, silver hair cut at the jaw, violet eyes, slightly pointed ears shorter than a full elf's. Dark leathers, a bow, crouched on a ridge. Magic: faint moonlight on her skin. Setting: dusk over a valley.
+
+=== Gaspard Levesque (Knight-Captain of the Radiant Cavaliers) ===
+Save as: starhaven_chars_image/gaspardlevesque.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall half-celestial man of about 44, fair skin with a faint golden sheen, a short golden beard, bright blue eyes with a faint inner light. White-and-gold plate covered in purification sigils, a lance, on a white Sunfire Charger in consecrated barding. Magic: soft holy light around him. Setting: an open field at dawn.
+
+=== Constance Whitlock (Knight-Captain of the Exorcist Knights) ===
+Save as: starhaven_chars_image/constancewhitlock.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A stern English woman of about 49, grey hair, grey eyes, a prayer-cord round her wrist. White plate, a holy mace, a censer at her belt. Magic: white holy fire around the mace. Setting: a dark ruined chapel.
+
+=== Tomasi Vainikolo (Shore-Captain of the Shore Infantry) ===
+Save as: starhaven_chars_image/tomasivainikolo.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A huge orc man of about 40, dark green skin, short lower tusks, curly black hair, tattoos of waves down both arms, a broad smile. Light armour, a spear and shield, standing in the surf. Magic: sea-spray glowing faintly blue. Setting: a stormy beach.
+
+=== Ailsa MacRae (Cliff-Captain of the Cliff Assault Guard) ===
+Save as: starhaven_chars_image/ailsamacrae.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A wiry osprey beastkin woman of about 34, brown-and-white feathers on her head and shoulders, a dark eye-stripe, sharp yellow eyes, a hooked beak-like nose, taloned fingers. Light armour, a grapple and rope on her shoulder. Magic: faint wind swirling around her. Setting: the top of a sea cliff.
+
+=== Nikos Stavrou (Battery-Captain of the Coastal Crossbow Batteries) ===
+Save as: starhaven_chars_image/nikosstavrou.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A stocky Greek man of about 45, grey beard, olive skin, a sailor's squint. Light armour, a crossbow. Magic: faint blue glow on the bolt. Setting: a clifftop battery over the sea.
+
+=== Oluwaseun Bello (Engineer-Captain of the Tide Engineers) ===
+Save as: starhaven_chars_image/oluwaseunbello.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, sleek sea-otter beastkin man of about 42, dense dark-brown fur, a pale whiskered face, small round ears, calm dark eyes, webbed hands. Work leathers, a hammer, a heavy chain over his shoulder, wet from the sea. Magic: faint glow on the water. Setting: a harbour at low tide with stakes in the mud.
+
+=== Zara Malik (Strike-Captain of the Marine Strike Force) ===
+Save as: starhaven_chars_image/zaramalik.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean cat beastkin woman of about 35, a human face with brown skin, green slit-pupil eyes, faint whisker marks on her cheeks, short black hair, black cat ears with one torn tip, a long black tail. Light leather-and-mail armour, a cutlass and a boarding axe. Magic: faint sea-green glow on the blade. Setting: leaping onto the deck of a ship in battle.
+
+=== Brunna Coldiron (Wall-Captain of the Wall Guard) ===
+Save as: starhaven_chars_image/brunnacoldiron.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A short, broad dwarf woman of about 150, iron-grey braids, clearly female, no beard, a weathered face. Heavy plate, a spear and tower shield. Magic: faint runes glowing on the shield. Setting: the battlements of a mountain fortress in snow.
+
+=== Vytautas Kazlauskas (Bolt-Captain of the Bolt Corps) ===
+Save as: starhaven_chars_image/vytautaskazlauskas.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, heavy half-orc man of about 50, pale green-tinged skin, small lower tusks, a long drooping moustache. Mail and plate, a crossbow, standing by a bolt locker. Magic: faint blue glow on the bolts. Setting: a fortress parapet.
+
+=== Seydou Touré (Siege-Captain of the Siege Crew) ===
+Save as: starhaven_chars_image/seydoutoure.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall Malian man of about 48, dark skin, a grey beard. Work armour, one hand on a big ballista frame. Magic: faint rune-glow along the ballista arms. Setting: a fortress wall with guns.
+
+=== Demelza Trelawny (Watch-Captain of the Shore Watch) ===
+Save as: starhaven_chars_image/demelzatrelawny.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A weathered Cornish woman of about 43, dark hair, pale skin. Light armour, a spear and a lantern. Magic: warm lantern glow. Setting: a sea cliff path at night.
+
+=== Ruben Dijkstra (Gun-Captain of the Sea Cannon Crew) ===
+Save as: starhaven_chars_image/rubendijkstra.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A short, very broad dwarf man of about 164, a blond beard going white, a ruddy weathered face, burn marks on his forearms. Work armour, a cannon rammer. Magic: faint runes on the cannon barrel. Setting: a cliff gun battery over the sea.
+
+=== Kerensa Mallory (Chain-Captain of the Harbour Chain Guard) ===
+Save as: starhaven_chars_image/kerensamallory.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A huge, shaggy boar beastkin woman of about 39, a bristly brown boar's head with a broad snout, short yellow tusks, small sharp eyes and pointed ears, a heavy furred body. A green tabard over mail with anchor badges, a dark sea-cloak, a chain key on a cord round her neck, one hand on a huge iron chain. Magic: faint rune-glow along the chain. Setting: a foggy harbour quay with ships and lanterns.
+
+=== Torleif Isfjord (Tusk-Captain of the Snowtusk Cavalry) ===
+Save as: starhaven_chars_image/torleifisfjord.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A broad dwarf man of about 172, a long white beard, a weathered red face, small bright eyes. Fur-lined medium plate frosted white, a Frost Lance, riding a huge white Snowtusk war elk with heavy antlers. Magic: frost spreading from the lance. Setting: deep snow on a mountain pass.
+
+=== Solveig Kaldmark (Captain of the Mountain Skirmishers) ===
+Save as: starhaven_chars_image/solveigkaldmark.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean snow leopard beastkin woman of about 35, a feline face with thick pale grey fur and dark rosettes, pale green eyes, round furred ears, a long heavy tail, broad furred hands. Furs over light armour, javelins on her back, clinging to a cliff face. Magic: faint frost on her claws. Setting: a snowy mountain cliff.
+
+=== Tormod Hvit (Ranger-Captain of the Ranger Companies) ===
+Save as: starhaven_chars_image/tormodhvit.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A broad snowy owl beastkin man of about 48, white feathers flecked with grey, a round flat face, huge yellow eyes, a small hooked beak-like nose, wide silent white wings, feathered legs. Furs over leather, a bow, skis on his back. Magic: faint frost light in his breath. Setting: gliding over a snowy pass at dusk.
+
+=== Maja Frostvik (Militia-Captain of the Northern Militia) ===
+Save as: starhaven_chars_image/majafrostvik.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A short, stout dwarf woman of about 141, clearly female, no beard, fair hair in two thick braids, red cheeks. Furs over padded armour, a spear. Magic: faint frost on the spear tip. Setting: a town wall in snow.
+
+=== Ansgar Ruud (Void-Captain of the Frosthold Void Company) ===
+Save as: starhaven_chars_image/ansgarruud.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, pale Frostborn man of about 39, a long serious face. Plate armour, a rune spear and a ward-shield. Magic: blue-violet ward light along the spear. Setting: a snowy fortress yard.
