@@ -9,6 +9,8 @@ Audited 2026-11-24 against all 376 unit cards in the unit wiki (13 rival cards l
 
 **Karvossan War, Act 1 (the Sable Isles, summer 1060)** — ✅ written 2026-12-04 (`the-short-night`). First appearances: Lanthorn Squadron, Sealstone Harbor Watch, The Doomcleavers. Also used: Ashen Guard Combat Healers and Mercy Riders, a Grey Rite Vigil Cell (checked the miners out of the Old Shafts), Rhegar's own Drakekin Pyromancers (first appearance: pulled the fire out of the fire-pots, burned the blood-mage) and Runebreaker Null-Hunters (Dinara Nurlan's duel), the Crimson Court five, Dawnguard, Black Charge, Crown Shadows, Hammerguard Shieldline, Oath-Axes, Longmark, Reedwalkers, Swiftwake Scouts, Tidebreaker Corps, Tideguard, Gold Quay Guard, and Sorvane's Skeleton Infantry, Revenant Knights, Bone Chariots and Undead Guard. Left for Act 2: Saltmere's fleet, Preserved Dead Legions, Shen Wuyan, Efua Redbrush. The Marine Boarding Corps is Thalassian, so the Tidebreakers boarded instead.
 
+**Karvossan War, Act 2 (Crnovrat, Karvossa, late summer 1060)** — ✅ written 2026-12-05 (`the-long-night`). First appearances: **Dawncliff Ramships, Tideborn Transports, Preserved Dead Legions** (Sorvane's reserve rose in the harbour). Also used: Dawnfleet (Admiral Valtor Crane), Cinderwake Fireships, Stormcaller Bombards with the Arcanum Tidewatch (first cast defensive: turned the harbour fire-throwers' oil back), Lanthorn Squadron (the lamp feint), Tidebreaker Corps (all five companies: Zara Malik, Ailsa MacRae, Nikos Stavrou, Oluwaseun Bello, Tomasi Vainikolo), the Oath-Axes (Arkady Volkov), the Reedwalkers (Laleh Sadeghi), Drakekin Pyromancers (Riasa Tem kept the fire out of the town), Ashen Guard Combat Healers (Fatou Diallo), a Grey Rite Vigil Cell, the Runebreakers (Wen Jie Lau), Black Charge (300, Vespera's uphill Landslide), the Crimson Court (Ebon Shieldwall, Nightlance Cohort, Duskbow Corps, Sanguine Lancers), Moonfang Pack, the Gold Quay Guard, Skeleton Infantry and the Arch-Necromancer's Undead Guard. Graduated: Shen Wuyan and Rin Blackreed (Mercenaries & Legends), Efua Redbrush (Guild & Citizens). Thyrandel → Allied Nations.
+
 **When the Thread Breaks (Greypeak, north-west)** — ✅ written 2026-11-27 (`when-the-thread-breaks`). All below now appear except the four marked ⏭ (they do not fit Greypeak; move them to a later arc).  
 Blackfang Shieldguards, Red-Skinned Troll Tribe, Avalanche Breakers, Ogre Brutes, Hyena Riders, Bull War Riders, Half-Orc Barbarians, Blue Skinned Orc Clan, Redspire Clan, Ancestor Guard, Mountain Berserkers, Ashpaw Volunteers, Goblin Skirmishers & Archers, Hobgoblin Warbow Corps, Goblin Ambush Crossbows, Stonefang Shamans, Kraag Half-Ear, Vurd Shatterknee, Hammerers, Longbeards (Stonemark), Quarrelers, Thunderers, Kuku Gunriders, Mountain Engineers, Ironfort War Wagons, Gram Stons, ⏭ Vanari Elites, ⏭ Beastmen Berserkers of the East, The Thread-Runners, Vale's Voice, Projection Crystal Relay Operators, Rhoswen Halloway, War Hyena, Ironhorn War Bull, War Boar, ⏭ War Bear, The Gauntlet Army, ⏭ Snowtusk War Elk
 
@@ -65,7 +67,7 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Mandla the Gatebound | Nullborn field commander, holds Ashveil Hold | Take Back the Walls (boss) |
 | The Weeded One (rumour) | Unconfirmed, Windward Reaches | The Reaches story (with The Elderwood Arrives) |
 | The Wick-Taker (rumour) | Unconfirmed, Windward Reaches | Hints in any Rock's Five chronicle; a Reaches arc |
-| The Quiet Guest (rumour) | Unconfirmed, Jade Coast | Shen Wuyan's story (Karvossan War Act 2); a Jade Coast arc |
+| The Quiet Guest (rumour) | Unconfirmed, Jade Coast | ✅ First proof in The Long Night (the white bowl, the empty box; sealed). Next: a Jade Coast arc |
 | The Struck Name (rumour) | Unconfirmed, Tidewater waters | Not planned (a chart in any sea story) |
 | The Deep Caller (rumour) | Unconfirmed, seas off the Nullborn Empire | The Reefborn alliance story (not planned) |
 | Void Mutts | Nullborn beasts, released in waves at the start of a battle | Take Back the Outer Ring (first use); any later Void war arc (The Elderwood Arrives, the Starhold attack) |
@@ -76,15 +78,15 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | The Starstone Guard (no unit card yet) | Starhold's wall-and-gate company, Bálint commands | Cameo on Starhold's walls at The Wedding (midsummer 1060); main role in the Starhold attack |
 | **Dummy Legends** | | |
 | Bálint Orvecz | Castellan of the Starstone Guard, Starhold | The Wedding (cameo); the Starhold attack (lead) |
-| Rin Blackreed, the Last Pit-Sister | Nodar's former pupil, wants him dead | Introduce before the Starhold attack (a free-standing chronicle); fights Nodar there |
+| Rin Blackreed, the Last Pit-Sister | ✅ Debut in The Long Night (took Efua's bounty, caught Ognjen Vesk); now Mercenaries & Legends | Fights Nodar in the Starhold attack |
 | Bahadur Qassar, the Red Hand | Vizier Nessa Korrath's bodyguard and executioner | A Zharak-front arc (not planned); the Tariq reveal can come earlier in any Starhold chronicle |
 | Haruka Velisandre | Moon elf rune-binder, the Arcanum | Free-standing chronicle at midsummer 1060 (Pip leaves, the blank page opens) |
 | Keoni Slowstone | Tortoise beastkin from the Windward Reaches, knows Prof. Sonku | Any Reaches trip (not planned); knows what the Crescent Warden is |
 | Florencia Dathorin, the Scarlet Knight | Mardovan Dathorin's runaway daughter (comedy) | *The Last Fare* (late summer 1060): she tries to join the all-women company |
 | Ligaya Brightladle (+ Lady Trufflebelly) | Road cook | *The Last Fare* or *The Ice Carts* (road stories) |
 | Anselmo Pardal | Bird-seller of the Kingdom's Roads | *The Ice Carts* or *Beacon Night* |
-| Efua Redbrush | Fox beastkin, the Vixen's Tap, Goldgate; bounty board | Karvossan War (Goldgate harbour side) or free-standing; Rin could take a bounty from her board |
-| Shen Wuyan, the Grave-Wheel | Jade Coast tomb-warden | Karvossan War Act 2 (follows stolen grave goods to Saltmere) |
+| Efua Redbrush | ✅ Debut in The Long Night (posted the Dome Gate watcher for the Crown Shadows); now Guild & Citizens | Her empty-rose favour is still uncalled; any Goldgate adventurer chronicle |
+| Shen Wuyan, the Grave-Wheel | ✅ Debut in The Long Night (Saltpans to Crnovrat); now Mercenaries & Legends | A Jade Coast arc (the Quiet Guest); Mircea's tag is on his wheel |
 | **Bestiary** | | |
 | Skullmantle (S) | Heart of the Greywood | The Elderwood Arrives (spring 1061) |
 | The Crescent Warden (SS) | Windward Reaches, unconfirmed | With Keoni on a Reaches trip (not planned) |
@@ -124,14 +126,48 @@ Arcs are [Suggested] unless the vault says so.
 
 | Card | Kind / where | Next arc |
 |---|---|---|
-| Mircea Draganov | Known Enemies, Karvossan harbour lord (passed the Velmora crystal) | Karvossan War Act 2: judged at the Crimson Court (vault row 8) |
-| Orevessa Vhalcenne | Known Enemies, Karvossan Political Lord, clean on paper | Karvossan War Act 2 (survives, smiling); later Karvossan politics |
-| Thyrandel Qorvashi | Known Enemies, Karvossan Military Commander, Fordhook | Karvossan War Act 2: last sea battle, yields to Ilyana |
-| Vukasin | Known Enemies (captured), Hollowfang alpha | Karvossan War Act 2: Ilyana's judgment |
-| Dobrava | Allied Nations, Moonfang Pack alpha | The Wedding (honour guard); Karvossan War Act 2 |
-| Qalvior Dalverin | Allied Nations, Karvossan outrider on a lion | Karvossan War Act 2 (the convoy raids) |
-| Taavi Saar | Commander, Lanthorn Squadron, Skerrow | Karvossan War Act 2 (gold convoys, with Saltmere's fleet) |
+| Mircea Draganov | ✅ Judged in The Long Night: stripped, kept alive under watch | The Velmora thread |
+| Orevessa Vhalcenne | ✅ The Long Night (clean, smiling; the wedding present is being checked) | Later Karvossan politics |
+| Thyrandel Qorvashi | ✅ The Long Night: yielded, swore the Twilight Oath; now Allied Nations | Any later war with the Crimson Court |
+| Vukasin | ✅ Judged in The Long Night: guards the Hollowfang coast alone for ten years | Something comes to that coast |
+| Dobrava | ✅ The Long Night (the Hollowfang now run under her for ten years) | Black Charge vs Moonfang full-moon race (from the Wedding) |
+| Qalvior Dalverin | ✅ The Long Night (cameo; the lion was sick) | Any later Crimson Court war |
+| Taavi Saar | ✅ The Long Night (the lamp feint north) | The Silver Isle War |
 | Dinara Nurlan | Known Names, Null-Hunter captain (Runebreakers) | Any arc with enemy casters: Take Back the Outer Ring (Nullborn casters), the Starhold attack |
+
+## 1e. Sub-unit captains with portraits (added 2026-12-05): ✅ marks the nine used in The Long Night
+
+74 Commander cards, one per sub-unit, all alive, ages given for 1060. They fight with their own unit, so a named beat (a line, an order, a wound) inside that unit's scene is enough. Arcs are [Suggested] from the vault §0 order, matched to each army's base. Gap: Margaux Marchand's card has no `base`.
+
+| Captains | Army (base) | Suggested arc |
+|---|---|---|
+| ✅ Zara Malik, Ailsa MacRae, Nikos Stavrou, Oluwaseun Bello, Tomasi Vainikolo | Tidebreaker Corps (Dawncliff Sea Fortress) | Used in The Long Night (2026-12-05). Next: the Silver Isle War |
+| ✅ Arkady Volkov, Laleh Sadeghi | Starhaven Command (Starhold) | Used in The Long Night. Next: Take Back the Outer Ring |
+| Magnus Ödegaard (Black Bastions), Sadia Siddiqui (Ember Company) | Starhaven Command (Starhold) | Take Back the Outer Ring |
+| ✅ Fatou Diallo | Ashen Guard (Sancthaven) | Used in The Long Night. Next: The Elderwood Arrives |
+| ✅ Wen Jie Lau | The Runebreakers (Starhold) | Used in The Long Night. Next: the Velmora thread or a Jade Coast arc |
+| Wiebke Brandl (Rune-Shield Guard) | The Runebreakers (Starhold) | Take Back the Outer Ring |
+| Kwabena Owusu (Heavy Infantry), Ruairí Ó Dálaigh (Heavy Spearmen), Dariusz Kowalczyk (Pikemen), Stojan Radović (Crossbowmen), Samira Haddad (Ashbow Archers), Oyunchimeg (Recurve Company), Mahsa Karimi (Battlemage Company, being raised 1060) | 3rd Field Army (Eastlamp) | Get-ready Part 2 (the rehearsal under Haldor), then Take Back the Outer Ring, the Third's exam |
+| Ifor Bevan (Heavy Infantry), Thandiwe Ngcobo (Heavy Spearmen), Henrik Sjöberg (Heavy Archers), Bayram Aksoy (Assault Cavalry) | First Field Army (Ironpass Forward Post) | Take Back the Outer Ring |
+| Brunna Coldiron (Wall Guard), Seydou Touré (Siege Crew), Vytautas Kazlauskas (Bolt Corps) | Ironpass Citadel | Take Back the Outer Ring |
+| Hrefna Anvilsong (Grundhammer Forge Team), Urzog Blackmaul (Ironhold Guard) | Ironbreaker Mace Corps (Forgehaven) | Take Back the Outer Ring |
+| Grigor Sargsyan (Breach Engineers), Adwoa Mensah (Medical Surge Teams) | The Warbreakers (Starhold) | Take Back the Outer Ring (breaching the ring; surge medics) |
+| Kunal Mehta (Reading Corps), Lucía Paredes (Medical Dash Teams) | The Ashrunners (Starhold) | Take Back the Outer Ring |
+| Elif Demir (Signal Corps), Shaevra Nightsong (Dusk Scouts) | The Dusk Corps (Starhold) | Take Back the Outer Ring (the night work); later the Zharak frontier |
+| Chiara Benedetti (Medium Infantry), Joon-ho Park (Halberdiers), Ludmila Horáková (Heavy Crossbowmen), Wahid Noorzai (Light Infantry) | Fourth Field Army (Starhold) | Get-ready Part 2 (companies marching south to the 5th); the Starhold attack |
+| Ulrik Lund (Coldmarch Ironline), Malia Kahale (Medium Infantry), Tiago Carvalho (Light Infantry), Aziz Rahimov (Light Cavalry), Meenakshi Raghunathan (Archers), Ezra Ben-Ami (Slingers) | Second Field Army (The Coldmarch) | Get-ready Part 2 (the winter rehearsal) |
+| Nilufar Saidova (Wings), Rasmus Kask (Depth) | The Dawnlancers (The Coldmarch) | Get-ready Part 2 (the cavalry work, vault §0c2) |
+| Hekla Torfadóttir (North), Omar Benali (East), Margaux Marchand (West), Andres Dimaculangan (South) | Silver Swan Cavalry Corps | Get-ready Part 2 (cavalry, §0c2); Andres also The Last Fare / the Kessrin raid at Saddlestone (1061); Hekla the Velmora patrols |
+| Ansgar Ruud (Frosthold Void Company) | Frosthold Bastion | The Elderwood Arrives: his company is the Frosthold Void unit sent south that earns its name there (vault row 5) |
+| Maja Frostvik (Northern Militia), Solveig Kaldmark (Mountain Skirmishers), Torleif Isfjord (Snowtusk Cavalry), Tormod Hvit (Ranger Companies) | Frosthold Bastion | The Elderwood Arrives (holding Frosthold beside the Frostspire Winter Guard while the Void Company is away) |
+| Constance Whitlock (Exorcist Knights), Gaspard Levesque (Radiant Cavaliers) | Holy Knights of Starhaven (Sancthaven) | The Elderwood Arrives (the Void war in the south) |
+| Ithrien Moonvale (Silver Moon Elk Riders) | Silent Wardens (Greenveil) | The Elderwood Arrives |
+| Elarion Ves (Command Elimination Squadron), Faelan Quillmoss (Spell-Enders), Iselde Clearbrook (Far-Walkers), Lirae Dawnfeather (Scatter-Shot), Nimeriel Ashbough (Fang-Stalkers) | Silverleaf Corps (Starhold) | The Elderwood Arrives; Spell-Enders also fit any arc with enemy casters |
+| Chiyo Takeda (Longblade Strike Corps), Haruto Ishikawa (Glaive Formation Corps), Mihaela Popescu (Dawnbow Archers) | Dawnsteel Order (Starhold) | The Starhold attack (not planned) |
+| Ghorm Stonehide (Iron Fist Battalions), Borvash Stonehide (Stonehide Heavies), Ruusa Brambleclaw (Grapple Corps) | The Gauntlet Army (Greypeak Foothills) | Get-ready Part 2 or a later north-west arc (the army appeared in When the Thread Breaks; the captains did not) |
+| Demelza Trelawny (Shore Watch), Kerensa Mallory (Harbour Chain Guard), Ruben Dijkstra (Sea Cannon Crew) | Dawncliff Sea Fortress | The Silver Isle War (1061, naval; not planned in detail) |
+| Sefaya Windhollow (War Griffin Riders) | Stormriders (Skyperch) | The Elderwood Arrives (air cover) or the Silver Isle War |
+| Sanjeev Pillai (War Elephant Corps) | Starhaven Beast Corps (Ironmane Fields) | Not planned; an open-field war (Silver Isle War or the Zharak war, 1062) |
 
 ## 2. Unique units — the ones nobody else in the world has
 

@@ -222,7 +222,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Edric Vargan | card: Dummy Legends |
 | Edrithal Ulnovar | card: Allied Nations |
 | Eero Lahti | card: Commander |
-| Efua Redbrush | card: Dummy Legends |
+| Efua Redbrush | card: Guild & Citizens |
 | Eirathra Veyl Frostborne | card: Allied Nations |
 | Ela Seawall | card: Commander ⚠ shared first name |
 | Ela Voss | card: Commander, Atlas keeper, unit commander ⚠ shared first name |
@@ -646,7 +646,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Rhoswen Halloway | card: Mercenaries & Legends |
 | Rhovan Vorrath | card: Guild & Citizens, Atlas keeper |
 | Rhyvessa Luraveth | card: Tribes & Clans |
-| Rin Blackreed | card: Dummy Legends |
+| Rin Blackreed | card: Mercenaries & Legends |
 | Riva Trid | card: Mercenaries & Legends, Atlas keeper, unit commander |
 | Riven Foss | card: Dummy Legends |
 | Roan Dusk | card: Commander, Atlas keeper |
@@ -713,7 +713,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Seydou Touré | card: Commander |
 | Shade Arren | card: Commander, unit commander |
 | Shaevra Nightsong | card: Commander |
-| Shen Wuyan | card: Dummy Legends |
+| Shen Wuyan | card: Mercenaries & Legends |
 | Shock Infantry Embedded | unit commander |
 | Shrinkhal | card: Tribes & Clans |
 | Signe Krogh | card: Mercenaries & Legends |
@@ -794,7 +794,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Thrain Mosslight | card: Guild & Citizens, Atlas keeper |
 | Thrak Flintjaw | card: Allied Nations |
 | Threska | card: Tribes & Clans, unit commander |
-| Thyrandel Qorvashi | card: Known Enemies |
+| Thyrandel Qorvashi | card: Allied Nations |
 | Tiago Carvalho | card: Commander |
 | Tiber Oswick | card: Court & Scholars, Atlas keeper |
 | Tilde Mbatha | card: Known Names |
@@ -928,6 +928,12 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Kasimir Lenhart | The Short Night — captain, Ebon Shieldwall (dies) |
 | Kwasi, Zaid | The Short Night — a Longmark rifle team |
 | The Hollowfang | The Short Night — rebel werewolf clan on Mircea Draganov's coast |
+| Ognjen Vesk | The Long Night — Mircea Draganov's agent, the Dome Gate watcher; caught by Rin Blackreed |
+| Kessel | The Long Night — grave-goods broker on the Saltpans of Saltmere |
+| The Brass Wake | The Long Night — Golden Coast sellsword company (800 spears), arrested by the Federation |
+| Crnovrat | The Long Night — Mircea Draganov's harbour in Karvossa ("the black gate") |
+| Lin-Shao | The Long Night — a Jade Coast princely line (the fourth prince's tomb was robbed) |
+| Kittiwake, Nightingale | The Long Night — a Lanthorn frigate; a Karvossan trader at Saltmere |
 | The Hookmen | The Short Night — Thyrandel Qorvashi's hooked-lance heavy horse |
 | Brightmere, Saltmere Rose | The Short Night — a Lanthorn frigate; a transport |
 | The Weighing Strand | The Short Night — the shingle beach north of the Concession town |
