@@ -218,6 +218,7 @@
     /* SEARCH */
     .search-row {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       gap: 10px;
       padding: 6px 12px 8px;
@@ -226,7 +227,7 @@
 
     .search-wrap {
       position: relative;
-      flex: 1;
+      flex: 1 1 220px;
       max-width: 420px;
     }
 
@@ -241,20 +242,32 @@
       line-height: 1;
     }
 
-    .search-input {
-      width: 100%;
+    .search-input,
+    .kingdom-select {
       background: var(--panel2);
       border: 1px solid var(--border2);
       border-radius: 3px;
       color: var(--parchment);
       font-family: "JetBrains Mono", monospace;
       font-size: 10.5px;
-      padding: 5px 28px 5px 28px;
-      outline: none;
       transition: border-color .15s;
     }
 
-    .search-input:focus {
+    .search-input {
+      width: 100%;
+      padding: 5px 28px;
+      outline: none;
+    }
+
+    .kingdom-select {
+      max-width: 100%;
+      padding: 5px 8px;
+      color-scheme: dark;
+      cursor: pointer;
+    }
+
+    .search-input:focus,
+    .kingdom-select:focus {
       border-color: var(--gold-dim);
     }
 
@@ -1544,6 +1557,9 @@
             placeholder="Search units, armies, commanders, locations..." autocomplete="off" spellcheck="false" />
           <button class="search-clear" id="searchClear" title="Clear search">✕</button>
         </div>
+        <select class="kingdom-select" id="kingdomFilter" aria-label="Filter by kingdom or faction">
+          <option value="all">All kingdoms</option>
+        </select>
         <span class="search-count" id="searchCount"></span>
       </div>
     </div>
@@ -5036,6 +5052,41 @@
                     "desc": "— Each carries a key to the Varathos Hall's ordinary-sized side door, for guests."
                   }
                 ]
+              },
+              {
+                "id": "basalt-causeway-blades",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Basalt Causeway Blades",
+                "branch": "Infantry",
+                "className": "Giant Infantry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Heavy",
+                "armorClass": "armor-badge a-h",
+                "location": "Varathos",
+                "army": "Varathos — Thamorin Rethvane",
+                "total": "2,000",
+                "image": "unitImages/basalt-causeway-blades.png",
+                "imageAlt": "",
+                "notes": "Thamorin’s giant swordsmen hold the basalt crossings between islands. Their equipment is built for fighting on narrow, wet sea-cliff causeways.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Closed bronze helm",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Slate scale over hide",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Giant greatsword",
+                    "desc": ""
+                  }
+                ]
               }
             ]
           }
@@ -6234,6 +6285,511 @@
                     "slot": "Contract",
                     "name": "The Tenth",
                     "desc": "— Every contract names what the tenth is. Captain Quiroga has never once taken less."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Golden Coast Federation (Allied)",
+            "cards": [
+              {
+                "id": "federation-harbour-marines",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Federation Harbour Marines",
+                "branch": "Infantry",
+                "className": "Marine Infantry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Golden Coast Federation",
+                "army": "Golden Coast Federation — Teshara Zynthera",
+                "total": "22,000",
+                "image": "unitImages/federation-harbour-marines.png",
+                "imageAlt": "",
+                "notes": "Marines fight ship to ship and hold the quays after landing. Their orders are to secure the warehouses and keep the cargo intact.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Brass half-cuirass",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Boarding pike",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Short cutlass",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Waxed cloak",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Coral Archipelago (Allied)",
+            "cards": [
+              {
+                "id": "crown-reef-guard",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Crown Reef Guard",
+                "branch": "Infantry",
+                "className": "Royal Guard Infantry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Coral Archipelago",
+                "army": "Coral Archipelago — Zenveth Kharvess",
+                "total": "2,400",
+                "image": "unitImages/crown-reef-guard.png",
+                "imageAlt": "",
+                "notes": "The king’s Reefborn guard holds the coral walls and shallows. Their living armour grows together again after it is cut.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Living coral plate",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Barbed coral spear",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Sharkskin shield",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "undertide-spears",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Undertide Spears",
+                "branch": "Infantry",
+                "className": "Underwater Warriors",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Coral Archipelago",
+                "army": "Coral Archipelago — Zenveth Kharvess",
+                "total": "1,800",
+                "image": "unitImages/undertide-spears.png",
+                "imageAlt": "",
+                "notes": "Reefborn warriors who can stay underwater for most of an hour. They protect the channels below the surface and dim their skin-lights when they need to go unseen.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Sharkskin and shell scale",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Barbed coral spear",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Hooked blade",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Weighted net",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "hippo-kin-breakwater-guard",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Hippo-Kin Breakwater Guard",
+                "branch": "Infantry",
+                "className": "Breakwater Infantry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Coral Archipelago",
+                "army": "Coral Archipelago — Reef Thrones",
+                "total": "unknown",
+                "image": "unitImages/hippo-kin-breakwater-guard.png",
+                "imageAlt": "Hippo-Kin Breakwater Guard",
+                "notes": "The hippo-kin guard keeps watch where the Archipelago’s brackish channels meet the harbour. Its sentries stand at the breakwater steps during storm surges. Trained warders carry small water charms that quiet the current immediately around a post.",
+                "armor": [
+                  {
+                    "slot": "Body",
+                    "name": "Coral shoulder guards",
+                    "desc": "— Grown coral protects the shoulders over layered sea-leather and woven blue cloth."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Breakwater staff",
+                    "desc": "— A heavy staff doubles as a brace on submerged steps."
+                  },
+                  {
+                    "slot": "Ward",
+                    "name": "Current charm",
+                    "desc": "— A small charm keeps the water close to a post steady long enough for crews to pass."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Eldridge Kingdom (Allied)",
+            "cards": [
+              {
+                "id": "eldridge-infantry",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Eldridge Infantry",
+                "branch": "Infantry",
+                "className": "Line Infantry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Eldridge Kingdom",
+                "army": "Eldridge Kingdom — Nymora Dralvessa",
+                "total": "36,000",
+                "image": "unitImages/eldridge-infantry.png",
+                "imageAlt": "",
+                "notes": "Farm-country infantry whose families lost land to the Void. They fight in a steady spear line with round shields.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Steel-plated jack",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Spear",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Round shield",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Short axe",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Elderwood Sovereignty (Allied)",
+            "cards": [
+              {
+                "id": "moonblade-guard",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Moonblade Guard",
+                "branch": "Infantry",
+                "className": "Elite Infantry",
+                "subtitle": "· Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty — Vessari Veydrith",
+                "total": "5,000",
+                "image": "unitImages/moonblade-guard.png",
+                "imageAlt": "",
+                "notes": "Moon Elf swordsmen with centuries of drill. Their commanders commit them to a decisive fight and aim to have them off the field before they are needed a second time that day.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Silvered leaf-mail",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Curved moonsteel blade",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Tall shield",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "thornblade-dancers",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Thornblade Dancers",
+                "branch": "Infantry",
+                "className": "Wild Elf Blade-Dancers",
+                "subtitle": "· Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "None",
+                "armorClass": "armor-badge a-na",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty — Othlira Thalovar",
+                "total": "1,200",
+                "image": "unitImages/thornblade-dancers.png",
+                "imageAlt": "",
+                "notes": "Wild Elf fighters from the deep clans go in where a line has already opened. They move in the steps of a paired-blade dance.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Paired thornblades",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "War paint and thorn tattoos",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "grove-titans",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Grove-Titans",
+                "branch": "Infantry",
+                "className": "Treefolk Monstrous Infantry",
+                "subtitle": "· Elderwood treefolk · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "V.Heavy",
+                "armorClass": "armor-badge a-vh",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty",
+                "total": "unknown",
+                "image": "unitImages/grove-titans.png",
+                "imageAlt": "Grove-Titans",
+                "notes": "Grove-Titans are living treefolk who march with the Elderwood by choice. At a forest crossing they brace into the earth and take the weight of the line. They move fallen timber to reopen roads. Beyond the woods an elf column soon outpaces them.",
+                "armor": [
+                  {
+                    "slot": "Body",
+                    "name": "Living Bark",
+                    "desc": "— Thick bark and old scar tissue make up their natural armour."
+                  },
+                  {
+                    "slot": "Defense",
+                    "name": "Root Brace",
+                    "desc": "— Their feet spread into strong roots when they settle on soft ground to hold a crossing."
+                  },
+                  {
+                    "slot": "Utility",
+                    "name": "Branching Hands",
+                    "desc": "— Jointed limbs let them lift fallen trunks and move them off a path."
+                  }
+                ]
+              },
+              {
+                "id": "coppice-shields",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Coppice Shields",
+                "branch": "Infantry",
+                "className": "Woodland Spear-and-Shield Infantry",
+                "subtitle": "· Wood Elf · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty",
+                "total": "unknown",
+                "image": "unitImages/coppice-shields.png",
+                "imageAlt": "Coppice Shields",
+                "notes": "The Coppice Shields patrol narrow forest paths and hold gaps between the trunks. Their compact shields turn blows in tight quarters, and their short spears can come around low branches where a Silverbough pike needs a broader lane.",
+                "armor": [
+                  {
+                    "slot": "Primary",
+                    "name": "Short Ash Spear",
+                    "desc": "— A stout spear sized for close work among branches."
+                  },
+                  {
+                    "slot": "Shield",
+                    "name": "Oval Coppice Shield",
+                    "desc": "— A compact wood shield with a low bronze rim."
+                  },
+                  {
+                    "slot": "Body",
+                    "name": "Leaf-Scale Jack",
+                    "desc": "— Grey-green wool and waxed leather reinforced with bronze leaf scales."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Isle-States of Mirren (Allied)",
+            "cards": [
+              {
+                "id": "island-muster",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "The Island Muster",
+                "branch": "Infantry",
+                "className": "Sea-Lifted Infantry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Isle-States of Mirren",
+                "army": "Isle-States of Mirren — Keryndal Korvessa",
+                "total": "14,000",
+                "image": "unitImages/island-muster.png",
+                "imageAlt": "",
+                "notes": "The soldiers of Mirren’s three islands move between posts by sea. Before a fight they give a formal warning under the courtesy pennant.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Oiled-leather coat",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Spear and buckler",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Courtesy pennant",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Skyward Isles (Allied)",
+            "cards": [
+              {
+                "id": "galehook-flight",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Galehook Flight",
+                "branch": "Infantry",
+                "className": "Skyship Flight Infantry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Skyward Isles",
+                "army": "Skyward Isles — Jorveth Braveth",
+                "total": "300",
+                "image": "unitImages/galehook-flight.png",
+                "imageAlt": "",
+                "notes": "Jaguar and ocelot beastkin descend from skyships on hook-lines. The best can take a step on compressed air using Stormstep.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Woven-reed cuirass",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Short spear",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Hook-lines",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Claw-gloves",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Thalassian League (Allied)",
+            "cards": [
+              {
+                "id": "thalassian-harbor-garrison",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Harbor Garrison Forces",
+                "branch": "Infantry",
+                "className": "Harbour Garrison Infantry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Thalassian League",
+                "army": "Thalassian League — Admiral-Consort Seren Vane",
+                "total": "unknown",
+                "image": "unitImages/thalassian-harbor-garrison.png",
+                "imageAlt": "",
+                "notes": "The harbour troops guard the League’s docks and the rift-gate sea-state. Their posts include the winch-houses for the harbour chains.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Mail",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Boarding axe",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Harbour chain",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "sea-state-island-garrisons",
+                "data-br": "Infantry",
+                "data-src": "ally",
+                "name": "Sea-State Island Garrisons",
+                "branch": "Infantry",
+                "className": "Outpost Garrisons",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Thalassian League",
+                "army": "Thalassian League — Admiral-King Crest Vane",
+                "total": "unknown",
+                "image": "unitImages/sea-state-island-garrisons.png",
+                "imageAlt": "",
+                "notes": "Small garrisons watch the outer sea-states. They man the signal fires and are often the first to see sails approaching the League.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Leather and mail",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Spear",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Signal fire",
+                    "desc": ""
                   }
                 ]
               }
@@ -7917,6 +8473,171 @@
                     "slot": "Primary",
                     "name": "Rune Bolt-Rifle",
                     "desc": "— Heavy rune-sighted crossbow/bolt-rifle hybrid firing armor-piercing quarrels. Individually forge-etched sights; not interchangeable between weapons."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Golden Coast Federation (Allied)",
+            "cards": [
+              {
+                "id": "guild-arquebusiers",
+                "data-br": "Ranged",
+                "data-src": "ally",
+                "name": "Guild Arquebusiers",
+                "branch": "Ranged",
+                "className": "Gunpowder Infantry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Golden Coast Federation",
+                "army": "Golden Coast Federation — Teshara Zynthera",
+                "total": "8,000",
+                "image": "unitImages/guild-arquebusiers.png",
+                "imageAlt": "",
+                "notes": "Guild marksmen drill in volley lines on decks and behind harbour walls. Their powder flasks carry a small charm against sea damp.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Guild arquebus",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Dry-charm powder flask",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Buff coat",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Short sword",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Eldridge Kingdom (Allied)",
+            "cards": [
+              {
+                "id": "eldridge-rangers",
+                "data-br": "Ranged",
+                "data-src": "ally",
+                "name": "Eldridge Rangers",
+                "branch": "Ranged",
+                "className": "Archers and Scouts",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Eldridge Kingdom",
+                "army": "Eldridge Kingdom — Tavessa Keldwyck",
+                "total": "12,000",
+                "image": "unitImages/eldridge-rangers.png",
+                "imageAlt": "",
+                "notes": "Villages send their bowmen to the muster. The Rangers shoot in village companies and keep watch over farm roads and the border woods.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Yew longbow",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Leather jerkin",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Sickle-knife",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Elderwood Sovereignty (Allied)",
+            "cards": [
+              {
+                "id": "elderwood-longbows",
+                "data-br": "Ranged",
+                "data-src": "ally",
+                "name": "Elderwood Longbows",
+                "branch": "Ranged",
+                "className": "Sentinel Archers",
+                "subtitle": "· Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty — Vessari Veydrith",
+                "total": "6,000",
+                "image": "unitImages/elderwood-longbows.png",
+                "imageAlt": "",
+                "notes": "Moon Elf sentinels patrol the forest edge at night. They use cover to shoot from distances a human bowman would usually leave alone.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Elder-yew longbow",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Grey-green leathers",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Long knife",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Isle-States of Mirren (Allied)",
+            "cards": [
+              {
+                "id": "mirren-harpooners",
+                "data-br": "Ranged",
+                "data-src": "ally",
+                "name": "Mirren Harpooners",
+                "branch": "Ranged",
+                "className": "Anti-Sea-Beast Ranged",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Isle-States of Mirren",
+                "army": "Isle-States of Mirren — Keryndal Korvessa",
+                "total": "2,500",
+                "image": "unitImages/mirren-harpooners.png",
+                "imageAlt": "",
+                "notes": "Mirren raised the harpooners against the Void creatures that drove it to seek Starhaven’s protection. Their crews specialise in threats that surface close to ships.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Winch-crossbow with line harpoon",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Cork vest",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Gutting knife",
+                    "desc": ""
                   }
                 ]
               }
@@ -9718,6 +10439,46 @@
                 ]
               }
             ]
+          },
+          {
+            "label": "Eldridge Kingdom (Allied)",
+            "cards": [
+              {
+                "id": "eldridge-cavalry",
+                "data-br": "Cavalry",
+                "data-src": "ally",
+                "name": "Eldridge Cavalry",
+                "branch": "Cavalry",
+                "className": "Heavy Lancers and Light Horse",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Med–Hvy",
+                "armorClass": "armor-badge a-mh",
+                "location": "Eldridge Kingdom",
+                "army": "Eldridge Kingdom — Osmerek Brackenmere",
+                "total": "16,000",
+                "image": "unitImages/eldridge-cavalry.png",
+                "imageAlt": "",
+                "notes": "Osmerek scouts every route before sending a column down it. Heavy lancers ride farm-bred chargers, while light horse scouts and screens the advance.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Half-plate and heavy lance",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Light brigandine and sabre",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Farm-bred charger",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -10166,6 +10927,46 @@
                     "slot": "Weapon",
                     "name": "Silver-Edged Monster Blades",
                     "desc": "— Each Void Hound selects their own kit. Silver edge coating is the one …"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Elderwood Sovereignty (Allied)",
+            "cards": [
+              {
+                "id": "silverbough-pikes",
+                "data-br": "Polearm",
+                "data-src": "ally",
+                "name": "Silverbough Pikes",
+                "branch": "Polearm",
+                "className": "Defensive Pike Infantry",
+                "subtitle": "· Moon Elf · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty",
+                "total": "unknown",
+                "image": "unitImages/silverbough-pikes.png",
+                "imageAlt": "Silverbough Pikes",
+                "notes": "Moon Elf pike companies hold roads and clearings wide enough for cavalry and great beasts. They leave marked gaps for the Moonblade Guard to pass through when it is time to counterattack.",
+                "armor": [
+                  {
+                    "slot": "Primary",
+                    "name": "Long Ash Pike",
+                    "desc": "— A straight ash shaft with a narrow moonsteel head."
+                  },
+                  {
+                    "slot": "Shield",
+                    "name": "Leaf Shield",
+                    "desc": "— A tall silver-rimmed shield that overlaps the next shield in line."
+                  },
+                  {
+                    "slot": "Body",
+                    "name": "Silvered Leaf-Mail",
+                    "desc": "— Flexible overlapping links over a smoke-grey padded coat."
                   }
                 ]
               }
@@ -11142,6 +11943,156 @@
                 ]
               }
             ]
+          },
+          {
+            "label": "Coral Archipelago (Allied)",
+            "cards": [
+              {
+                "id": "reef-lancers",
+                "data-br": "Beast Cavalry",
+                "data-src": "ally",
+                "name": "Reef Lancers",
+                "branch": "Beast Cavalry",
+                "className": "Shark-Mounted Underwater Cavalry",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Coral Archipelago",
+                "army": "Coral Archipelago — Ithrava Seamorrow",
+                "total": "400 riders",
+                "image": "unitImages/reef-lancers.png",
+                "imageAlt": "",
+                "notes": "Ithrava’s riders raise reef sharks from pups. A rider signals to their shark with the lights in their skin.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Reef shark",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Sharkskin harness and coral saddle",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Barbed coral lance",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Elderwood Sovereignty (Allied)",
+            "cards": [
+              {
+                "id": "moonhorn-riders",
+                "data-br": "Beast Cavalry",
+                "data-src": "ally",
+                "name": "Moonhorn Riders",
+                "branch": "Beast Cavalry",
+                "className": "Elk Cavalry",
+                "subtitle": "· Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty — Vessari Veydrith",
+                "total": "1,600",
+                "image": "unitImages/moonhorn-riders.png",
+                "imageAlt": "",
+                "notes": "Moon Elf nobles ride Silver Moon Elks bred in the Elderwood. The elk can take them through forest that would stop a horse. Their mounted-archer company, the Moonhorn Bowriders, is included in the 1,600 riders.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Silver Moon Elk",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Silvered scale",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Elk-horn lance",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "moon-saber-riders",
+                "data-br": "Beast Cavalry",
+                "data-src": "ally",
+                "name": "Moon Saber Riders",
+                "branch": "Beast Cavalry",
+                "className": "Moon Saber Cavalry",
+                "subtitle": "· Moon Elves · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty",
+                "total": "unknown",
+                "image": "unitImages/moon-saber-riders.png",
+                "imageAlt": "Moon Saber Riders",
+                "notes": "Moon Elf riders patrol the narrow trails of the Elderwood on moon sabers, silver-grey cats with dark bands and long curved fangs. The cats pick their way over wet roots and broken stone. Their riders rely on short bursts of speed in the crowded understory, where the Moonhorn Riders’ elk have less room to turn.",
+                "armor": [
+                  {
+                    "slot": "Mount",
+                    "name": "Moon Saber",
+                    "desc": "— A silver-grey saber-toothed cat native to the Elderwood, with dark stripes and broad paws."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Short Riding Spear",
+                    "desc": "— A light spear kept short enough to carry under low branches."
+                  },
+                  {
+                    "slot": "Body",
+                    "name": "Night Riding Harness",
+                    "desc": "— Segmented silver-grey armour over wool and riding leathers."
+                  }
+                ]
+              },
+              {
+                "id": "moonhorn-bowriders",
+                "data-br": "Beast Cavalry",
+                "data-src": "ally",
+                "name": "Moonhorn Bowriders",
+                "branch": "Beast Cavalry",
+                "className": "Silver Moon Elk Mounted Archers",
+                "subtitle": "· Moon Elf · Moonhorn Riders company · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty — Vessari Veydrith",
+                "total": "unknown",
+                "image": "unitImages/moonhorn-bowriders.png",
+                "imageAlt": "Moonhorn Bowriders",
+                "notes": "The Moonhorn Bowriders are the mounted-archer company within the Moonhorn Riders. They loose from the saddle in open woodland, then draw pursuers toward the Silverbough Pikes. The company is counted within the Moonhorn Riders’ 1,600.",
+                "armor": [
+                  {
+                    "slot": "Mount",
+                    "name": "Silver Moon Elk",
+                    "desc": "— A tall Elderwood elk with light leather riding tack."
+                  },
+                  {
+                    "slot": "Ranged",
+                    "name": "Short Recurve Bow",
+                    "desc": "— A compact bow with room to draw from the saddle."
+                  },
+                  {
+                    "slot": "Body",
+                    "name": "Riding Leathers",
+                    "desc": "— Close-fitting grey leathers with small silvered scale guards."
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -11532,6 +12483,121 @@
                     "slot": "Passive",
                     "name": "Afternoon Wind",
                     "desc": "— Fastest and most dangerous from noon to sunset. At dawn the regiment stays on the ground."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Skyward Isles (Allied)",
+            "cards": [
+              {
+                "id": "avarakai-skyships",
+                "data-br": "Flying",
+                "data-src": "ally",
+                "name": "Avarakai Skyships",
+                "branch": "Flying",
+                "className": "Skyship Squadron",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Skyward Isles",
+                "army": "Skyward Isles — Jorveth Braveth",
+                "total": "18 skyships · ~900 crew",
+                "image": "unitImages/avarakai-skyships.png",
+                "imageAlt": "",
+                "notes": "Avarakai navigators use stormglass to fly light ships between their islands. They carry troops and supplies and scout ahead for the alliance.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Reed-and-sailcloth hull",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Stormglass keel-stones",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Rope ladders and goggles",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Elderwood Sovereignty (Allied)",
+            "cards": [
+              {
+                "id": "highbough-watch",
+                "data-br": "Flying",
+                "data-src": "ally",
+                "name": "Highbough Watch",
+                "branch": "Flying",
+                "className": "Great-Eagle Reconnaissance",
+                "subtitle": "· Wood Elf · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty",
+                "total": "unknown",
+                "image": "unitImages/highbough-watch.png",
+                "imageAlt": "Highbough Watch",
+                "notes": "Wood Elf riders survey the canopy and relay signals between columns. From above they can see what the Leafwalkers miss under the trees: a flock lifting from a ridge or a shadow passing against the cloud.",
+                "armor": [
+                  {
+                    "slot": "Mount",
+                    "name": "Great Eagle",
+                    "desc": "— A broad-winged eagle with a light leather riding harness."
+                  },
+                  {
+                    "slot": "Utility",
+                    "name": "Signal Mirror",
+                    "desc": "— A small polished mirror for daylight signals."
+                  },
+                  {
+                    "slot": "Clothing",
+                    "name": "Windproof Leathers",
+                    "desc": "— Close-fitted leathers that stay clear of the wings."
+                  }
+                ]
+              },
+              {
+                "id": "glasswing-blades",
+                "data-br": "Flying",
+                "data-src": "ally",
+                "name": "Glasswing Blades",
+                "branch": "Flying",
+                "className": "Flying Greatsword Infantry",
+                "subtitle": "· Glasswing Elves · High damage · Low defence · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Very Light",
+                "armorClass": "armor-badge a-vl",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty",
+                "total": "unknown",
+                "image": "unitImages/glasswing-blades-v2.png",
+                "imageAlt": "Glasswing Blades",
+                "notes": "Glasswing Blades are exceptionally fast and agile, even while carrying two-handed greatswords. They drop through gaps in the canopy, deliver several powerful cuts in quick succession and climb away before defenders can regroup. Their light armour leaves them vulnerable to arrows and prolonged melee. Heavy rain grounds them.",
+                "armor": [
+                  {
+                    "slot": "Wings",
+                    "name": "Natural Butterfly Wings",
+                    "desc": "— Broad wings with jade and turquoise scales that give them short bursts of speed beneath the canopy."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Leafsteel Greatsword",
+                    "desc": "— A long two-handed blade balanced close to the grip for fast recovery between cuts."
+                  },
+                  {
+                    "slot": "Body",
+                    "name": "Wing-Cut Leather",
+                    "desc": "— Thin leather and cloth with small bracers and openings around the wing roots."
                   }
                 ]
               }
@@ -12249,6 +13315,226 @@
                     "slot": "Command",
                     "name": "Illen — Portable Void-Null Field Generator",
                     "desc": "— Order Master's personal equipment. Creates a localized suppression field. Used during high-risk observation operations to prevent entity response to the observer's presence."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Coral Archipelago (Allied)",
+            "cards": [
+              {
+                "id": "tidecallers",
+                "data-br": "Magic",
+                "data-src": "ally",
+                "name": "Tidecallers",
+                "branch": "Magic",
+                "className": "Tide Mages",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "None",
+                "armorClass": "armor-badge a-na",
+                "location": "Coral Archipelago",
+                "army": "Coral Archipelago — King Taneo Reefcrown",
+                "total": "90",
+                "image": "unitImages/tidecallers.png",
+                "imageAlt": "",
+                "notes": "Reefborn mages read the tides and can hold a tide in place for an hour or let it run out ahead of time.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "White-coral tide staff",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Shell horn",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Elderwood Sovereignty (Allied)",
+            "cards": [
+              {
+                "id": "grove-wardens",
+                "data-br": "Magic",
+                "data-src": "ally",
+                "name": "Grove Wardens",
+                "branch": "Magic",
+                "className": "Druids",
+                "subtitle": "· Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "None",
+                "armorClass": "armor-badge a-na",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty — Elder-Queen Vaela Brightleaf",
+                "total": "400",
+                "image": "unitImages/grove-wardens.png",
+                "imageAlt": "",
+                "notes": "Moon Elf druids carry Vaela’s Grove Ward into the field. They can turn a forest’s paths back on an advancing army. Their reach is much weaker in open country.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Living-wood staff",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Moss-grey cloak",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Seed-pouch",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "starreaders",
+                "data-br": "Magic",
+                "data-src": "ally",
+                "name": "The Starreaders",
+                "branch": "Magic",
+                "className": "Star-Lore Mages",
+                "subtitle": "· Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "None",
+                "armorClass": "armor-badge a-na",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty — Elder-Queen Vaela Brightleaf",
+                "total": "200",
+                "image": "unitImages/starreaders.png",
+                "imageAlt": "",
+                "notes": "High Elf mages read the stars and weather for the march. At night they ward the camp and use the sky to keep time.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Star charts in a bone case",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Silver-threaded white robes",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Warding rod",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "whitebough-circle",
+                "data-br": "Magic",
+                "data-src": "ally",
+                "name": "Whitebough Circle",
+                "branch": "Magic",
+                "className": "High Elf Archmage Circle",
+                "subtitle": "· Five High Mages · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Arcane",
+                "armorClass": "armor-badge a-arc",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty — Elder-Queen Vaela Brightleaf",
+                "total": "5",
+                "image": "unitImages/whitebough-circle.png",
+                "imageAlt": "Five High Elf archmages of the Whitebough Circle",
+                "notes": "Very few High Elves alive can work magic on the scale of Elyndra Valeheart. Five of those archmages serve the Elderwood in the Whitebough Circle. A single member can sustain a ward at a failing gate. Together they can shelter a whole refuge for a short time and hold the ward long enough for people to get out. Afterwards the Circle needs time to recover. Vaela keeps them for the battles where an ordinary company of mages could spend all its strength and still lose the gate.",
+                "armor": [
+                  {
+                    "slot": "Focus",
+                    "name": "Whitebough Staff",
+                    "desc": "— A whitewood staff with a clear crystal that helps each caster keep time with the others."
+                  },
+                  {
+                    "slot": "Body",
+                    "name": "Ivory Ward Mantle",
+                    "desc": "— Layered ivory cloth with silver stitching that takes the strain of a long ward."
+                  },
+                  {
+                    "slot": "Magic",
+                    "name": "Fivefold Ward",
+                    "desc": "— Five archmages link their spells into a single broad shelter. The ward is short-lived and weakens if a caster loses their place."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Skyward Isles (Allied)",
+            "cards": [
+              {
+                "id": "stormglass-callers",
+                "data-br": "Magic",
+                "data-src": "ally",
+                "name": "Stormglass Callers",
+                "branch": "Magic",
+                "className": "Stormglass Mages",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "None",
+                "armorClass": "armor-badge a-na",
+                "location": "Skyward Isles",
+                "army": "Skyward Isles — Velmira Xandrel",
+                "total": "60",
+                "image": "unitImages/stormglass-callers.png",
+                "imageAlt": "",
+                "notes": "The Callers take the skyships into storms to recharge their keel-stones. Since Low Reef fell, they have guarded the island hearts as well.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Stormglass shards on cords",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Storm-cloak",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Ironmere Kingdom (Allied)",
+            "cards": [
+              {
+                "id": "ironmere-academy-battlemages",
+                "data-br": "Magic",
+                "data-src": "ally",
+                "name": "Ironmere Academy Battlemages",
+                "branch": "Magic",
+                "className": "Battlemages",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Ironmere Kingdom",
+                "army": "Ironmere Kingdom — King Aldric Vorn",
+                "total": "300",
+                "image": "unitImages/ironmere-academy-battlemages.png",
+                "imageAlt": "",
+                "notes": "The Academy trains its mages as soldiers. They ward the infantry, lay smoke and signal with light. Several studied in Starhold in 1047.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Rune-etched half-plate",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Iron-shod staff",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Arming sword",
+                    "desc": ""
                   }
                 ]
               }
@@ -15589,6 +16875,171 @@
                 ]
               }
             ]
+          },
+          {
+            "label": "Golden Coast Federation (Allied)",
+            "cards": [
+              {
+                "id": "gun-guild-bombard-batteries",
+                "data-br": "Artillery",
+                "data-src": "ally",
+                "name": "Gun Guild Bombard Batteries",
+                "branch": "Artillery",
+                "className": "Heavy Bombard Battery",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Golden Coast Federation",
+                "army": "Golden Coast Federation — Teshara Zynthera",
+                "total": "60 bombards · 1,400 crew",
+                "image": "unitImages/gun-guild-bombard-batteries.png",
+                "imageAlt": "",
+                "notes": "The Gun Guild owns these heavy guns and lends out their crews under the Guild Bond. A clerk travels with each battery and keeps the ledger.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Bronze bombards on sled carriages",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Spark-lit fuses",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Guild clerk’s ledger",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Ironmere Kingdom (Allied)",
+            "cards": [
+              {
+                "id": "ironmere-royal-engineers",
+                "data-br": "Artillery",
+                "data-src": "ally",
+                "name": "Royal Engineers & Siege Corps",
+                "branch": "Artillery",
+                "className": "Siege Engineers",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Ironmere Kingdom",
+                "army": "Ironmere Kingdom — Ysmerai Ashquorin",
+                "total": "2,200 · 24 trebuchets",
+                "image": "unitImages/ironmere-royal-engineers.png",
+                "imageAlt": "",
+                "notes": "The royal engineers build bridges and earthworks, work mines and run the kingdom’s trebuchets. The crews drill to a bell and keep their records in the Royal Military Archive.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Half-plate",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Pick and shovel",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Counterweight trebuchets",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Sapping tools",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Thalassian League (Allied)",
+            "cards": [
+              {
+                "id": "thalassian-naval-artillery",
+                "data-br": "Artillery",
+                "data-src": "ally",
+                "name": "Thalassian Naval Artillery",
+                "branch": "Artillery",
+                "className": "Naval Gun Crews",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Thalassian League",
+                "army": "Thalassian League — Admiral-King Crest Vane",
+                "total": "unknown",
+                "image": "unitImages/thalassian-naval-artillery.png",
+                "imageAlt": "",
+                "notes": "The same gun crews serve aboard warships and in the harbour batteries. They keep the local tide tables chalked on the gun carriage.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Long naval guns",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Rammer",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Tide tables",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Elderwood Sovereignty (Allied)",
+            "cards": [
+              {
+                "id": "branchline-engines",
+                "data-br": "Artillery",
+                "data-src": "ally",
+                "name": "Branchline Engines",
+                "branch": "Artillery",
+                "className": "Portable Bolt-Engine Crews",
+                "subtitle": "· Wood Elf · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty",
+                "total": "unknown",
+                "image": "unitImages/branchline-engines.png",
+                "imageAlt": "Branchline Engines",
+                "notes": "Wood Elf crews carry the engines in sections along forest roads and set them up where the trees open for a clear shot. They favour bare ridges where they can cover roads or watch for large threats above the canopy.",
+                "armor": [
+                  {
+                    "slot": "Engine",
+                    "name": "Sectional Bolt Engine",
+                    "desc": "— A compact timber-and-bronze engine designed to travel in sections."
+                  },
+                  {
+                    "slot": "Ammunition",
+                    "name": "Heavy Flight Bolts",
+                    "desc": "— Ash bolts kept dry in waxed rolls."
+                  },
+                  {
+                    "slot": "Utility",
+                    "name": "Carry Frames",
+                    "desc": "— Padded wood frames for carrying the engine on woodland tracks."
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -16177,6 +17628,126 @@
                     "slot": "Signal",
                     "name": "Rune-Lamp",
                     "desc": "— Stern lamp tuned to the Lanthorns' light. Burns in any weather; a convoy keeps station by it at night."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Golden Coast Federation (Allied)",
+            "cards": [
+              {
+                "id": "golden-current",
+                "data-br": "Naval",
+                "data-src": "ally",
+                "name": "The Golden Current",
+                "branch": "Naval",
+                "className": "Merchant-War Fleet",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Golden Coast Federation",
+                "army": "Golden Coast Federation — Fleet-Governor Solen Aure",
+                "total": "180 ships",
+                "image": "unitImages/golden-current.png",
+                "imageAlt": "",
+                "notes": "Merchant ships that can be called out of trade service in days. The fleet keeps supply lanes open behind the Dawnfleet. Its crews once spent eleven days shelling Saltmere.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Brass-sheathed merchant warships",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Deck bombards",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Ledger flags",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Isle-States of Mirren (Allied)",
+            "cards": [
+              {
+                "id": "mirren-cutters",
+                "data-br": "Naval",
+                "data-src": "ally",
+                "name": "Mirren Cutters",
+                "branch": "Naval",
+                "className": "Fast Transport Squadron",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Isle-States of Mirren",
+                "army": "Isle-States of Mirren — Keryndal Korvessa",
+                "total": "70 fast cutters · 1,500 crew",
+                "image": "unitImages/mirren-cutters.png",
+                "imageAlt": "",
+                "notes": "Fast, shallow cutters carry the Island Muster between Mirren’s islands. A small mast charm helps the rig take the wind.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Fore-and-aft-rigged cutter",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Mast wind-charm",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Swivel gun",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Thalassian League (Allied)",
+            "cards": [
+              {
+                "id": "thalassian-second-fleet",
+                "data-br": "Naval",
+                "data-src": "ally",
+                "name": "Thalassian Second Fleet",
+                "branch": "Naval",
+                "className": "Defensive Fleet",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Thalassian League",
+                "army": "Thalassian League — Admiral-Consort Seren Vane",
+                "total": "unknown",
+                "image": "unitImages/thalassian-second-fleet.png",
+                "imageAlt": "",
+                "notes": "The Second Fleet holds the home sea-states when the First Fleet sails. Each captain pours a cup of wine into the sea before battle.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Heavy shallow-draft warships",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Chain-shot",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Thalassian charts",
+                    "desc": ""
                   }
                 ]
               }
@@ -17195,6 +18766,236 @@
                 ]
               }
             ]
+          },
+          {
+            "label": "Coral Archipelago (Allied)",
+            "cards": [
+              {
+                "id": "reef-wardens",
+                "data-br": "Support",
+                "data-src": "ally",
+                "name": "Reef Wardens",
+                "branch": "Support",
+                "className": "Reef Healers",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Coral Archipelago",
+                "army": "Coral Archipelago — Merithae Coralweft",
+                "total": "300",
+                "image": "unitImages/reef-wardens.png",
+                "imageAlt": "",
+                "notes": "Merithae’s wardens graft living coral onto dying reef. They can also draw Void corruption from a wound, a slow treatment they share with the alliance’s purifiers.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Healer’s net-bag",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Living coral grafts",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Reef-sense",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "seal-kin-channel-pilots",
+                "data-br": "Support",
+                "data-src": "ally",
+                "name": "Seal-Kin Channel Pilots",
+                "branch": "Support",
+                "className": "Harbour Pilots and Rescue Crews",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Coral Archipelago",
+                "army": "Coral Archipelago — Harbour Service",
+                "total": "unknown",
+                "image": "unitImages/seal-kin-channel-pilots.png",
+                "imageAlt": "Seal-Kin Channel Pilots",
+                "notes": "Seal-kin pilots guide vessels through the Archipelago’s harbour mouths from the surface. They work alongside the Lantern Swimmers, relaying the lights below to the crews above. In rough water they carry towlines to stranded boats and ferry passengers back to the quay.",
+                "armor": [
+                  {
+                    "slot": "Clothing",
+                    "name": "Blue oilcloth mantle",
+                    "desc": "— A short mantle fastened with brass clasps over a fitted sea-leather coat."
+                  },
+                  {
+                    "slot": "Utility",
+                    "name": "Weighted sounding line",
+                    "desc": "— Marked by knots for reading depth where the reef shifts."
+                  },
+                  {
+                    "slot": "Rescue",
+                    "name": "Towline and floats",
+                    "desc": "— Braided ropes and buoyant floats for working in rough harbour water."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Eldridge Kingdom (Allied)",
+            "cards": [
+              {
+                "id": "harvest-corps",
+                "data-br": "Support",
+                "data-src": "ally",
+                "name": "The Harvest Corps",
+                "branch": "Support",
+                "className": "Land-Recovery Corps",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "None",
+                "armorClass": "armor-badge a-na",
+                "location": "Eldridge Kingdom",
+                "army": "Eldridge Kingdom — Chancellor-Queen Vera Solenne",
+                "total": "4,000 (from the reserve)",
+                "image": "unitImages/harvest-corps.png",
+                "imageAlt": "",
+                "notes": "The Harvest Decree formed this reserve corps to restore poisoned farmland and supply the army. Training from Seraphine’s corps lets some members clean mild corruption from the soil.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Mending salts",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Seed-charms",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Heavy wagons",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Varathos (Allied)",
+            "cards": [
+              {
+                "id": "varathos-hush-keepers",
+                "data-br": "Support",
+                "data-src": "ally",
+                "name": "The Hush-Keepers",
+                "branch": "Support",
+                "className": "Kelp-Mist Keepers",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "None",
+                "armorClass": "armor-badge a-na",
+                "location": "Varathos",
+                "army": "Varathos — Elder Marevon",
+                "total": "40 giants and their kelp pens",
+                "image": "unitImages/varathos-hush-keepers.png",
+                "imageAlt": "",
+                "notes": "The old Veil Faction families still tend the kelp that once concealed Varathos. They carry it in wet baskets so the growing mist can cover a landing or a fleet at anchor.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Deep-sea kelp",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Nets and sea-baskets",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Grey wool",
+                    "desc": ""
+                  }
+                ]
+              },
+              {
+                "id": "varathos-long-carry",
+                "data-br": "Support",
+                "data-src": "ally",
+                "name": "The Long Carry",
+                "branch": "Support",
+                "className": "Giant Porters and Bridgers",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Varathos",
+                "army": "Varathos — Kira",
+                "total": "600",
+                "image": "unitImages/varathos-long-carry.png",
+                "imageAlt": "",
+                "notes": "Kira’s porters carry wagons, siege beams and wounded soldiers across rivers and over ground with no roads. Stone-for-Food grain ships supply them on the march.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Carrying frames",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Rope nets",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Short maul",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Elderwood Sovereignty (Allied)",
+            "cards": [
+              {
+                "id": "greybough-bearers",
+                "data-br": "Support",
+                "data-src": "ally",
+                "name": "Greybough Bearers",
+                "branch": "Support",
+                "className": "Forest Engineers and Evacuation Crews",
+                "subtitle": "· Moon and Wood Elf · Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty",
+                "total": "unknown",
+                "image": "unitImages/greybough-bearers.png",
+                "imageAlt": "Greybough Bearers",
+                "notes": "Moon and Wood Elf engineers open forest routes, bridge ravines and rig lifts. Their stretcher crews carry the wounded along those routes and keep the return path clear for the next crew.",
+                "armor": [
+                  {
+                    "slot": "Utility",
+                    "name": "Sectional Footbridge",
+                    "desc": "— Short lengths of ash decking carried to gaps where a full bridge will not fit."
+                  },
+                  {
+                    "slot": "Rescue",
+                    "name": "Rope Lifts and Harnesses",
+                    "desc": "— Ropes, wooden pulleys and harnesses for lowering supplies and the wounded."
+                  },
+                  {
+                    "slot": "Medical",
+                    "name": "Field Stretcher",
+                    "desc": "— A light timber frame with a grey wool blanket."
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -17342,6 +19143,126 @@
                 ]
               }
             ]
+          },
+          {
+            "label": "Coral Archipelago (Allied)",
+            "cards": [
+              {
+                "id": "lantern-swimmers",
+                "data-br": "Intelligence",
+                "data-src": "ally",
+                "name": "Lantern Swimmers",
+                "branch": "Intelligence",
+                "className": "Underwater Guides and Scouts",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Coral Archipelago",
+                "army": "Coral Archipelago — King Taneo Reefcrown",
+                "total": "500",
+                "image": "unitImages/lantern-swimmers.png",
+                "imageAlt": "",
+                "notes": "Reefborn scouts and messengers guide allied ships through reef channels with lights held under the water. They know how the channels change on the king tide.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Sealed coral-glass lantern",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Knife",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Rope",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Elderwood Sovereignty (Allied)",
+            "cards": [
+              {
+                "id": "elderwood-leafwalkers",
+                "data-br": "Intelligence",
+                "data-src": "ally",
+                "name": "Elderwood Leafwalkers",
+                "branch": "Intelligence",
+                "className": "Scouts",
+                "subtitle": "· Story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Elderwood Sovereignty",
+                "army": "Elderwood Sovereignty — Vessari Veydrith",
+                "total": "1,400",
+                "image": "unitImages/elderwood-leafwalkers.png",
+                "imageAlt": "",
+                "notes": "Wood Elf scouts cross a forest through the branches, counting enemy formations without leaving tracks on the ground.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Leaf-dyed cloak",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Short bow",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Climbing claws",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Skyward Isles (Allied)",
+            "cards": [
+              {
+                "id": "gannet-divers",
+                "data-br": "Intelligence",
+                "data-src": "ally",
+                "name": "Reef-Clan Gannet Divers",
+                "branch": "Intelligence",
+                "className": "Scouts and Sea Rescue",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Skyward Isles",
+                "army": "Skyward Isles — Jorveth Braveth",
+                "total": "200",
+                "image": "unitImages/gannet-divers.png",
+                "imageAlt": "",
+                "notes": "Gannet and frigatebird scouts glide down from skyships to carry messages and spot trouble. Sea-otter crews take over when someone needs hauling out of the sea.",
+                "armor": [
+                  {
+                    "slot": "Kit",
+                    "name": "Glide-cloak",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Signal mirror",
+                    "desc": ""
+                  },
+                  {
+                    "slot": "Kit",
+                    "name": "Bone knife",
+                    "desc": ""
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -17376,6 +19297,42 @@
       "bull-war-riders", "camelknights", "chariot-runners"
     ]);
 
+    const KINGDOM_ALIASES = new Map([
+      ["Coral Archipelago", /\bCoral Archipelago\b/i],
+      ["Elderwood Sovereignty", /\bElderwood Sovereignty\b/i],
+      ["Eldridge Kingdom", /\bEldridge Kingdom\b/i],
+      ["Frostspire Dominion", /\b(?:Frostspire Dominion|House Sythalen)\b/i],
+      ["Golden Coast Federation", /\bGolden Coast Federation\b/i],
+      ["Highland Coalition", /\b(?:Highland Coalition|Drogar['’]s Coalition)\b/i],
+      ["Irondeep Confederacy", /\bIrondeep Confederacy\b/i],
+      ["Ironjaw Clan", /\bIronjaw Clan\b/i],
+      ["Ironmere Kingdom", /\b(?:Ironmere Kingdom|Kingdom of Ironmere)\b/i],
+      ["Isle-States of Mirren", /\bIsle-States of Mirren\b/i],
+      ["Karath Sultanate", /\bKarath (?:Sultanate|Desert Cavalry|caravan trade)\b/i],
+      ["Karvossa", /\b(?:Karvossa|House Sanguinar)\b/i],
+      ["Northern Wilds", /\b(?:Northern Wilds|Brex Ashpaw)\b/i],
+      ["Sable Isles", /\b(?:Sable Isles|Sable Conclave|Sorvane Nullis)\b/i],
+      ["Skyward Isles", /\bSkyward Isles\b/i],
+      ["Stonemark Holds", /\bStonemark Holds?\b/i],
+      ["Thalassian League", /\bThalassian (?:League|Sea-States)\b/i],
+      ["Vanari Clan", /\bVanari Clan\b/i],
+      ["Varathos", /\bVarathos\b/i],
+      ["Verdant Crown", /\b(?:Verdant Crown|House Silverhorn)\b/i],
+      ["Zharak Emirates", /\bZharak Emirates\b/i]
+    ]);
+
+    function cardKingdoms(card) {
+      const starhaven = ["own", "new", "gar"].includes(card['data-src']);
+      if (card['data-src'] === "merc") return ["Independent"];
+      // Army affiliation takes precedence over deployment location.
+      const army = starhaven ? (card.army || "").split("—")[0] : card.army || "";
+      const matches = [...KINGDOM_ALIASES].filter(([, pattern]) => pattern.test(army)).map(([name]) => name);
+      if (starhaven) return ["Starhaven", ...matches];
+      if (matches.length) return matches;
+      const home = [...KINGDOM_ALIASES].find(([, pattern]) => pattern.test(card.location || ""));
+      return [home ? home[0] : "Independent"];
+    }
+
     function renderCard(card) {
       const image = card.image ? `<img alt="${escapeHtml(card.imageAlt || card.name || '')}" src="${escapeHtml(card.image)}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>` : '';
       const placeholder = `<div class="placeholder" style="${card.image ? 'display:none' : 'display:flex'}"><div class="placeholder-icon">🛡</div><div class="placeholder-ratio">3:4</div></div>`;
@@ -17396,7 +19353,8 @@
         </div>` : '';
       const searchText = [card.name, card.className, card.subtitle, card.army, card.location, card['data-br'], card.branch, card.notes || '', (card.armor || []).map(a => a.name).join(' ')].join(' ').toLowerCase();
       const isSoloTier = /^(Solo Legend|Known Name)\b/.test(card.className || '');
-      return `      <div class="unit-card${card.fullBodyPortrait ? ' full-body-portrait' : ''}" data-br="${escapeHtml(card['data-br'])}" data-src="${escapeHtml(card['data-src'])}" data-tier="${isSoloTier ? 'solo' : 'unit'}" data-search="${escapeHtml(searchText)}" id="${escapeHtml(card.id)}" style="border-left:3px solid ${borderColor}">
+      const kingdoms = cardKingdoms(card).join("|");
+      return `      <div class="unit-card${card.fullBodyPortrait ? ' full-body-portrait' : ''}" data-br="${escapeHtml(card['data-br'])}" data-src="${escapeHtml(card['data-src'])}" data-kingdoms="${escapeHtml(kingdoms)}" data-tier="${isSoloTier ? 'solo' : 'unit'}" data-search="${escapeHtml(searchText)}" id="${escapeHtml(card.id)}" style="border-left:3px solid ${borderColor}">
        <div class="card-img">
         ${image}${placeholder}
        </div>
@@ -17484,11 +19442,18 @@
     renderUnitWiki();
   </script>
   <script>
-    // Branch filter
+    // Unit filters
     let activeBr = "all", activeSf = "all", activeSearch = "";
+    const kingdomFilter = document.getElementById("kingdomFilter");
+    const kingdoms = new Set(Array.from(document.querySelectorAll(".unit-card"), card => card.dataset.kingdoms.split("|")).flat());
+    for (const kingdom of [...kingdoms].sort((a, b) => a.localeCompare(b))) {
+      kingdomFilter.add(new Option(kingdom, kingdom));
+    }
+    kingdomFilter.addEventListener("change", applyFilters);
 
     function applyFilters() {
       const q = activeSearch.trim().toLowerCase();
+      const kingdom = kingdomFilter.value;
       let visibleCount = 0;
       const allCards = document.querySelectorAll(".unit-card");
 
@@ -17496,7 +19461,8 @@
         const brOk = activeBr === "all" || (activeBr === "__solo__" ? c.dataset.tier === "solo" : c.dataset.br === activeBr);
         const sfOk = activeSf === "all" || c.dataset.src === activeSf;
         const sqOk = !q || (c.dataset.search || "").includes(q);
-        const visible = brOk && sfOk && sqOk;
+        const kingdomOk = kingdom === "all" || c.dataset.kingdoms.split("|").includes(kingdom);
+        const visible = brOk && sfOk && sqOk && kingdomOk;
         c.classList.toggle("hidden", !visible);
         if (visible) visibleCount++;
       });
@@ -17524,7 +19490,7 @@
       if (countEl) {
         if (q) {
           countEl.textContent = visibleCount + " / " + allCards.length + " units";
-        } else if (activeBr !== "all" || activeSf !== "all") {
+        } else if (activeBr !== "all" || activeSf !== "all" || kingdom !== "all") {
           countEl.textContent = visibleCount + " units";
         } else {
           countEl.textContent = "";

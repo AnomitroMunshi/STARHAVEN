@@ -82,8 +82,8 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Bahadur Qassar, the Red Hand | Vizier Nessa Korrath's bodyguard and executioner | A Zharak-front arc (not planned); the Tariq reveal can come earlier in any Starhold chronicle |
 | Haruka Velisandre | Moon elf rune-binder, the Arcanum | Free-standing chronicle at midsummer 1060 (Pip leaves, the blank page opens) |
 | Keoni Slowstone | Tortoise beastkin from the Windward Reaches, knows Prof. Sonku | Any Reaches trip (not planned); knows what the Crescent Warden is |
-| Florencia Dathorin, the Scarlet Knight | Mardovan Dathorin's runaway daughter (comedy) | *The Last Fare* (late summer 1060): she tries to join the all-women company |
-| Ligaya Brightladle (+ Lady Trufflebelly) | Road cook | *The Last Fare* or *The Ice Carts* (road stories) |
+| Florencia Dathorin, the Scarlet Knight | Mardovan Dathorin's runaway daughter (comedy) | ✅ Debut in *The Last Fare* (on trial with the company, back step); now Mercenaries & Legends. Her first real fight: Khulan's Raid (1061) |
+| Ligaya Brightladle (+ Lady Trufflebelly) | Road cook | Not in *The Last Fare* (the farm's own cook Ebru fed the column); *The Ice Carts* |
 | Anselmo Pardal | Bird-seller of the Kingdom's Roads | *The Ice Carts* or *Beacon Night* |
 | Efua Redbrush | ✅ Debut in The Long Night (posted the Dome Gate watcher for the Crown Shadows); now Guild & Citizens | Her empty-rose favour is still uncalled; any Goldgate adventurer chronicle |
 | Shen Wuyan, the Grave-Wheel | ✅ Debut in The Long Night (Saltpans to Crnovrat); now Mercenaries & Legends | A Jade Coast arc (the Quiet Guest); Mircea's tag is on his wheel |
@@ -185,6 +185,64 @@ Arcs are [Suggested] unless the vault says so.
 | Sefaya Windhollow (War Griffin Riders) | Stormriders (Skyperch) | The Elderwood Arrives (air cover) or the Silver Isle War |
 | Sanjeev Pillai (War Elephant Corps) | Starhaven Beast Corps (Ironmane Fields) | Not planned; an open-field war (Silver Isle War or the Zharak war, 1062) |
 
+## 1f. Allied unit cards
+
+The seventeen Elderwood formations are awaiting their story debut in *The Elderwood Arrives* (spring 1061).
+
+**Coral Archipelago (2026-12-06):** *The King Under the Reef* (1056) was rewritten to use the Crown Reef Guard, Undertide Spears, Lantern Swimmers, Reef Lancers and Tidecallers, with Taneo, Zenveth Kharvess, Ithrava Seamorrow (both graduated), Merithae Coralweft, Wanjira Saltglass and Esmat Deepwake. The Reef Wardens, Seal-Kin Channel Pilots and Hippo-Kin Breakwater Guard formed after the 1057 alliance (the Wardens grew out of Merithae's Reef Tenders after the coral graft on Taneo's shoulder), so they have not appeared yet. Qenthari Morthalis (Dummy, coral shaper) is still unused.
+
+| Nation | Unit | Branch |
+|---|---|---|
+| Golden Coast Federation | The Golden Current | Naval |
+| Golden Coast Federation | Gun Guild Bombard Batteries | Artillery |
+| Golden Coast Federation | Federation Harbour Marines | Infantry |
+| Golden Coast Federation | Guild Arquebusiers | Ranged |
+| Coral Archipelago | Crown Reef Guard | Infantry |
+| Coral Archipelago | Undertide Spears | Infantry |
+| Coral Archipelago | Lantern Swimmers | Intelligence |
+| Coral Archipelago | Reef Lancers | Beast Cavalry |
+| Coral Archipelago | Tidecallers | Magic |
+| Coral Archipelago | Reef Wardens | Support |
+| Coral Archipelago | Seal-Kin Channel Pilots | Support |
+| Coral Archipelago | Hippo-Kin Breakwater Guard | Infantry |
+| Eldridge Kingdom | Eldridge Infantry | Infantry |
+| Eldridge Kingdom | Eldridge Rangers | Ranged |
+| Eldridge Kingdom | Eldridge Cavalry | Cavalry |
+| Eldridge Kingdom | The Harvest Corps | Support |
+| Elderwood Sovereignty | Moonblade Guard | Infantry |
+| Elderwood Sovereignty | Elderwood Longbows | Ranged |
+| Elderwood Sovereignty | Moonhorn Riders | Beast Cavalry |
+| Elderwood Sovereignty | Grove Wardens | Magic |
+| Elderwood Sovereignty | The Starreaders | Magic |
+| Elderwood Sovereignty | Elderwood Leafwalkers | Intelligence |
+| Elderwood Sovereignty | Thornblade Dancers | Infantry |
+| Elderwood Sovereignty | Silverbough Pikes | Polearm |
+| Elderwood Sovereignty | Branchline Engines | Artillery |
+| Elderwood Sovereignty | Highbough Watch | Flying |
+| Elderwood Sovereignty | Greybough Bearers | Support |
+| Elderwood Sovereignty | Grove-Titans | Infantry |
+| Elderwood Sovereignty | Moon Saber Riders | Beast Cavalry |
+| Elderwood Sovereignty | Glasswing Blades | Flying |
+| Elderwood Sovereignty | Whitebough Circle | Magic |
+| Elderwood Sovereignty | Moonhorn Bowriders (Moonhorn Riders company) | Beast Cavalry |
+| Elderwood Sovereignty | Coppice Shields | Infantry |
+| Isle-States of Mirren | The Island Muster | Infantry |
+| Isle-States of Mirren | Mirren Harpooners | Ranged |
+| Isle-States of Mirren | Mirren Cutters | Naval |
+| Skyward Isles | Avarakai Skyships | Flying |
+| Skyward Isles | Galehook Flight | Infantry |
+| Skyward Isles | Stormglass Callers | Magic |
+| Skyward Isles | Reef-Clan Gannet Divers | Intelligence |
+| Ironmere Kingdom | Royal Engineers & Siege Corps | Artillery |
+| Ironmere Kingdom | Ironmere Academy Battlemages | Magic |
+| Thalassian League | Thalassian Second Fleet | Naval |
+| Thalassian League | Thalassian Naval Artillery | Artillery |
+| Thalassian League | Harbor Garrison Forces | Infantry |
+| Thalassian League | Sea-State Island Garrisons | Infantry |
+| Varathos | Basalt Causeway Blades | Infantry |
+| Varathos | The Hush-Keepers | Support |
+| Varathos | The Long Carry | Support |
+
 ## 2. Unique units — the ones nobody else in the world has
 
 | Unit | Appeared | Its limelight |
@@ -216,6 +274,8 @@ Arcs are [Suggested] unless the vault says so.
 Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea Cannon Crew (the new arrival checks), Brek Tane — Elite Infantry Guard (a sergeant runs the betting book on the King vs Kavin).
 
 ## 4. Units that have appeared, and where
+
+*The King Under the Reef* (rewritten 2026-12-06): the Lantern Swimmers guide the Dawnfleet in, the Tidecallers hold the king tide an hour longer and drop it under three Nullborn ships, the Undertide Spears cut the anchor ropes and sink a Bone Dreadnought through its heart-keel, Ithrava's Reef Lancers herd a Breakwater Ray (its first appearance) into the shallows, and the Crown Reef Guard retake the sea gates. The Nullborn side also has Drowned Host Marines, a Rift Blade and an Echo Siren.
 
 *The Guns That Stay Home* shows the Fifth’s Bombard Battery at its first gun trial. Wojtek Kral and the Thunderlock Gunners secure the range, and Eero Lahti’s Snare Battery crew catches two men fleeing with the drawings.
 
@@ -362,3 +422,5 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | DreadMaw | 1 | Tarin Learns to Ride |
 
 **Delving leave (autumn 1060), One Level a Year** — ✅ written 2026-12-05 (`one-level-a-year`). Captains: Mahsa Karimi (Third's Battlemage Company), Ugo Ferrante (Fifth's Mage Company), Wen Jie Lau (Runebreakers). New card: Hasini Perera (Court & Scholars; civilian, no skills pass).
+
+**The Last Fare (late summer 1060)** — ✅ written 2026-12-06 (`the-last-fare`). Used: all five Last Fare cards (graduated to Mercenaries & Legends), Iva Renn, Picket Scouts (Thread-Runners relay, no-engagement rule), Andres Dimaculangan's Silver Swan South Detachment (arrives late), Grass Wolf (bestiary). New card: Hob Fennick (image to make). Not used: Ligaya Brightladle (see row above).

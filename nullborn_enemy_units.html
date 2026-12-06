@@ -37,6 +37,9 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
 .card{background:var(--panel);border:0.5px solid var(--border2);border-radius:10px;overflow:hidden;transition:border-color .15s,box-shadow .15s;cursor:pointer}
 .card:hover{border-color:var(--void2);box-shadow:0 0 20px rgba(100,20,180,.12)}
 .card-portrait{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
+#release-beasts .card-portrait{aspect-ratio:4/5;object-fit:contain;background:var(--bg)}
+#release-beasts .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+#release-beasts .cmd-desc{max-width:82ch}
 #mportrait{display:block;width:min(100%,340px);height:auto;margin:16px auto 0}
 #mportrait[hidden]{display:none}
 .card-top{padding:14px 16px 10px;display:flex;align-items:flex-start;gap:10px}
@@ -109,6 +112,7 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
   <a href="#half-corrupt">Half Corrupted</a>
   <a href="#full-corrupt">Full Corrupted</a>
   <a href="#beasts">Corrupted Beasts</a>
+  <a href="#release-beasts">Release Beasts</a>
   <a href="#flying">Flying Units</a>
   <a href="#monsters">Monster Units</a>
   <a href="#siege">Siege Corps</a>
@@ -669,6 +673,69 @@ body{background:var(--bg);color:var(--ink);font-family:"Crimson Pro",Georgia,ser
 </div>
 
 </div></div><!-- /beasts -->
+<div class="void-divider"></div>
+
+<!-- RELEASE BEASTS -->
+<div class="section" id="release-beasts">
+<div class="section-header"><span class="section-icon">🐾</span><div><div class="section-title" style="color:#D08020">Nullborn Release Beasts</div><div class="section-desc">Battlefields · Cities · Towns · Villages</div></div></div>
+<p class="cmd-desc">Nullborn handlers keep these beasts penned or tethered until release. In war, they turn them loose at breaches and against field armies. A single beast can also be loosed inside a city, in a market town, or among the houses of an outlying village. Adventurers who already fight Void creatures and soldiers trained against corruption usually bring them down. Local watches clear streets and lead people to shelter, and the Dawnfleet joins the hunt when a beast comes in through a harbor.</p>
+<div class="cards">
+
+<div class="card blood-card" id="bellhorn" onclick="M('Bellhorn','24 Feet at the Shoulder · Gate and Street Breaker','The Bellhorn comes forward on its knuckles, with a black mane hanging to its elbows and two ridged horns broad enough to span a village lane. Nullborn handlers keep it tethered by the iron rings over its shoulders. In a siege it hooks the lower courses of a gatehouse. In a village the same movement can peel the front off a mill. Garrison soldiers have brought Bellhorns down with warded bolts from upper windows when the beast raised its head and exposed its throat.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-bellhorn.png" alt="A shaggy horned brute towering over soldiers beside a village mill" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🐂</div><div><div class="card-name" style="color:var(--blood-text)">Bellhorn</div><div class="card-sub">24 Feet at the Shoulder · Gate and Street Breaker</div></div></div>
+  <div class="card-body">A black-maned brute whose horns span a village lane. It tears apart gates and timber buildings by hooking them from below.</div>
+</div>
+
+<div class="card void-card" id="grave-kite" onclick="M('Grave Kite','70-Foot Wingspan · Rooftop Hunter','A feathered carcass-bird with a hooked beak, tall ears and wings of black hide. Its talons can grip a belfry and shear the beams beneath the bell. Nullborn handlers loose grave kites over besieged cities and walled towns, where they spend as much time clambering along roofs as they do flying. Void-hunting adventurers usually work with garrison archers to force one down. When it folds a damaged wing, it has to cross the roofs on foot.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-grave-kite.png" alt="A red-eyed, black-feathered raptor with giant bat wings perched above a city" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🦇</div><div><div class="card-name" style="color:var(--void-text)">Grave Kite</div><div class="card-sub">70-Foot Wingspan · Rooftop Hunter</div></div></div>
+  <div class="card-body">A winged scavenger large enough to break a belfry under its talons. After landing, it follows the roofline on foot.</div>
+</div>
+
+<div class="card void-card" id="breakwater-ray" onclick="M('Breakwater Ray','110-Foot Fin Span · Harbor and Fleet Beast','A silver-bellied ray with a long spined tail and the jaws of a sea drake. Even sailors who know its shape mistake the white water over its back for a breaking wave. It can clear a low breakwater in one breach, pouring sheets of seawater off its fins and onto the quay. The Nullborn release it against war fleets and fishing ports. Dawnfleet hunters wait for it to bank in the shallows, when the gill seams open along its pale underside.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-breakwater-ray.png" alt="A dragon-headed sea ray breaching beside a lighthouse with water streaming off its fins" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🌊</div><div><div class="card-name" style="color:var(--void-text)">Breakwater Ray</div><div class="card-sub">110-Foot Fin Span · Harbor and Fleet Beast</div></div></div>
+  <div class="card-body">A dragon-jawed ray that vaults harbor walls. Its wake alone can lift boats onto the quay.</div>
+</div>
+
+<div class="card blood-card" id="mire-eye" onclick="M('Mire-Eye','32 Feet Tall · Fen and Ford Beast','A hunched bulk of pale stone and living sinew, with a single wet blue-green eye lodged between its shoulders. Slabs on its back gather enough reeds and silt that a crouching mire-eye can pass for an island. The Nullborn leave them in marshes above ford towns and release them into flooded lanes when the water rises. Guild hunters look for the roots dragging against the current. When the eye rises out of the water, it gives them a clear target.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-mire-eye.png" alt="A moss-covered stone brute with one huge eye wading through a flooded village" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">👁</div><div><div class="card-name" style="color:var(--blood-text)">Mire-Eye</div><div class="card-sub">32 Feet Tall · Fen and Ford Beast</div></div></div>
+  <div class="card-body">A walking mass of stone and roots with a single enormous eye. It lies submerged at fords until the water is busy.</div>
+</div>
+
+<div class="card blood-card" id="threewake-hound" onclick="M('Threewake Hound','20 Feet at the Shoulder · Pursuit Beast','Three horned heads share one heavily muscled body under a pair of black feathered wings. A threewake can clear a palisade in a wing-assisted leap. Its three heads keep watch in different directions, letting it run down riders on a battlefield or follow several people scattering through an alley. Adventurers who have fought these hounds call for shield support. All three heads can bite independently, but they share one chest, and the harness parts when the beast rears.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-threewake-hound.png" alt="A three-headed black hound with horned skulls, saber fangs and feathered wings" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🐺</div><div><div class="card-name" style="color:var(--blood-text)">Threewake Hound</div><div class="card-sub">20 Feet at the Shoulder · Pursuit Beast</div></div></div>
+  <div class="card-body">A winged, three-headed hound that can clear a palisade in one leap and track several people at once.</div>
+</div>
+
+<div class="card blood-card" id="thornshell" onclick="M('Thornshell','22 Feet Tall · Siege and Market Beast','A squat beast with short legs and a near-spherical shell of rust-colored plates. Long spikes rise from the crown, and its mouth opens in the center of the armor. The Nullborn release thornshells against barricades and in market squares with room for the shell to swing. Soldiers hear its plates grind before it changes direction. Breach crews have killed one by holding its attention long enough for a warded shot to reach the recess behind the jaw.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-thornshell.png" alt="A hulking beast with a round spiked iron shell and a mouth set into the front plates" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">⚙</div><div><div class="card-name" style="color:var(--blood-text)">Thornshell</div><div class="card-sub">22 Feet Tall · Siege and Market Beast</div></div></div>
+  <div class="card-body">A walking ball of riveted plates and long iron spikes. The opening in its armor is its mouth.</div>
+</div>
+
+<div class="card void-card" id="cinderroot" onclick="M('Cinderroot','38 Feet Tall · Ward Breaker','A red brute with stone-plated arms, horned shoulders and tangles of roots wound around its legs. Amber marks shine through its plates when the roots catch on a magical ward. The handlers guide it to fortified approaches and walled towns, where it leans against warded stone until the roots split the joints. Garrison mages hold the ward while Void-trained fighters strike where the plates lift. Once the marks gutter, the roots loosen and the beast can be felled.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-cinderroot.png" alt="A colossal red ogre with roots and glowing runes in dark stone armor" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🔥</div><div><div class="card-name" style="color:var(--void-text)">Cinderroot</div><div class="card-sub">38 Feet Tall · Ward Breaker</div></div></div>
+  <div class="card-body">A root-bound red giant whose amber runes wake near warded stone. Its roots work their way into the joints.</div>
+</div>
+
+<div class="card void-card" id="rag-ear" onclick="M('Rag-Ear','16 Feet Tall at Full Rise · Village and Road Hunter','A spotted hare-shaped predator with torn ears, amber eyes and hooked hands. It gathers itself so low that only the ears show above a stone fence, then bounds clean over a cottage. The Nullborn keep rag-ears in individual pens and loose them at hamlets, farmsteads and roads used by withdrawing troops. Guild hunters follow the deep paired marks left by its hind feet. It lands heavily and has to gather itself before it can leap again.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-rag-ear.png" alt="A giant spotted hare predator with torn ears, amber eyes and hooked claws" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🐇</div><div><div class="card-name" style="color:var(--void-text)">Rag-Ear</div><div class="card-sub">16 Feet Tall at Full Rise · Village and Road Hunter</div></div></div>
+  <div class="card-body">A spotted, hare-faced predator that can spring over a cottage. At rest, its ears can be all that shows above a fence.</div>
+</div>
+
+<div class="card blood-card" id="maceback" onclick="M('Maceback','28 Feet Tall · Road and Gate Beast','A fanged reptile under overlapping bronze-black plates, with a spiked club at the end of its long tail. Nullborn handlers use it to batter field defenses and break the gates of road towns. A sweep that misses the gate can still knock the upper story off a house. Soldiers who have killed one report that a full swing briefly pulls the plates apart at the base of the tail. Once the club drops, warded weapons can reach its soft throat when it stoops to bite.',this)">
+  <img class="card-portrait" src="unitImages/nullborn-maceback.png" alt="A bronze-armored, fanged reptile with a long tail ending in a spiked mace" loading="lazy" decoding="async">
+  <div class="card-top"><div class="card-icon">🦎</div><div><div class="card-name" style="color:var(--blood-text)">Maceback</div><div class="card-sub">28 Feet Tall · Road and Gate Beast</div></div></div>
+  <div class="card-body">A plated reptile whose tail ends in a mace heavy enough to swing through a gate or the upper floor of a house.</div>
+</div>
+
+</div></div><!-- /release-beasts -->
 <div class="void-divider"></div>
 
 <!-- FLYING UNITS -->

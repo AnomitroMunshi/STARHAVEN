@@ -1,7 +1,7 @@
 STARHAVEN — NOTABLE PLACES IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 11
+Still to generate: 12
 
 HOW TO USE
 - Size: 1536 x 1024 pixels, horizontal 3:2 (landscape). In Grok pick the landscape / 3:2 aspect.
@@ -12,182 +12,6 @@ HOW TO USE
 ########################################################################
 ## EASTLAMP  (8)
 ########################################################################
-
-=== Eastlamp ===
-Save as: starhaven_places_image/eastlamp.png
-Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Eastlamp   Kind: Field army headquarters & reserve depot
-PROMPT:
-Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
-Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: Eastlamp — the Third Field Army's headquarters, a new star-shaped fort and rail depot standing alone on endless open grassland.
-What it is: The home of the kingdom's strategic reserve army. Its soldiers live in garrisons all over the kingdom and come here in turn to drill and refit; the trains leave from here when the army is needed.
-Wider setting — the Velhold Grasslands: wide, rolling grassland running to the horizon under a huge sky, where herding families raise hardy grassland horses; a few felt yurts and horse herds far off; no trees except a lone windbreak.
-Composition: an establishing view of a low, wide star fort with angled bastions, its ramparts made of packed earth faced with grey dwarven stone and topped with a timber walkway. Long timber barracks with lit windows and smoking chimneys inside the walls. On one side, a rail depot: three long covered platforms where a dark steam-and-rune train is loading a column of armoured infantry by lantern light. Rising from the eastern bastion, a single tall square stone lamp tower with one large iron lantern burning warm gold at its top, set to face east, away from the viewer. Inside the walls, a circle cut into the turf, the drill ring, with soldiers sparring in it.
-Camera angle: from the grass outside the fort near the rail line, looking across the platforms toward the walls and the lamp tower, slightly low, the tower against the sky. (Similar places use different angles — keep to this one.)
-Details to include: chalk tally marks on a low stone wall beside the drill ring; grey Third Field Army banners on the bastions; a column of heavy infantry with tower shields and pikes marching from the train to the gate; a small separate stone workshop far off on the grass behind its own earth bank, a thin violet-tinged smoke rising from its chimney; a few horse archers riding in along the rail line.
-Environment: early winter, a thin layer of snow on the pale grass, frost on the stone, breath steaming, the open plain silent beyond the walls.
-Architecture: new, practical and heavy — dwarven grey stone, dark timber, iron-banded gates; built for an army, not for show; no towers except the lamp tower.
-Lighting and time of day: dusk; a deep blue-grey winter sky with the last pale light in the west behind the camera, warm gold from the lamp tower, the barracks windows and the platform lanterns.
-Mood: steady, determined, a little sad — a home built by an army that has just lost its commander and is getting ready.
-Magic: magic is real and everyday in this world — an earth-mage on the half-finished outer rampart raising a new section of earth with a lift of her glowing hands; glowing rune-lamps along the platforms; a tired mage at the end of the platform keeping the snow off the rails with one hand, like sweeping a step; faint gold ward-runes on the gate. Never portals or rift gates.
-People: many small figures, busy and seen from a distance — soldiers loading the train, sparring in the ring, carrying supplies. A real mix of races: broad dwarf shield-soldiers (men bearded, women without beards), humans, half-elves, a tusked orc, a beastkin horse archer, a halfling quartermaster with a ledger.
-Who lives here: soldiers of the Third Field Army on rotation, its command staff and the herders who sell it horses.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
-
-=== The Eastlamp Yard ===
-Save as: starhaven_places_image/theeastlampyard.png
-Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Eastlamp   Kind: Drill ring
-PROMPT:
-Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
-Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Eastlamp Yard — a sparring ring cut into the turf inside the fort, where any soldier can fight the Field Marshal every morning.
-What it is: The Third Field Army's drill ring; its commander fights all comers here at dawn, in the frost.
-Wider setting — Eastlamp, the Third Field Army's new star fort of earth faced with grey dwarven stone, on the endless open Velhold Grasslands under a huge sky.
-Composition: a wide circle of bare trampled earth cut into frosted turf, ringed by a crowd of soldiers three deep. In the ring, a very broad dwarf in plate with two pale yellow braids and a huge black tower shield edged in brass, circling a younger soldier who holds a sacking-wrapped practice hammer. Beside the ring, a low grey stone wall completely covered in white chalk tally marks.
-Camera angle: from just behind the front row of the crowd, at shoulder height, looking into the ring, the chalk wall at one side. (Similar places use different angles — keep to this one.)
-Details to include: practice hammers wrapped in sacking; dented shields stacked against the wall; steaming breath; a soldier on the ground laughing with a hand held out to pull him up; timber barracks and the lamp tower soft in the background haze.
-Environment: early winter dawn, hard white frost on the grass, a few flakes of snow.
-Architecture: plain timber barracks and grey stone ramparts behind the crowd; nothing decorative.
-Lighting and time of day: dawn; low pale gold sun just over the eastern rampart, long shadows, cold blue shade.
-Mood: rough, cheerful, tough — a family that fights.
-Magic: magic is real and everyday in this world — a faint, barely visible blue stiffness in the air a hand's breadth in front of the big black shield; dull gold runes on the shield rim; a healer at the ringside with softly glowing hands. Never portals or rift gates.
-People: a crowd of soldiers in grey mantles watching, cheering, betting with coins. A real mix of races: broad dwarf soldiers (men bearded, women without beards), humans, half-elves, a tusked orc, a beastkin, a halfling.
-Who lives here: soldiers of the Third Field Army on rotation.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
-
-=== The Eastlamp Tower ===
-Save as: starhaven_places_image/theeastlamptower.png
-Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Eastlamp   Kind: Lamp tower
-PROMPT:
-Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
-Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Eastlamp Tower — a tall square stone tower on the fort's eastern bastion with one great iron lantern at the top, set to face east.
-What it is: Every night, after the army's count, a lamp is lit here facing a lost fortress far away to the east, in memory of a fallen commander.
-Wider setting — Eastlamp, the Third Field Army's new star fort of earth faced with grey dwarven stone, on the endless open Velhold Grasslands under a huge sky.
-Composition: the tower seen from the side, standing tall on the eastern bastion, the big iron lantern at its top burning warm gold and pointed out over the empty grassland toward the east. At its foot, ranks of soldiers standing in the snow for the evening count, an old dwarf woman with iron-grey braids and a dented round shield at their front.
-Camera angle: from the rampart walk to the north, looking along the wall at the tower and out past it to the dark eastern horizon. (Similar places use different angles — keep to this one.)
-Details to include: the long empty plain stretching east into darkness; a faint line of distant mountains on the horizon; snow on the battlements; grey Third Field Army banners hanging still; a small stone niche at the tower foot with candles.
-Environment: midwinter night, light snow falling, windless.
-Architecture: plain square dwarven grey stone, iron brackets, a narrow stair door; heavy and simple.
-Lighting and time of day: night; deep blue-black sky, the lantern's warm gold the brightest thing, soft lantern light on the snow and on the soldiers' helms.
-Mood: quiet, grieving, steadfast.
-Magic: magic is real and everyday in this world — the lantern flame burning steady inside a sheltering ward of faint gold runes so the snow cannot put it out; dull gold runes on the shields. Never portals or rift gates.
-People: rows of soldiers standing still for the count, seen small from above. A real mix of races: broad dwarf soldiers (men bearded, women without beards), humans, half-elves, a tusked orc, a beastkin, a halfling.
-Who lives here: the Third Field Army.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
-
-=== Eastlamp Depot ===
-Save as: starhaven_places_image/eastlampdepot.png
-Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Eastlamp   Kind: Rail depot
-PROMPT:
-Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
-Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: Eastlamp Depot — three long covered platforms beside the fort where whole regiments board the trains.
-What it is: The rail depot of the kingdom's reserve army, built to send soldiers anywhere in the kingdom within hours.
-Wider setting — Eastlamp, the Third Field Army's new star fort of earth faced with grey dwarven stone, on the endless open Velhold Grasslands under a huge sky.
-Composition: a long view down a covered platform: a dark, heavy rune-engine train hissing steam at the far end, armoured infantry with tower shields and pikes filing aboard by company, quartermasters loading crates and ration sacks into wagons, warhorses being led up a ramp into a stock car.
-Camera angle: from the end of the platform, at standing height, looking down its length toward the engine. (Similar places use different angles — keep to this one.)
-Details to include: lanterns hanging from timber roof beams; stacked crates marked only with symbols; a halfling quartermaster ticking a ledger; a duty mage at the platform edge holding one glowing hand over the rails so the snow melts away from them; the star fort's rampart beyond the roof edge.
-Environment: early winter evening, snow blowing in under the platform roof.
-Architecture: long timber platform roofs on iron posts, stone platform edges, iron rails; practical and new.
-Lighting and time of day: dusk turning to night; warm lanterns and glowing rune-lamps against blue snow light, steam lit gold.
-Mood: urgent, orderly, busy — an army on the move.
-Magic: magic is real and everyday in this world — rune-lamps glowing along the platform posts; the duty mage melting snow off the rails with a calm wave of soft orange light; faint runes glowing on the engine's iron flanks. Never portals or rift gates.
-People: many soldiers and workers moving, none posing. A real mix of races: broad dwarf soldiers (men bearded, women without beards), humans, half-elves, a tusked orc, a beastkin, a halfling.
-Who lives here: the Third Field Army's quartermasters and rail crews.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
-
-=== The Claw Mess ===
-Save as: starhaven_places_image/theclawmess.png
-Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Eastlamp   Kind: Mess hall
-PROMPT:
-Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
-Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Claw Mess — Eastlamp's long timber mess hall, with a huge armoured monster claw hanging over the great hearth.
-What it is: Where the Third Field Army eats; the claw came from a monster its late commander held off alone in a flooded fortress.
-Wider setting — Eastlamp, the Third Field Army's new star fort of earth faced with grey dwarven stone, on the endless open Velhold Grasslands under a huge sky.
-Composition: the interior of a long timber hall with rows of trestle tables and benches full of soldiers eating, a great stone hearth at the far end, and above it, mounted on iron brackets, an enormous pale grey crab-like armoured claw, longer than a man.
-Camera angle: from the hall doorway, looking down the length of the tables toward the hearth and the claw. (Similar places use different angles — keep to this one.)
-Details to include: steaming bowls and bread; tankards; helmets on the tables; a dented round shield and a lamp hanging by the hearth; old soldiers telling a story while the young ones laugh; a cook ladling stew.
-Environment: winter evening, snow on the windowsills, the hall warm and crowded.
-Architecture: dark heavy timber beams, a dwarven grey stone hearth, plain plank floors; sturdy and lived-in.
-Lighting and time of day: night; firelight from the hearth and many lanterns, warm amber everywhere, cold blue at the frosted windows.
-Mood: warm, loud, homely, with a thread of grief.
-Magic: magic is real and everyday in this world — a hearth fire that a cook keeps steady with a flick of her glowing fingers; small floating rune-lights over the tables. Never portals or rift gates.
-People: a crowded hall of soldiers, eating and talking. A real mix of races: broad dwarf soldiers (men bearded, women without beards), humans, half-elves, a tusked orc, a beastkin, a halfling.
-Who lives here: the Third Field Army on rotation.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
-
-=== The Professor's Shed ===
-Save as: starhaven_places_image/theprofessorsshed.png
-Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Eastlamp   Kind: Alchemist's workshop
-PROMPT:
-Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
-Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Professor's Shed — a small, squat stone workshop standing alone on the open grass, behind its own curved earth bank, a mile from the fort.
-What it is: Where an old dwarf alchemist brews rare Void-burning bombs and healing tonics; built far away from everyone on purpose.
-Wider setting — Eastlamp, the Third Field Army's new star fort of earth faced with grey dwarven stone, on the endless open Velhold Grasslands under a huge sky.
-Composition: a lonely low stone building with a single tall chimney and thick shuttered windows, half shielded by a curved grassy earth bank; thin faintly violet smoke rising from the chimney; through the open door, warm light and shelves of flasks; the distant fort and its lamp tower small on the horizon behind.
-Camera angle: from the grass in front of the earth bank, at ground level, looking up at the shed with the fort far behind it. (Similar places use different angles — keep to this one.)
-Details to include: racks of small glass tubes of green tonic on a bench outside; crates painted violet; jars of dark dried leaves; a brass-goggled old white-bearded dwarf in a hooded green coat, small in the doorway, holding a flask up to the light; scorch marks on the earth bank.
-Environment: early winter afternoon, frost in the shadows, thin snow on the grass.
-Architecture: squat, thick-walled grey stone with an iron door and iron shutters; built to survive an explosion.
-Lighting and time of day: late afternoon; low cold sun, long shadows, warm light inside, violet-tinted smoke against a pale sky.
-Mood: odd, careful, slightly dangerous, a little funny.
-Magic: magic is real and everyday in this world — a flask on the bench bubbling with a soft green glow; the violet chimney smoke curling in strange slow spirals; faint protective runes on the iron door. Never portals or rift gates.
-People: only the old alchemist in the doorway, and far off a soldier walking a supply cart toward the shed. A real mix of races: broad dwarf soldiers (men bearded, women without beards), humans, half-elves, a tusked orc, a beastkin, a halfling.
-Who lives here: Professor Sonku, alchemist of Rock's Five; nobody else.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
-
-=== The Listening Shafts ===
-Save as: starhaven_places_image/thelisteningshafts.png
-Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Eastlamp   Kind: Floor Watch posts
-PROMPT:
-Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
-Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Listening Shafts — one of a ring of deep stone shafts round the fort, where a soldier sits at the bottom with an ear to an iron plate, listening for anything digging below.
-What it is: The Floor Watch: the Third Field Army lost two homes to enemies that came up from underneath, so it guards the floor.
-Wider setting — Eastlamp, the Third Field Army's new star fort of earth faced with grey dwarven stone, on the endless open Velhold Grasslands under a huge sky.
-Composition: a view straight down a narrow round stone shaft lined with iron rungs, lantern-lit, to a small chamber at the bottom where a lone armoured soldier in a grey mantle sits on a stool with one ear pressed to a broad iron listening plate set in the rock, a bell-rope hanging beside her up the shaft. Around the rim at the top, frosted grass and the edge of a squat stone well-head with an iron hatch thrown open.
-Camera angle: from the rim at the top of the shaft, looking almost straight down. (Similar places use different angles — keep to this one.)
-Details to include: a small lantern at the bottom; a tin mug of tea steaming on the floor; chalk tally marks on the shaft wall counting the hours; a faint dull-red glowing rune-stone set in the floor beside the plate; snowflakes drifting down the shaft.
-Environment: winter night, frost on the stones of the rim, snow falling lightly into the shaft.
-Architecture: rough-cut grey dwarven stone, iron rungs and an iron hatch; purely practical.
-Lighting and time of day: night; the only warm light is the lantern far below; cold blue snow light at the rim.
-Mood: lonely, tense, patient — a dull job that matters.
-Magic: magic is real and everyday in this world — the rune-stone in the floor glowing a very faint dull red; faint ward-runes cut round the iron listening plate glowing softly. Never portals or rift gates.
-People: only the one soldier at the bottom, a dwarf woman with no beard, seen small and from above. A real mix of races: broad dwarf soldiers (men bearded, women without beards), humans, half-elves, a tusked orc, a beastkin, a halfling.
-Who lives here: nobody lives here; companies of the Third stand the watch in turn.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
-
-=== The Violet Store ===
-Save as: starhaven_places_image/thevioletstore.png
-Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Eastlamp   Kind: Guarded magazine
-PROMPT:
-Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
-Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Violet Store — a small vault dug into a grassy earth bank behind a lone alchemist workshop, sealed with two heavy iron doors and guarded day and night.
-What it is: Where the only stock of a rare Void-burning alchemical powder in the kingdom is kept, counted in and out shell by shell.
-Wider setting — Eastlamp, the Third Field Army's new star fort of earth faced with grey dwarven stone, on the endless open Velhold Grasslands under a huge sky.
-Composition: the outer iron door of the vault set into the grassy bank, open, a second iron door visible inside with two big keyholes; two heavily armoured dwarf and human guards with tower shields standing either side; an old white-bearded dwarf in brass goggles and a big broad dwarf in plate, each turning a key in the inner door at the same time; inside, shelves of violet-painted crates and sealed jars of dark leaves.
-Camera angle: from the side, a little way along the earth bank, looking at the doors at an angle. (Similar places use different angles — keep to this one.)
-Details to include: a ledger open on a lectern by the door; violet shells in racks; frost on the iron; a lantern on a hook; the stone workshop chimney with faint violet smoke just in frame.
-Environment: grey winter morning, frost on the grass bank.
-Architecture: heavy riveted iron doors in a stone frame sunk into an earth bank; built to keep thieves out and blasts in.
-Lighting and time of day: overcast morning; flat grey light outside, warm lantern light and a faint violet glow from inside the vault.
-Mood: careful, secretive, a little comic — two old dwarves who do not trust anybody.
-Magic: magic is real and everyday in this world — faint violet glow from the sealed jars that moves slightly when nothing touches it; locking runes glowing gold round both keyholes. Never portals or rift gates.
-People: the two guards, the old alchemist and the big dwarf with the second key. A real mix of races: broad dwarf soldiers (men bearded, women without beards), humans, half-elves, a tusked orc, a beastkin, a halfling.
-Who lives here: nobody lives here; guarded by the Brek Tane Elite Infantry Guard.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
 
 === The Old Toll Gates ===
 Save as: starhaven_places_image/theoldtollgates.png
@@ -207,3 +31,22 @@ People: two or three small figures of a Wardspan crew far off on the road, givin
 Who lives here: nobody; Ribgrazer herds and Wardspan crews pass through.
 Environment: thin snow and moss, wind through the dragon ribs, a dry cold.
 Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any beast in view.
+
+=== Goldwake ===
+Save as: starhaven_places_image/goldwake.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Goldwake   Kind: Field army headquarters & buried city dig
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Goldwake in 1060 — a buried ancient city being uncovered under a low grassy ridge in empty south-western country, with a new army camp on the ridge top beside it.
+Composition: in the foreground, a fresh road cut through the ridge, raw earth on both sides, with an old stone city gate broken open in the cut and propped with new timber; through it, sunken ancient streets of pale stone half dug out, roped-off trenches, ladders and spoil heaps. Along one side a dry old aqueduct channel runs away into the ridge. On the ridge top behind: a muddy parade ground, rows of timber barracks and canvas tents, half-built walls of new grey stone with scaffolding, and a few heavy guns under canvas.
+Camera angle: from the new road, slightly low, looking up through the broken gate to the ruins and the camp above.
+Details to include: survey pegs with red cloth along the road; a brush-and-trowel dig in one roped trench with a faint glint of gold-bearing rock; supply carts and mules; a field army banner of a gold wheat sheaf crossed by a silver sword on green; masons on the scaffolding; recruits drilling in the mud in a line.
+Lighting and time of day: late afternoon after rain, low gold sun breaking through grey cloud, puddles shining, lanterns starting to glow in the camp.
+Mood: hopeful, busy, unfinished — a city waking up and an army being born at the same time.
+Magic: magic is real and everyday in this world — an earth-mage on the half-built wall lifting a block into place with glowing hands; a water mage kneeling by the dry aqueduct with her palm on the stone and a faint blue shimmer running away along the channel; rune-lamps on the dig. Never portals or rift gates.
+People: many small figures seen from a distance — diggers, masons, road crews, recruits, a scholar with measuring rods. A real mix of races: humans, half-elves, dwarves (men bearded, women without beards), a tusked orc, a beastkin, a halfling quartermaster with a ledger.
+Who lives here: soldiers and recruits of the new Fifth Field Army, Ministry road crews, the dig's workers; no townsfolk yet.
+Environment: wide empty grassland all round, no river anywhere, the ridge the only high ground.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.

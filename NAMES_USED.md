@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-907 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+910 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -124,7 +124,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Cass Thorn | card: Commander, Atlas keeper |
 | Cassia Vayne | card: Commander, unit commander |
 | Cassian Silverhorn | card: Allied Nations, unit commander |
-| Catalina Valcobre | card: Dummy Legends |
+| Catalina Valcobre | card: Mercenaries & Legends, Atlas keeper |
 | Cato Brightmantle | card: Guild & Citizens, Atlas keeper |
 | Celestine Valcourt | card: Guild & Citizens, Atlas keeper |
 | Chiara Benedetti | card: Commander |
@@ -243,6 +243,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Engineer Torka Ironwhirl | unit commander |
 | Enkhjin Batsaikhan | card: Commander |
 | Eshvara Ulthavar | card: Dummy Legends |
+| Esmat Deepwake | card: Allied Nations |
 | Evaris Ovarith | card: Dummy Legends |
 | Ezra Ben-Ami | card: Commander |
 | Ezrin Quell | card: Guild & Citizens |
@@ -266,11 +267,11 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Fiora Greymantle | card: Dummy Legends |
 | Fizzwick Cogsworth | card: Guild & Citizens, Atlas keeper |
 | Flamewarden Riasa Tem | unit commander |
-| Florencia Dathorin | card: Dummy Legends |
+| Florencia Dathorin | card: Mercenaries & Legends |
 | Folake Brine | card: Commander |
 | Folarin Adeyemi | card: Mercenaries & Legends |
 | Fosho Tanachi | card: Commander, unit commander |
-| Fyodor Lazarev | card: Commander |
+| Fyodor Lazarev | card: Commander, Atlas keeper |
 | Garek Tyrant | card: Mercenaries & Legends |
 | Garrick Cale | card: Early Years |
 | Garruk Blackroot | card: Commander |
@@ -332,7 +333,8 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | High Forge-Marshal Kadrin Emberforge | unit commander ⚠ shared first name |
 | Highland Coalition | unit commander |
 | Hilda Graymaw | card: Guild & Citizens |
-| Hob Wheatley | card: Guild & Citizens, Atlas keeper |
+| Hob Fennick | card: Guild & Citizens ⚠ shared first name |
+| Hob Wheatley | card: Guild & Citizens, Atlas keeper ⚠ shared first name |
 | Holga Ironsleeper | card: Guild & Citizens |
 | Hollis Oswick | card: Commander |
 | House Sanguinar — Karvossa | unit commander |
@@ -366,7 +368,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Irae Duskwind | card: Commander, unit commander |
 | Ironpass Garrison | unit commander |
 | Isaura Delvane | card: Guild & Citizens, Atlas keeper |
-| Iscara Moltren | card: Dummy Legends |
+| Iscara Moltren | card: Mercenaries & Legends |
 | Iselde Clearbrook | card: Commander, unit commander |
 | Isembard Nettlecombe | card: Guild & Citizens, Atlas keeper |
 | Ishaan Rao | card: Guild & Citizens |
@@ -375,7 +377,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Isolde Cren | card: Court & Scholars, Atlas keeper, unit commander |
 | Ista Oreheart | card: Allied Nations |
 | Ithiel Sarn | card: Guild & Citizens |
-| Ithrava Seamorrow | card: Dummy Legends |
+| Ithrava Seamorrow | card: Allied Nations |
 | Ithrien Moonvale | card: Commander, unit commander |
 | Itzel Quiroga | card: Known Enemies |
 | Iva Renn | card: Commander, Atlas keeper, unit commander |
@@ -524,7 +526,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ned Clayborne | card: Guild & Citizens, Atlas keeper |
 | Nela | card: Guild & Citizens |
 | Nell Furrow | card: Guild & Citizens, Atlas keeper |
-| Nerilda Tavrel | card: Dummy Legends |
+| Nerilda Tavrel | card: Mercenaries & Legends |
 | Neris Mirrenvale | card: Allied Nations |
 | Nerys Ashborne | card: Commander |
 | Neshareth Vossamir | card: Dummy Legends |
@@ -671,7 +673,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Rusk | card: Known Names |
 | Ruslan Brightmoor | card: Known Names |
 | Ruusa Brambleclaw | card: Commander |
-| Ruzena Kestovar | card: Dummy Legends |
+| Ruzena Kestovar | card: Mercenaries & Legends |
 | Ryn Vael | card: Guild & Citizens, unit commander |
 | Sadia Siddiqui | card: Commander, unit commander |
 | Sael Okoye | card: Commander, unit commander |
@@ -780,7 +782,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Teodoro Ruskin | card: Guild & Citizens, Atlas keeper |
 | Teshara Zynthera | card: Dummy Legends |
 | Tessa Skarne | card: Mercenaries & Legends, Atlas keeper |
-| Tessara Flint | card: Mercenaries & Legends |
+| Tessara Flint | card: Mercenaries & Legends, Atlas keeper |
 | Thamorin Rethvane | card: Dummy Legends |
 | Thandiwe Ngcobo | card: Commander |
 | Thane Langford | card: Dummy Legends |
@@ -873,6 +875,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Vytautas Kazlauskas | card: Commander |
 | Wahid Noorzai | card: Commander, unit commander |
 | Wairimu Kagwe | unit commander |
+| Wanjira Saltglass | card: Allied Nations |
 | Warfare | unit commander |
 | Warqueen Lola Skyward | unit commander |
 | Wen Jie Lau | card: Commander |
@@ -911,11 +914,11 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Zaria Moonsworn | card: Guild & Citizens |
 | Zawadi Brightwater | card: Guild & Citizens, Atlas keeper |
 | Zenethra Kethrane | card: Dummy Legends |
-| Zenveth Kharvess | card: Dummy Legends |
+| Zenveth Kharvess | card: Allied Nations |
 | Zevrani Qostavel | card: Dummy Legends |
 | Zix | card: Tribes & Clans |
 | Zubeida Pepperwell | card: Guild & Citizens, Atlas keeper |
-| Zurra Keldruk | card: Dummy Legends |
+| Zurra Keldruk | card: Mercenaries & Legends |
 
 ## Story-only names
 
@@ -1009,9 +1012,12 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Ironmere City, Saltkeel, Brinholt, Hollowcrag Keep (the Grey Galleries), Roland's Bridge, The Greymarch Studs, The Redvein Mines, The Tarnbeck | Ironmere Kingdom places and river (Atlas + Kingdom plan) |
 | Starstone Guard | Starhold's wall-and-gate company (castellan Bálint Orvecz); unit card not made yet |
 | The Branded Host, The Many-Mouthed, Void Mutts, Gloom Screechers | Nullborn units on nullborn_enemy_units.html |
+| Bellhorn, Grave Kite, Breakwater Ray, Mire-Eye, Threewake Hound, Thornshell, Cinderroot, Rag-Ear, Maceback | Nullborn release beasts on nullborn_enemy_units.html |
 | Dune Kite Riders | Zharak Emirates flying regiment (unit wiki) |
 | Dowry, Widowmoon, The Grave-Wheel, Old Auditor | Florencia Dathorin's sword; Rin Blackreed's axe; Shen Wuyan's wheel and vulture |
 | The Weeded One, The Wick-Taker, The Quiet Guest, The Struck Name, The Deep Caller | Rumoured Nullborn commanders (Known Enemies, Unconfirmed; nullborn_enemy_units.html) |
 | Fogwake, Keepsake, Wardlight | Taavi Saar's old-world cutlass; Zara Malik's hook-and-cell-iron axe; Mahsa Karimi's staff on loan from the Unwritten Archive (1060); planned delving-leave items still unwritten: Debtcollector, Rimehide, Coldwitness, Giantsloan, Mournlight, Eightfold (vault §0u) |
 | The Drowned Warden, The Glass Echo, Dune Mother, Old Stalker, Bone Bull, The Bristle King | Bestiary field and zone bosses (added 2026-12-05) |
 | The Yokehorn, Sootwake, The Last Ferrier, The Borrowed Shroud, The Passwife, The Cisternback, Chainwake, The Bell Reaper, The Widow Below, The Blue Hush | Bestiary beasts added by the user (2026-12-05) |
+| Agnes (Mother) Kettleby, Linus Kettleby, Mabel Kettleby, Prudence Kettleby, Elsie Kettleby, Wat Kettleby, Ganbold, Saruul, Bilguun, Faustino, Ebru, Davit, Ngaio, Thandeka | Kettleby Farm household and hands; the Last Fare's quartermaster (The Last Fare, 1060) |
+| Tavake | Reefborn boy, 9, sealed forty of Taneo's hundred shells; his father, a Lantern Swimmer, died on the king tide (The King Under the Reef, 1056) |

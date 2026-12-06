@@ -1,7 +1,7 @@
 STARHAVEN — CHARACTER PORTRAIT PROMPTS (for ChatGPT image generation)
 ========================================================================
 
-Still to generate: 74   (finished so far: 461)
+Still to generate: 0   (49 allied unit and 2 Solo Legend portraits complete)
 
 HOW TO USE
 - Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). Ask ChatGPT for a tall portrait image (1024x1536).
@@ -43,6 +43,333 @@ You are painting character portraits for a dark-fantasy kingdom called Starhaven
 8. No text, letters, logos, watermarks, borders or frames in the image.
 
 ########################################################################
-## NEW CHARACTERS
-#######################################################################
+## ALLIED UNITS (49) AND SOLO LEGENDS (2)
+## Unit images go in unitImages/. Solo Legend portraits go in starhaven_chars_image/.
+## Use the dimensions specified in each prompt.
+## Elderwood units are ready but not used in a chronicle until The Elderwood Arrives (spring 1061).
+########################################################################
+
+# ---------- GOLDEN COAST FEDERATION (humans; island trade power) ----------
+
+=== The Golden Current ===
+Save as: unitImages/golden-current.png
+Type: Merchant-War Fleet · 180 ships · Golden Coast Federation · Fleet-Governor Solen Aure
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: the deck of a big brass-sheathed merchant warship of the Golden Coast Federation, half trade ship and half warship: cargo nets and crates lashed beside a row of squat bronze deck bombards. Human sailors and officers of many skin tones in salt-stained blue-and-gold coats, oilskins and brass buttons; a ship's officer with a ledger under one arm gives an order; a signal flag with plain coloured stripes (a cargo flag, no letters) flies above. Behind them, more ships of the same fleet in a long line on a grey sea. Setting: open sea under heavy cloud, a far harbour town on the horizon; a small charm-lamp glowing on the binnacle (everyday magic).
+
+=== Gun Guild Bombard Batteries ===
+Save as: unitImages/gun-guild-bombard-batteries.png
+Type: Heavy Bombard Battery · Gun Guild of the Golden Coast · Teshara Zynthera
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a battery of three fat bronze bombards on heavy wooden sled-carriages, crewed by human gunners of the Golden Coast in leather aprons, buff coats and soot-black gloves, ramming and laying the guns. A tiny rune cut into each touch-hole glows faint orange as the linstock nears (everyday guild magic). Standing a little apart, a thin guild clerk in a dark coat with a ledger and pen, watching the guns as if they were his property. Smoke, spilled powder, chocks and shot stacked in pyramids. Setting: a low earth gun-line on a grey coastal headland, sea mist behind.
+
+=== Federation Harbour Marines ===
+Save as: unitImages/federation-harbour-marines.png
+Type: Marine Infantry · 22,000 · Golden Coast Federation · Teshara Zynthera
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a squad of Golden Coast marines holding a stone quay: human men and women, mixed ages and skin tones, in brass half-cuirasses over blue padded coats, waxed cloaks, boarding pikes levelled and short cutlasses at the hip. They stand in a tight, tidy line in front of stacked cargo they plainly will not let anyone burn. Their sergeant is older, heavy-set, calm. Setting: a wet harbour at dawn, warehouses and rigging behind, gulls, a lantern-post with a small steady charm-light.
+
+=== Guild Arquebusiers ===
+Save as: unitImages/guild-arquebusiers.png
+Type: Gunpowder Infantry · 8,000 · Golden Coast Federation · Teshara Zynthera
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: two ranks of human arquebusiers of the Golden Coast firing a volley from behind a low stone sea-wall: long guild-made matchlock guns, buff leather coats, steel morion helmets, bandoliers of powder charges, smoke rolling over the wall. A powder flask on one man's belt has a small faintly glowing dry-charm sigil (everyday magic keeping sea-damp out). Their officer holds a short sword up, waiting to drop it. Setting: a grey windy coast, waves breaking below the wall.
+
+# ---------- CORAL ARCHIPELAGO (Reefborn, seal-kin, and hippo-kin) ----------
+
+=== Crown Reef Guard ===
+Save as: unitImages/crown-reef-guard.png
+Type: Royal Guard Infantry · 2,400 · Coral Archipelago · Zenveth Kharvess
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Reefborn warriors standing waist-deep in clear green water among coral heads. Reefborn are tall sea-people: smooth blue-grey to sea-green skin, gill slits along the neck, and soft glowing spots of pale light in the skin of the cheeks, arms and collarbones. They wear armour grown from living coral, pink-white and rough, plates that look grown rather than forged, with sharkskin-covered round shields and barbed white coral spears. Men and women, faces calm and hard, some with old coral scars. Setting: a lagoon of a coral island under a low grey sky, a coral-built city wall rising in the background, one patch of red living coral on a grey reef.
+
+=== Undertide Spears ===
+Save as: unitImages/undertide-spears.png
+Type: Underwater Warriors · 1,800 · Coral Archipelago · Zenveth Kharvess
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: an UNDERWATER scene: Reefborn warriors fighting beneath the surface, under the dark hull of an enemy ship whose anchor rope one of them is cutting with a hooked coral blade. Reefborn are tall sea-people with smooth blue-grey to sea-green skin, gill slits along the neck, and soft glowing spots of pale light in the skin (dimmed for the hunt). They wear light sharkskin and shell scale (no metal), carry short barbed white coral spears and weighted nets, and move like hunters. One drags an armoured enemy sailor down into the deep. Shafts of grey daylight from the surface, bubbles, drifting sand. Setting: clear but dim water over a coral reef, the ship hull and rippling surface above.
+
+=== Lantern Swimmers ===
+Save as: unitImages/lantern-swimmers.png
+Type: Underwater Guides and Scouts · 500 · Coral Archipelago · King Taneo Reefcrown
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a half-underwater split view at the surface line: below the water, a line of Reefborn swimmers (blue-grey and sea-green skin, gill slits on the neck, soft glowing spots of light in the skin) each holding a sealed coral-glass lantern with a small cold white light inside (everyday magic), leading the way through a narrow channel between coral heads; above the water, the bow of an allied warship follows the trail of lights. The swimmers wear only light fitted sea-leather, a knife and rope at the hip. Setting: dusk over a reef at high tide, grey cloud, the lights glowing under dark water.
+
+=== Reef Lancers ===
+Save as: unitImages/reef-lancers.png
+Type: Shark-Mounted Underwater Cavalry · 400 riders · Coral Archipelago · Ithrava Seamorrow
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: an UNDERWATER cavalry charge: Reefborn riders on big grey reef sharks sweeping fast through blue-green water above a coral reef. The sharks wear sharkskin harnesses with coral-spike saddles; the riders lean low with long barbed white coral lances. Reefborn are tall sea-people with smooth blue-grey to sea-green skin, gill slits along the neck and soft glowing spots of pale light in the skin, which flash signals to the sharks. Light sharkskin and shell armour, no metal. Shafts of grey daylight from the surface, bubbles streaming behind. Setting: open water over a reef edge, the dark hull of an enemy boat far above.
+
+=== Tidecallers ===
+Save as: unitImages/tidecallers.png
+Type: Tide Mages · 90 · Coral Archipelago · King Taneo Reefcrown
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: three Reefborn tide-mages standing knee-deep at the edge of a reef, no armour, in layered sea-grass and woven shell robes, holding tall staffs of white coral. Reefborn have blue-grey or sea-green skin, gill slits on the neck and soft glowing spots of light in the skin. One raises a shell horn; around their legs the water moves against its own current in slow rings, held in place (subtle magic, faint pale-green glow in the water). Faces quiet and focused, one old with deep lines. Setting: a grey sea at low light, the tide oddly still around them while waves move beyond.
+
+=== Reef Wardens ===
+Save as: unitImages/reef-wardens.png
+Type: Reef Healers · 300 · Coral Archipelago · Merithae Coralweft
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Reefborn healers kneeling in shallow water beside a grey, dead stretch of coral, carefully setting small living coral grafts into it from net bags at their hips; where the grafts take, faint pink colour spreads. Reefborn have blue-grey or sea-green skin, gill slits on the neck and soft glowing spots of light in the skin. They wear plain fitted sea-leather and sharkskin, no weapons. One is tending a wounded soldier's arm, drawing a faint grey haze out of the cut into a shell bowl (subtle healing magic). Setting: a quiet lagoon under overcast sky, grey reef on one side and living colourful reef on the other.
+
+=== Seal-Kin Channel Pilots ===
+Save as: unitImages/seal-kin-channel-pilots.png
+Type: Harbour Pilots and Rescue Crews · Coral Archipelago
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated blue and teal palette, realistic wet skin and fur, detailed sea-leather and woven cloth. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: A crew of upright seal-kin pilots with spotted blue-grey fur, rounded seal muzzles and white whiskers works on a slick living-coral pier. The lead pilot wears a deep-blue oilcloth shoulder mantle and brass clasps over sea-leather and holds a weighted sounding line. A second pilot tends a coil of braided rescue rope with pale floats, and a third signals to a ship negotiating the narrow channel. Choppy harbour at dusk, cool surf light and rain, blue lamps leading out to sea.
+
+=== Hippo-Kin Breakwater Guard ===
+Save as: unitImages/hippo-kin-breakwater-guard.png
+Type: Breakwater Infantry · Coral Archipelago
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated blue and teal palette, realistic wet skin and fur, detailed sea-leather and woven cloth. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: A squad of broad, upright hippo-kin with realistic blue-grey skin, rounded hippopotamus heads, compact ears and tusks stands on the submerged steps of a coral breakwater. They wear rough coral shoulder guards over fitted sea-leather and bright blue woven sashes, with wrist wraps and rope belts. A lead sentry with a heavy staff wears a small ward that raises a thin curl of luminous turquoise water around one wrist. Brackish harbour mouth under storm clouds, rain and signal lanterns in the distance.
+
+=== Wanjira Saltglass ===
+Save as: starhaven_chars_image/wanjira-saltglass.png
+Type: Solo Legend · Storm-Reef Spearwoman · Coral Archipelago
+PROMPT:
+Photorealistic dark-fantasy portrait of one adult Reefborn spearwoman, full-body in vertical 3:4 composition, 1086x1448. Wanjira has dusk-blue skin, neck gills, charcoal hair blowing in the rain, bright cyan eyes, pinpoint skin lights and luminous tidal lines. She wears weathered bronze-green coral plates over fitted dark sea-leather with a covered torso and boots. She holds a long sea-glass spear at a low diagonal, with her head and the spear tip inside the frame. Storm surf washes over black rock, with lightning behind a distant coral fortress. Restrained storm colours with vivid aqua highlights, realistic wet textures. No text, watermark, border or logo.
+
+=== Esmat Deepwake ===
+Save as: starhaven_chars_image/esmat-deepwake.png
+Type: Solo Legend · Tidal Storm Mage · Coral Archipelago
+PROMPT:
+Photorealistic dark-fantasy portrait of one older Reefborn mage, full-body in vertical 3:4 composition, 1086x1448. Esmat has a long silver-white beard, blue-grey skin, neck gills and pale sea-green skin lights. He stands on a slanted coral shelf above the surf, holding a long dark coral trident in layered sea-leather and kelp-grey robes. One spiral of jade and turquoise seawater arcs around him, with emerald light through the spray and a calm expression on his face. Moody ocean lighting and realistic wet textures. No text, watermark, border or logo.
+
+# ---------- ELDRIDGE KINGDOM (humans, some half-elves; southern farm country) ----------
+
+=== Eldridge Infantry ===
+Save as: unitImages/eldridge-infantry.png
+Type: Line Infantry · 36,000 · Eldridge Kingdom · Nymora Dralvessa
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a shield-line of Eldridge infantry: farmers' sons and daughters turned soldiers, human, sunburnt and plain-faced, mixed ages, in padded jacks with sewn steel plates, open steel caps, round wooden shields painted with a simple golden wheat-sheaf, spears levelled, short axes at the belt. Mud on their boots, a few with the hard look of people who have lost land. Setting: the edge of a burnt, black field where a dead grey patch of ground meets green young wheat, low grey sky, a stone farmhouse behind.
+
+=== Eldridge Rangers ===
+Save as: unitImages/eldridge-rangers.png
+Type: Archers and Scouts · 12,000 · Eldridge Kingdom · Tavessa Keldwyck
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a village company of Eldridge Rangers loosing together from behind a hedge line: human, weathered, men and women in leather jerkins and wool hoods, yew longbows drawn to the ear, arrows stuck point-down in the soil in front of them, sickle-knives at the belt. A grey-haired village captain calls the shot; one ranger in front kneels with a hand raised, just back from scouting. Setting: rolling farm country in overcast autumn light, stubble fields, a border wood and a mill on the skyline.
+
+=== Eldridge Cavalry ===
+Save as: unitImages/eldridge-cavalry.png
+Type: Heavy Lancers and Light Horse · 16,000 · Eldridge Kingdom · Osmerek Brackenmere
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Eldridge cavalry riding out along a farm road: in front, heavy lancers in half-plate on big farm-bred chargers with long lances and small green pennants; beside them, light horsemen in brigandine coats with sabres on quicker bay horses. Human riders, mixed ages, one half-elf with slightly pointed ears. Their commander, a lean weathered man who looks like he has ridden every road in the country, rides at the side checking the column. Mud splashing, breath steaming. Setting: a misty morning in rebuilt farmland, new fences, young orchards, a low grey sky.
+
+=== The Harvest Corps ===
+Save as: unitImages/harvest-corps.png
+Type: Land-Recovery Corps · 4,000 · Eldridge Kingdom · Chancellor-Queen Vera Solenne
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Eldridge Harvest Corps workers restoring poisoned ground: human men and women in heavy work smocks, gloves and leather aprons, no weapons, spreading pale mending-salts from sacks across a field of dead grey soil and pressing small seed-charms into the ground, where a thin line of green shoots is coming up with a faint gold glow (subtle everyday magic). Heavy ox-drawn wagons loaded with sacks and seed behind them. Setting: a wide flat field half grey and dead, half green and growing, low cloud, a village in the distance.
+
+# ---------- ELDERWOOD SOVEREIGNTY (elf clans and allied treefolk) ----------
+
+=== Moonblade Guard ===
+Save as: unitImages/moonblade-guard.png
+Type: Elite Infantry · 5,000 · Elderwood Sovereignty · Moon Elf · Vessari Veydrith
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Moon Elf swordsmen and swordswomen of the Elderwood in a calm, ready line: tall and slender, very pale skin, silver hair, long pointed ears, ageless faces, in silvered leaf-shaped scale mail, tall narrow shields, curved moonsteel blades held low. They look old in their eyes and perfectly still. Setting: a huge ancient forest at dusk, enormous grey trunks, mist on the ground, pale moonlight through the canopy.
+
+=== Elderwood Longbows ===
+Save as: unitImages/elderwood-longbows.png
+Type: Sentinel Archers · 6,000 · Elderwood Sovereignty · Moon Elf · Vessari Veydrith
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Moon Elf sentinel archers on watch at the forest's edge at night: tall and slender, very pale skin, silver hair, long pointed ears, in grey-green leathers and hooded cloaks, tall elder-yew longbows half-drawn, long knives at the hip. One crouches on a great root, one stands, one watches the dark beyond the trees. Setting: the boundary of an ancient forest under a bright moon, open moorland beyond, faint silver moth-lights drifting among the branches (everyday magic).
+
+=== Moonhorn Riders ===
+Save as: unitImages/moonhorn-riders.png
+Type: Elk Cavalry · 1,600 · Elderwood Sovereignty · Moon Elf nobles on Silver Moon Elks · Vessari Veydrith
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Moon Elf noble riders on Silver Moon Elks moving fast between huge trees: the elks are large, pale silver-grey with great branching antlers that shine faintly in moonlight; the riders are tall pale Moon Elves with silver hair and long pointed ears in light silvered scale, holding long lances tipped with elk-horn. They ride low and fluid through the trunks. Setting: a deep old forest at twilight, mist, shafts of moonlight.
+
+=== Grove Wardens ===
+Save as: unitImages/grove-wardens.png
+Type: Druids · 400 · Elderwood Sovereignty · Moon Elf · Elder-Queen Vaela Brightleaf
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: three Moon Elf druids, tall, very pale, silver-haired, long pointed ears, in moss-grey hooded cloaks, holding staffs of living wood with small green leaves still growing on them. Behind them a forest path is quietly closing: branches and roots slowly bending across the way, ferns turning, so the path is gone (subtle magic, faint green glow at the staff tips). Calm, unhurried faces; one very old. Setting: an ancient forest in grey morning mist.
+
+=== The Starreaders ===
+Save as: unitImages/starreaders.png
+Type: Star-Lore Mages · 200 · Elderwood Sovereignty · High Elf clan · Elder-Queen Vaela Brightleaf
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: High Elf mages of the Elderwood, a small proud scholar clan: tall, fine-boned, golden-fair or dark-haired (not silver like the Moon Elves), long pointed ears, in white robes stitched with silver thread, bone scroll-cases at their belts. One holds a warding rod and draws a faint silver ring of light around a forest camp; another reads the night sky with an unrolled star chart. Setting: a clearing on a hill above the forest at night, stars very bright, tents and fires of an elven camp below.
+
+=== Elderwood Leafwalkers ===
+Save as: unitImages/elderwood-leafwalkers.png
+Type: Scouts · 1,400 · Elderwood Sovereignty · Wood Elf clan · Vessari Veydrith
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Wood Elf scouts moving along high branches of huge trees: warm brown skin, leaf-green or amber eyes, long pointed ears, hair braided with leaves, in leaf-dyed mottled cloaks, short bows on their backs, small climbing claws on their gloves. One crouches on a branch counting an enemy column far below with her fingers. Setting: the canopy of an ancient forest in grey daylight, the ground lost in mist far below.
+
+=== Thornblade Dancers ===
+Save as: unitImages/thornblade-dancers.png
+Type: Wild Elf Blade-Dancers · 1,200 · Elderwood Sovereignty · Wild Elf clans · Othlira Thalovar
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Wild Elf warriors from the deep clans in the middle of a fighting dance: lean, long pointed ears, wild uncut hair with bones and feathers, faces and arms covered in dark green and red war-paint and thorn-pattern tattoos, practical wrapped leather and cloth (no armour, nothing revealing), bare feet, two curved thorn-edged blades each, spinning low through ferns. Fierce, joyful, a little frightening. Setting: a dark tangled forest floor at dusk, thorns and roots, mist.
+
+=== Silverbough Pikes ===
+Save as: unitImages/silverbough-pikes.png
+Type: Defensive Pike Infantry · Elderwood Sovereignty
+PROMPT:
+Photorealistic dark-fantasy unit portrait, cinematic film still, desaturated greens and silver greys, natural moody light and realistic material textures. Vertical 3:4, 1086x1448. On a misty forest road, a small group of adult Moon Elves with pale skin, silver or charcoal hair and long pointed ears stand in a defensive formation. Their tall overlapping leaf-shaped shields and straight ash pikes with moonsteel heads fill the frame. Silvered leaf-mail over smoke-grey padded coats, wet wood and old beeches in dawn light. No text, watermark, logo or border.
+
+=== Branchline Engines ===
+Save as: unitImages/branchline-engines.png
+Type: Portable Bolt-Engine Crews · Elderwood Sovereignty
+PROMPT:
+Photorealistic dark-fantasy unit portrait, cinematic film still, desaturated greens and silver greys, natural moody light and realistic material textures. Vertical 3:4, 1086x1448. Adult Wood Elf crews with warm brown skin, long pointed ears and amber or leaf-green eyes stand ready beside a compact timber-and-bronze bolt engine. Show one complete engine, waxed bolt rolls and wood carry frames. Their grey-green leather and wool catch the wind above a forest logging road. Wet timber, moss and cold cloud. No text, watermark, logo or border.
+
+=== Highbough Watch ===
+Save as: unitImages/highbough-watch.png
+Type: Great-Eagle Reconnaissance · Elderwood Sovereignty
+PROMPT:
+Photorealistic dark-fantasy unit portrait, cinematic film still, desaturated greens and silver greys, natural moody light and realistic material textures. Vertical 3:4, 1086x1448. Adult Wood Elf scouts ride huge golden-brown eagles above an ancient forest. The lead scout, a warm-skinned woman with pointed ears and braided brown hair, lifts a small signal mirror from a compact riding harness. Show the lead eagle's face and the spread of one wing, with two riders farther back over the canopy. Morning mist and realistic feathers. No text, watermark, logo or border.
+
+=== Greybough Bearers ===
+Save as: unitImages/greybough-bearers.png
+Type: Forest Engineers and Evacuation Crews · Elderwood Sovereignty
+PROMPT:
+Photorealistic dark-fantasy unit portrait, cinematic film still, desaturated greens and silver greys, natural moody light and realistic material textures. Vertical 3:4, 1086x1448. Adult Moon Elf and Wood Elf engineers with long pointed ears wear grey wool and worn green leathers. At a forest ravine, two engineers steady a narrow sectional footbridge while a pair of bearers carries a conscious traveller wrapped in a blanket on a light wooden stretcher. Coiled ropes, wooden pulleys, wet bark and an overcast sky. No visible injuries, text, watermark, logo or border.
+
+=== Grove-Titans ===
+Save as: unitImages/grove-titans.png
+Type: Treefolk Monstrous Infantry · Elderwood Sovereignty
+PROMPT:
+Photorealistic dark-fantasy unit portrait, cinematic film still, desaturated greens and silver greys, natural moody light and realistic material textures. Vertical 3:4, 1086x1448. Two original living tree giants guard a forest ford. Their broad trunks have expressive faces formed from knots and layered bark, rootlike feet, irregular crowns and thick jointed branch arms, with lichens and small leaves. One braces on the wet bank as the other lifts a fallen trunk clear of the crossing. Two adult elf guides in the distance give them scale. Cool old-growth woodland and a low natural mist. No text, watermark, logo or border.
+
+=== Moon Saber Riders ===
+Save as: unitImages/moon-saber-riders.png
+Type: Moon Saber Cavalry · Elderwood Sovereignty
+PROMPT:
+Photorealistic cinematic Elderwood unit portrait, vertical 3:4, 1086x1448. A pale adult Moon Elf woman with pointed ears, silver hair, charcoal and silver riding plates and a deep violet cloak leads two adult Moon Elf riders down a wet forest trail by moonlight. She rides a large silvery cat with dark stripes, curved saber teeth, broad paws and pale eyes reflecting the moon. Show the cat's head and shoulders clearly, with simple leather tack, short riding spears, cedars and low violet haze. Quiet nighttime patrol. No text, watermark, logo or border.
+
+=== Glasswing Blades ===
+Save as: unitImages/glasswing-blades-v2.png
+Type: Flying Greatsword Infantry · Elderwood Sovereignty
+PROMPT:
+Photorealistic cinematic Elderwood unit portrait, vertical 3:4, 1086x1448. Three adult Glasswing Elves with long pointed ears and jade-turquoise butterfly wings glide across a forest ravine at twilight. The lead elf grips a long two-handed greatsword with both hands, holding its broad blade at a low diagonal as she glides toward the bank. The two followers also carry greatswords. Very light wing-cut green leather, cloth and compact bracers, no shields. Preserve the original portrait's faces, wing patterns, wet stream and twilight. No text, watermark, logo or border.
+
+=== Whitebough Circle ===
+Save as: unitImages/whitebough-circle.png
+Type: High Elf Archmage Circle · 5 · Elderwood Sovereignty
+PROMPT:
+Photorealistic cinematic dark-fantasy unit portrait, vertical 3:4, 1086x1448. Five adult High Elf archmages with long pointed ears, distinct faces and silver or grey hair stand in a rain-darkened forest colonnade. In the foreground one archmage holds a branching whitewood staff with a clear crystal. The four others stand under the arches behind with their own staves raised, joining a single curve of pale ward light. Layered ivory and pewter robes with weathered leather, faded silver embroidery, old stone and a smoky woodland backdrop. No text, watermark, logo or border.
+
+=== Moonhorn Bowriders ===
+Save as: unitImages/moonhorn-bowriders.png
+Type: Silver Moon Elk Mounted Archers · Elderwood Sovereignty
+PROMPT:
+Photorealistic cinematic Elderwood unit portrait, vertical 3:4, 1086x1448. Adult pale Moon Elves with long pointed ears and silver or charcoal hair ride great Silver Moon Elks through a misty beechwood clearing. In the foreground one rider in grey riding leathers and small silvered plates half-draws a short recurved bow across the saddle. Other bowriders follow the clearing edge, with quivers, grey elk coats and branching natural antlers. Cold moonlight and subdued green-grey woodland. No text, watermark, logo or border.
+
+=== Coppice Shields ===
+Save as: unitImages/coppice-shields.png
+Type: Woodland Spear-and-Shield Infantry · Elderwood Sovereignty
+PROMPT:
+Photorealistic cinematic Elderwood unit portrait, vertical 3:4, 1086x1448. Adult Wood Elves with warm skin, long pointed ears and dark brown or black hair move in a small group through a narrow coppice trail. They wear grey-green wool, waxed leather and a few bronze leaf scales, and carry short ash spears and compact oval wood shields with low bronze rims. Foreground guard steps around a trunk with the other guards following under low branches. Wet bark, ferns, mud and grey morning light. No text, watermark, logo or border.
+
+# ---------- ISLE-STATES OF MIRREN (sea elves and humans; very polite) ----------
+
+=== The Island Muster ===
+Save as: unitImages/island-muster.png
+Type: Sea-Lifted Infantry · 14,000 · Isle-States of Mirren · Keryndal Korvessa
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Mirren infantry coming off a boat onto a shingle beach in good order: a mix of humans and Sea Elves (slender, sea-blue-grey or tanned skin, long pointed ears, salt-white hair), in oiled-leather coats, round bucklers and spears, a small pale-green courtesy pennant on a pole. Their officer, a Sea Elf, has stopped to give a formal bow toward an enemy off-frame before the fight. Setting: a green island coast under grey sky, cutters anchored behind.
+
+=== Mirren Harpooners ===
+Save as: unitImages/mirren-harpooners.png
+Type: Anti-Sea-Beast Ranged · 2,500 · Isle-States of Mirren · Keryndal Korvessa
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Mirren harpooners on a rocky jetty aiming heavy winch-crossbows that fire barbed line-harpoons down into dark water, where a huge pale shape is rising. Humans and Sea Elves (slender, long pointed ears, sea-blue-grey or tanned skin), in cork vests over oilskins, gutting knives at the belt, coils of line paying out. Tense, practised. Setting: a stormy grey sea at dusk, spray over the rocks.
+
+=== Mirren Cutters ===
+Save as: unitImages/mirren-cutters.png
+Type: Fast Transport Squadron · 70 cutters · Isle-States of Mirren · Keryndal Korvessa
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: three small fast fore-and-aft rigged cutters heeling hard in a fresh wind, decks crowded with soldiers sitting low, a swivel gun on each bow. A small wind-charm (a knot of cord and shell) hangs at the masthead glowing faintly (everyday sailors' magic). Crews are humans and Sea Elves in oilskins. Setting: choppy grey-green sea between small green islands, low racing clouds.
+
+# ---------- SKYWARD ISLES (Avarakai beastkin only: jaguar, ocelot, sea-otter, frigatebird, osprey, gannet; mix the three looks) ----------
+
+=== Avarakai Skyships ===
+Save as: unitImages/avarakai-skyships.png
+Type: Skyship Squadron · 18 skyships · Skyward Isles · Jorveth Braveth
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: the deck of a light Avarakai skyship flying among storm clouds: hull of reed and sailcloth over a light frame, big patched sails, rope ladders, and pale blue-white stormglass stones set along the keel glowing softly to hold it up. The crew are beastkin of the Avarakai Reef Clans in light sailcloth and woven reed with ropes and goggles: an osprey-kin captain with a feathered head, hooked beak-like nose and real folded wings (Jorveth's look); a jaguar-kin with a human face, jaguar ears, spotted cheeks and tail; a sea-otter-kin with an otter face hauling a rope. Setting: a storm-wrapped floating island visible behind, cliffs with waterfalls pouring off into cloud.
+
+=== Galehook Flight ===
+Save as: unitImages/galehook-flight.png
+Type: Skyship Flight Infantry · 300 · Skyward Isles · Jorveth Braveth
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: jaguar and ocelot beastkin warriors going over the side of a skyship in mid-air on hook-lines, one landing a foot on empty air where a faint ripple of compressed wind shows (Stormstep, subtle effect). Mix of looks: one full-beast-build black jaguar-kin with a jaguar head, one ocelot-kin with a furred spotted face, one with a human face, ocelot ears and tail. Woven-reed cuirasses, short spears, grappling hooks and claw-gloves. Setting: high among storm clouds, rain and lightning far off.
+
+=== Stormglass Callers ===
+Save as: unitImages/stormglass-callers.png
+Type: Stormglass Mages · 60 · Skyward Isles · Velmira Xandrel
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Avarakai beastkin mages on the open deck of a skyship flying into the edge of a storm, holding their hands over a long pale blue-white stormglass keel-stone set in the ship's steel spine, which drinks threads of lightning and glows brighter as it fills (subtle magic). A frigatebird-kin with a feathered head, long hooked beak-like nose, red throat patch and real folded black wings; a gannet-kin with white feathered face and real wings; a sea-otter-kin with an otter face. Storm-cloaks, no armour, stormglass shards on cords at their necks. Setting: towering storm clouds, rain, a floating island far behind.
+
+=== Reef-Clan Gannet Divers ===
+Save as: unitImages/gannet-divers.png
+Type: Scouts and Sea Rescue · 200 · Skyward Isles · Jorveth Braveth
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: gannet-kin and frigatebird-kin beastkin scouts (feathered heads, beak-like noses, real working wings) diving and gliding down from a skyship toward the sea, with sea-otter-kin divers (otter faces, sleek fur) already in the water pulling a half-drowned sailor to a float. Light harness, signal mirrors flashing, bone knives. Setting: a grey stormy southern sea far below the clouds, a skyship silhouette above.
+
+# ---------- IRONMERE (humans; a soldiers' kingdom of grey stone) ----------
+
+=== Royal Engineers & Siege Corps ===
+Save as: unitImages/ironmere-royal-engineers.png
+Type: Siege Engineers · 2,200 · 24 trebuchets · Kingdom of Ironmere · Ysmerai Ashquorin
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Ironmere royal engineers in grey half-plate and leather aprons hauling a big counterweight trebuchet into place with ropes and levers, while sappers with picks and shovels dig a trench beside it; an engineer officer checks the angle with a brass sighting tool, a drill bell hanging from a post. Human, disciplined, muddy, grim. Setting: a siege line under a dull grey sky, a grey stone fortress far off, rain.
+
+=== Ironmere Academy Battlemages ===
+Save as: unitImages/ironmere-academy-battlemages.png
+Type: Battlemages · 300 · Kingdom of Ironmere Royal Academy · King Aldric Vorn
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Ironmere battlemages trained as soldiers first: human men and women in grey half-plate with warding runes etched into the breastplates, iron-shod staffs and arming swords. They stand just behind an infantry shield-line, laying a faint pale-blue ward over the shields (subtle magic) while one fires a white signal-light into the sky. Plain, unshowy, disciplined. Setting: a grey battlefield under low cloud, a stone city with old barracks far behind.
+
+# ---------- THALASSIAN LEAGUE (island sea-states; seafolk, mostly human) ----------
+
+=== Thalassian Second Fleet ===
+Save as: unitImages/thalassian-second-fleet.png
+Type: Defensive Fleet · Thalassian League · Admiral-Consort Seren Vane
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: the quarterdeck of a heavy shallow-draft Thalassian warship before battle: a captain pours a full cup of red wine over the rail into the sea while the crew stand silent behind, weathered seafolk in deep sea-green coats and oilskins, chain-shot and guns ready. Other ships of the defensive fleet hold a line behind. Setting: grey sea between rocky island sea-states, low storm light.
+
+=== Thalassian Naval Artillery ===
+Save as: unitImages/thalassian-naval-artillery.png
+Type: Naval Gun Crews · Thalassian League · Admiral-King Crest Vane
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a Thalassian gun crew working a long naval gun in a stone harbour battery: weathered seafolk in sea-green shirts and leather, rammer, sponge and handspikes, tide tables chalked on the gun carriage, smoke drifting. Below the battery a warship of the same crews is moored. Setting: a fortified island harbour under grey sky.
+
+=== Harbor Garrison Forces ===
+Save as: unitImages/thalassian-harbor-garrison.png
+Type: Harbour Garrison Infantry · Thalassian League · Admiral-Consort Seren Vane
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Thalassian harbour garrison soldiers in mail and sea-green surcoats with boarding axes, standing guard at the winch-house of a great iron harbour chain stretched across the harbour mouth. Weathered, mostly human, men and women. Setting: a busy island harbour at evening, lamps coming on, masts behind.
+
+=== Sea-State Island Garrisons ===
+Save as: unitImages/sea-state-island-garrisons.png
+Type: Outpost Garrisons · Thalassian League · Admiral-King Crest Vane
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a small lonely garrison on a bare outer island: four Thalassian soldiers in leather and mail with spears, wind-whipped cloaks, one pointing out to sea at a far sail, another lighting a big signal fire in an iron basket. Weathered seafolk, tough and tired. Setting: a rocky windswept islet with a squat stone tower, empty grey ocean all round, storm coming.
+
+# ---------- VARATHOS (giants, about twelve feet tall; rough wool, leather, stone jewellery) ----------
+
+=== Basalt Causeway Blades ===
+Save as: unitImages/basalt-causeway-blades.png
+Type: Giant Infantry · 2,000 · Alliance of Varathos · Thamorin Rethvane
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a line of Varathos giant infantry, about twelve feet tall, holding a wet black basalt sea-cliff causeway between two islands: dark green-patinated closed bronze helms with perforated faceplates, heavy shoulder guards over layered hide and slate-grey scale, enormous greatswords held low. Their commander in front carries a dark steel greatsword engraved with sea-channel lines. A human-sized stair and two human sentries at the edge show their scale. Setting: waves breaking against the causeway, spray, a grey volcanic island behind.
+
+=== The Hush-Keepers ===
+Save as: unitImages/varathos-hush-keepers.png
+Type: Kelp-Mist Keepers · 40 · Alliance of Varathos · Elder Marevon
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: three old Varathos giants, about twelve feet tall, in long grey wool, wading in a dark river mouth and setting down dripping baskets and nets of thick deep-sea kelp; from the kelp a heavy grey mist is rising and rolling over the water to hide a line of ships at anchor behind them. Human sailors on the nearest deck look tiny beside the giants. Faces heavy, deeply lined, gentle; one whispers to another. Setting: a grey volcanic coast at dawn, black rock and sea cliffs.
+
+=== The Long Carry ===
+Save as: unitImages/varathos-long-carry.png
+Type: Giant Porters and Bridgers · 600 · Alliance of Varathos · Kira
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Varathos giants, about twelve feet tall, in rough wool and leather with stone jewellery, wading a wide river carrying a loaded army supply wagon on their shoulders, while another giant carries a long siege beam and a third cradles two wounded human soldiers on a carrying frame. Rope nets, carrying frames, short mauls at the belt. Human soldiers on the bank look small beside them. Setting: a grey river crossing under rain, hills beyond.
 
