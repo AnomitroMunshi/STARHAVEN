@@ -1,7 +1,7 @@
 STARHAVEN — NOTABLE PLACES IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 12
+Still to generate: 7
 
 HOW TO USE
 - Size: 1536 x 1024 pixels, horizontal 3:2 (landscape). In Grok pick the landscape / 3:2 aspect.
@@ -10,7 +10,7 @@ HOW TO USE
 
 
 ########################################################################
-## EASTLAMP  (8)
+## Places  (7)
 ########################################################################
 
 === The Old Toll Gates ===
@@ -50,3 +50,98 @@ People: many small figures seen from a distance — diggers, masons, road crews,
 Who lives here: soldiers and recruits of the new Fifth Field Army, Ministry road crews, the dig's workers; no townsfolk yet.
 Environment: wide empty grassland all round, no river anywhere, the ridge the only high ground.
 Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Sealed Gate ===
+Save as: starhaven_places_image/thesealedgate.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Goldwake   Kind: Old city gate
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Sealed Gate at Goldwake in 1060 — an ancient city gate of pale stone uncovered in a fresh road cut through a low grassy ridge, broken open and propped with new timber.
+Composition: the old gate fills the middle of the frame, set deep in raw earth walls of the road cut; its opening was once filled with stone blocks from the inside, and half of that blocking wall has been knocked through into a rough hole, with the loose blocks numbered and stacked neatly beside the road. Heavy new timber props and a timber lintel hold the gap open. Through the hole, the dim first stretch of a buried stone street. The new Frontier Road runs past the gate in the foreground, rutted and muddy.
+Camera angle: standing on the road, a little to one side, looking straight at the gate and into the hole.
+Details to include: the blocking stones clearly laid from the inside (mortar squeezed out towards the viewer); a scholar's measuring rods and a chalk line on the blocking wall; survey pegs with red cloth; a supply cart passing on the road; roots hanging from the cut above the gate.
+Lighting and time of day: overcast midday, flat grey light outside, darkness inside the hole with one lantern a few steps in.
+Mood: curious and uneasy — a door someone closed on purpose.
+Magic: magic is real and everyday in this world — a rune-lamp hanging on the timber prop; a mage's faint blue light-orb floating just inside the hole to show the street. Never portals or rift gates.
+People: three or four small figures: a road crew resting on the stacked blocks, a scholar measuring the blocking wall. A mix of races: a human, a dwarf man with a braided beard, a half-elf, a beastkin.
+Who lives here: nobody yet; road crews, diggers and the Fifth Field Army pass by.
+Environment: wide empty grassland beyond the cut, no river, dry wind.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any beast or monster in view.
+
+=== The Mint Quarter ===
+Save as: starhaven_places_image/themintquarter.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Goldwake   Kind: Dig · roped off
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Mint Quarter at Goldwake in 1060 — the half-dug ruins of an ancient city's mint, open to the sky in a sunken pit, where a seam of gold was found.
+Composition: a wide roped-off pit of pale stone walls and broken rooms, the floors of old workshops with round stone furnace bases and worn stone benches; diggers with brushes and trowels work on the upper levels; at one side a new square mine shaft goes down beside the ruins, with a timber headframe, a hand winch and a bucket on a rope.
+Camera angle: from the rim of the pit, looking down and across the dig to the shaft.
+Details to include: a thin glinting vein of gold-bearing rock in one cut wall; trays of finds laid on cloth (old coin blanks, broken moulds); wheelbarrows and spoil heaps; a clerk's table with a ledger and a small locked strongbox; ropes and stakes marking where digging may go.
+Lighting and time of day: bright late morning, hard sun and short shadows, dust in the air.
+Mood: careful, busy, a little greedy at the edges.
+Magic: magic is real and everyday in this world — an earth-mage with her hand on the shaft wall, the rock around her palm faintly glowing as she holds it steady; small rune-lamps lowered down the shaft on chains. Never portals or rift gates.
+People: many small figures at work: diggers, a mine crew at the winch, a scholar, two soldiers of the Fifth Field Army on guard. A mix of races: humans, a dwarf woman without a beard, a dwarf man with a beard, a halfling clerk, a tusked orc at the winch.
+Who lives here: nobody; the dig's workers by day, soldiers on guard at night.
+Environment: the ridge's grass at the pit's edge, the army camp's tents just visible above.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; piles of gold or treasure.
+
+=== The Dry Aqueduct ===
+Save as: starhaven_places_image/thedryaqueduct.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Goldwake   Kind: Aqueduct under restoration
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Dry Aqueduct at Goldwake in 1060 — an ancient stone water channel, dry for centuries, running away into a grassy ridge and being cleared length by length.
+Composition: a long stone channel on low arches leads from the half-dug ruins towards the ridge and disappears into a dark tunnel mouth in its side; the near length is cleared and clean, the far lengths still choked with earth and grass; workers dig out the next stretch.
+Camera angle: low, standing in the dry channel itself, looking along it to the tunnel mouth.
+Details to include: centuries of dry silt and dead roots shovelled into baskets; a cracked arch shored with new timber; masons resetting a fallen stone; a line of small marker stakes along the top of the ridge showing where the tunnel runs underground; one small dark damp patch on the channel floor near the tunnel.
+Lighting and time of day: early evening, low warm sun along the channel, long shadows, the tunnel mouth black.
+Mood: patient and hopeful — water is coming back.
+Magic: magic is real and everyday in this world — a water mage kneeling in the channel with her palm on the stone, a faint blue shimmer running away from her hand along the channel floor towards the tunnel; rune-lamps hung inside the tunnel mouth. Never portals or rift gates.
+People: a handful of small figures: diggers with baskets, two masons, the kneeling water mage. A mix of races: humans, a beastkin with fox ears, a dwarf man with a beard, an elf.
+Who lives here: nobody; dig crews work it by day.
+Environment: dry grassland, no river anywhere in sight, the ridge the only high ground.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic, pipes); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; flowing water in the channel.
+
+=== The Parade Ground ===
+Save as: starhaven_places_image/theparadeground.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Goldwake   Kind: Drill field
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Parade Ground of the Fifth Field Army at Goldwake in 1060 — a wide muddy drill field on a ridge top, ringed by timber barracks and half-built stone walls.
+Composition: in the middle ground, blocks of new recruits drill in the mud in uneven lines with spears and shields; along one edge a company of mages raises a long earth bank out of the ground; behind, rows of timber barracks, canvas tents, and new grey stone walls under scaffolding.
+Camera angle: from a low timber reviewing stand at the field's edge, looking across the drill field.
+Details to include: the Fifth's banner, a gold wheat sheaf crossed by a silver sword on green, on a tall pole; sergeants shouting at a line that has bent; boots sinking in mud; a water cart; churned puddles; a stack of spare shields bearing the same wheat-and-sword mark.
+Lighting and time of day: spring rain just stopping, grey sky with a break of pale light, everything wet and shining.
+Mood: rough, raw, determined — an army that is not one yet.
+Magic: magic is real and everyday in this world — the mage company's earth bank rising in a ripple of soil with a faint amber glow under it; a mage drying a recruit's soaked cloak with a puff of warm air. Never portals or rift gates.
+People: many small figures. A real mix of races: humans, half-elves, dwarves (men bearded, women without beards), a tusked orc sergeant, beastkin recruits (one with wolf ears only, one with a furred face), a halfling drummer.
+Who lives here: soldiers and recruits of the new Fifth Field Army.
+Environment: open grassland falling away beyond the walls, big sky, no river.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic, guns or rifles in recruits' hands); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Gun Park ===
+Save as: starhaven_places_image/thegunpark.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Goldwake   Kind: Artillery park
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Gun Park at Goldwake in 1060 — the artillery park of the Fifth Field Army's Bombard Battery, twelve heavy bombards standing in two rows under canvas on a ridge top.
+Composition: two rows of big squat bronze-and-iron bombards on heavy timber carriages, each under its own canvas awning on poles; one awning pulled back and a gun crew working on its barrel; behind them a powder store dug into the earth with a heavy door, stacked stone shot, and the half-built walls of the camp.
+Camera angle: from the end of the rows, looking down the line of guns.
+Details to include: the wheat-and-sword mark painted on each carriage; rammers, sponges and handspikes racked between guns; a drawing board on trestles with plans weighted down by stones; buckets of water and sand; wheel ruts in the mud.
+Lighting and time of day: dusk, the last cold light in the sky and warm lanterns hung under the awnings.
+Mood: heavy, quiet, waiting.
+Magic: magic is real and everyday in this world — a rune-lamp that glows cold blue beside the powder store door (no open flame near powder); an engineer tracing a faint glowing line along a barrel to check it for cracks. Never portals or rift gates.
+People: a few small figures: a gun crew, a woman engineer at the drawing board, a sentry at the powder store. A mix of races: humans, a dwarf woman without a beard, a dwarf man with a beard, a beastkin.
+Who lives here: the gunners of the Bombard Battery.
+Environment: the ridge top open to the wind, grassland beyond, no river.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic, modern cannons or rifles); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; guns firing.
