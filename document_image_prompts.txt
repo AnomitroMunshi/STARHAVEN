@@ -1,7 +1,7 @@
 STARHAVEN — DOCUMENT & POSTER IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 1
+Still to generate: 2
 
 HOW TO USE
 - Save each image as PNG into  starhaven_docs_image/  with the exact file name after "Save as".
@@ -18,3 +18,12 @@ Details: the edge of a bed with white linen and a dark blanket in the foreground
 Mood: tender, hopeful, a little heartbreaking.
 Avoid: any readable text, letters or numbers; logos, watermarks, borders, frames, UI; people's faces; modern objects; cartoon look for the room itself (only the drawings are childlike); oversaturated colour.
 
+=== The Old Map · Royal Athenaeum ===
+Save as: starhaven_docs_image/theoldmaproyalathenaeum.jpg
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy still life, like a cinematic film still from a high-budget fantasy epic; desaturated, moody colour grade with warm lamplight; extremely detailed textures on paper, ink, glass and wood.
+Subject: a large hand-drawn old map under glass on a long dark wooden reading-room table, seen from above at a slight angle. Ink and watercolour on cream paper: a coastline on the left, mountains along the top, rivers winding across. Different regions washed in different soft colours with dotted borders: a big ice-blue hall drawn at the top in the mountains; a cluster of many tiny red rings in the north-west highlands with one large ring crossed out; a silver lightning stroke on a western peak; green forest and blue towers on the west separated by a thin black line; tannery-brown land in the east with a thin brown line running north; a patchwork of tiny colours in the south like a quilt; a river with many little bridges, a tiny lit lamp drawn on every bridge; a few small black crosses scattered across the land; one pencil square in an empty south-west corner.
+Details: a cartographer's pens, a frozen-over inkwell beside a small stove, a child's cut-down practice axe leaning against the table leg; lamplight warm on the glass. The map may show shapes, colours and little symbols but no readable words, letters or numbers.
+Mood: quiet, old, a little sad and proud.
+Avoid: any readable text, letters or numbers; logos, watermarks, borders, frames, UI; people; modern objects; oversaturated colour.

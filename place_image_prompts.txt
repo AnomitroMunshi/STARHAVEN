@@ -1,147 +1,279 @@
 STARHAVEN — NOTABLE PLACES IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 7
+Still to generate: 14
 
 HOW TO USE
 - Size: 1536 x 1024 pixels, horizontal 3:2 (landscape). In Grok pick the landscape / 3:2 aspect.
 - Save each image as PNG into  starhaven_places_image/  with the exact file name shown after "Save as".
 - Places whose image already exists are left out of this file automatically.
 
-
 ########################################################################
-## Places  (7)
+## Places — Before Starhaven and the Military Academy (14)
 ########################################################################
 
-=== The Old Toll Gates ===
-Save as: starhaven_places_image/theoldtollgates.png
+=== The Rimehold ===
+Save as: starhaven_places_image/therimehold.png
 Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — The Bone Reach   Kind: Ruins · old-world road
+Group: Atlas — The Wardspan   Kind: Sealed dwarf hall · seat of the frost-kings
 PROMPT:
 Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
 Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Old Toll Gates — broken stone gatehouses across an ancient road in the Bone Reach, a valley in the far north where dragons have gone to die.
-Composition: a row of three ruined gatehouses of huge grey blocks straddling a worn stone road, their lintels fallen and lying across the road; behind them the valley opens up, full of giant dragon ribcages like cathedral arches and skulls the size of houses, half-buried in moss and snow.
-Camera angle: from the road, a little below the nearest gate, looking up the valley through the gap where its lintel was.
-Details to include: the ground under one fallen lintel licked clean and pale with salt; deep paired scrapes on the stone where something braced to lift it; pebbles scattered on the road; old wheel grooves in the paving; a coil of rope and a lantern left by a Wardspan crew at the edge of the road.
-Lighting and time of day: grey northern afternoon, low cloud on the ridges, one warm lantern glow.
-Mood: still, watchful, very old.
-Magic: magic is real and everyday in this world — faint old runes on the gate stones still glowing a dull blue under the frost; a crew's small warding lamp hanging from a pole. Never portals or rift gates.
-People: two or three small figures of a Wardspan crew far off on the road, giving the gates a wide berth. A mix of races: a dwarf woman without a beard, a human, a beastkin tracker.
-Who lives here: nobody; Ribgrazer herds and Wardspan crews pass through.
-Environment: thin snow and moss, wind through the dragon ribs, a dry cold.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any beast in view.
+Subject: The Rimehold — the sealed hall of the dwarf frost-kings of Frostmere, cut into a gorge wall where a river comes out of the glacier, a day beyond a great fortified bridge in the far north.
+Composition: a colossal dwarf gateway carved into a sheer wall of dark rock and blue glacier ice, flanked by two weathered carved dwarf kings with axes; the great doors are sealed by a sheet of grey, cloudy ice from the inside; below, a narrow river pours out of an ice cave and runs away down the gorge.
+Camera angle: from the frozen river bank below and to one side, looking up at the doors.
+Details to include: a rope line staked up the icy path to the doors; a single small handprint melted into the frost on the grey ice at child height, and a big one beside it; old carved runes along the lintel half-buried in rime; icicles like spears; a few broken axe heads frozen into the threshold.
+Lighting and time of day: blue dusk, a thin green aurora starting over the ridge, one lantern on the path.
+Mood: grief, silence, something holding.
+Magic: magic is real and everyday in this world — faint pale-blue frost runes still glowing in the doorframe; a crew warding lamp on a pole. Never portals or rift gates.
+People: two small figures on the path, a big dwarf man in a white bear-fur cloak and a small dwarf girl with white-blonde braids, with an old dwarf woman behind them holding the rope (dwarf women have no beards). Seen from far off, backs to camera.
+Who lives here: nobody; the Frostmere heir visits.
+Environment: deep cold, blowing spindrift, glacier ice, dark pines far below.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any creature in view; the doors open.
 
-=== Goldwake ===
-Save as: starhaven_places_image/goldwake.png
+=== The Thunder Stone ===
+Save as: starhaven_places_image/thethunderstone.png
 Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Goldwake   Kind: Field army headquarters & buried city dig
+Group: Atlas — Skyperch   Kind: Sacred stone · the Tempestian Eyries
 PROMPT:
 Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
 Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: Goldwake in 1060 — a buried ancient city being uncovered under a low grassy ridge in empty south-western country, with a new army camp on the ridge top beside it.
-Composition: in the foreground, a fresh road cut through the ridge, raw earth on both sides, with an old stone city gate broken open in the cut and propped with new timber; through it, sunken ancient streets of pale stone half dug out, roped-off trenches, ladders and spoil heaps. Along one side a dry old aqueduct channel runs away into the ridge. On the ridge top behind: a muddy parade ground, rows of timber barracks and canvas tents, half-built walls of new grey stone with scaffolding, and a few heavy guns under canvas.
-Camera angle: from the new road, slightly low, looking up through the broken gate to the ruins and the camp above.
-Details to include: survey pegs with red cloth along the road; a brush-and-trowel dig in one roped trench with a faint glint of gold-bearing rock; supply carts and mules; a field army banner of a gold wheat sheaf crossed by a silver sword on green; masons on the scaffolding; recruits drilling in the mud in a line.
-Lighting and time of day: late afternoon after rain, low gold sun breaking through grey cloud, puddles shining, lanterns starting to glow in the camp.
-Mood: hopeful, busy, unfinished — a city waking up and an army being born at the same time.
-Magic: magic is real and everyday in this world — an earth-mage on the half-built wall lifting a block into place with glowing hands; a water mage kneeling by the dry aqueduct with her palm on the stone and a faint blue shimmer running away along the channel; rune-lamps on the dig. Never portals or rift gates.
-People: many small figures seen from a distance — diggers, masons, road crews, recruits, a scholar with measuring rods. A real mix of races: humans, half-elves, dwarves (men bearded, women without beards), a tusked orc, a beastkin, a halfling quartermaster with a ledger.
-Who lives here: soldiers and recruits of the new Fifth Field Army, Ministry road crews, the dig's workers; no townsfolk yet.
-Environment: wide empty grassland all round, no river anywhere, the ridge the only high ground.
+Subject: The Thunder Stone — a bare flat black stone on the highest ridge of the Tempestian Heights where the storm-folk once chose their ruler.
+Composition: a wide flat slab of black rock on a knife-edge mountain ridge, scorched with branching white lightning scars; storm clouds piled above; far below in the clouds, the grown-into-the-mountain towers and landing platforms of a griffin fortress.
+Camera angle: low, from the ridge path, the stone in the foreground and the storm beyond.
+Details to include: scorch patterns radiating from the centre of the stone; small offerings of white feathers weighted with pebbles round its edge; a worn path of footprints up to it; iron rings set in the rock for tying off in wind.
+Lighting and time of day: a thunderstorm building, a bolt of lightning striking the far ridge, everything lit cold violet-white for an instant.
+Mood: awe, danger, pride.
+Magic: magic is real and everyday in this world — static crawling over the rock in thin blue threads; the air shimmering with charge. Never portals or rift gates.
+People: one tall pale grey-blue-skinned Tempestian rider with white hair lifting in the static, standing on the stone, small in frame; a griffin waiting further down the path.
+Who lives here: nobody; Tempestian riders climb it in the first storm of spring.
+Environment: thin cold air, wind, rain sheeting past.
 Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
 
-=== The Sealed Gate ===
-Save as: starhaven_places_image/thesealedgate.png
+=== The Deep Corridors ===
+Save as: starhaven_places_image/thedeepcorridors.png
 Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Goldwake   Kind: Old city gate
+Group: Atlas — Blackwall Ridge   Kind: Sealed galleries
 PROMPT:
 Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
 Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Sealed Gate at Goldwake in 1060 — an ancient city gate of pale stone uncovered in a fresh road cut through a low grassy ridge, broken open and propped with new timber.
-Composition: the old gate fills the middle of the frame, set deep in raw earth walls of the road cut; its opening was once filled with stone blocks from the inside, and half of that blocking wall has been knocked through into a rough hole, with the loose blocks numbered and stacked neatly beside the road. Heavy new timber props and a timber lintel hold the gap open. Through the hole, the dim first stretch of a buried stone street. The new Frontier Road runs past the gate in the foreground, rutted and muddy.
-Camera angle: standing on the road, a little to one side, looking straight at the gate and into the hole.
-Details to include: the blocking stones clearly laid from the inside (mortar squeezed out towards the viewer); a scholar's measuring rods and a chalk line on the blocking wall; survey pegs with red cloth; a supply cart passing on the road; roots hanging from the cut above the gate.
-Lighting and time of day: overcast midday, flat grey light outside, darkness inside the hole with one lantern a few steps in.
-Mood: curious and uneasy — a door someone closed on purpose.
-Magic: magic is real and everyday in this world — a rune-lamp hanging on the timber prop; a mage's faint blue light-orb floating just inside the hole to show the street. Never portals or rift gates.
-People: three or four small figures: a road crew resting on the stacked blocks, a scholar measuring the blocking wall. A mix of races: a human, a dwarf man with a braided beard, a half-elf, a beastkin.
-Who lives here: nobody yet; road crews, diggers and the Fifth Field Army pass by.
-Environment: wide empty grassland beyond the cut, no river, dry wind.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any beast or monster in view.
+Subject: The Deep Corridors — galleries cut deep into a mountain ridge under an old toll-fortress, where a garrison went grey in 1037 and a margrave walked in and never came out.
+Composition: a long straight stone corridor cut through dark rock, rows of iron-banded doors on both sides, most closed, one half open; the corridor runs away into darkness.
+Camera angle: from just inside the entrance, at eye height, looking down the corridor.
+Details to include: an old dwarf with a grey braided beard carrying a lamp, seen from behind, chalking a tally mark on a door; rows of old tally marks on every door; a rusted sword lying in the dust far down the corridor; grey dust thick on the floor with one old line of footprints going in.
+Lighting and time of day: one warm lamp, deep black beyond.
+Mood: dread, patience, loyalty.
+Magic: magic is real and everyday in this world — a small ward-stone in a niche glowing faint amber. Never portals or rift gates.
+People: only the old dwarf with the lamp.
+Who lives here: nobody; the fortress warden walks it once a season.
+Environment: still, cold, dry air.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any creature or grey figure in view.
 
-=== The Mint Quarter ===
-Save as: starhaven_places_image/themintquarter.png
+=== The Long Grove ===
+Save as: starhaven_places_image/thelonggrove.png
 Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Goldwake   Kind: Dig · roped off
+Group: Atlas — Greenveil   Kind: Memorial grove · treaty ground
 PROMPT:
 Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
 Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Mint Quarter at Goldwake in 1060 — the half-dug ruins of an ancient city's mint, open to the sky in a sunken pit, where a seam of gold was found.
-Composition: a wide roped-off pit of pale stone walls and broken rooms, the floors of old workshops with round stone furnace bases and worn stone benches; diggers with brushes and trowels work on the upper levels; at one side a new square mine shaft goes down beside the ruins, with a timber headframe, a hand winch and a bucket on a rope.
-Camera angle: from the rim of the pit, looking down and across the dig to the shaft.
-Details to include: a thin glinting vein of gold-bearing rock in one cut wall; trays of finds laid on cloth (old coin blanks, broken moulds); wheelbarrows and spoil heaps; a clerk's table with a ledger and a small locked strongbox; ropes and stakes marking where digging may go.
-Lighting and time of day: bright late morning, hard sun and short shadows, dust in the air.
-Mood: careful, busy, a little greedy at the edges.
-Magic: magic is real and everyday in this world — an earth-mage with her hand on the shaft wall, the rock around her palm faintly glowing as she holds it steady; small rune-lamps lowered down the shaft on chains. Never portals or rift gates.
-People: many small figures at work: diggers, a mine crew at the winch, a scholar, two soldiers of the Fifth Field Army on guard. A mix of races: humans, a dwarf woman without a beard, a dwarf man with a beard, a halfling clerk, a tusked orc at the winch.
-Who lives here: nobody; the dig's workers by day, soldiers on guard at night.
-Environment: the ridge's grass at the pit's edge, the army camp's tents just visible above.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; piles of gold or treasure.
+Subject: The Long Grove — the oldest wood in the west, burned in a war seventy years before the kingdom and grown back round a single young tree.
+Composition: a wide clearing of black, burned old stumps and charcoal ground slowly greening over; in the centre a huge stump with a young silver-barked tree growing straight out of it; tall living forest all around the edge.
+Camera angle: from the treeline at the edge of the clearing, looking in toward the young tree.
+Details to include: a thin line of black ash stones marking a border across the clearing; small lanterns hung on the young tree; moss and ferns in the charcoal; a few cloaked root-singers sitting in a ring under the young tree.
+Lighting and time of day: early spring evening, low gold light through the canopy, lanterns warm.
+Mood: grief turned to peace.
+Magic: magic is real and everyday in this world — faint green light pulsing slowly along the roots of the young tree. Never portals or rift gates.
+People: a few wood elves and bark-skinned Wildblood dwarves sitting in a ring, and a human mage in blue at the edge, hood down.
+Who lives here: nobody lives here; Greenveil and Vaelmark keep it together.
+Environment: damp spring forest, birdsong.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
 
-=== The Dry Aqueduct ===
-Save as: starhaven_places_image/thedryaqueduct.png
+=== Starhold Military Academy ===
+Save as: starhaven_places_image/starholdmilitaryacademy.png
 Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Goldwake   Kind: Aqueduct under restoration
+Group: Atlas — Starhold   Kind: Military academy · officers
 PROMPT:
 Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
 Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Dry Aqueduct at Goldwake in 1060 — an ancient stone water channel, dry for centuries, running away into a grassy ridge and being cleared length by length.
-Composition: a long stone channel on low arches leads from the half-dug ruins towards the ridge and disappears into a dark tunnel mouth in its side; the near length is cleared and clean, the far lengths still choked with earth and grass; workers dig out the next stretch.
-Camera angle: low, standing in the dry channel itself, looking along it to the tunnel mouth.
-Details to include: centuries of dry silt and dead roots shovelled into baskets; a cracked arch shored with new timber; masons resetting a fallen stone; a line of small marker stakes along the top of the ridge showing where the tunnel runs underground; one small dark damp patch on the channel floor near the tunnel.
-Lighting and time of day: early evening, low warm sun along the channel, long shadows, the tunnel mouth black.
-Mood: patient and hopeful — water is coming back.
-Magic: magic is real and everyday in this world — a water mage kneeling in the channel with her palm on the stone, a faint blue shimmer running away from her hand along the channel floor towards the tunnel; rune-lamps hung inside the tunnel mouth. Never portals or rift gates.
-People: a handful of small figures: diggers with baskets, two masons, the kneeling water mage. A mix of races: humans, a beastkin with fox ears, a dwarf man with a beard, an elf.
-Who lives here: nobody; dig crews work it by day.
-Environment: dry grassland, no river anywhere in sight, the ridge the only high ground.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic, pipes); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; flowing water in the channel.
+Subject: Starhold Military Academy — the kingdom's officer school in the capital.
+Composition: a big grey-stone quadrangle with arcaded walks; cadets in grey drilling in ranks on the parade square; through a tall open window, a hall with a huge terrain war-game table covered in carved unit blocks.
+Camera angle: from the arcade on one side, a little above the square.
+Details to include: racks of practice swords and spears; a banner pole with plain coloured pennants; an officer with a baton watching; cadets carrying stacks of books between buildings.
+Lighting and time of day: clear autumn morning, long shadows.
+Mood: discipline, ambition, youth.
+Magic: magic is real and everyday in this world — a mage instructor lighting floating marker lights over the war-game table. Never portals or rift gates.
+People: cadets aged sixteen to nineteen of mixed races: humans, dwarves (women without beards), elves, half-orcs, a goblin, a fox-eared beastkin, a lion-faced beastkin.
+Who lives here: officer cadets and instructors.
+Environment: city rooftops beyond the walls.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
 
-=== The Parade Ground ===
-Save as: starhaven_places_image/theparadeground.png
+=== The Winter School ===
+Save as: starhaven_places_image/thewinterschool.png
 Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Goldwake   Kind: Drill field
+Group: Atlas — Frosthold Bastion   Kind: Military school · winter and mountain war
 PROMPT:
 Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
 Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Parade Ground of the Fifth Field Army at Goldwake in 1060 — a wide muddy drill field on a ridge top, ringed by timber barracks and half-built stone walls.
-Composition: in the middle ground, blocks of new recruits drill in the mud in uneven lines with spears and shields; along one edge a company of mages raises a long earth bank out of the ground; behind, rows of timber barracks, canvas tents, and new grey stone walls under scaffolding.
-Camera angle: from a low timber reviewing stand at the field's edge, looking across the drill field.
-Details to include: the Fifth's banner, a gold wheat sheaf crossed by a silver sword on green, on a tall pole; sergeants shouting at a line that has bent; boots sinking in mud; a water cart; churned puddles; a stack of spare shields bearing the same wheat-and-sword mark.
-Lighting and time of day: spring rain just stopping, grey sky with a break of pale light, everything wet and shining.
-Mood: rough, raw, determined — an army that is not one yet.
-Magic: magic is real and everyday in this world — the mage company's earth bank rising in a ripple of soil with a faint amber glow under it; a mage drying a recruit's soaked cloak with a puff of warm air. Never portals or rift gates.
-People: many small figures. A real mix of races: humans, half-elves, dwarves (men bearded, women without beards), a tusked orc sergeant, beastkin recruits (one with wolf ears only, one with a furred face), a halfling drummer.
-Who lives here: soldiers and recruits of the new Fifth Field Army.
-Environment: open grassland falling away beyond the walls, big sky, no river.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic, guns or rifles in recruits' hands); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+Subject: The Winter School at Frosthold Bastion — where cadets learn to fight in snow and ice.
+Composition: a snowy fortress yard against a huge mountain fortress wall; cadets in white furs drilling with axes in pairs; beyond the gate, a column of roped cadets climbing a snowfield toward cliffs.
+Camera angle: from a wall walk looking down into the yard and out to the snowfield.
+Details to include: an old dwarf woman with iron-grey braids (no beard) watching the axe pairs with folded arms; split frozen firewood stacked by a post; snowshoes and ice-axes on racks; braziers.
+Lighting and time of day: grey morning, light snow falling, warm brazier glow.
+Mood: hard, proud, cold.
+Magic: magic is real and everyday in this world — a frost-mage instructor holding up a hand to still the snow over the yard. Never portals or rift gates.
+People: cadets of mixed races, mostly dwarves and northern humans, some beastkin with wolf ears and grey fur.
+Who lives here: cadets and northern instructors.
+Environment: deep cold, breath steaming.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
 
-=== The Gun Park ===
-Save as: starhaven_places_image/thegunpark.png
+=== The Wall School ===
+Save as: starhaven_places_image/thewallschool.png
 Size: 1536 x 1024 px (landscape 3:2)
-Group: Atlas — Goldwake   Kind: Artillery park
+Group: Atlas — Ironpass Citadel   Kind: Military school · fortress defence
 PROMPT:
 Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
 Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Gun Park at Goldwake in 1060 — the artillery park of the Fifth Field Army's Bombard Battery, twelve heavy bombards standing in two rows under canvas on a ridge top.
-Composition: two rows of big squat bronze-and-iron bombards on heavy timber carriages, each under its own canvas awning on poles; one awning pulled back and a gun crew working on its barrel; behind them a powder store dug into the earth with a heavy door, stacked stone shot, and the half-built walls of the camp.
-Camera angle: from the end of the rows, looking down the line of guns.
-Details to include: the wheat-and-sword mark painted on each carriage; rammers, sponges and handspikes racked between guns; a drawing board on trestles with plans weighted down by stones; buckets of water and sand; wheel ruts in the mud.
-Lighting and time of day: dusk, the last cold light in the sky and warm lanterns hung under the awnings.
-Mood: heavy, quiet, waiting.
-Magic: magic is real and everyday in this world — a rune-lamp that glows cold blue beside the powder store door (no open flame near powder); an engineer tracing a faint glowing line along a barrel to check it for cracks. Never portals or rift gates.
-People: a few small figures: a gun crew, a woman engineer at the drawing board, a sentry at the powder store. A mix of races: humans, a dwarf woman without a beard, a dwarf man with a beard, a beastkin.
-Who lives here: the gunners of the Bombard Battery.
-Environment: the ridge top open to the wind, grassland beyond, no river.
-Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic, modern cannons or rifles); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; guns firing.
+Subject: The Wall School at Ironpass — where cadets learn to hold walls and shield-lines.
+Composition: a broad drill field between two of the great concentric fortress rings; a long shield wall of cadets braced against a wooden ram on a sled; the next ring's wall towering behind with battlements.
+Camera angle: side-on at shoulder height along the shield wall.
+Details to include: an old grey gate-stone monument on a plinth at the field's edge with a brazier beside it; a heavy dwarf warden shouting from a box; scuffed earth; spare shields stacked.
+Lighting and time of day: dawn, low red sun over the eastern mountains.
+Mood: grit, endurance.
+Magic: magic is real and everyday in this world — faint rune-light along the rims of the cadets' shields as they lock. Never portals or rift gates.
+People: cadets of mixed races: dwarves, humans, half-orcs, a boar-tusked beastkin.
+Who lives here: cadets and garrison instructors.
+Environment: cold dry wind, dust.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any readable writing on the stone.
+
+=== The Ironmane Riding School ===
+Save as: starhaven_places_image/theironmaneridingschool.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Ironmane Fields   Kind: Military school · heavy cavalry
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Ironmane Riding School — where cavalry cadets learn lance and horse-care on a famous stud farm.
+Composition: a long straight charging run with a row of wooden lance targets; a cadet in half-armour galloping a big red warhorse at a target; stable blocks and paddocks behind, rolling green farm country.
+Camera angle: low beside the run as the horse passes.
+Details to include: cadets mucking out stalls in the background; a broad man with a pitchfork watching critically; churned turf; splintered practice lances in a heap.
+Lighting and time of day: late afternoon gold, dust in the air.
+Mood: energy, sweat, pride.
+Magic: magic is real and everyday in this world — a groom using a small glowing charm to calm a nervous horse. Never portals or rift gates.
+People: cadets of mixed races: humans, a half-elf, a dwarf woman (no beard), a hare-eared beastkin.
+Who lives here: cavalry cadets and Ironmane horse-handlers.
+Environment: farmland, wind in long grass.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Tree Line School ===
+Save as: starhaven_places_image/thetreelineschool.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Greenveil   Kind: Military school · forest war and archery
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Tree Line School at Greenveil — forest fighting, archery and beast-riding.
+Composition: an archery range cut through giant old forest, targets hung from trees at long range; a row of cadets drawing longbows on a line of logs; beyond, riders on war wolves and a war tiger crossing a meadow.
+Camera angle: behind the archers' line, looking down range.
+Details to include: a sturdy wood-dwarf woman archer (no beard) correcting a cadet's draw; quivers on stakes; leaf-mail cloaks; a canopy walkway high above.
+Lighting and time of day: green-gold forest light in shafts.
+Mood: focus, quiet.
+Magic: magic is real and everyday in this world — small glowing sap-lamps on the targets. Never portals or rift gates.
+People: wood elves, bark-skinned Wildblood dwarves, humans, a deer-eared beastkin, a lynx-faced beastkin.
+Who lives here: cadets and Greenveil Defense Force instructors.
+Environment: huge trees, ferns, mist.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The War Wing ===
+Save as: starhaven_places_image/thewarwing.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Vaelmark   Kind: Military school · war-magic
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The War Wing of the Veilborn Arcanum in Vaelmark — the battle-mage school.
+Composition: a large stone practice court inside an old arcane city, ringed by tall towers with glowing canals; ranks of student battle-mages casting a volley of blue fire at warded stone targets while others hold glass-blue ward domes over themselves.
+Camera angle: from a gallery above the court.
+Details to include: scorched target blocks; an instructor with one arm in a sling demonstrating a ward; non-mage cadets in grey watching from the side with notebooks; canals glowing beyond the walls.
+Lighting and time of day: dusk, blue canal light and spell-light.
+Mood: power held in check.
+Magic: magic is real and everyday in this world — spell-volleys, ward domes and resonance crystals humming on posts. Never portals or rift gates.
+People: mages of mixed races: humans, tall amber-eyed Drakari with faint bronze scales, elves, a goblin, a raven-feathered beastkin.
+Who lives here: battle-mage students and instructors.
+Environment: old city, towers.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Gunnery School ===
+Save as: starhaven_places_image/thegunneryschool.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Forgehaven   Kind: Military school · artillery and engines
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Gunnery School at Forgehaven — artillery, siege engines and iron tank crews.
+Composition: a long firing range outside a huge industrial arsenal of brick and iron; a battery of bronze bombards firing in a row, smoke rolling; a heavy armoured iron war engine on treads being worked on in the foreground.
+Camera angle: low behind the gun line, smoke drifting across.
+Details to include: cadets with range tables and plumb lines; powder barrels behind a sandbag wall; a dwarf engineer under the war engine with tools; ear-wraps on everyone.
+Lighting and time of day: overcast noon, muzzle flashes orange.
+Mood: noise, precision.
+Magic: magic is real and everyday in this world — rune-etched barrels glowing faintly after firing; a mage cooling a barrel with frost. Never portals or rift gates.
+People: dwarves, humans, half-orcs, a goblin engineer, a badger-faced beastkin.
+Who lives here: gunnery cadets and arsenal engineers.
+Environment: factory chimneys, smoke going one way.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Field Surgeons' School ===
+Save as: starhaven_places_image/thefieldsurgeonsschool.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Sancthaven   Kind: Military school · battlefield healing
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Field Surgeons' School at Sancthaven — battlefield medicine for cadets and medics.
+Composition: a stone cloister courtyard turned into a practice field hospital: cadets carrying stretchers at a run, others tying tourniquets on volunteers lying on the flagstones; a walled garden with lamps visible through an arch.
+Camera angle: from the cloister walk at eye height.
+Details to include: healers in grey aprons with satchels; wooden splints and bandage rolls in baskets; a water trough; hanging lamps through the arch.
+Lighting and time of day: evening, lamps being lit.
+Mood: urgent, compassionate.
+Magic: magic is real and everyday in this world — a healer's hands glowing soft gold over a practice wound. Never portals or rift gates.
+People: humans, halflings, elves, a dwarf woman (no beard), an otter-faced beastkin.
+Who lives here: cadets, medics and healers.
+Environment: warm southern hills.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; blood or gore.
+
+=== The Veil School ===
+Save as: starhaven_places_image/theveilschool.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Veilhold Keep   Kind: Military school · the Void border
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Veil School at Veilhold Keep — patrolling the mist border.
+Composition: a patrol of cadets in dark grey cloaks crossing a wet causeway into a wall of pale mist at dusk, each carrying a purifying lamp; a stone watchtower behind them with a blue fire.
+Camera angle: from behind the patrol, low, looking into the mist.
+Details to include: reeds, black water, old warning posts; an instructor checking a cadet's lamp; a hand signal being passed down the line.
+Lighting and time of day: dusk, pale mist lit by the lamps.
+Mood: tense, careful.
+Magic: magic is real and everyday in this world — purifying lamps glowing clean white-gold; a warding crystal on the tower burning blue. Never portals or rift gates.
+People: humans, elves, a dwarf, a fox-eared beastkin tracker.
+Who lives here: cadets and Veil Watch instructors.
+Environment: marsh cold, wet air.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any creature or monster in view.
+
+=== The Cadet Hall ===
+Save as: starhaven_places_image/thecadethall.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Learnstead University   Kind: Military school
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Cadet Hall at Learnstead — the junior school of the Military Academy, for cadets aged ten to fifteen.
+Composition: a long timber-and-stone hall beside a university town on a river; in the yard, rows of young cadets in grey doing practice-sword drill with wooden weapons; others running out of the hall with books.
+Camera angle: from the yard gate.
+Details to include: a small dwarf girl with two white-blonde braids drilling with a cut-down axe, too fierce for her size, near the front; a drill-sergeant pacing; satchels piled on a bench; the university towers beyond.
+Lighting and time of day: crisp autumn afternoon.
+Mood: eager, young, a little funny.
+Magic: magic is real and everyday in this world — a small floating lamp-charm over the hall door. Never portals or rift gates.
+People: children of mixed races: humans, dwarves (girls without beards), an elf, a goblin, a rabbit-eared beastkin boy.
+Who lives here: junior cadets and their teachers.
+Environment: river, autumn trees.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.

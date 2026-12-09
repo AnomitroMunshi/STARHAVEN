@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-910 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+929 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -13,6 +13,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Adwoa Mensah | card: Commander |
 | Aelindra | card: Tribes & Clans |
 | Aera Coldwind | card: Commander, unit commander |
+| Afonso Saltire | card: Guild & Citizens |
 | Agatha Thresh | card: Guild & Citizens, Atlas keeper |
 | Aigerim Bekova | card: Commander |
 | Ailsa MacRae | card: Commander |
@@ -27,6 +28,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Amara Sunvale | card: Guild & Citizens, Atlas keeper |
 | Amaru Lanternhold | card: Allied Nations |
 | Ambrose Tilly | card: Guild & Citizens, Atlas keeper |
+| Anahí | card: Known Names |
 | Andres Dimaculangan | card: Commander |
 | Anjali Bhatt | card: Known Names |
 | Ankush the Goad | card: Known Enemies |
@@ -185,7 +187,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Della Rookwood | card: Guild & Citizens, Atlas keeper |
 | Delqara Tyravess | card: Dummy Legends |
 | Demelza Trelawny | card: Commander |
-| Dena Veil | card: Commander, unit commander |
+| Dena Veil | card: Commander, Atlas keeper, unit commander |
 | Dessa Marrow | card: Commander |
 | Deven Ashkari | card: Guild & Citizens, Atlas keeper |
 | Dilnoza Vantreth | card: Commander |
@@ -243,7 +245,9 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Engineer Torka Ironwhirl | unit commander |
 | Enkhjin Batsaikhan | card: Commander |
 | Eshvara Ulthavar | card: Dummy Legends |
+| Esi | card: Guild & Citizens |
 | Esmat Deepwake | card: Allied Nations |
+| Eulalie Anstey | card: Early Years |
 | Evaris Ovarith | card: Dummy Legends |
 | Ezra Ben-Ami | card: Commander |
 | Ezrin Quell | card: Guild & Citizens |
@@ -278,6 +282,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Gaspard Levesque | card: Commander, unit commander |
 | Gavel | card: Guild & Citizens |
 | Gerd | card: Known Names |
+| Gervase Wrexham | card: Early Years |
 | Ghorm Stonehide | card: Commander |
 | Gideon Fairweather | card: Guild & Citizens, Atlas keeper |
 | Gilbert Lakesby | card: Guild & Citizens, Atlas keeper |
@@ -303,6 +308,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Gurn Bramblefist | card: Tribes & Clans, unit commander |
 | Gwenllian Pryce | card: Known Names |
 | Ha-eun Seo | card: Mercenaries & Legends |
+| Hakan | card: Guild & Citizens |
 | Halbrecht Veyne | card: Known Enemies |
 | Halden Langford | card: Dummy Legends ⚠ shared first name |
 | Halden Quist | card: Court & Scholars ⚠ shared first name |
@@ -333,6 +339,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | High Forge-Marshal Kadrin Emberforge | unit commander ⚠ shared first name |
 | Highland Coalition | unit commander |
 | Hilda Graymaw | card: Guild & Citizens |
+| Hjalmar Frostmere | card: Early Years |
 | Hob Fennick | card: Guild & Citizens ⚠ shared first name |
 | Hob Wheatley | card: Guild & Citizens, Atlas keeper ⚠ shared first name |
 | Holga Ironsleeper | card: Guild & Citizens |
@@ -350,10 +357,11 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Idris Calloway | card: Guild & Citizens, Atlas keeper |
 | Ifor Bevan | card: Commander |
 | Iker Etxeberria | card: Known Names |
+| Ilario Vantelle | card: Early Years |
 | Ilhavri Tessamar | card: Dummy Legends |
 | Ilka \ | card: Guild & Citizens |
 | Illen | card: Commander, unit commander |
-| Ilsa Garrow | card: Court & Scholars |
+| Ilsa Garrow | card: Court & Scholars, Atlas keeper |
 | Ilse Varnholt | card: Court & Scholars, Atlas keeper |
 | Ilyana Sanguinar | card: Mercenaries & Legends, unit commander |
 | Imogen Thornwick | card: Guild & Citizens |
@@ -387,6 +395,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ivranel Saqorin | card: Dummy Legends |
 | Ivrine Helm | card: Guild & Citizens |
 | Jabari Kestrane | card: Known Enemies |
+| Jarek Stannard | card: Early Years |
 | Jebe the Arrow | card: Dummy Legends ⚠ shared first name |
 | Jebe the Sky-Piercer | card: Dummy Legends ⚠ shared first name |
 | Jeren Cren | card: Court & Scholars, Atlas keeper |
@@ -459,6 +468,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Lucía Paredes | card: Commander |
 | Lucien Varga | card: Guild & Citizens, Atlas keeper |
 | Ludmila Horáková | card: Commander |
+| Ludovic Grisholt | card: Early Years |
 | Lumi Fernglow | card: Guild & Citizens, Atlas keeper |
 | Lynet Vexley | card: Court & Scholars |
 | Lyra Ashfen | card: Guild & Citizens |
@@ -480,6 +490,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Mahesvri Oshvani | card: Allied Nations |
 | Mahlet Desta | card: Guild & Citizens, Atlas keeper |
 | Mahsa Karimi | card: Commander |
+| Maija Frostmere | card: Known Names |
 | Maja Frostvik | card: Commander, unit commander |
 | Malia Kahale | card: Commander |
 | Mandla the Gatebound | card: Known Enemies |
@@ -526,6 +537,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ned Clayborne | card: Guild & Citizens, Atlas keeper |
 | Nela | card: Guild & Citizens |
 | Nell Furrow | card: Guild & Citizens, Atlas keeper |
+| Nephele | card: Early Years |
 | Nerilda Tavrel | card: Mercenaries & Legends |
 | Neris Mirrenvale | card: Allied Nations |
 | Nerys Ashborne | card: Commander |
@@ -558,6 +570,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Odile Fenn | card: Guild & Citizens, Atlas keeper |
 | Odo Mossgrove | card: Guild & Citizens, Atlas keeper |
 | Odran Vell | card: Commander |
+| Oduya Bramblehand | card: Early Years |
 | Odvar | card: Known Names |
 | Ofa Taufa | card: Commander |
 | Ögedei Kessir | card: Dummy Legends |
@@ -610,6 +623,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Priya Arden | card: Guild & Citizens |
 | Prof. Sonku | card: Mercenaries & Legends, Atlas keeper ⚠ shared first name |
 | Prof. Sonku; guarded by the Brek Tane Elite Infantry Guard | Atlas keeper ⚠ shared first name |
+| Pukiq | card: Tribes & Clans |
 | Qalvior Dalverin | card: Allied Nations |
 | Qara the Berserker | card: Dummy Legends |
 | Qasthorin Ysmarin | card: Dummy Legends |
@@ -675,6 +689,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ruusa Brambleclaw | card: Commander |
 | Ruzena Kestovar | card: Mercenaries & Legends |
 | Ryn Vael | card: Guild & Citizens, unit commander |
+| Sabine Orlo | card: Early Years |
 | Sadia Siddiqui | card: Commander, unit commander |
 | Sael Okoye | card: Commander, unit commander |
 | Saffi Redhollow | card: Guild & Citizens, Atlas keeper |
@@ -750,6 +765,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Sunniva Vael | unit commander |
 | Sunspire Battlemages | unit commander |
 | Suvrani Velkadir | card: Allied Nations |
+| Svanhild Coldbraid | card: Known Names, Atlas keeper |
 | Sylara Evenmere | card: Commander, unit commander |
 | Sylen | card: Known Names |
 | Sylva Moss | card: Commander |
@@ -771,6 +787,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Tarven al-Soran | card: Allied Nations |
 | Tavessa Keldwyck | card: Dummy Legends |
 | Tavish Morrow | card: Court & Scholars |
+| Tavita Faleolo | card: Guild & Citizens |
 | Tavrika Huurveld | card: Dummy Legends |
 | Teemu Rautio | card: Known Enemies |
 | Teliane Orvane | card: Known Names |
@@ -819,6 +836,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Tova | card: Known Names |
 | Troll Tribe | unit commander |
 | Tsegaye Deepwell | card: Allied Nations |
+| Tuuli Veil | card: Early Years |
 | Ugo Ferrante | card: Commander |
 | Ulfrid Hammergrip | card: Allied Nations |
 | Ulla Rimefang | card: Guild & Citizens, Atlas keeper |
@@ -898,6 +916,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Yara Mossenwild | card: Guild & Citizens, Atlas keeper |
 | Yaretzi Marchbank | card: Commander, Atlas keeper |
 | Yaroslava Coldhollow | card: Allied Nations |
+| Yasmin Delsol | card: Guild & Citizens |
 | Yerlan Abenov | card: Commander |
 | Yorna Cinderhelm | card: Allied Nations, unit commander |
 | Ysmay Kettlewing | card: Guild & Citizens, Atlas keeper |
@@ -1021,3 +1040,8 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | The Yokehorn, Sootwake, The Last Ferrier, The Borrowed Shroud, The Passwife, The Cisternback, Chainwake, The Bell Reaper, The Widow Below, The Blue Hush | Bestiary beasts added by the user (2026-12-05) |
 | Agnes (Mother) Kettleby, Linus Kettleby, Mabel Kettleby, Prudence Kettleby, Elsie Kettleby, Wat Kettleby, Ganbold, Saruul, Bilguun, Faustino, Ebru, Davit, Ngaio, Thandeka | Kettleby Farm household and hands; the Last Fare's quartermaster (The Last Fare, 1060) |
 | Tavake | Reefborn boy, 9, sealed forty of Taneo's hundred shells; his father, a Lantern Swimmer, died on the king tide (The King Under the Reef, 1056) |
+| Pema, Hemi Tawhai, Morbek, Ondrej | Greenveil: Pema (9) and her grandmother's tin of first-seed; Woodborn Guardian Hemi Tawhai †; orc honey-seller Morbek †; Vaelmark seed-buyer Ondrej † (The Eye Below the Roots, early autumn 1060) |
+| Lauritz, Taini, Master Dorrance, Eulalie Anstey | The Kindling War (967–970): Sabine Orlo's Ember Tower bench-mate †; Tuuli Veil's fifteen-year-old archer †; the fire-students' captain who ordered the Kindling; the Tower of Lines girl Sabine pulled out of the Drawing, later its master |
+| Aino Frostmere, Nasrin Delsol, Old Nephele, Theo Ash | Wyld's late wife (Ice Lodge carver, d. 1054); the last Lamp-Princess (d. 1038); the last Thunder-Seat; Senna's husband (Before Starhaven, filed 1060) |
+| Boarsworn, Hornmoot, Stillwing, Whitebrush, the Stag Hollows | Northern Wilds clans and feud ground (Before Starhaven, filed 1060) |
+| The Winter School, The Wall School, The Tree Line School, The War Wing, The Gunnery School, The Field Surgeons' School, The Veil School, The Cadet Hall | Military Academy regional schools (Atlas, 2026-12-09) |
