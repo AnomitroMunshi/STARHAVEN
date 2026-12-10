@@ -40,7 +40,7 @@ Starhaven is ruled by eleven people. Each commands an army. Each holds a Pillar 
 <div align="center">
 <table>
 <tr>
-<td align="center" width="16%"><img src="starhaven_chars_image/rayden.png" width="110"><br><b>Rayden Cale</b><br><sub>The Dawn · King</sub></td>
+<td align="center" width="16%"><img src="starhaven_chars_image/rayden-v3.webp" width="110"><br><b>Rayden Cale</b><br><sub>The Dawn · King</sub></td>
 <td align="center" width="16%"><img src="starhaven_chars_image/kael.png" width="110"><br><b>Kael Varric</b><br><sub>The Wall · Ironwall</sub></td>
 <td align="center" width="16%"><img src="starhaven_chars_image/lyria.png" width="110"><br><b>Lyria Valen</b><br><sub>The Eye · Silent Wardens</sub></td>
 <td align="center" width="16%"><img src="starhaven_chars_image/velkan.png" width="110"><br><b>Velkan Drake</b><br><sub>The Mind · Ninth Sky Corps</sub></td>
