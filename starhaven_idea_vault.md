@@ -33,7 +33,7 @@ Planning notes only. Nothing here is canon until built and added to the wiki. Ma
 | ✅ past (user ask 2026-12-09) | Years 967–970, the Sundered Age | **The Kindling War** ✅ DONE 2026-12-09 (`the-kindling-war`) — Vaelmark's Nine Towers vs Greenveil's Root Moot over the Long Grove; new Early Years cards Oduya Bramblehand, Tuuli Veil, Ilario Vantelle, Sabine Orlo | Origin of the Rootwatch whistle, the Grove of Names, the GDF's "The line held", the Treaty of the Long Grove (Velkan's root-free grid) | — |
 | ✅ DONE 2026-12-09 (`before-starhaven`) | The Sundered Age, before 1042 (filed late autumn 1060) | **Before Starhaven** (working title; history arc + an **old map**, see §0w) | How the land was split before the crown: realms, rulers, where they were, who joined Starhaven, which old lords live, joined or turned | — |
 | 9b ✅ DONE 2026-12-10 (`what-the-road-found`) | **Set spring 1060** (after The Long Remembering, before The Long Night); written now, like *The Fall of Ashveil Hold* | **What the Road Found** (working title) — Goldwake is found and chosen (see §0v) | Why the Fifth lives where it lives: the road crew breaks into a buried city, water is found, gold is found, Lazarev picks it, the charter is argued out | Goldwake (Atlas card added 2026-12-06) |
-| 10 | Autumn 1060 | *The Ice Carts* (§0f #9) | Tolliver's first field story; follows the refugees toward the Silver Isle | — |
+| 10 ✅ DONE 2026-12-10 (`the-ice-carts`) | Autumn 1060 | *The Ice Carts* (§0f #9; user decisions 2026-12-10: the Silver Isle lies WEST across the Ashen Sea, six days by ship (so the 1061 war sails from Saltmere/Skerrow: Saltmere fleet + Lanthorn Squadron); the ice carts were the slavers' network — the same black sea-ship carried Velmora's stormglass (bought from Bassano) and buys paperless people via Lucjan Sobczak's Saltreed yard; spy story + one night fight. New cards Makoa, Yetunde Balogun, Cormac Dunphy, Lucjan Sobczak; Anselmo Pardal + Ligaya Brightladle graduated; chronicle-only: Teuila (Kittiwake marine sergeant), the man who counted (unnamed). Rival kingdom still unnamed.) | Tolliver's first field story; follows the refugees toward the Silver Isle | — |
 | 10b | Any time during the get-ready arc (winter 1059 → winter 1060–61) or earlier (user, 2026-12-06); #1 and #2 are autumn 1060 | **Delving leave** — seven short dungeon chronicles (§0u) | Captains with plain kit win (or are lent) named weapons and armour | Fogwake, Keepsake, Wardlight, Debtcollector, Rimehide, Coldwitness, Giantsloan, Mournlight, Eightfold |
 | 11 | Late spring 1061 (after the retake) | **The Rout She Walked Out Of** ⚠️ TO REWORK (user, 2026-12-05): Edda is in the south now, so the northern-retreat story and most of this plan will change; Bjorr still comes. Discuss with the user when it's time; don't plan or write from the old outline. | Bjorr and the Bearkin; ends with Edda Rensh named Field Marshal of the new 5th Field Army (HQ Goldwake; Saddlestone is hers) | — |
 | 12 | Spring 1061 | *The Meadow* (§0f #12), *Beacon Night* (§0f #8) | Ironmane Lancers' quiet moment; the first beacon test | — |
@@ -344,6 +344,18 @@ All of these are Dummy Legends, bestiary entries or Nullborn cards with placehol
 
 **After writing:** Lazarev and water-mage cards; Ronan's card (background, tags); Goldwake Atlas `more` lines if the story adds detail; Renzo and Astrya lines if used; STORY_TLDR; UNIT_COVERAGE; NAMES_USED; APPEARANCES; Crier item if there is a 1060 edition it fits.
 
+### §0x. Future city sites (user, 2026-12-10, marked in red on the Kingdom plan)
+
+Three empty areas where new cities will grow. Nothing is built or named yet; don't put towns there in 1059–61 stories without asking. Coordinates are WORLD.COORDS, read off the user's screenshot (checked against 11 towns, error ≤4 units).
+
+**Matched to earlier plans (user, 2026-12-10):** North-east = the *North-east fortified city* (Velmora gap, founded 1062 or later), **moved to the red mark (190, −145)**. South = the *dunes fort*, which **stays at its planned site (258, 358)**; the red mark was its area, and it grows into a city later. North = new, nothing planned before.
+
+| Site | Centre | Where | Nearest places |
+|---|---|---|---|
+| North | (−25, −150) | Central uplands, halfway between Starhold and Frosthold, west of the Frostrun | Houndsford 53 mi, Silver Swan North Depot 69 mi, the Glass Road 71 mi, Red Orchard Valley 89 mi |
+| North-east (the NE fortified city) | (190, −145) | Between the Frostrun and the Velmora border, north of Eastlamp | the Cradle of the Six 83 mi, Teaglen 106 mi, Eastlamp 176 mi; ~90 mi from the hills where Velmora's war-mages stand |
+| South coast (the dunes fort) | (258, 358), as planned | The coastal corner where the Singing Dunes meet the Saltreach shore; the fort grows into a city | Lumenfield HQ ~75 mi, the Karath Caravan Road ~57 mi, the Lumenrun ~72 mi, Sancthaven ~172 mi |
+
 ### §0w. Before Starhaven: the Sundered Age realms and an old map (user ask 2026-12-09) ✅ WRITTEN 2026-12-09 as `before-starhaven`
 
 **Military schools (user 2026-12-09: "each region specialises"):** Atlas now has the **Starhold Military Academy** (officers, Ilsa Garrow; cadets 16–19) → regional schools: Winter School (Frosthold, Svanhild), Wall School (Ironpass, Brek Stonefall), Practice Keep (Siegeholm, siege), Riding School (Ironmane, Dresh), Bow-Wheel Ground (Velhold, horse archery), Tree Line School (Greenveil, Dena Veil), War Wing (Vaelmark, war-magic), Gunnery School (Forgehaven), Naval Academy (Saltmere), Storm-Mage Barracks (Skyperch), Field Surgeons' School (Sancthaven), Veil School (Veilhold Keep); juniors 10–15 at the Cadet Hall, Learnstead; captains later at the War College (Yaretzi Marchbank).
@@ -552,7 +564,7 @@ All the elite cavalry is at **Ironmane Fields** (−180, 50) in the west or at S
 
 **Gullstair (suggested name, open to change) — small seaside tourist town, not a frontier (added 2026-11-30, user + recommendation).** East coast at about **(264, 160)**, 7 units inside the coastline, on the same sea cliffs as Dawncliff. Dawncliff Sea Fortress 20 units south (seen on the next headland), the Glass Shallows lagoon 30 (boat trips), Bargemouth 50, Sancthaven 60; nothing else within 20. The east's answer to Sunstrand: patients and pilgrims from Sancthaven, Forgehaven workers on holiday, soldiers' families from Dawncliff. Look: bright painted houses stacked up the cliff, a small fishing harbour at the foot, a jetty for Glass Shallows boats, rune lamps along the harbour wall. Folk as Dawncliff/Bargemouth: mostly humans, some dwarves, orcs and halflings. Image prompt is in place_image_prompts.txt. Atlas card and WORLD.COORDS added 2026-11-30 (user asked); no story uses it yet.
 
-**North-east fortified city** (map circle, about 145, −166) — the only gap on the Velmora border: nothing between Veynehold (~140 mi) and Ironpass (~285 mi); ~115 mi from the Velmora border and the war-mages' hills; ~275 mi from Starhold. Answers "bare Void borders" and Velmora at the Winter Council; founded 1062 or later. Name, size and date open — no Atlas entry yet.
+**North-east fortified city** (**moved 2026-12-10 by the user to about (190, −145)**; was a map circle at about 145, −166) — the only gap on the Velmora border: Veynehold ~200 mi, Ironpass ~225 mi, Eastlamp ~175 mi, Starhold ~300 mi; ~85 mi from the war-mages' hills; the Cradle of the Six ~83 mi, Teaglen ~106 mi. Answers "bare Void borders" and Velmora at the Winter Council; founded 1062 or later. Name, size and date open — no Atlas entry yet.
 
 ### Suggested city (1060 onward): Goldwake(open to chaneg name) 
 
@@ -560,9 +572,9 @@ All the elite cavalry is at **Ironmane Fields** (−180, 50) in the west or at S
 
 **Origin:** In 1060, a survey crew of Renzo Fal's Ministry of Roads, Rail and Gates begins laying the Frontier Road, the all-weather route between the frontier posts (§0c2). A cut into a low ridge opens a sealed gate and reveals the upper streets of a city buried centuries ago. Its old aqueduct failed after an earthquake shifted the underground watercourse; the city was abandoned, not Void-corrupted. Surveyors then find a modest but rich gold-bearing seam beneath its old mint district.
 
-**Why rebuild it:** Goldwake gives Starhaven a second domestic gold source after the Winter Council identifies its reliance on the Sable Gold Concession. The find is valuable enough to support a city, but not so large that it replaces Sorvane's concession or turns the kingdom into a gold rush. The old stone roads, cisterns and sheltered foundations make rebuilding practical; nearby orchards, vineyards and saffron farms can feed a growing market town.
+**Why rebuild it:** Goldwake gives Starhaven a third domestic gold source (after the Sunvein Mine and the Blackwall Gold Workings, both small; corrected 2026-12-10) after the Winter Council identifies its reliance on the Sable Gold Concession. The find is valuable enough to support a city, but not so large that it replaces Sorvane's concession or turns the kingdom into a gold rush. The old stone roads, cisterns and sheltered foundations make rebuilding practical; nearby orchards, vineyards and saffron farms can feed a growing market town.
 
-**How it forms:** 1060 begins as a guarded survey camp and a careful archaeological dig, not a city built overnight. A public charter reserves the old quarter and aqueduct for restoration, permits staged mining under the Worker Rights Compact, and directs a share of the gold revenue to the road, clinic, granary and schools. Miners, masons, merchants and farm families settle around the recovered gate. Over the next several years, the camp grows into a chartered city with a market square above the old mint and new homes built around—not on top of—the exposed ruins.
+**How it forms:** 1060 begins as a guarded survey camp and a careful archaeological dig, not a city built overnight. A public charter reserves the old quarter and aqueduct for restoration, permits staged mining under the Worker Rights Compact, and directs a share of the gold revenue to the road, clinic, granary and schools. Miners, masons, merchants and farm families settle around the recovered gate. Over the next two to three years (user, 2026-12-10: a chartered city by about 1062–63), the camp grows into a chartered city with a market square above the old mint and new homes built around—not on top of—the exposed ruins.
 
 **Story hook:** Mining deeper threatens the aqueduct that keeps the surrounding farms alive. The city must decide whether to chase the richest vein or preserve its water and the old city's remaining districts. Working name **Goldwake**; alternatives: **Gildhollow** or **Aurelfall**.
 
@@ -657,7 +669,7 @@ Keep Shrinkhal a rumour until the Ironpass outer-ring retake in early spring 106
 
 **Now and after (1059–1060)**
 8. **Beacon Night** — the first unannounced test; the Kettlebys see riders in the grass — Kessrin or scouts? — and light the first fire.
-9. **The Ice Carts** — an Umbral Web investigation back along the Glass Road; debut of Tolliver Quarrow before the Winter Council.
+9. ✅ DONE 2026-12-10 (`the-ice-carts`) **The Ice Carts** — an Umbral Web investigation back along the Glass Road (Tolliver's first field story, autumn 1060).
 10. **The Harpist** — the last Shadow Court woman in the Emir's palace tells Kaveri's thirty-eight years (abroad).
 11. **The Grey Line** — Tunde Oyelaran's life told at the Greymark funeral where nobody speaks.
 12. **The Meadow** — a one-armed veteran and the Ironmane charger that carried him at Eastern Crossing, retired together in the Old Beasts' Meadow. Gives the Ironmane Lancers a moment before 1060.
@@ -762,6 +774,8 @@ Severim: only in the Nullborn registry (3 mentions, no chronicles or chapters). 
 - **Rayden Cale** — meets Dante in the field.
 - **The Architect** — the unknown four-armed king, found later.
 - **[Suggested]** Veyra Tal / Fourth Field Army for the treaty. The landing fleet depends on where the island is: Saltmere's fleet and the Lanthorn Squadron (Skerrow) if it lies west across the Ashen Sea; the Dawnfleet if east.
+
+**Decided 2026-12-10 (The Ice Carts):** the island lies west across the Ashen Sea, six days by ship from Gullwreck Cove (nineteen in an open boat); the slavers run a black sea-ship that also carried Velmora's stormglass and bought paperless people through Saltreed; the four-armed headman is **Makoa**; ~400 still in the mine.
 
 **Open questions:**
 - Island name (no "Ash"; check the wiki).

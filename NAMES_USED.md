@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-940 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+944 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -32,7 +32,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Andres Dimaculangan | card: Commander |
 | Anjali Bhatt | card: Known Names |
 | Ankush the Goad | card: Known Enemies |
-| Anselmo Pardal | card: Dummy Legends |
+| Anselmo Pardal | card: Guild & Citizens |
 | Ansgar Ruud | card: Commander, unit commander |
 | Anwen Tull | card: Guild & Citizens |
 | Aranyak | card: Tribes & Clans |
@@ -154,6 +154,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Coren Veld | card: Commander |
 | Corin | card: Early Years |
 | Corisande Hale | card: Court & Scholars, Atlas keeper |
+| Cormac Dunphy | card: Guild & Citizens |
 | Corran Tarrow | card: Guild & Citizens, Atlas keeper |
 | Corrin Woolsey | card: Guild & Citizens, Atlas keeper |
 | Corth the Tide-Breaker | card: Dummy Legends |
@@ -460,7 +461,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Levan Beridze | card: Known Names |
 | Leyla al-Amar | card: Guild & Citizens, Atlas keeper |
 | Lian Mistwell | card: Guild & Citizens, Atlas keeper |
-| Ligaya Brightladle | card: Dummy Legends |
+| Ligaya Brightladle | card: Guild & Citizens |
 | Lila Thorn | card: Dummy Legends |
 | Linden Ashgrove | card: Guild & Citizens, Atlas keeper |
 | Liora Drake | card: Court & Scholars |
@@ -471,6 +472,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Lucan Weir | card: Court & Scholars, Atlas keeper |
 | Lucía Paredes | card: Commander |
 | Lucien Varga | card: Guild & Citizens, Atlas keeper |
+| Lucjan Sobczak | card: Known Enemies |
 | Ludmila Horáková | card: Commander |
 | Ludovic Grisholt | card: Early Years |
 | Lumi Fernglow | card: Guild & Citizens, Atlas keeper |
@@ -496,6 +498,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Mahsa Karimi | card: Commander |
 | Maija Frostmere | card: Known Names |
 | Maja Frostvik | card: Commander, unit commander |
+| Makoa | card: Known Names |
 | Malia Kahale | card: Commander |
 | Mandla the Gatebound | card: Known Enemies |
 | Marcus Ironmane | card: Court & Scholars, Atlas keeper |
@@ -929,6 +932,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Yaroslava Coldhollow | card: Allied Nations |
 | Yasmin Delsol | card: Guild & Citizens |
 | Yerlan Abenov | card: Commander |
+| Yetunde Balogun | card: Known Names |
 | Yorna Cinderhelm | card: Allied Nations, unit commander |
 | Ysmay Kettlewing | card: Guild & Citizens, Atlas keeper |
 | Ysmerai Ashquorin | card: Dummy Legends |
@@ -1071,3 +1075,4 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 
 | Seda, Haukur, Nives Brusca, Contessa, Bastone | Frontier Road crew: wolf-kin chain-woman, dwarf digger, Ottavio's daughter (9, Sugarbrook), his two mules (What the Road Found, 1060) |
 | The Goldwake Charter | Public charter for Goldwake: old quarter and aqueduct kept, staged mining, water mage sets the depth (What the Road Found, 1060) |
+| Teuila, the man who counted, the Teeth, the Oyster & Oar parade | Kittiwake marine sergeant (burned), the slavers' overseer (unnamed, Skerrow cells), the rocks at Gullwreck Cove (The Ice Carts, 1060) |

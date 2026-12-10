@@ -86,8 +86,8 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Haruka Velisandre | Moon elf rune-binder, the Arcanum | Free-standing chronicle at midsummer 1060 (Pip leaves, the blank page opens) |
 | Keoni Slowstone | Tortoise beastkin from the Windward Reaches, knows Prof. Sonku | Any Reaches trip (not planned); knows what the Crescent Warden is |
 | Florencia Dathorin, the Scarlet Knight | Mardovan Dathorin's runaway daughter (comedy) | ✅ Debut in *The Last Fare* (on trial with the company, back step); now Mercenaries & Legends. Her first real fight: Khulan's Raid (1061) |
-| Ligaya Brightladle (+ Lady Trufflebelly) | Road cook | Not in *The Last Fare* (the farm's own cook Ebru fed the column); *The Ice Carts* |
-| Anselmo Pardal | Bird-seller of the Kingdom's Roads | *The Ice Carts* or *Beacon Night* |
+| Ligaya Brightladle (+ Lady Trufflebelly) | Road cook | ✅ Used in *The Ice Carts* (graduated to Guild & Citizens) |
+| Anselmo Pardal | Bird-seller of the Kingdom's Roads | ✅ Used in *The Ice Carts* (graduated to Guild & Citizens) |
 | Efua Redbrush | ✅ Debut in The Long Night (posted the Dome Gate watcher for the Crown Shadows); now Guild & Citizens | Her empty-rose favour is still uncalled; any Goldgate adventurer chronicle |
 | Shen Wuyan, the Grave-Wheel | ✅ Debut in The Long Night (Saltpans to Crnovrat); now Mercenaries & Legends | A Jade Coast arc (the Quiet Guest); Mircea's tag is on his wheel |
 | **Bestiary** | | |
@@ -290,6 +290,8 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 ## 4. Units that have appeared, and where
 
 *The King Under the Reef* (rewritten 2026-12-06): the Lantern Swimmers guide the Dawnfleet in, the Tidecallers hold the king tide an hour longer and drop it under three Nullborn ships, the Undertide Spears cut the anchor ropes and sink a Bone Dreadnought through its heart-keel, Ithrava's Reef Lancers herd a Breakwater Ray (its first appearance) into the shallows, and the Crown Reef Guard retake the sea gates. The Nullborn side also has Drowned Host Marines, a Rift Blade and an Echo Siren.
+
+*The Ice Carts* (autumn 1060, Gullwreck Cove): the Tideguard's Skerrow squadron (Captain Yetunde Balogun, 4 cutters) closes the cove and grapples the slavers' oars; the Lanthorn Squadron lends the frigate *Kittiwake* (rune-lamp, marine detachment, surgeon); the Umbral Web works the case (Tolliver Quarrow, two field agents); Pearlstrand's Deepwater Crew raise the chart. No battlemage or Void unit: a coastal smuggling raid, no Void suspected.
 
 *What the Road Found* (late spring 1060, Goldwake's founding) has no army fighting: the Grey Rite (Third Cell, scout Teodora Ruiz) checks the buried city, two Picket Scouts from Saddlestone relieve the road crew after the Grass Wolf attack, a dozen riders of the 4th Field Army escort Lazarev, and the first 600 of the Fourth arrive as the Fifth Field Army's first companies under its first banner. New cards Parveen Qasimi, Hiroko Imamura and Ottavio Brusca are civilians (no unit row).
 
