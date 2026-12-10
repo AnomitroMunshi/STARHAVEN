@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-937 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+940 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -339,6 +339,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | High Forge-Marshal Kadrin Emberforge | unit commander ⚠ shared first name |
 | Highland Coalition | unit commander |
 | Hilda Graymaw | card: Guild & Citizens |
+| Hiroko Imamura | card: Court & Scholars |
 | Hjalmar Frostmere | card: Early Years |
 | Hob Fennick | card: Guild & Citizens ⚠ shared first name |
 | Hob Wheatley | card: Guild & Citizens, Atlas keeper ⚠ shared first name |
@@ -608,10 +609,12 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Othlira Thalovar | card: Dummy Legends |
 | Othmarin Thamvyr | card: Dummy Legends |
 | Ottar Deepbar | card: Commander, Atlas keeper |
+| Ottavio Brusca | card: Guild & Citizens |
 | Ottilie Pell | card: Guild & Citizens, Atlas keeper |
 | Ottoline Brack | card: Court & Scholars |
 | Oyunchimeg | card: Commander, unit commander |
 | Paloma Vestrin | card: Guild & Citizens |
+| Parveen Qasimi | card: Court & Scholars |
 | Pasko Marangoni | card: Known Names |
 | Patron; trained by Saskia Updale) | unit commander ⚠ shared first name |
 | Patron; trained under Lucan Weir) | unit commander ⚠ shared first name |
@@ -1065,3 +1068,6 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | The Needle Field, The Witchlight Market, The Bright Bank, The Lily Canal, The Surrender Field, The Stilt Row, The Shade Market, The Green Refectory, The Table Stone, The Star Wall | Starhaven POIs (Needle Field = pre-Starhaven map site; the rest are places in Vaelmark, Moonfall Lake, Lotusmere, Kessrin Marches, Emberfly Hollow, Westreach, Greenveil, Highgrass Ranges, Glimmerdeep), 2026-12-10 |
 | Mudkite | Bestiary C-rank flyer of the Mist Mouth / Saltreach mudflats, 2026-12-10 |
 | The Armillary Garden, The Champion's Bowl, The Crystal Vale, The Buried Temple, The Woven Bridge, The Ring Caves, The Old Jaw | Ironmere POIs (places in Ironmere City, Saltkeel, the Redvein Mines, the Tarnbeck, Hollowcrag Keep), 2026-12-10 |
+
+| Seda, Haukur, Nives Brusca, Contessa, Bastone | Frontier Road crew: wolf-kin chain-woman, dwarf digger, Ottavio's daughter (9, Sugarbrook), his two mules (What the Road Found, 1060) |
+| The Goldwake Charter | Public charter for Goldwake: old quarter and aqueduct kept, staged mining, water mage sets the depth (What the Road Found, 1060) |

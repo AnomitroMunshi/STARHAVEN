@@ -291,6 +291,8 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 
 *The King Under the Reef* (rewritten 2026-12-06): the Lantern Swimmers guide the Dawnfleet in, the Tidecallers hold the king tide an hour longer and drop it under three Nullborn ships, the Undertide Spears cut the anchor ropes and sink a Bone Dreadnought through its heart-keel, Ithrava's Reef Lancers herd a Breakwater Ray (its first appearance) into the shallows, and the Crown Reef Guard retake the sea gates. The Nullborn side also has Drowned Host Marines, a Rift Blade and an Echo Siren.
 
+*What the Road Found* (late spring 1060, Goldwake's founding) has no army fighting: the Grey Rite (Third Cell, scout Teodora Ruiz) checks the buried city, two Picket Scouts from Saddlestone relieve the road crew after the Grass Wolf attack, a dozen riders of the 4th Field Army escort Lazarev, and the first 600 of the Fourth arrive as the Fifth Field Army's first companies under its first banner. New cards Parveen Qasimi, Hiroko Imamura and Ottavio Brusca are civilians (no unit row).
+
 *The Guns That Stay Home* shows the Fifth’s Bombard Battery at its first gun trial. Wojtek Kral and the Thunderlock Gunners secure the range, and Eero Lahti’s Snare Battery crew catches two men fleeing with the drawings.
 
 *One Step Under Fire* gives Sorin and his Sky Drake the flying role, Kai the Arcane Artillery Corps role, and Dael the countermage safety role. The Ninth Sky riders and artillery mages watch the duel from the benches.
