@@ -4,3 +4,14 @@ CHAPTERimages/
 graphify-out/.graphify_python
 graphify-out/.graphify_root
 graphify-out/cache/
+
+# Full-size originals stay on this PC only. The site uses .webp: run  python tools/optimize_images.py
+_originals/
+unitImages/*.png
+unitImages/*.jp*g
+starhaven_*_image/*.png
+starhaven_*_image/*.jp*g
+starhaven_bestiary/*.png
+starhaven_bestiary/*.jp*g
+Lores/weapons/*.png
+Lores/weapons/*.jp*g

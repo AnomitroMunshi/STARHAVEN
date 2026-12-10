@@ -1,12 +1,12 @@
 STARHAVEN — CHARACTER PORTRAIT PROMPTS (for ChatGPT image generation)
 ========================================================================
 
-Still to generate: 0
+Still to generate: 10 (5 Vaelmark units + 5 Vaelmark commanders, at the end)
 
 HOW TO USE
 - Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). Ask ChatGPT for a tall portrait image (1024x1536).
 - Start every new ChatGPT chat by pasting the whole "RULES FOR CHATGPT" block below once, then paste one prompt at a time.
-- Save each image into  starhaven_chars_image/  using the filename shown after "Save as" (.png or .jpg both work; the page tries the other one).
+- Save each image into  starhaven_chars_image/  using the filename shown after "Save as" (.png or .jpg both work). Then run  python tools/optimize_images.py  (makes the small .webp the site uses and moves the original into _originals/).
 - Every prompt already includes the shared house style below. If ChatGPT drifts, paste the style line again.
 
 HOUSE STYLE (matches existing portraits such as kael.png, veyra.png, kethraBlackfang.png)
@@ -48,3 +48,67 @@ You are painting character portraits for a dark-fantasy kingdom called Starhaven
 ## Use the dimensions specified in each prompt.
 ## Elderwood units are ready but not used in a chronicle until The Elderwood Arrives (spring 1061).
 ########################################################################
+
+# ---------- VAELMARK (5 new units, added 2026-12-10) ----------
+# Vaelmark crowd: mostly humans; about a third Drakari or half-Drakari; some half-elves, elves, goblins, dwarves.
+# Drakari look: tall and lean, amber-gold eyes with vertical slit pupils, faint bronze dragon-scale patterning at the temples, jaw and neck.
+# Unit image size is 1086x1448 (vertical 3:4), not the 1024x1536 portrait size.
+# Unit images show only the soldiers. Commanders have their own portraits below (Commander tab).
+
+=== The Spire Guard — Vaelmark ===
+Save as: unitImages/vm-spireguard.png
+Type: Warded Pikemen · 2,400 · Vaelmark Garrison
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a front rank of Vaelmark pikemen in steel half-plate with fine ward-runes cut into the breastplates, open-faced sallets with a blue-enamelled brow band. Each holds a heater shield on the left arm with a small pale-blue ward stone in the boss, and the shields are locked edge to edge so a thin, faint blue light joins them into one glowing wall. Sixteen-foot ashwood pikes lowered over the shields, steel heads with a rune-etched collar; short swords at the hip. A mixed group: humans and tall lean Drakari with amber-gold slit-pupil eyes and faint bronze scale patterning at the jaw, and one half-elf. Their faces are serious, not proud: an old unit carrying an old shame. Setting: a muddy field with an arcane cannon on a wheeled iron frame softly blurred behind the line, and far off in the haze the tall dark Humming Spire of Vaelmark.
+
+=== Spire Disc Spotters — Vaelmark ===
+Save as: unitImages/vm-discspotters.png
+Type: Disc-Riding Mages · Artillery Spotting · 140
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: three young battlefield spotters riding flat, round levitating war-discs about four feet across, heavy bronze-rimmed discs with a glowing pale-blue ward stone set in the centre, hovering low in the air with their riders standing on them, knees bent, balancing like surfers. They wear padded grey flight leathers, a fall-harness clipped to the disc, leather caps and brass far-glass goggles. Each holds a short ash wand tipped with a crystal sliver. One wand throws a bright green flare up into the sky; another crackles with a small white spark of lightning. One rider is a small goblin woman with big ears flattened under her cap. Setting: high above a grey battlefield seen from the air, smoke from cannon fire below, a line of tiny pikemen and wheeled cannons on the ground, low clouds.
+
+=== Tower Crossbowmen — Vaelmark ===
+Save as: unitImages/vm-towerxbow.png
+Type: Ward-Breaker Crossbowmen · 1,800 · nine tower companies
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: a tight group of Vaelmark crossbowmen in riveted brigandine over padded coats and wide-brimmed steel kettle hats, each with a coloured cloth patch on the shoulder (one red, one white, one deep blue: their towers). They hold steel crossbows with a small polished green jade piece in the trigger. One soldier is loading a special bolt with a cut-crystal head that glows faintly from inside; a padded leather case of twelve more crystal bolts hangs at his hip beside a plain quiver of ordinary bolts. A light pavise leans against a rock; arming swords at the belt. A mixed group: humans, a Drakari with amber-gold slit-pupil eyes, a stocky dwarf woman with braided hair and no beard. Setting: behind a blurred wall of lowered pikes and blue-glowing shields, a pale shimmering magic ward far across the field, mist.
+
+=== Spire Pioneers — Vaelmark ===
+Save as: unitImages/vm-spirepioneers.png
+Type: Battery Engineers · Stone-Mages · 600
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: Vaelmark field engineers at work in heavy work leathers over short mail shirts and plain open sallets pushed back on their heads, mud to the knees. Two diggers with long-handled axe-spades, a goblin carpenter laying a plank road, and a dwarf hauling a wheel chock. In the middle, a stone-mage holding an iron rod tipped with river stone, and in front of the rod a bank of earth rising by itself into a smooth packed wall, loose soil and pebbles lifting in the air (everyday magic). Behind them, an ox-drawn cart heavy with crates of pale-blue ward stones that glow softly. Setting: the edge of an old living forest, the new plank road turning to go round the big trees, not through them; a half-built gun platform beside it; overcast sky.
+
+=== Hearthveil Field Healers — Vaelmark ===
+Save as: unitImages/vm-hearthveilhealers.png
+Type: Mage-Healers · Battery Medics · 240
+PROMPT:
+Photorealistic dark-fantasy military unit portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on metal, leather, wood and fabric, sharp focus on the group, softly blurred detailed background. Vertical 3:4 composition, 1086x1448, a small group in three-quarter view, centered and filling most of the frame. No text, no watermark, no border, no logo. Subject: battlefield healers in amber-and-cream padded field coats with a mail lining at the chest and quilted caps with a small steel crown plate, kneeling around a wounded cannon mage whose forearms are covered in pale white burn blisters from fingertips to elbow. A healer holds a short pale wand over the burned arms and a faint warm glow draws a thin shimmer of heat up out of the skin (everyday magic). Two stretcher-bearers stand behind with ash poles and a canvas sling; a satchel of salve jars, cold-stone wraps and silver lancets lies open on the ground. A mixed group: humans, a half-elf, a Drakari bearer with amber-gold slit-pupil eyes. Setting: just behind an arcane cannon battery on a wheeled iron frame, smoke drifting, a line of pikemen blurred beyond.
+
+# ---------- VAELMARK COMMANDERS (5, Commander tab; added 2026-12-10) ----------
+# Portrait size 1024x1536, saved in starhaven_chars_image/.
+
+=== Olumide Bankole (Captain of the Spire Guard) ===
+Save as: starhaven_chars_image/olumidebankole.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A broad-shouldered human man of about 46, dark brown skin, a close grey-flecked beard, short hair, a calm, heavy stare. Steel half-plate with fine ward-runes cut into the breastplate, an open-faced sallet with a blue-enamelled brow band held under one arm, a blue sash. A heater shield with a pale-blue ward stone in the boss on his left arm, a sixteen-foot ashwood pike upright in his right hand. Magic: the ward stone in his shield glows faint blue. Setting: a cellar under a stone tower, old folded blue banners stacked on a shelf behind him, lamplight.
+
+=== Kaveh Rostami (Flight-Captain of the Disc Spotters) ===
+Save as: starhaven_chars_image/kavehrostami.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A lean half-Drakari man of about 38, amber-gold eyes with vertical slit pupils, faint bronze dragon-scale patterning at the temples and jaw, short black hair, a weathered grin. Padded grey flight leathers, a fall-harness across his chest, brass far-glass goggles pushed up on a leather cap, an old crimson-and-black scarf. He stands on a round bronze-rimmed levitating disc hovering a foot above the ground, a short ash wand tipped with crystal in his hand. Magic: the ward stone in the centre of the disc glows pale blue and a small white spark plays on the wand tip. Setting: a high stone Wardball pitch at dusk, ward-rings on tall posts behind him.
+
+=== Senait Tesfaye (Captain of the Tower Crossbowmen) ===
+Save as: starhaven_chars_image/senaittesfaye.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, slim half-elf woman of about 44, dark brown skin, high cheekbones, short cropped black hair showing shorter, slightly pointed half-elf ears, a strict, counting look. Riveted brigandine over a padded coat, a wide-brimmed steel kettle hat, a deep-blue tower patch on the shoulder. A steel crossbow with a small green jade piece in the trigger slung on her back; she holds up a single cut-crystal crossbow bolt between two fingers, looking at it. Magic: the crystal bolt-head glows faintly from inside. Setting: a long armoury room in a stone tower, racks of crossbows and padded bolt cases behind her.
+
+=== Isamu Sakamoto (Pioneer-Master of the Spire Pioneers) ===
+Save as: starhaven_chars_image/isamusakamoto.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A wiry high elf man, tall and slender with long pointed ears and an ageless face weathered by wind and sun, long grey-streaked dark hair tied back, calm narrow eyes. Heavy work leathers over a short mail shirt, mud to the knees, an open sallet hanging from his belt, a measuring chain over one shoulder, a long-handled axe-spade in his hand, a folded paper sticking out of his coat pocket. Magic: loose soil near his boots lifting gently off the ground, as if listening. Setting: the edge of an old living forest, a plank road behind him turning to go round the great trees.
+
+=== Losana Tuilagi (Healer-Captain of the Hearthveil Field Healers) ===
+Save as: starhaven_chars_image/losanatuilagi.png
+PROMPT:
+Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A broad, strong badger-kin woman (furred-face beastkin look): an upright person's body with a badger's head and fur, a white stripe running from her nose over the top of her head, black stripes across the eyes, grey fur on the cheeks, a blunt muzzle, small round ears, steady kind dark eyes, short strong hands with blunt claws. An amber-and-cream padded field coat with a mail lining at the chest, a quilted cap with a small steel crown plate set between her ears, a satchel of salve jars and silver lancets on her hip, a short pale healer's wand in her hand. Magic: a soft warm glow around the wand tip. Setting: a field hospital tent behind a battery, stretchers and lamplight, blurred.

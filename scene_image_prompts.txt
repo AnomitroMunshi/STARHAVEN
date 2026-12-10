@@ -4,7 +4,7 @@ STARHAVEN — STORY SCENE IMAGE PROMPTS (for Grok image generation)
 Still to generate: 10
 
 HOW TO USE
-- Save each image as PNG into  starhaven_scenes_image/  with the exact file name after "Save as".
+- Save each image as PNG into  starhaven_scenes_image/  with the exact file name after "Save as". Then run  python tools/optimize_images.py  (makes the small .webp the site uses and moves the original into _originals/).
 - These images are shown only in the Compendium's Museum tab, never inside the chronicle itself. A chronicle's image: field and any [plate: path | caption] line in its body are what the Museum collects; each appears once the file exists.
 
 === Kael and Petra’s Wedding (light-plate) ===

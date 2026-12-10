@@ -81,7 +81,7 @@ In the hand-off, say how each item is covered, and say plainly which ones a stor
 
 ## 7. Images and songs
 
-- New portrait prompts save as **.png** (`starhaven_chars_image/<id>.png`). Document posters and bestiary images are .jpg. Finished .jpg images keep their links.
+- Prompts still say "Save as <name>.png" (posters and bestiary .jpg). After saving new images, run `python tools/optimize_images.py`: it makes the `.webp` the site uses and moves the original into `_originals/` (git-ignored, on this PC only). **Every image link in the wikis points to `.webp`** (`starhaven_chars_image/<id>.webp`), never .png or .jpg. GitHub Pages allows about 1 GB per site.
 - Every prompt uses the house photoreal preamble, plus a **"Magic:"** line asking for subtle visible magic. **Never portals or rift gates** in images.
 - **Ballads rhyme in couplets** (AABB), with short even lines and a dark-fantasy medieval feel in both words and instruments. Add the mp3s to BALLADS.
 

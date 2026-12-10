@@ -375,7 +375,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Iorven Cindervale | card: Dummy Legends |
 | Irae Duskwind | card: Commander, unit commander |
 | Ironpass Garrison | unit commander |
-| Isamu Sakamoto | unit commander |
+| Isamu Sakamoto | card: Commander, unit commander |
 | Isaura Delvane | card: Guild & Citizens, Atlas keeper |
 | Iscara Moltren | card: Mercenaries & Legends |
 | Iselde Clearbrook | card: Commander, unit commander |
@@ -420,7 +420,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Karath Sultanate | unit commander |
 | Karsh Redspire | card: Tribes & Clans, unit commander |
 | Kaszrek | card: Tribes & Clans, unit commander |
-| Kaveh Rostami | unit commander |
+| Kaveh Rostami | card: Commander, unit commander |
 | Kaveri | card: Court & Scholars |
 | Kavin Selvaraj | card: Mercenaries & Legends |
 | Kazra Tidewall | card: Commander, Atlas keeper |
@@ -466,7 +466,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Lirae Dawnfeather | card: Commander, unit commander |
 | Lola Skyward | card: Mercenaries & Legends |
 | Lorcan Mendwell | card: Guild & Citizens, Atlas keeper |
-| Losana Tuilagi | unit commander |
+| Losana Tuilagi | card: Commander, unit commander |
 | Lucan Weir | card: Court & Scholars, Atlas keeper |
 | Lucía Paredes | card: Commander |
 | Lucien Varga | card: Guild & Citizens, Atlas keeper |
@@ -581,7 +581,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Old Ada Brine | Atlas keeper |
 | Olla Marsh | card: Commander |
 | Ollo Brask | card: Guild & Citizens, Atlas keeper |
-| Olumide Bankole | unit commander |
+| Olumide Bankole | card: Commander, unit commander |
 | Oluwaseun Bello | card: Commander |
 | Omar Benali | card: Commander |
 | Ondine Rask | card: Court & Scholars, Atlas keeper |
@@ -721,7 +721,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Selim Aydın | card: Dummy Legends |
 | Selin Aurth | card: Court & Scholars |
 | Selka Rennet | card: Commander |
-| Senait Tesfaye | unit commander |
+| Senait Tesfaye | card: Commander, unit commander |
 | Senior Colonel Gerd | Atlas keeper |
 | Senn Aldric | card: Commander, Atlas keeper, unit commander |
 | Senna Ash | card: Court & Scholars, Atlas keeper |
