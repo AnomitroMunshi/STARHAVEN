@@ -5,7 +5,7 @@
 # ✦ STARHAVEN ✦
 ### *The Sundered Age*
 
-*"They did not build a kingdom. They built a wall between the world and the dark."*
+*"They did not build a kingdom. They built a wall between the world and the dark!"*
 
 ![Chapters](https://img.shields.io/badge/Chapters-9-D4A832?style=for-the-badge&labelColor=05060A)
 ![Chronicles](https://img.shields.io/badge/Chronicles-137-D4A832?style=for-the-badge&labelColor=05060A)
