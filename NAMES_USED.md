@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-929 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+937 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -42,7 +42,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Arjun Ashby | card: Guild & Citizens, Atlas keeper |
 | Arkady Volkov | card: Commander, unit commander |
 | Arslan the Night-Runner | card: Dummy Legends |
-| Aruksha | card: Mercenaries & Legends |
+| Aruksha | card: Mercenaries & Legends, Atlas keeper |
 | Asena the Kennel-Mother | card: Known Enemies |
 | Asha Rennick | card: Guild & Citizens, Atlas keeper |
 | Ashi Thorncall | card: Court & Scholars, Atlas keeper |
@@ -375,6 +375,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Iorven Cindervale | card: Dummy Legends |
 | Irae Duskwind | card: Commander, unit commander |
 | Ironpass Garrison | unit commander |
+| Isamu Sakamoto | unit commander |
 | Isaura Delvane | card: Guild & Citizens, Atlas keeper |
 | Iscara Moltren | card: Mercenaries & Legends |
 | Iselde Clearbrook | card: Commander, unit commander |
@@ -419,6 +420,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Karath Sultanate | unit commander |
 | Karsh Redspire | card: Tribes & Clans, unit commander |
 | Kaszrek | card: Tribes & Clans, unit commander |
+| Kaveh Rostami | unit commander |
 | Kaveri | card: Court & Scholars |
 | Kavin Selvaraj | card: Mercenaries & Legends |
 | Kazra Tidewall | card: Commander, Atlas keeper |
@@ -464,6 +466,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Lirae Dawnfeather | card: Commander, unit commander |
 | Lola Skyward | card: Mercenaries & Legends |
 | Lorcan Mendwell | card: Guild & Citizens, Atlas keeper |
+| Losana Tuilagi | unit commander |
 | Lucan Weir | card: Court & Scholars, Atlas keeper |
 | Lucía Paredes | card: Commander |
 | Lucien Varga | card: Guild & Citizens, Atlas keeper |
@@ -578,6 +581,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Old Ada Brine | Atlas keeper |
 | Olla Marsh | card: Commander |
 | Ollo Brask | card: Guild & Citizens, Atlas keeper |
+| Olumide Bankole | unit commander |
 | Oluwaseun Bello | card: Commander |
 | Omar Benali | card: Commander |
 | Ondine Rask | card: Court & Scholars, Atlas keeper |
@@ -609,6 +613,9 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Oyunchimeg | card: Commander, unit commander |
 | Paloma Vestrin | card: Guild & Citizens |
 | Pasko Marangoni | card: Known Names |
+| Patron; trained by Saskia Updale) | unit commander ⚠ shared first name |
+| Patron; trained under Lucan Weir) | unit commander ⚠ shared first name |
+| Patron) | unit commander |
 | Pell Asker | card: Guild & Citizens |
 | Pen Aldric | card: Guild & Citizens, Atlas keeper |
 | Personal Command | unit commander |
@@ -714,6 +721,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Selim Aydın | card: Dummy Legends |
 | Selin Aurth | card: Court & Scholars |
 | Selka Rennet | card: Commander |
+| Senait Tesfaye | unit commander |
 | Senior Colonel Gerd | Atlas keeper |
 | Senn Aldric | card: Commander, Atlas keeper, unit commander |
 | Senna Ash | card: Court & Scholars, Atlas keeper |
@@ -1043,5 +1051,17 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Pema, Hemi Tawhai, Morbek, Ondrej | Greenveil: Pema (9) and her grandmother's tin of first-seed; Woodborn Guardian Hemi Tawhai †; orc honey-seller Morbek †; Vaelmark seed-buyer Ondrej † (The Eye Below the Roots, early autumn 1060) |
 | Lauritz, Taini, Master Dorrance, Eulalie Anstey | The Kindling War (967–970): Sabine Orlo's Ember Tower bench-mate †; Tuuli Veil's fifteen-year-old archer †; the fire-students' captain who ordered the Kindling; the Tower of Lines girl Sabine pulled out of the Drawing, later its master |
 | Aino Frostmere, Nasrin Delsol, Old Nephele, Theo Ash | Wyld's late wife (Ice Lodge carver, d. 1054); the last Lamp-Princess (d. 1038); the last Thunder-Seat; Senna's husband (Before Starhaven, filed 1060) |
-| Boarsworn, Hornmoot, Stillwing, Whitebrush, the Stag Hollows | Northern Wilds clans and feud ground (Before Starhaven, filed 1060) |
+| Boarsworn, Hornmoot, Lampeye, Whitebrush, the Stag Hollows; small clans Ringward, Blackmantle, Damwrights, Longstripe, Crookhorn, Birchwarren, Quickbite; the Long Tundra, the Burnt Ridges, the Drowned Woods, the Flint Hills, the Cloudcrags, the Birch Downs | Northern Wilds clans and feud ground (Before Starhaven, filed 1060) |
 | The Winter School, The Wall School, The Tree Line School, The War Wing, The Gunnery School, The Field Surgeons' School, The Veil School, The Cadet Hall | Military Academy regional schools (Atlas, 2026-12-09) |
+
+| The Coiled Tower | Ancient site in the deep Greywood, west of Moonfall Lake: a tower with a horned serpent turned to stone round it (The Coiled Tower, 1060; Atlas POI in Greenveil) |
+| The Eagle Gate, The Titan's Grin, The Brimming Cup, The Deepbowl, The Sieve Halls, The Lantern Hand, The Broken Ring, The Cradle of the Six, The Orrery Library | Pre-Starhaven ancient sites (Atlas historic + map pins; the Orrery Library is a Vaelmark place), added 2026-12-10 from user images |
+
+| The Ridgecut Arena ("the Pit") | Goldwake: the buried city's arena, dug out 1060; the Fifth's rest-day bouts and sergeant picks (Atlas POI, 2026-12-10) |
+| The Brightleaf Way, The Glacier Sleeper, The Gate of Two Wardens, The Candle Ossuary, The Third Hand, The Sea-Father, The Hundred Bridges, The Hornskull Temples, The Elephant Gate, The Lamp Ziggurat, The Jackal Road, The Sea Citadel, The Hearth Arch, The Tusked Hall, The Unpierced King, The Rope-Road Temple, The Fallen Mason | Allied/foreign POIs (Atlas abroad locations, ids poi-*, map pins), added 2026-12-10 from user images |
+| The Chain Cliff, The Winged Watcher | Starhaven POIs: Hollowwatch outer cells; statue on the sea cliff below Sancthaven's White Citadel (2026-12-10) |
+| Highbough, Cloudroot | Elderwood Sovereignty cities (Highbough = the Elder-Queen's capital at the end of the Brightleaf Way; named after the Highbough Watch unit), added 2026-12-10 |
+| Kingsarch, The Green Well, The Sun Pillars, The Cloudwalk, The Weather Tower, The Crater Harbour, The Bull Columns, The Capwood, The Thirsty Well, The Glass Pavilion, The Banner Market, The Claw Hall, The Sleeping Mother, The Night Elm, The Queen's Stair | Allied POIs (Ardenhal, Verdant Crown, Skyward, Stonemark, Frostspire, Thalassian, Karath, Titan, Eldridge, Coral, Corthane, Northern Wilds/Ironpaw, Elderwood), 2026-12-10 |
+| The Needle Field, The Witchlight Market, The Bright Bank, The Lily Canal, The Surrender Field, The Stilt Row, The Shade Market, The Green Refectory, The Table Stone, The Star Wall | Starhaven POIs (Needle Field = pre-Starhaven map site; the rest are places in Vaelmark, Moonfall Lake, Lotusmere, Kessrin Marches, Emberfly Hollow, Westreach, Greenveil, Highgrass Ranges, Glimmerdeep), 2026-12-10 |
+| Mudkite | Bestiary C-rank flyer of the Mist Mouth / Saltreach mudflats, 2026-12-10 |
+| The Armillary Garden, The Champion's Bowl, The Crystal Vale, The Buried Temple, The Woven Bridge, The Ring Caves, The Old Jaw | Ironmere POIs (places in Ironmere City, Saltkeel, the Redvein Mines, the Tarnbeck, Hollowcrag Keep), 2026-12-10 |

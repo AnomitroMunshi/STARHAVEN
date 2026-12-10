@@ -93,6 +93,7 @@
 | The Slingers | Slingers · First Strike Corps | Ranged | Clea Halvorsen |  |
 | Stonefang Shamans | Orc-Goblin Shamans · Ancestral War Ritualists | Support | Grik |  |
 | 3rd Field Army — Crossbowmen | Crossbowmen | Ranged | Brek Tane |  |
+| Tower Crossbowmen — Vaelmark | Ward-Breaker Crossbowmen | Ranged | Velkan Drake (Patron) | Senait Tesfaye |
 | Quarrelers | Crossbowmen | Ranged | Brokk Graniteborn | Renna Copperfist |
 | 4th Field Army — Heavy Crossbowmen | Heavy Crossbowmen | Ranged | Veyra Tal |  |
 | Jade Crossbow Corps | Rapid Crossbow · Greatsword Melee · Dual Role | Ranged | Distributed Pool (All Field Armies |  |
@@ -136,6 +137,7 @@
 | 3rd Field Army — Heavy Spearmen | Heavy Spearmen | Polearm | Brek Tane |  |
 | Ironveil Spear Corps | Heavy Spearmen | Polearm | Drel Voss |  |
 | 3rd Field Army — Pikemen | Pikemen | Polearm | Brek Tane |  |
+| The Spire Guard — Vaelmark | Warded Pikemen | Polearm | Velkan Drake (Patron) | Olumide Bankole |
 | 4th Field Army — Halberdiers | Halberdiers | Polearm | Veyra Tal |  |
 | Ironveil Spear Corps — Halberdiers | Halberdiers | Polearm | Drel Voss |  |
 | Desert Medium Spearmen | Spearmen | Polearm | Karath Sultanate |  |
@@ -165,6 +167,7 @@
 | Karath Desert Chariots | Desert War Chariot · Speed Doctrine | Cavalry | Sultan Rashid |  |
 | The Aethran Colossi | Apex Predator Riders · Irreplaceable · War Refugees | Beast Cavalry | Rhegar Thorne (Direct Command) |  |
 | Ninth Sky Corps: Drake Riders | Dragon Riders · Arcane Drake Cavalry | Flying | Velkan Drake | Sorin Vael |
+| Spire Disc Spotters — Vaelmark | Disc Riders · Artillery Spotting | Flying | Velkan Drake (Patron) | Kaveh Rostami |
 | Ninth Sky Battlemages / Countermages | Battle Mage · Counter-Mage | Magic | Dael Ashe |  |
 | Skywarden Corps | Light Flying · Recon | Flying | Ren Dael |  |
 | Stormriders | War Griffin Shock Cavalry · Storm Elf Aerial Corps | Flying | Aurelia Vex |  |
@@ -173,6 +176,7 @@
 | Arcane Artillery Corps | Battle Mage · Magical Artillery | Magic | Velkan Drake |  |
 | Ashen Battle Wardens | Battle-Warden · Advance-Line Healing | Magic | Lena Crest |  |
 | Combat Healers | Combat Healer · Void Purifier · Curse-Breaker | Magic | Seraphine Mire |  |
+| Hearthveil Field Healers — Vaelmark | Mage-Healers · Battery Medics | Magic | Velkan Drake (Patron) | Losana Tuilagi |
 | Mercy Riders | Healer · Mounted Medic | Magic | Seraphine Mire |  |
 | Ashen Exorcists | Exorcist Knight · Entity Removal · Deep Curse Purification | Magic | Seraphine Mire | Tomás Rael |
 | The Grey Rite | Containment & Mercy Specialists · Joint Directive | Magic | Elysia Nocturne · Seraphine Mire |  |
@@ -255,6 +259,7 @@
 | Polybolus Repeater Corps | Field Artillery · Repeating Bolt Thrower · High Volume | Artillery | Field Artillery Division |  |
 | Arcane Cannon Corps — Vaelmark | Arcane Artillery · Variable Output · Mana-Channel Discharge | Artillery | Vaelmark Athenaeum |  |
 | Shield Wall Engineers Corps | Field Fortification Corps | Engineering | Calla Brennick |  |
+| Spire Pioneers — Vaelmark | Battery Engineers · Stone-Mages | Engineering | Velkan Drake (Patron) | Isamu Sakamoto |
 | The Wrought | Iron Construct · Forgehaven Origin · Classified | Artillery | Cain Drakhar (Direct Command) |  |
 | Titanbreaker Crews | Anti-Titan Crew · Winter Council Order Seven ⚙️ | Artillery | Cain Drakhar (design) · fort commanders |  |
 | The Fort Titan Battery | Fixed Anti-Titan Gun · Wall-Mounted · Winter Council Order Seven ⚙️ | Artillery | Cain Drakhar (design) · fort garrison |  |

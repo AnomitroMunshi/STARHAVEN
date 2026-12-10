@@ -134,6 +134,7 @@
 | **Dawnbow Archers** | Bow-Captain Mihaela Popescu (under Koren Ashveil) |
 | **Ironpass Bolt Corps** | **Ironpass Garrison** |
 | **3rd Field Army — Crossbowmen** | **Colonel Stojan Radović (under Haldor Rock)** |
+| Tower Crossbowmen — Vaelmark | Captain Senait Tesfaye (Velkan Drake, Patron) |
 | **4th Field Army — Heavy Crossbowmen** | Colonel Ludmila Horáková (under Veyra Tal) |
 | **Jade Crossbow Corps** | **Distributed Pool (All Field Armies · Rhegar Thorne Allocation)** |
 | **Lyss Anven** | **Small-Scale Warfare** |
@@ -193,6 +194,7 @@
 | 3rd Field Army — Heavy Spearmen | Colonel Ruairí Ó Dálaigh (under Haldor Rock) |
 | Ironveil Spear Corps | Drel Voss |
 | 3rd Field Army — Pikemen | Colonel Dariusz Kowalczyk (under Haldor Rock) |
+| The Spire Guard — Vaelmark | Captain Olumide Bankole (Velkan Drake, Patron) |
 | 4th Field Army — Halberdiers | Colonel Joon-ho Park (under Veyra Tal) |
 | Ironveil Spear Corps — Halberdiers | Drel Voss |
 | Desert Medium Spearmen | Sultan Rashid |
@@ -238,6 +240,7 @@
 | Unit | Commander / Captain |
 |---|---|
 | Ninth Sky Corps: Drake Riders | Velkan Drake · Captain Sorin Vael |
+| Spire Disc Spotters — Vaelmark | Flight-Captain Kaveh Rostami (Velkan Drake, Patron; trained by Saskia Updale) |
 | Ninth Sky Battlemages / Countermages | Commander Dael Ashe |
 | Skywarden Corps | Ren Dael |
 | Dawnwatch Aerie | Aerie-Captain Sola Dren |
@@ -260,6 +263,7 @@
 | Arcane Artillery Corps | Arch-Battlemage Kai |
 | Ashen Battle Wardens | Commander Lena Crest |
 | Combat Healers | Healer-Captain Fatou Diallo (under Seraphine Mire) |
+| Hearthveil Field Healers — Vaelmark | Healer-Captain Losana Tuilagi (Velkan Drake, Patron; trained under Lucan Weir) |
 | Mercy Riders | Seraphine Mire |
 | Ashen Exorcists | Captain Tomás Rael |
 | Resonance Corps | Bob Vale |
@@ -343,6 +347,7 @@
 | **Redtunnel Corps** | **Veld Ashe · Sub-Unit · Commander Crex** |
 | **Ramhead — Battering Ram Division** | **Sora Keld** |
 | **Shield Wall Engineers Corps** | **Commander Calla Brennick** |
+| Spire Pioneers — Vaelmark | Pioneer-Master Isamu Sakamoto (Velkan Drake, Patron) |
 | **Ember Cannon Batteries** | **Kadrin Emberforge** |
 | **Anvilborn Engines** | **Kadrin Emberforge** |
 ---

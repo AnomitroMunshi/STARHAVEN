@@ -759,3 +759,12 @@ Two canon corrections, both flagged rather than silently made: (1) the submitted
 
 324. Highfold Mercy *(60 Snowtusk elk · 120 riders · Mounted Medic, Mercy Riders northern detachment · Dwarf and goblin crews · Commander: Ela Voss)*
 325. Frosthold Void Company *(300, first company forming 1059 · Void-Specialist Infantry · Trained by Zareth Kull and Elysia Nocturne · Frosthold Garrison)*
+326. The Spire Guard — Vaelmark *(2,400 · Warded Pikemen · Captain Olumide Bankole · Vaelmark Garrison · raised again 1060–61)*
+327. Spire Disc Spotters — Vaelmark *(140 riders · Disc-riding mages, artillery spotting · Flight-Captain Kaveh Rostami · trained by Saskia Updale)*
+328. Tower Crossbowmen — Vaelmark *(1,800 · nine tower companies of 200 · Ward-breaker bolts · Captain Senait Tesfaye)*
+329. Spire Pioneers — Vaelmark *(600 · battery engineers, one in four a stone-mage · runs the Hum Wagons · Pioneer-Master Isamu Sakamoto)*
+330. Hearthveil Field Healers — Vaelmark *(240 · 60 mage-healers, 180 bearers and dressers · Healer-Captain Losana Tuilagi, trained under Lucan Weir)*
+
+**Tower Crossbowmen, Spire Pioneers, Hearthveil Field Healers** (entries 328–330) added 2026-12-10 — the rest of Vaelmark's ground army: ranged, engineers and healers. The crossbowmen and pioneers both marched in the Kindling War (968). New lore: ward-breaker bolts (crystal heads charged by the tower mages), the Hum Wagons (charge-stone train), channel burn (mana burning back up a cannon feed-mage's arms).
+
+**The Spire Guard** (entry 326) and **Spire Disc Spotters** (entry 327) added 2026-12-10 — Vaelmark had only mages, drakes, cannons and ships, and no ground troops. The Spire Guard are the Kindling War pikemen (967–970), disbanded under the Treaty of the Long Grove and raised again in get-ready Part 2 to screen the Arcane Cannon Corps. The Spotters ride charged war-discs (about six minutes of flight, because discs fly on the Humming Spire's grid) and spot for the batteries; their wands draw on the same stone. Cards in `starhaven-unit-wiki.html` under "Pikemen" and "Dragon Riders · Aerial Recon".

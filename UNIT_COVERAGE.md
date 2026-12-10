@@ -27,6 +27,7 @@ Sentinel Guards, Warden Infantry, Warden Archers, Woodborn Guardians, Stoneclaw 
 Fighting Camelknights, Karath Mammoths, War Elephants (50), Karath Desert Chariots, Karath War Camel, Sunfire Charger, Skeleton Infantry, Sable Bone Chariots, Preserved Dead Legions, Arch-Necromancer's Undead Guard, Undead War Horse, Sir Obinna Greyne, Ironpass Wall Guard, Ironpass Bolt Corps, Ironpass Gate Guard, Ironpass Siege Crew, Ironbolt Batteries, Varn Ashclaw, The Ironhold Guard, Grundhammer Forge Team, Ironframe Corps, Mournfang, The Ashveil Reapers, Petra's Ashen Vanguard, Red Bone Cavalry, Marika Goldspear, The Skyspear Valkyries, Windlance Cavalry, Varathos Giant Warriors, Varathos Stone-Throwers
 
 **The Eye Below the Roots (Greenveil, early autumn 1060)** — ✅ written 2026-12-09 (`the-eye-below-the-roots`). First appearances (all were listed for The Elderwood Arrives; they still go there): **Warden Infantry** (Cooper's Ramp), **Warden Archers** (ranked volley from the walkways), **Woodborn Guardians** (shield wall on the western treeline; Hemi Tawhai †), **War Bear Corps** (28 bears, covered the Guardians' pullback), **Rootcaller Shamans** (Anahí's nine braced the stairs, healed through the harness), **Root-Watcher Sylen**, **Dire Wolf Handler Corps** (messages and children over the rooftops). Also used: Sylvaine Duskroot and Duskfang, Fenrik, Grond, the Rootwatch, Silent Wardens (Cass Thorn), a Grey Rite Vigil Cell (shackle), the Mire-Eye (Nullborn, first use). Said why absent: Mosshorn Rhinos, Great Elk, Thornfang Cats (wrong ground), Forest Golems, Stoneclaw Brutes, RootFang (Greywood Sanctuary rotation), Ironmane Lancers (half posted to Saddlestone, rest behind a flooded road). Sentinel Guards kept on the tree line (one line); Feral Hunters at the Sanctuary; Moonveil Wardens and Silver Moon Elk Riders away east with Lyria.
+**The Coiled Tower (the deep Greywood, late autumn 1060)** — ✅ written 2026-12-10 (`the-coiled-tower`). A discovery story, no battle (user: "only discovering and some Void-related thing"). Used: the Thornbreakers (find the buried grey-root hedge; first watch), Silent Wardens (Cass Thorn), a Grey Rite Vigil Cell (Tanvir Sollen; ash test, the door), Ironmane Lancers (two message riders; the rest at Saddlestone), Grond, Duskfang, Kaalahi. Greenveil's Sanctuary units (Forest Golems, Stoneclaw Brutes, Feral Hunters, RootFang), Great Elk and Thornfang Cats still unused; they still go to The Elderwood Arrives.
 
 **The Wedding (Starhold)** ✅ written 2026-12-04 (`the-kings-wedding`): Warblade (the baraat), Kira's Household (dancing in the King's Road; Kira lifts Ifeoma, Haldor and the King), the Black Charge (1,440-lance arch), the Dawnguard, the Crown Shadows (Dome Gate watcher), the Starstone Guard and Bálint Orvecz (tower counts; cameo only, card stays a Dummy Legend), the Moonfang Pack and Sanguine Lancers (Ilyana's honour guard), Fenrik and Grond. Solo Legends: Caedran, Elyndra, Bramm, Ilyana, Torak, Zafir, Sylvaine Duskroot, Roland Ashguard, Oskari Talvela, Saga Rimvald, Vesna Kallio, Tharos Avarakai, Aruksha and Kaalahi, Lyss Anven, Barek Kade, Talon & Hex, Yami Holloway, Mirova (unseen). Skipped: Aranyak, Sarang, Shrinkhal (first contact still a planned arc), Old Hoarfrost (guards the pass).  
 Warblade, Kira's Household
@@ -112,6 +113,7 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | The Borrowed Shroud (C) | Burial grounds around Veilhold Keep | [Suggested] Same Veilhold chronicle |
 | The Widow Below (A) | Lower galleries, Thornwall Vaults (Guild-sealed A-rank zone under the D-rank vaults) | Not planned; a possible delving-leave #8 |
 | The Blue Hush (A) | Fog banks off the Windward Reaches | [Suggested] *The Elderwood Arrives* / the Windward Reaches story (spring 1061) |
+| Mudkite (C) | Mudflats of the Mist Mouth and the Saltreach shore, stormy days | [Suggested] B-roll in any Saltreach Causeway or Veilmarsh arc; cockle-pickers read the weather by them |
 
 ## 1c. Cards made 2026-11-28 → 12-03 that no story has used yet (checked 2026-12-04)
 
@@ -244,6 +246,16 @@ The seventeen Elderwood formations are awaiting their story debut in *The Elderw
 | Varathos | Basalt Causeway Blades | Infantry |
 | Varathos | The Hush-Keepers | Support |
 | Varathos | The Long Carry | Support |
+
+## 1g. Vaelmark ground, disc and support units (added 2026-12-10): none has appeared yet
+
+| Card | Kind / where | Arc |
+|---|---|---|
+| The Spire Guard — Vaelmark | Warded pikemen, 2,400, Captain Olumide Bankole; the Kindling War unit raised again | [Suggested] Get-ready Part 2: banners out of the cellar under the Humming Spire, recruits taken to the Long Grove stump, first drill screening the Arcane Cannon Corps |
+| Tower Crossbowmen — Vaelmark | Ward-breaker crossbowmen, 1,800 in nine tower companies, Captain Senait Tesfaye | [Suggested] Get-ready Part 2: first volley that breaks a practice ward on the Silver Arena; a recruit wastes a crystal bolt |
+| Spire Pioneers — Vaelmark | Battery engineers, 600, Pioneer-Master Isamu Sakamoto; the Hum Wagons | [Suggested] Get-ready Part 2: a road job that has to go round a Greenveil grove ("Ask the wood"); later, a raid on the Hum Wagons |
+| Hearthveil Field Healers — Vaelmark | Mage-healers, 240, Healer-Captain Losana Tuilagi, under Lucan Weir | [Suggested] Get-ready Part 2: first channel burn at a cannon trial; a stretcher team under the spotting post |
+| Spire Disc Spotters — Vaelmark | Disc-riding mages, 140, Flight-Captain Kaveh Rostami, trained by Saskia Updale | [Suggested] Get-ready Part 2: Wardball players recruited, first spotting trial with the Arcane Cannon Corps, "the long minute"; Kestrel Ashby turned away |
 
 ## 2. Unique units — the ones nobody else in the world has
 

@@ -67,6 +67,7 @@
 - **3rd Field Army — Heavy Spearmen** — 10,400 — Commander: Brek Tane
 - **Ironveil Spear Corps** — 15,000 — Commander: Drel Voss · Ironveil Spear Corps
 - **3rd Field Army — Pikemen** — 7,800 — Commander: Brek Tane
+- **The Spire Guard — Vaelmark** — 2,400 — Commander: Velkan Drake (Patron) · Captain Olumide Bankole
 - **4th Field Army — Halberdiers** — 5,000 (reserved) — Commander: Veyra Tal
 - **Ironveil Spear Corps — Halberdiers** — 10,000 — Commander: Drel Voss · Ironveil Spear Corps
 - **Fang Order** — unknown — Commander: Zareth Kull · Order Master: Cray
@@ -142,6 +143,7 @@
 - **Warden Archers** — 1,950 — Commander: Greenveil Defense Forces
 - **The Slingers** — 2,500 — Commander: Clea Halvorsen
 - **3rd Field Army — Crossbowmen** — 6,500 — Commander: Brek Tane
+- **Tower Crossbowmen — Vaelmark** — 1,800 — Commander: Velkan Drake (Patron) · Captain Senait Tesfaye
 - **4th Field Army — Heavy Crossbowmen** — 4,550 (reserved) — Commander: Veyra Tal
 - **Jade Crossbow Corps** — 6,250 — Commander: Distributed Pool (All Field Armies · Rhegar Thorne Allocation)
 - **Feral Hunters** — 345 — Commander: Thorin Blackroot
@@ -152,6 +154,7 @@
 - **Arcane Artillery Corps** — 1,875 — Commander: Velkan Drake · Arch-Battlemage Kai
 - **Ashen Battle Wardens** — unknown — Commander: Seraphine Mire · Commander Lena Crest
 - **Combat Healers** — unknown — Commander: Seraphine Mire
+- **Hearthveil Field Healers — Vaelmark** — 240 (60 mage-healers, 180 bearers and dressers) — Commander: Velkan Drake (Patron) · Healer-Captain Losana Tuilagi
 - **Mercy Riders** — 3,750 — Commander: Seraphine Mire · Sub-Unit
 - **Ashen Exorcists** — unknown — Commander: Seraphine Mire · Captain Tomás Rael
 - **The Grey Rite** — ~180 — Commander: Elysia Nocturne · Seraphine Mire
@@ -169,6 +172,7 @@
 ### Flying
 
 - **Ninth Sky Corps: Drake Riders** — 216 — Commander: Velkan Drake · Captain Sorin Vael
+- **Spire Disc Spotters — Vaelmark** — 140 riders — Commander: Velkan Drake (Patron) · Flight-Captain Kaveh Rostami
 - **Skywarden Corps** — 104 — Commander: Ren Dael · 1 Aerie Embedded per Field Army
 - **Stormriders** — 96 — Commander: Aurelia Vex
 - **Skyhammer** — 60 (16 escort griffins + 40 heavy drakes + 4 reserve) — Commander: Aurelia Vex Authorization
@@ -282,6 +286,7 @@
 - **Redtunnel Corps** — 400 — Commander: Veld Ashe · Sub-Unit · Commander Crex
 - **Ramhead — Battering Ram Division** — 6 rams — Commander: Sora Keld
 - **Shield Wall Engineers Corps** — 1,000 — Commander: Commander Calla Brennick
+- **Spire Pioneers — Vaelmark** — 600 — Commander: Velkan Drake (Patron) · Pioneer-Master Isamu Sakamoto
 
 ### Intelligence
 
