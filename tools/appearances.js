@@ -16,7 +16,7 @@ for (const f of fs.readdirSync('Lores/chapters').filter(f => /^Starhaven_Chapter
   texts.push({ key: 'Chapter ' + f.match(/\d+/)[0], label: 'Chapter ' + f.match(/\d+/)[0] + (t ? ' — ' + t : ''), text: strip(h) });
 }
 for (const m of wiki.matchAll(/body: ?`/g)) {
-  const pre = wiki.slice(Math.max(0, m.index - 3000), m.index);
+  const pre = wiki.slice(Math.max(0, m.index - 12000), m.index); // long tag lists push the id far back; the last id in range is this entry's
   const idM = [...pre.matchAll(/\bid: ?['"]([^'"]+)['"]/g)].pop();
   if (!idM) continue;
   const afterId = pre.slice(idM.index);
