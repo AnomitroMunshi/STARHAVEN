@@ -80,10 +80,10 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Borrak Stonecrown | character | 1 | when-the-thread-breaks |
 | Brak Graymaw | unit | 4 | rings-of-dorun-graymaw, brak-and-the-sixth-ring, the-silent-games, the-tied-moot |
 | Bram Ashford | character | 1 | the-lake-that-looks-back |
-| Bramm Calder | unit | 6 | the-factory-shot, forty-sails, the-short-night, the-kings-wedding, the-long-night, the-tied-moot |
+| Bramm Calder | unit | 7 | the-factory-shot, forty-sails, the-short-night, the-kings-wedding, the-long-night, ready-enough, the-tied-moot |
 | Brand Order | unit | 3 | the-long-winter, take-it-alive, the-night-ironpass-lost-its-walls |
 | Branna Holloway | character | 2 | the-last-count, the-night-ironpass-lost-its-walls |
-| Brek Stonefall | character | 15 | Chapter 4, Chapter 5, Chapter 6, Chapter 7, Chapter 8, two-at-once, ironpass-design, the-havenfire-roll, the-silent-games, the-winter-council, the-yard, the-kings-wedding, the-last-count, the-night-ironpass-lost-its-walls, two-walls |
+| Brek Stonefall | character | 16 | Chapter 4, Chapter 5, Chapter 6, Chapter 7, Chapter 8, two-at-once, ironpass-design, the-havenfire-roll, the-silent-games, the-winter-council, the-yard, the-kings-wedding, ready-enough, the-last-count, the-night-ironpass-lost-its-walls, two-walls |
 | Brek Tane | character | 15 | Chapter 7, the-long-gallop-war, siege-of-vaeldorum, the-long-winter, the-silent-games, the-crowns-shadow, the-fall-of-ashveil-hold, the-winter-council, still-here, the-yard, the-kings-wedding, ready-enough, the-last-count, the-night-ironpass-lost-its-walls, the-rookie-season |
 | Bren Oakshield | character | 1 | Chapter 9 |
 | Brex Ashpaw | character | 2 | when-the-thread-breaks, before-starhaven |
@@ -96,7 +96,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Brynhild Voss | character | 11 | Chapter 7, Chapter 8, Chapter 9, siege-of-vaeldorum, the-long-winter, the-unlicensed-party, the-crowns-shadow, take-it-alive, the-yard, the-kings-wedding, the-last-count |
 | Brynja Hollowmere | character | 3 | the-yard, walk-north, ready-enough |
 | Bull War Riders | unit | 2 | Chapter 9, when-the-thread-breaks |
-| Caedran Morveil | unit | 17 | first-ashen-passage-war, the-long-gallop-war, the-girl-at-the-gate, the-twilight-war, the-gate, the-aerune-depths, lowmere-again, the-long-winter, the-crowns-shadow, still-here, the-long-remembering, the-short-night, the-kings-wedding, the-long-night, before-starhaven, zharak-crossing, the-tied-moot |
+| Caedran Morveil | unit | 18 | first-ashen-passage-war, the-long-gallop-war, the-girl-at-the-gate, the-twilight-war, the-gate, the-aerune-depths, lowmere-again, the-long-winter, the-crowns-shadow, still-here, the-long-remembering, the-short-night, the-kings-wedding, the-long-night, ready-enough, before-starhaven, zharak-crossing, the-tied-moot |
 | Caelen Voss | character | 3 | first-ashen-passage-war, the-long-gallop-war, five-thrones-war |
 | Cain Drakhar | character | 27 | Chapter 7, Chapter 8, rings-of-dorun-graymaw, the-twelve, first-ashen-passage-war, the-ministers-picnic, cains-birthday, five-thrones-war, iron-sermon-campaign, naval-expansion-doctrine, iron-jaw-incident, the-duo-has-arrived, the-factory-shot, siege-of-vaeldorum, forty-sails, the-iron-star-open, starborns-world-tour, the-crowns-shadow, the-winter-council, the-yard, the-long-remembering, the-kings-wedding, walk-north, the-guns-that-stay-home, ready-enough, the-last-count, the-night-ironpass-lost-its-walls |
 | Calvan Eres | character | 1 | Chapter 8 |
@@ -128,12 +128,12 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Crex | character | 2 | siege-of-vaeldorum, the-tied-moot |
 | Crnovrat | character | 2 | the-long-night, the-man-in-the-captains-cabin |
 | Crown Reef Guard | unit | 1 | the-king-under-the-reef |
-| Csilla Baranyi | character | 2 | still-here, the-yard |
+| Csilla Baranyi | character | 3 | still-here, the-yard, ready-enough |
 | Cyren | character | 1 | Chapter 6 |
 | Cyrus Vexley | character | 10 | Chapter 7, Chapter 8, Chapter 9, naval-expansion-doctrine, southern-realms-contact, giants-of-varathos, the-tower-of-twenty, the-winter-council, the-kings-wedding, ready-enough |
 | Dace Merrow | character | 1 | the-crown-against-ottilie-pell |
 | Dael Ashe | character | 7 | Chapter 7, one-step-under-fire, the-winter-council, the-yard, the-short-night, one-level-a-year, ready-enough |
-| Dagny Strand | character | 2 | the-winter-council, the-night-ironpass-lost-its-walls |
+| Dagny Strand | character | 3 | the-winter-council, ready-enough, the-night-ironpass-lost-its-walls |
 | Dara Stenn | character | 1 | the-winter-council |
 | Darian Wolfe | character | 2 | Chapter 2, lowmere-again |
 | Darvin | character | 1 | Chapter 8 |
@@ -148,7 +148,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Dilnoza Vantreth | character | 1 | take-it-alive |
 | Dinara Nurlan | character | 1 | the-short-night |
 | Dobrava | character | 3 | the-short-night, the-kings-wedding, the-long-night |
-| Doran Ashe | character | 15 | Chapter 7, Chapter 8, march-of-the-north, first-ashen-passage-war, the-kneeling-titan, two-hours-on-the-left, five-thrones-war, ashen-throne-war, siege-of-vaeldorum, the-winter-council, the-yard, the-kings-wedding, the-last-count, the-night-ironpass-lost-its-walls, the-rookie-season |
+| Doran Ashe | character | 16 | Chapter 7, Chapter 8, march-of-the-north, first-ashen-passage-war, the-kneeling-titan, two-hours-on-the-left, five-thrones-war, ashen-throne-war, siege-of-vaeldorum, the-winter-council, the-yard, the-kings-wedding, ready-enough, the-last-count, the-night-ironpass-lost-its-walls, the-rookie-season |
 | Dorun Graymaw | character | 7 | Chapter 1, rings-of-dorun-graymaw, korr-vashs-talisman, brak-and-the-sixth-ring, the-long-remembering, before-starhaven, the-tied-moot |
 | Dragomira Halk | character | 1 | the-eleventh-letter |
 | Drakekin Pyromancers | unit | 2 | the-short-night, the-long-night |
@@ -180,7 +180,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Elina | character | 3 | the-long-gallop-war, two-banners, the-last-count |
 | Elira Voss | character | 5 | Chapter 1, Chapter 2, Chapter 7, what-elira-kept, the-kings-wedding |
 | Elowen Sunspire | unit | 1 | unicorn-in-the-dark |
-| Elyndra Valeheart | unit | 15 | first-ashen-passage-war, the-long-gallop-war, the-twilight-war, the-grove, the-aerune-depths, lowmere-again, the-long-winter, the-crowns-shadow, still-here, the-long-remembering, the-short-night, the-kings-wedding, the-long-night, zharak-crossing, the-tied-moot |
+| Elyndra Valeheart | unit | 16 | first-ashen-passage-war, the-long-gallop-war, the-twilight-war, the-grove, the-aerune-depths, lowmere-again, the-long-winter, the-crowns-shadow, still-here, the-long-remembering, the-short-night, the-kings-wedding, the-long-night, ready-enough, zharak-crossing, the-tied-moot |
 | Elysia Nocturne | character | 23 | Chapter 7, Chapter 8, war-at-the-wardspan, first-ashen-passage-war, the-song-elysia-forgot, five-thrones-war, the-aerune-depths, torak-void-immersion, thornwall-void-event, siege-of-vaeldorum, the-long-winter, the-iron-star-open, the-coinmasters-heist, the-tower-of-twenty, the-crowns-shadow, take-it-alive, the-winter-council, the-yard, the-long-remembering, the-kings-wedding, the-man-in-the-captains-cabin, the-last-count, the-night-ironpass-lost-its-walls |
 | Emeka Fenhallow | character | 3 | still-here, the-last-count, the-night-ironpass-lost-its-walls |
 | Emir Zahid al-Morad | character | 1 | the-crowns-shadow |
@@ -203,7 +203,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Finn Ashby | character | 1 | the-dark-mile |
 | Flamewarden Riasa Tem | character | 2 | the-short-night, the-long-night |
 | Florencia Dathorin | character | 1 | the-last-fare |
-| Folarin Adeyemi | character | 2 | still-here, the-yard |
+| Folarin Adeyemi | character | 3 | still-here, the-yard, ready-enough |
 | Forest Golems | unit | 2 | siege-of-vaeldorum, the-eye-below-the-roots |
 | Fosho Tanachi | character | 1 | the-short-night |
 | Fyodor Lazarev | character | 7 | the-yard, what-the-road-found, the-long-night, the-man-in-the-captains-cabin, the-well-at-quillby-cross, the-guns-that-stay-home, ready-enough |
@@ -231,7 +231,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Grusha Venk | character | 1 | the-crowns-shadow |
 | Gulnaz Tursunova | character | 2 | walk-north, ready-enough |
 | Gwenllian Pryce | character | 1 | the-yard |
-| Ha-eun Seo | character | 2 | still-here, the-yard |
+| Ha-eun Seo | character | 3 | still-here, the-yard, ready-enough |
 | Hakan | character | 2 | the-coiled-tower, the-eye-below-the-roots |
 | Halbrecht Veyne | character | 2 | Chapter 1, before-starhaven |
 | Haldor | character | 8 | the-fall-of-ashveil-hold, the-winter-council, still-here, the-yard, the-long-remembering, the-kings-wedding, ready-enough, the-last-count |
@@ -287,7 +287,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Ironpass Gate Guard | unit | 1 | the-night-ironpass-lost-its-walls |
 | Ironpass Siege Crew | unit | 1 | the-night-ironpass-lost-its-walls |
 | Ironpass Wall Guard | unit | 1 | the-night-ironpass-lost-its-walls |
-| Ironwall | unit | 14 | the-twilight-war, five-thrones-war, ironbreaker-incident, lowmere-again, siege-of-vaeldorum, the-long-winter, the-silent-games, the-tower-of-twenty, the-crowns-shadow, the-winter-council, the-yard, the-man-who-mended-fences, the-last-count, the-night-ironpass-lost-its-walls |
+| Ironwall | unit | 15 | the-twilight-war, five-thrones-war, ironbreaker-incident, lowmere-again, siege-of-vaeldorum, the-long-winter, the-silent-games, the-tower-of-twenty, the-crowns-shadow, the-winter-council, the-yard, ready-enough, the-man-who-mended-fences, the-last-count, the-night-ironpass-lost-its-walls |
 | Isaura Delvane | character | 1 | the-kings-wedding |
 | Iscara Moltren | character | 1 | the-last-fare |
 | Ishaan Rao | character | 1 | the-tower-of-twenty |
@@ -320,7 +320,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Kasimir Lenhart | character | 1 | the-short-night |
 | Kaszrek | character | 2 | Chapter 9, when-the-thread-breaks |
 | Kaveri | character | 2 | the-shadow-court, the-winter-council |
-| Kavin Selvaraj | character | 2 | still-here, the-yard |
+| Kavin Selvaraj | character | 3 | still-here, the-yard, ready-enough |
 | Kazra Tidewall | character | 3 | forty-sails, the-iron-star-open, the-yard |
 | Kessel | character | 1 | the-long-night |
 | Keth | character | 1 | forty-sails |
@@ -330,6 +330,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Kira | character | 11 | Chapter 7, kira-lantern-legend, ashen-throne-war, giants-of-varathos, the-iron-star-open, starborns-world-tour, the-heart-of-renzport, the-silent-games, the-crowns-shadow, the-kings-wedding, zharak-crossing |
 | Kira Null | character | 1 | Chapter 7 |
 | Kira's Household | unit | 1 | the-kings-wedding |
+| Kiyu Otari | unit | 1 | ready-enough |
 | Koa Ashcord | unit | 1 | the-kings-wedding |
 | Kofi Tapp | character | 1 | rumours-on-the-boards |
 | Koren Ashveil | character | 1 | the-winter-council |
@@ -690,7 +691,7 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 | Varek Sond | character | 5 | the-ministers-picnic, worker-rights-compact, the-crown-against-ottilie-pell, the-tower-of-twenty, the-crowns-shadow |
 | Varg Ironfrost | character | 2 | war-at-the-wardspan, the-long-winter |
 | Varik Stonevein | character | 1 | Chapter 1 |
-| Varn Ashclaw | unit | 3 | the-winter-council, the-man-who-mended-fences, the-night-ironpass-lost-its-walls |
+| Varn Ashclaw | unit | 4 | the-winter-council, ready-enough, the-man-who-mended-fences, the-night-ironpass-lost-its-walls |
 | Vashara of the Second Death | character | 2 | first-ashen-passage-war, the-twilight-war |
 | Veil Hunters | unit | 2 | the-long-winter, take-it-alive |
 | Veil Seers | unit | 2 | the-long-winter, take-it-alive |
@@ -1618,9 +1619,9 @@ Relationships live on the cards (main wiki `relationships:`), not here.
 **Units (18):** Sentinel Guards, Warden Infantry, Woodborn Guardians, Stoneclaw Brutes, Moonveil Wardens, Warden Archers, Feral Hunters, Ironmane Lancers, Silver Moon Elk Riders, Forest Golems, The Grey Rite, Sylvaine Duskroot, Root-Watcher Sylen, Fenrik, Rootcaller Shamans, Grond, Silver Moon Elk, War Bear
 
 ### Ready Enough (Year 1060) · `ready-enough`
-**Characters (67):** Akosua Boateng, Anouk Verbeek, Biret Gaup, Bora Ironshield, Brek Tane, Brunna Coldiron, Brynja Hollowmere, Cain Drakhar, Colonel Dessa Marrow, Cren Voss, Cyrus Vexley, Dael Ashe, Daven Holt, Dawa Tamang, Dessa Marrow, Duarte Seabra, Dunmar Underlow, Fyodor Lazarev, Gerd, Gulnaz Tursunova, Haldor Rock, Hob Fennick, Hrafnkel the Bolted, Hyun-woo Baek, Iva Renn, Jorgen Skarde, Jurgis Valaitis, Kael Varric, Kai, Levan Beridze, Lyria Valen, Mahsa Karimi, Marcus Ironmane, Mirela Doroftei, Nizar al-Jabri, Nyx Ravel, Olla Marsh, Ottavio Brusca, Rado Andriamanana, Rania Drenn, Rayden Cale, Renzo Fal, Rhegar, Rhegar Thorne, Rosa Huaman, Rudra Vanar, Selim Aydın, Senior Colonel Gerd, Senna Ash, Seraphine Mire, Seydou Touré, Stavros Kallis, Tafsut Ameziane, Thabo Molefe, Third Field Army, Thorin Blackroot, Ugo Ferrante, Uzma Qureshi, Vytautas Kazlauskas, Wairimu Kagwe, Wulan Santoso, Xochitl Ibarra, Zainab Okafor, Zareth Kull, Haldor, Eastlamp, Dunewatch
+**Characters (74):** Akosua Boateng, Anouk Verbeek, Biret Gaup, Bora Ironshield, Brek Stonefall, Brek Tane, Brunna Coldiron, Brynja Hollowmere, Cain Drakhar, Colonel Dessa Marrow, Cren Voss, Csilla Baranyi, Cyrus Vexley, Dael Ashe, Daven Holt, Dawa Tamang, Dessa Marrow, Doran Ashe, Duarte Seabra, Dunmar Underlow, Folarin Adeyemi, Fyodor Lazarev, Gerd, Gulnaz Tursunova, Ha-eun Seo, Haldor Rock, Hob Fennick, Hrafnkel the Bolted, Hyun-woo Baek, Iva Renn, Jorgen Skarde, Jurgis Valaitis, Kael Varric, Kai, Kavin Selvaraj, Levan Beridze, Lyria Valen, Mahsa Karimi, Marcus Ironmane, Mirela Doroftei, Nizar al-Jabri, Nyx Ravel, Olla Marsh, Ottavio Brusca, Rado Andriamanana, Rania Drenn, Rayden Cale, Renzo Fal, Rhegar, Rhegar Thorne, Rosa Huaman, Rudra Vanar, Selim Aydın, Senior Colonel Gerd, Senna Ash, Seraphine Mire, Seydou Touré, Stavros Kallis, Tafsut Ameziane, Thabo Molefe, Third Field Army, Thorin Blackroot, Ugo Ferrante, Uzma Qureshi, Vytautas Kazlauskas, Wairimu Kagwe, Wulan Santoso, Xochitl Ibarra, Zainab Okafor, Zareth Kull, Dagny Strand, Haldor, Eastlamp, Dunewatch
 
-**Units (17):** The Dawnguard, Southern Slingers, Fighting Camelknights, Ironmane Lancers, The Grasswatch, The Lampriders, Void Hounds, The Grey Rite, Aranyak, Sarang, Rootcaller Shamans, Stonethrow Corps, Mirelock Cannons, The Wrought, Iron Tide, The Pale Dust Company, Grond
+**Units (23):** Ironwall, The Dawnguard, Southern Slingers, Fighting Camelknights, Ironmane Lancers, The Grasswatch, The Lampriders, Void Hounds, The Grey Rite, Caedran Morveil, Elyndra Valeheart, Bramm Calder, Aranyak, Sarang, Rootcaller Shamans, Stonethrow Corps, Mirelock Cannons, The Wrought, Varn Ashclaw, Kiyu Otari, Iron Tide, The Pale Dust Company, Grond
 
 ### The Kindling War (Years 967–970) · `the-kindling-war`
 **Characters (11):** Dena Veil, Eulalie Anstey, Ilario Vantelle, Oduya Bramblehand, Sabine Orlo, Senna Ash, Sylen, Thorin Blackroot, Tuuli Veil, Velkan Drake, Yara Mossenwild
