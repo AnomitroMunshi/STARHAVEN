@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-950 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+955 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -32,6 +32,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Andres Dimaculangan | card: Commander |
 | Anjali Bhatt | card: Known Names |
 | Ankush the Goad | card: Known Enemies |
+| Anouk Verbeek | card: Known Names |
 | Anselmo Pardal | card: Guild & Citizens |
 | Ansgar Ruud | card: Commander, unit commander |
 | Anwen Tull | card: Guild & Citizens |
@@ -79,6 +80,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Berrit Ovenhall | card: Guild & Citizens, Atlas keeper |
 | Bertil Greyhelm | card: Guild & Citizens, Atlas keeper |
 | Bezil Sixfinger | card: Guild & Citizens, Atlas keeper |
+| Biret Gaup | card: Known Names |
 | Bjarni Redcrest | card: Allied Nations |
 | Bjorn Axeholt | card: Guild & Citizens, Atlas keeper |
 | Blackfang Clan | unit commander |
@@ -182,6 +184,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Darmek Zulqadin | card: Dummy Legends |
 | Darvin | card: Guild & Citizens |
 | Daven Holt | card: Commander, unit commander |
+| Dawa Tamang | card: Known Names |
 | Dawncliff Garrison | unit commander |
 | Dawnsteel Attachment | unit commander |
 | Day-to-Day: Cova Drell | unit commander |
@@ -215,6 +218,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Drevak | card: Known Enemies |
 | Drogar Stonefang | card: Tribes & Clans, unit commander |
 | Drokha Bloodtusk | card: Tribes & Clans, unit commander |
+| Duarte Seabra | card: Known Names |
 | Dunmar Underlow | card: Guild & Citizens |
 | Duo Contract | unit commander |
 | Durak Stonemark | card: Allied Nations |
@@ -405,7 +409,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Jebe the Sky-Piercer | card: Dummy Legends ⚠ shared first name |
 | Jeren Cren | card: Court & Scholars, Atlas keeper |
 | Joon-ho Park | card: Commander |
-| Jorgen Skarde | card: Dummy Legends |
+| Jorgen Skarde | card: Known Names |
 | Jorveth Braveth | card: Dummy Legends |
 | Jory Swiftoar | card: Guild & Citizens, Atlas keeper |
 | Josefa Reyne | card: Guild & Citizens, Atlas keeper |
@@ -727,7 +731,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Sela Ashbark | card: Mercenaries & Legends ⚠ shared first name |
 | Sela Ironbone | unit commander ⚠ shared first name |
 | Selene Voss | card: Early Years |
-| Selim Aydın | card: Dummy Legends |
+| Selim Aydın | card: Known Names |
 | Selin Aurth | card: Court & Scholars |
 | Selka Rennet | card: Commander |
 | Senait Tesfaye | card: Commander, unit commander |
@@ -773,7 +777,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Starhaven Crown — Directly Attached to Rayden Cale | unit commander ⚠ shared first name |
 | Starhaven Crown — Independent Royal Overwatch | unit commander ⚠ shared first name |
 | Starhaven Siege Command | unit commander ⚠ shared first name |
-| Stavros Kallis | card: Dummy Legends |
+| Stavros Kallis | card: Known Names |
 | Sten Coldhearth | card: Guild & Citizens, Atlas keeper |
 | Stojan Radović | card: Commander |
 | Stonemark Holds | unit commander |
@@ -791,6 +795,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Sylwen Vorrath | card: Guild & Citizens, Atlas keeper |
 | Syra Mael | card: Commander |
 | Taavi Saar | card: Commander |
+| Tafsut Ameziane | card: Known Names |
 | Takko Frostwick | card: Guild & Citizens |
 | Talia Merrow | card: Court & Scholars |
 | Tallis Greymeadow | card: Guild & Citizens, Atlas keeper |
@@ -1089,3 +1094,5 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Durjaya †, Pallavi, Tejas | Baboon Vanari duellist of the Thunder Steps watch, died holding the Grandfather's knee; Kodandin girl (9) who holds Kai's candle-flame; her brother (15), lightning rite in the Storm Galleries (Walk North, 1060) |
 | The Long Drop, the north face way, the keeper's mark | The chasm in the Storm Galleries (Sarang's bridge); the Pale's way in (closed by Brynja's rockfall); the hooked mark someone scratched at each fork (Walk North, 1060) |
 | Dumisani Khoza, Kaito Morishita, Bolat Seitkali, Siosaia Havili, Tupac Ochoa, Rahel Gebremedhin, Kahurangi Ruatapu | Rank-and-file on the Compendium Honour Roll, late autumn 1060 (1st Heavy Spearmen; 4th Heavy Crossbowmen; Ironmane Lancers with the Fifth; Tide Engineers; 2nd Light Infantry scout; 3rd Field Army surgeon; Fifth medic) |
+| Kjell Grue †, Hodan Elmi † | Ironpass Wall Guard dwarf (104) who died covering Anouk Verbeek at the first Wall Sweeper trial; Sandwake Rider killed by the Dune Mother's young at Dunewatch (Ready Enough, 1060) |
+| The second workshop, the false bell, the rope town | Forgehaven's second tank shed (Duarte Seabra); the tunnel bell rung from below to lure crews; Olla Marsh's full-size rope-and-lath model of the outer ring at Eastlamp (Ready Enough) |

@@ -35,7 +35,7 @@ Warblade, Kira's Household
 **1060 — Khulan's raid on the harvest (the Kessrin Marches)**  
 Ironmane Charger, Ironmane Endurance Warhorse, Windrunner, Velhold Grassland Horse, Recurve Company of the Third, Starhaven Mammoth Corps, Starhaven War Elephant Corps, War Mammoth, War Elephant, The Requiem Wardens, Drakekin Pyromancers, Bowmen of the Last Hollow, The Doomcleavers, Hammerguard — Cinderhand, The Forgepact Battery, Koa Ashcord, Maren Coldhand, The Grasswatch (new 2026-12-01; first raised in the get-ready arc)
 
-**Get-ready Part 2 (autumn 1060 → winter 1060–61), new artillery (user, 2026-12-03):** Wall Sweeper Battery (first trials on Ironpass's second ring against the daily climbers, Rania Drenn; standard issue at every fort later), Mirelock Cannons (Forgepact, Colonel Dessa Marrow, two trial guns at Eastlamp; cover a withdrawal at the winter rehearsal, pairs with Haldor's "Open!" doors).
+**Get-ready Part 2 (autumn 1060 → winter 1060–61), new artillery (user, 2026-12-03)** — ✅ written 2026-12-11 as *Ready Enough* (`ready-enough`); both used as planned: Wall Sweeper Battery (first trials on Ironpass's second ring against the daily climbers, Rania Drenn; standard issue at every fort later), Mirelock Cannons (Forgepact, Colonel Dessa Marrow, two trial guns at Eastlamp; cover a withdrawal at the winter rehearsal, pairs with Haldor's "Open!" doors).
 
 **The get-ready arc (winter 1059 → winter 1060–61, two parts)** — new cavalry first raised (vault §0c2). Part one ✅ written 2026-12-01 (`the-yard`): the Lampriders, Grasswatch, Sandwake Riders, Tideguard, Gold Quay Guard, Forgehaven Coastal Watch and Saltreach Garrison now appear; the 5th Field Army only as Fyodor Lazarev's first companies at Sugarbrook (its units get their scenes in part two and Khulan's raid).  
 The Grasswatch, The Sandwake Riders (Camel-Master Nizar al-Jabri on loan from Karath), The Lampriders; harbour defence (new 2026-12-01): The Tideguard, The Gold Quay Guard, Forgehaven Coastal Watch, The Saltreach Garrison (the Tideguard and the Gold Quay Guard also fit the Karvossan War, the Saltreach Garrison already fought in Forty Sails); the 5th Field Army is ordered and starts forming (new 2026-12-01): 5th Field Army — Heavy Infantry, Medium Infantry, Light Infantry, Spearmen, Crossbowmen, Archers, Heavy Lancers, Light Cavalry, Bolt Carts, Bombard Battery, The Southern Frontier Guard, Thunderlock Gunners, Mage Company, Field Healers, The Last Fare (from late summer 1060, at Saddlestone), its special units The Pale Dust Company (Voidbane, Veilmarsh) and The Snare Battery (bolas and nets, Khulan's raid), and its special forces The Cairn Riders (see the raid coming) and The Low Tide Company (a Southern Continent landing). Edda Rensh — Dawnplate Guard comes with her in spring 1061; all of them fight in Khulan's raid
@@ -99,7 +99,7 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Dune Kite (B) | Singing Dunes | With the Dune Kite Riders |
 | The Drowned Warden (B, zone boss) | Hulk in the Fog | ✅ The Man in the Captain's Cabin (relieved 1060) |
 | The Glass Echo (A, zone boss) | Unwritten Archive, fifth-level side gallery | ✅ One Level a Year (cracked 1060) |
-| Dune Mother (A, field boss) | Deep Singing Dunes | [Suggested] A Sandwake Riders story while the dunes fort is built (get-ready Part 2) |
+| Dune Mother (A, field boss) | Deep Singing Dunes | ✅ *Ready Enough* (1060–61): raids Dunewatch in a sandstorm, killed at dawn |
 | Old Stalker (A, field boss) | Deep Veilmarsh | [Suggested] A Veilhold patrol chronicle (Southern Frontier Guard) |
 | Bone Bull (A, field boss) | The Bone Reach | [Suggested] *The Ice Carts* if the road goes north; else not planned |
 | The Bristle King (B, field boss) | Velmora north-east hills | [Suggested] A Picket Scouts chronicle (the stormglass glow) |
@@ -108,7 +108,7 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Chainwake (S) | The Bone Reach | [Suggested] *Eleven Weeks*, heard and seen only (chain echoes in a storm), no fight |
 | Sootwake (B) | Abandoned watchfires, the Void Front | [Suggested] *Take Back the Outer Ring* (spring 1061) |
 | The Bell Reaper (A) | Ashveil Hold bell tower | [Suggested] *Take Back the Walls* (row 14b, 1061–62) |
-| The Cisternback (B) | Zharak Reach ravines | [Suggested] Get-ready Part 2, the dunes fort and the Karath camels (with Dune Mother) |
+| The Cisternback (B) | Zharak Reach ravines | ✅ *Ready Enough* (1060–61) (tracks only, two lines at the new cistern); a real visit later at Dunewatch |
 | The Last Ferrier (C) | Veilmarsh ferry crossings | [Suggested] A free-standing Veilhold / Southern Frontier Guard chronicle (with Old Stalker) |
 | The Borrowed Shroud (C) | Burial grounds around Veilhold Keep | [Suggested] Same Veilhold chronicle |
 | The Widow Below (A) | Lower galleries, Thornwall Vaults (Guild-sealed A-rank zone under the D-rank vaults) | Not planned; a possible delving-leave #8 |
@@ -124,17 +124,17 @@ Every other card made in those days has already appeared (APPEARANCES.md) or is 
 | Aranyak | Vanari Solo Legend, Kneeling Titan, Thunder Steps | ✅ *Walk North* (1060) |
 | Sarang | Vanari Solo Legend, Storm Galleries guide | ✅ *Walk North* (1060) |
 | Shrinkhal | Vanari Solo Legend, the Chained Warrior | Rumour only in *Walk North* (the children's game, Aranyak, Rudra's message); Take Back the Outer Ring (spring 1061), where he holds the third Titan (vault §0f) |
-| Graveplate Orcs | Nullborn, breach defence (ex-orc gate guards) | Take Back the Outer Ring: they hold the breach |
+| Graveplate Orcs | Nullborn, breach defence (ex-orc gate guards) | Cameo in ✅ *Ready Enough* (1060–61) (throw ladders up at the Wall Sweeper trial); Take Back the Outer Ring: they hold the breach |
 | Sumpkin Lamplifters | Nullborn ratfolk, drain wards from culverts | Take Back the Outer Ring, underground phase (the tunnel bells) |
 | Northern Slingers | 2nd Field Army, first-strike slingers | The Rout She Walked Out Of (2nd/4th Army) |
-| Southern Slingers | 5th Field Army, Saddlestone | Get-ready Part 2; Khulan's Raid |
-| Jorgen Skarde · Selim Aydın · Stavros Kallis | Dummy Legends | Get-ready Part 2 (vault §0s, user 2026-12-02) |
-| Akosua Boateng | Grass-Captain, the Grasswatch | Get-ready Part 2; Khulan's Raid |
-| Jurgis Valaitis | Sand-Captain, Sandwake Riders, the dunes fort | Get-ready Part 2; the Zharak-front arc with Bahadur |
+| Southern Slingers | 5th Field Army, Saddlestone | ✅ *Ready Enough* (1060–61) (the Fifth's first drill); Khulan's Raid |
+| Jorgen Skarde · Selim Aydın · Stavros Kallis | Graduated to Known Names | ✅ *Ready Enough* (1060–61) |
+| Akosua Boateng | Grass-Captain, the Grasswatch | ✅ *Ready Enough* (1060–61) (plays the Kessrin at the Fifth's drill); Khulan's Raid |
+| Jurgis Valaitis | Sand-Captain, Sandwake Riders, Dunewatch | ✅ *Ready Enough* (1060–61) (kills the Dune Mother); the Zharak-front arc with Bahadur |
 | Enkhjin Batsaikhan | Captain, the Cairn Riders | Khulan's Raid (they see it coming) |
-| Uzma Qureshi | Captain, the Pale Dust Company | Get-ready Part 2 (Voidbane, Veilmarsh) |
-| Hyun-woo Baek · Ugo Ferrante · Xochitl Ibarra | 5th Field Army lancers, mages, healers | Get-ready Part 2; Khulan's Raid |
-| Wulan Santoso | Sunwatch Aerie, Skywarden Corps (5th) | Get-ready Part 2; Khulan's Raid |
+| Uzma Qureshi | Captain, the Pale Dust Company | ✅ *Ready Enough* (1060–61) (52 pots to Ironpass); a Veilmarsh patrol later |
+| Hyun-woo Baek · Ugo Ferrante · Xochitl Ibarra | 5th Field Army lancers, mages, healers | ✅ *Ready Enough* (1060–61) (the Fifth's first drill); Khulan's Raid |
+| Wulan Santoso | Sunwatch Aerie, Skywarden Corps (5th) | ✅ *Ready Enough* (1060–61) (lights the beacon from the air); Khulan's Raid |
 | Ofa Taufa | Captain, the Low Tide Company | The Silver Isle War (a Southern Continent landing) |
 | Bellthroat (A, bestiary) | Lumenfield frontier watchtowers | Bálint Orvecz's backstory (20 years hunting them) |
 | Gallhorn (C, bestiary) | Greenveil marshes | The Elderwood Arrives (Walk North starts at Frosthold, not Greenveil) |
@@ -372,7 +372,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | The Sanguine Lancers | 3 | The Twilight War; Starborn's World Tour; The Short Night |
 | The Undying Colors | 3 | Lowmere, Again; The Siege of Vael'Dorum; When the Thread Breaks (origin told) |
 | Apothecary Corps | 2 | The Unicorn in the Dark; Lowmere, Again |
-| Titanbreaker Crews | 3 | The Winter Council (ordered); The Yard (first drills fail, Rayden plays the Titan, pinned four seconds); Walk North (Kai brings back the Vanari way: cut, count, shot; line teams); half-ready test at the outer-ring retake, spring 1061 |
+| Titanbreaker Crews | 4 | The Winter Council (ordered); The Yard (first drills fail, Rayden plays the Titan, pinned four seconds); Walk North (Kai brings back the Vanari way: cut, count, shot; line teams); half-ready test at the outer-ring retake, spring 1061; Ready Enough (cut, count, shot at the Eastlamp rehearsal; the King rides the dummy) |
 | The Fort Titan Battery | 1 | The Winter Council (as "the fort battery"; first fired at the outer-ring retake, spring 1061) |
 | Stonemark Bulwark | 1 | The Silent Games |
 | The Oath-Axes | 2 | Lowmere, Again; The Short Night |
@@ -442,3 +442,13 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 **Delving leave (autumn 1060), One Level a Year** — ✅ written 2026-12-05 (`one-level-a-year`). Captains: Mahsa Karimi (Third's Battlemage Company), Ugo Ferrante (Fifth's Mage Company), Wen Jie Lau (Runebreakers). New card: Hasini Perera (Court & Scholars; civilian, no skills pass).
 
 **The Last Fare (late summer 1060)** — ✅ written 2026-12-06 (`the-last-fare`). Used: all five Last Fare cards (graduated to Mercenaries & Legends), Iva Renn, Picket Scouts (Thread-Runners relay, no-engagement rule), Andres Dimaculangan's Silver Swan South Detachment (arrives late), Grass Wolf (bestiary). New card: Hob Fennick (image to make). Not used: Ligaya Brightladle (see row above).
+
+**Ready Enough (autumn 1060 → winter 1060–61, get-ready Part 2)** — ✅ written 2026-12-11 (`ready-enough`). Used: Titanbreaker Crews (cut, count, shot; line teams), Wall Sweeper Battery (first live trial), Mirelock Cannons (rehearsal withdrawal), the Forgepact Battery, Iron Tide (second workshop: 2 carriers, 3 engineer tanks), the Wrought (Rhegar's proxy), Void Hounds (Ironpass contract), Void Breakers (11 trained by Gulnaz; 2 at Dunewatch), Holy Knights — Relic Wardens, Ironpass Wall Guard, Ironpass Bolt Corps, Ironpass Siege Crew, the Floor Watch (root-listeners), Brek Tane — Elite Infantry Guard, the Third's heavy infantry, pikes and battlemage company, the Dawnguard (play the Nullborn), the Lampriders (out on the border, why they miss it), the Grasswatch, 5th Field Army Heavy Lancers / Spearmen / Mage Company / Field Healers, Southern Slingers, Skywarden Corps (Sunwatch Aerie), the Pale Dust Company, the Sandwake Riders and Nizar's Fighting Camelknights. Enemies: the daily climbers, Graveplate Orcs (cameo), a young Void Burrower, Hrafnkel's count (heard), the Signal Keepers, the third Titan's rider (seen), the false bells (Mother Chittra unnamed), the Dune Mother, Cisternback tracks.
+
+| New card (Ready Enough) | Kind / where | Arc |
+|---|---|---|
+| Biret Gaup | Wildblood root-warden, Eastlamp Floor Watch | [Suggested] Take Back the Outer Ring, underground phase (the root-listeners hear the real digging); The Elderwood Arrives (Greenveil) |
+| Anouk Verbeek | Wall Sweeper gun-captain, Ironpass | [Suggested] Take Back the Outer Ring (the Wall Sweepers cover the day assault from the second ring) |
+| Dawa Tamang | Void Hound, Ironpass counter-tunnels | [Suggested] Take Back the Outer Ring, underground phase (back from his broken arm; hunts Mother Chittra's tunnels) |
+| Tafsut Ameziane | Mage-healer, Dunewatch | [Suggested] The cistern's secret / the Zharak war (1062) out of Dunewatch |
+| Duarte Seabra | Crew-chief, second tank workshop, Forgehaven | [Suggested] Take Back the Outer Ring (the carriers' and engineer tanks' debut in the field); after Cyrus's fall |
