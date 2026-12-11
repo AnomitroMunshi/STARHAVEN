@@ -1,7 +1,6 @@
 STARHAVEN — CHARACTER PORTRAIT PROMPTS (for ChatGPT image generation)
 ========================================================================
 
-Still to generate: 10 (5 Vaelmark units + 5 Vaelmark commanders, at the end)
 
 HOW TO USE
 - Size: 1024 x 1536 pixels, vertical 2:3 (same as the existing portraits). Ask ChatGPT for a tall portrait image (1024x1536).
@@ -42,10 +41,4 @@ You are painting character portraits for a dark-fantasy kingdom called Starhaven
 7. Show the "Magic:" line as a small, subtle glow or effect, and the "Setting:" line as a softly blurred background.
 8. No text, letters, logos, watermarks, borders or frames in the image.
 
-########################################################################
-## ALLIED UNITS (49) AND SOLO LEGENDS (2)
-## Unit images go in unitImages/. Solo Legend portraits go in starhaven_chars_image/.
-## Use the dimensions specified in each prompt.
-## Elderwood units are ready but not used in a chronicle until The Elderwood Arrives (spring 1061).
-########################################################################
 

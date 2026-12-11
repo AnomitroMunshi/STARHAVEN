@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-948 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+950 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -305,6 +305,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Grub Tallow | card: Guild & Citizens |
 | Grukka Saltbargain | card: Guild & Citizens, Atlas keeper |
 | Grusha Venk | Atlas keeper |
+| Gulnaz Tursunova | card: Known Names |
 | Gunnar Tuskwell | card: Guild & Citizens, Atlas keeper |
 | Gurn Bramblefist | card: Tribes & Clans, unit commander |
 | Gwenllian Pryce | card: Known Names |
@@ -816,6 +817,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Teshara Zynthera | card: Dummy Legends |
 | Tessa Skarne | card: Mercenaries & Legends, Atlas keeper |
 | Tessara Flint | card: Mercenaries & Legends, Atlas keeper |
+| Thabo Molefe | card: Known Names |
 | Thamorin Rethvane | card: Dummy Legends |
 | Thandiwe Ngcobo | card: Commander |
 | Thane Langford | card: Dummy Legends |
@@ -1084,3 +1086,6 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | The North Junction, the Southern Junction, the Northern / Eastern / Coast / Western / Frontier / Southern Line, the north cross-line | Kingdom plan rail layer and grand junctions (2026-12-11) |
 | The Havenfire Road, the Coalition Road, the Arcanum Road, the Frosthold Road, the Strait Road, the Gilded Way, the Post Road, the Anvil Road, the Grain Road, the Remount Road, the Plough Road, the Mistward Road, the Causeway Road, the Orchard Road, the Mulberry Road | Kingdom plan road names (2026-12-11, vault §0y) |
 | Dunewatch | The dunes fort's name (user, 2026-12-11); Atlas fort at (258,358), home of the Sandwake Riders |
+| Durjaya †, Pallavi, Tejas | Baboon Vanari duellist of the Thunder Steps watch, died holding the Grandfather's knee; Kodandin girl (9) who holds Kai's candle-flame; her brother (15), lightning rite in the Storm Galleries (Walk North, 1060) |
+| The Long Drop, the north face way, the keeper's mark | The chasm in the Storm Galleries (Sarang's bridge); the Pale's way in (closed by Brynja's rockfall); the hooked mark someone scratched at each fork (Walk North, 1060) |
+| Dumisani Khoza, Kaito Morishita, Bolat Seitkali, Siosaia Havili, Tupac Ochoa, Rahel Gebremedhin, Kahurangi Ruatapu | Rank-and-file on the Compendium Honour Roll, late autumn 1060 (1st Heavy Spearmen; 4th Heavy Crossbowmen; Ironmane Lancers with the Fifth; Tide Engineers; 2nd Light Infantry scout; 3rd Field Army surgeon; Fifth medic) |

@@ -62,7 +62,7 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Tuskhorn Banner-Hosts | Nullborn half-corrupted boar-kin | Take Back the Outer Ring (spring 1061) |
 | Hrafnkel the Bolted | Nullborn field commander, castellan of the outer ring | Take Back the Outer Ring (boss) |
 | Mother Chittra | Nullborn field commander, tunnels | Take Back the Outer Ring, underground phase |
-| Ankush the Goad | Nullborn field commander, Titan handler (Vanari) | Walk North (hinted); Take Back the Outer Ring vs Shrinkhal |
+| Ankush the Goad | Nullborn field commander, Titan handler (Vanari) | ✅ Walk North (hinted: hooked keeper's marks, the empty seat, a hooked staff seen on the third Titan's neck); Take Back the Outer Ring vs Shrinkhal |
 | Asena the Kennel-Mother | Nullborn field commander, beast-master | Take Back the Outer Ring (night before the assault); later war arcs |
 | Farrokh the Reckoner | Nullborn field commander, siege master | The final battle (letters before it) |
 | Mabli Softvoice | Nullborn field commander, psy-war, keeps the Many-Mouthed | A voice only at the Starhold attack; the final battle |
@@ -121,9 +121,9 @@ Every other card made in those days has already appeared (APPEARANCES.md) or is 
 
 | Card | Kind / where | Arc |
 |---|---|---|
-| Aranyak | Vanari Solo Legend, Kneeling Titan, Thunder Steps | *Walk North* (vault §0f, already planned) |
-| Sarang | Vanari Solo Legend, Storm Galleries guide | *Walk North* (vault §0f, already planned) |
-| Shrinkhal | Vanari Solo Legend, the Chained Warrior | A rumour until Take Back the Outer Ring (spring 1061), where he holds the third Titan (vault §0f) |
+| Aranyak | Vanari Solo Legend, Kneeling Titan, Thunder Steps | ✅ *Walk North* (1060) |
+| Sarang | Vanari Solo Legend, Storm Galleries guide | ✅ *Walk North* (1060) |
+| Shrinkhal | Vanari Solo Legend, the Chained Warrior | Rumour only in *Walk North* (the children's game, Aranyak, Rudra's message); Take Back the Outer Ring (spring 1061), where he holds the third Titan (vault §0f) |
 | Graveplate Orcs | Nullborn, breach defence (ex-orc gate guards) | Take Back the Outer Ring: they hold the breach |
 | Sumpkin Lamplifters | Nullborn ratfolk, drain wards from culverts | Take Back the Outer Ring, underground phase (the tunnel bells) |
 | Northern Slingers | 2nd Field Army, first-strike slingers | The Rout She Walked Out Of (2nd/4th Army) |
@@ -137,7 +137,7 @@ Every other card made in those days has already appeared (APPEARANCES.md) or is 
 | Wulan Santoso | Sunwatch Aerie, Skywarden Corps (5th) | Get-ready Part 2; Khulan's Raid |
 | Ofa Taufa | Captain, the Low Tide Company | The Silver Isle War (a Southern Continent landing) |
 | Bellthroat (A, bestiary) | Lumenfield frontier watchtowers | Bálint Orvecz's backstory (20 years hunting them) |
-| Gallhorn (C, bestiary) | Greenveil marshes | *Walk North* (sets out from Greenveil) or The Elderwood Arrives |
+| Gallhorn (C, bestiary) | Greenveil marshes | The Elderwood Arrives (Walk North starts at Frosthold, not Greenveil) |
 | Kilnback (B, bestiary) | Old brick kilns outside Forgehaven | Not planned |
 
 ## 1d. Cards from The Short Night (2026-12-04): first used there, next arc
@@ -349,10 +349,10 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | The Silver Shields | 2 | Lowmere, Again; The Siege of Vael'Dorum |
 | The Frostcleave Guardian | 2 | The Aerune Depths; The Long Winter |
 | Northern Militia | 2 | The Long Winter; The Iron Star Open |
-| Vanari Warriors | 2 | The Kneeling Titan; The Long Winter |
-| Vanari Shock Infantry | 2 | The Kneeling Titan; The Long Winter |
-| Baboon Vanari | 2 | The Long Winter; The Iron Star Open |
-| The Kodandin | 2 | The March of the North; The Long Winter |
+| Vanari Warriors | 3 | The Kneeling Titan; The Long Winter; Walk North |
+| Vanari Shock Infantry | 3 | The Kneeling Titan; The Long Winter; Walk North |
+| Baboon Vanari | 3 | The Long Winter; The Iron Star Open; Walk North |
+| The Kodandin | 3 | The March of the North; The Long Winter; Walk North |
 | Iron Reavers | 2 | The Second Ashen Passage War; The Ashen Throne War |
 | Highfold Mercy | 2 | The Long Winter; Three Minutes on the Thaw Run |
 | The Grey Rite | 3 | The Long Winter; Forty Sails; The Short Night |
@@ -372,7 +372,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | The Sanguine Lancers | 3 | The Twilight War; Starborn's World Tour; The Short Night |
 | The Undying Colors | 3 | Lowmere, Again; The Siege of Vael'Dorum; When the Thread Breaks (origin told) |
 | Apothecary Corps | 2 | The Unicorn in the Dark; Lowmere, Again |
-| Titanbreaker Crews | 2 | The Winter Council (ordered); The Yard (first drills fail, Rayden plays the Titan, pinned four seconds); half-ready test at the outer-ring retake, spring 1061 |
+| Titanbreaker Crews | 3 | The Winter Council (ordered); The Yard (first drills fail, Rayden plays the Titan, pinned four seconds); Walk North (Kai brings back the Vanari way: cut, count, shot; line teams); half-ready test at the outer-ring retake, spring 1061 |
 | The Fort Titan Battery | 1 | The Winter Council (as "the fort battery"; first fired at the outer-ring retake, spring 1061) |
 | Stonemark Bulwark | 1 | The Silent Games |
 | The Oath-Axes | 2 | Lowmere, Again; The Short Night |
@@ -389,7 +389,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | The Ashrunners | 1 | The Second Ashen Passage War |
 | Hammerguard — Shieldline | 2 | Lowmere, Again; The Short Night |
 | The Shields of Lumenfield | 1 | The Wedding Nobody Announced |
-| Vanari TreeRunners | 1 | The Kneeling Titan |
+| Vanari TreeRunners | 2 | The Kneeling Titan; Walk North |
 | The Longmark | 1 | The Factory Shot |
 | Moonveil Wardens | 1 | The Siege of Vael'Dorum |
 | 2nd Field Army — Archers | 1 | The Long Winter |
@@ -397,13 +397,13 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | The Slingers | 1 | Lowmere, Again |
 | Ironmane Lancers | 1 | The Five Thrones War |
 | The Closing Wings | 1 | Lowmere, Again |
-| Fang Order | 1 | The Long Winter |
+| Fang Order | 2 | The Long Winter; Walk North (Gulnaz Tursunova severs the Pale's spike) |
 | Snowtusk Cavalry | 1 | The Long Winter |
 | Polar Bear Riders | 1 | The Long Winter |
 | Forest Golems | 1 | The Siege of Vael'Dorum |
 | The Ashstride Warband | 1 | The Siege of Vael'Dorum |
 | The Aethran Colossi | 1 | The Siege of Vael'Dorum |
-| Vanari Thunder Riders | 1 | The Kneeling Titan |
+| Vanari Thunder Riders | 2 | The Kneeling Titan; Walk North |
 | Skywarden Corps | 2 | The Silent Games; When the Thread Breaks |
 | Skyhammer | 1 | The Siege of Vael'Dorum |
 | The Ironwhirl Squadron | 1 | The Silent Games |
