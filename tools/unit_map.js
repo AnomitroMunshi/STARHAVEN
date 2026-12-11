@@ -34,7 +34,7 @@ for (const [n, [x, y]] of Object.entries(GEO.MP_NAT)) if (!byName[n]) byName[n] 
 const ALIAS = [
   [/North Regional Depot/i, 'Silver Swan North Depot'], [/South Regional Depot/i, 'Silver Swan South Depot'],
   [/East Regional Depot/i, 'Silver Swan East Depot'], [/West Regional Depot/i, 'Silver Swan West Depot'],
-  [/dunes fort/i, '@dunes'], [/Goldwake/i, 'Goldwake'], [/Saddlestone/i, 'Saddlestone Keep'], [/Eastlamp/i, 'Eastlamp'],
+  [/dunes fort|Dunewatch/i, 'Dunewatch'], [/Goldwake/i, 'Goldwake'], [/Saddlestone/i, 'Saddlestone Keep'], [/Eastlamp/i, 'Eastlamp'],
   [/Ironpass Forward|1st (Field )?Army|First Field Army/i, 'Ironpass Forward Post'],
   [/2nd (Field )?Army|Second Field Army|Coldmarch/i, 'The Coldmarch'],
   [/3rd (Field )?Army|Third Field Army/i, 'Eastlamp'],
@@ -50,7 +50,7 @@ const ALIAS = [
   [/Nullborn|Void Front/i, '@void'], [/Saltmere/i, 'Saltmere'], [/Skerrow/i, 'Skerrow'], [/Goldgate/i, 'Goldgate'],
 ];
 // places planned in the vault but not yet in the Atlas (coordinates from starhaven_idea_vault.md)
-const SPECIAL = { '@dunes': { name: 'The dunes fort (unnamed)', type: 'fort', x: 258, y: 358 }, '@greypeak': { name: 'Greypeak Highland Approaches', type: 'frontier', x: -200, y: -150 }, '@void': { name: 'The Void Front', type: 'nation', x: 455, y: -55 } };
+const SPECIAL = { '@greypeak': { name: 'Greypeak Highland Approaches', type: 'frontier', x: -200, y: -150 }, '@void': { name: 'The Void Front', type: 'nation', x: 455, y: -55 } };
 // bodyguards and personal mounts follow the base of the person they go with
 const CHARS = constVal(wiki, 'CHARACTERS');
 const charBase = Object.fromEntries(CHARS.filter(c => c.base).map(c => [c.name, c.base]));

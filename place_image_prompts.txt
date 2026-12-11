@@ -1,13 +1,1017 @@
 STARHAVEN — NOTABLE PLACES IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 14
+Still to generate: 49
 
 HOW TO USE
 - Size: 1536 x 1024 pixels, horizontal 3:2 (landscape). In Grok pick the landscape / 3:2 aspect.
 - Save each image as PNG into  starhaven_places_image/  with the exact file name shown after "Save as". Then run  python tools/optimize_images.py  (makes the small .webp the site uses and moves the original into _originals/).
 - Places whose image already exists are left out of this file automatically.
 
+
 ########################################################################
-## Places — Before Starhaven and the Military Academy (14)
+## New places — the four map-gap sites, their POIs, and the Southern Junction (10)
 ########################################################################
+
+=== Dunewatch ===
+Save as: starhaven_places_image/dunewatch.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: Fort · being built 1060–61
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Dunewatch — a new frontier fort being built where great golden sand dunes meet a southern sea shore, facing a hostile desert realm across the dunes.
+Composition: a low, wide star-shaped fort of pale sandstone on a rise between the last dunes and the sea; half the walls finished with a gate tower, the other half still timber scaffolding and stacked stone; a caravan road running past it into the dunes; tents and camel lines outside the walls.
+Camera angle: from a dune crest above and to one side, the fort below, the dunes rolling away behind it and the sea beyond.
+Details to include: masons on the scaffolding; a well-head and a trench being dug for a water line; a line of camels and a separate paddock of uneasy horses kept well apart; riders in desert wraps over light armour; banners without lettering; a Karath caravan passing on the road.
+Lighting and time of day: late afternoon, hot amber light, long blue shadows across the sand, the sea silver.
+Mood: a kingdom building fast on a dangerous border; hope and grit.
+Magic: magic is real and everyday in this world — dwarf masons binding stone blocks with glowing blue rune-mortar; a water-finder kneeling at the trench with a faint green glow at her hands; a sand-mage holding a drift back from the wall with a shimmer of air. Never portals or rift gates.
+People: masons, diggers, riders and camel-handlers of many races: humans, dwarves (women without beards), half-orcs, orcs, halflings, beastkin of mixed looks (one with only jackal ears, one with a full lion face), and Karath camel-masters in desert silks. Small in frame, candid, busy.
+Who lives here: the Sandwake Riders and the building crews; it will grow into a city.
+Environment: the Singing Dunes meeting the Saltreach shore — huge golden dunes, a strip of pale beach, salt wind, a hot hazy sky.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; a finished, tidy fort.
+
+=== Reedholme ===
+Save as: starhaven_places_image/reedholme.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: Village · lake fishers and thatchers
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Reedholme — a lake village on stilts and jetties on the north shore of Sunvale Lake, in the warm southern lowlands of the kingdom.
+Composition: a wide view across a calm lake to a village of reed-thatched houses standing on timber stilts over the water, boats tied up underneath, a long plank jetty running far out into the lake; a railway halt on low ground behind the village; orchards and warm low hills beyond.
+Camera angle: from a fishing boat out on the lake, low to the water, looking back at the village.
+Details to include: fish drying on racks; stacked bundles of cut reed and reed mats; eel traps; nets hung between stilts; ducks on the water; a small arcane train halted at the platform behind, the kingdom's arcane railway — carriages drawn by a crystal-powered engine glowing faintly blue (no smoke, no steam, no locomotive chimney).
+Lighting and time of day: early morning, mist lifting off the water, low gold sun.
+Mood: calm, busy, warm.
+Magic: magic is real and everyday in this world — at the far end of the long jetty two water-mages stir the lake with their hands, and a slow ring of faint blue light spreads across the water towards the shore. Never portals or rift gates.
+People: fishers in boats and on the jetty, thatchers on a roof, children running along the planks to meet the ripple; mostly humans and halflings, with a dwarf and a few beastkin (one with only fox ears, one with a furred otter face). Small in frame, candid, busy.
+Who lives here: about 600 lake fishers and thatchers, mostly humans and halflings.
+Environment: warm still lake, reed beds, dragonflies, orchard hills in haze.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any creature in view other than ducks and fish.
+
+=== Marchbridge ===
+Save as: starhaven_places_image/marchbridge.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: Village · bridge town and the Autumn Horse Fair
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Marchbridge — a bridge town where the Marchwater river leaves Lake Bridlewick, on the road south to a frontier keep.
+Composition: a long old stone bridge of several arches over a quick river, a lake opening out behind it; a small town of timber and stone houses and smithies crowded on both banks; carts and horses crossing the bridge.
+Camera angle: from the river bank below the bridge, three-quarter view of the arches with the town rising behind.
+Details to include: heavy draught horses being led over the bridge; a toll gate with a striped pole at one end; smithy chimneys smoking along one bank; hay carts; horse troughs; autumn leaves on the water.
+Lighting and time of day: late autumn afternoon, low copper sun, first frost on the roofs.
+Mood: sturdy, bustling, honest country trade.
+Magic: magic is real and everyday in this world — a warding rune carved in the keystone glows faint amber and the bridge road steams gently in the cold, so the crossing never ices; carters stand on it warming their feet. Never portals or rift gates.
+People: carters, smiths, horse dealers and a toll-keeper; mostly humans with halflings and dwarves (dwarf masons checking the arches; dwarf women have no beards), a few beastkin handlers (one with horse ears only, one with a full bull head). Small in frame, candid.
+Who lives here: about 700 bridge masons, smiths and horse dealers.
+Environment: open grass country, a lake behind, low hills, a cold clear sky.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Autumn Horse Fair ===
+Save as: starhaven_places_image/theautumnhorsefair.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Marchbridge   Kind: Horse fair · draught and cart horses
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Autumn Horse Fair at Marchbridge — the fair where the heavy draught horses for the grain farms are sold after the harvest.
+Composition: a field of trampled grass beside the town, crowded with huge feathered-hoofed draught horses in lines, buyers walking them up and down, pens of hurdles, smoke from food stalls.
+Camera angle: eye level among the crowd, a big horse being trotted out toward the camera across the frame.
+Details to include: farmers checking hooves and teeth; a deal struck with a spit-and-shake; plaited manes with ribbons; stacked harness and collars for sale; the stone bridge and smithy smoke in the background.
+Lighting and time of day: bright cold autumn morning, breath steaming.
+Mood: lively, earthy, friendly rivalry.
+Magic: magic is real and everyday in this world — a dealer's chalk-rune on a horse's flank that glows faintly when a fair price is spoken; a hedge-witch calming a nervous horse with a soft green glow in her palm. Never portals or rift gates.
+People: farmers, dealers and children; mostly humans with halflings, dwarves and orcs, beastkin farmhands (one with only cat ears, one with a furred dog face, one full boar-headed). Natural candid figures, not portraits.
+Who lives here: the fair draws farm folk from the whole grain corridor.
+Environment: autumn fields, hay stacks, low sun on mud.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; close-up portraits.
+
+=== The Shoeing Row ===
+Save as: starhaven_places_image/theshoeingrow.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Marchbridge   Kind: Smithies · ten forges in a row
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Shoeing Row at Marchbridge — ten blacksmiths' forges in one long line along the river, running day and night in fair week.
+Composition: a long open-fronted row of forges under one sagging roof, each with a glowing hearth, an anvil and a horse tied up waiting; sparks and smoke drifting out over the cobbles.
+Camera angle: down the length of the row at a low angle, hearths receding into the distance.
+Details to include: farriers shaping red-hot horseshoes; buckets of quench water hissing; racks of ready-made shoes; leather aprons; a boy working a bellows; a huge draught horse holding up one hoof patiently.
+Lighting and time of day: night, the forges the main light, a cold blue dusk outside.
+Mood: hard work, warmth, rhythm.
+Magic: magic is real and everyday in this world — rune-stamped horseshoes glowing faint orange for a moment as each is set; a dwarf smith's hammer leaving small blue sparks. Never portals or rift gates.
+People: farriers and smiths: dwarves (men bearded, women without beards), humans, orcs and a half-orc, with beastkin and halfling helpers. Shown working, candid.
+Who lives here: the smiths of Marchbridge.
+Environment: smoke, sparks, wet cobbles, cold night air.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== Copperhorn Post ===
+Save as: starhaven_places_image/copperhornpost.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: Outpost · royal post-horse relay
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Copperhorn Post — a crown post-horse relay on the Post Road between Goldgate and Bargemouth, where royal couriers change horses.
+Composition: a walled coaching yard beside a long straight road across open farmland: a two-storey timber-and-stone inn, a long stable block, a smithy, a well in the cobbled yard, a fresh horse saddled and waiting at the gate; a rider galloping in along the road.
+Camera angle: from the road just outside the gate, the rider coming in toward the yard.
+Details to include: a bronze bell on a post in the middle of the yard; a copper courier's horn on a hook by the inn door; mail satchels; hay bales; a milestone by the road; carters' wagons pulled in for the night; a soldier's dispatch rider in the kingdom's colours.
+Lighting and time of day: late afternoon, long shadows, dust in gold light.
+Mood: urgent, efficient, steady.
+Magic: magic is real and everyday in this world — the yard bell ringing by itself with a faint blue shimmer as the courier comes within a mile, a stable hand already leading the fresh horse out. Never portals or rift gates.
+People: a postmaster, stable hands, a halfling cook in the doorway, carters, a courier; mostly humans with beastkin stable hands (one with only wolf ears, one with a furred horse face). Small, candid.
+Who lives here: about 80: post riders, stable hands and the inn.
+Environment: flat farmland and hedgerows, a long road to the horizon.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Copper Horn ===
+Save as: starhaven_places_image/thecopperhorn.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Copperhorn Post   Kind: Inn · the couriers' inn
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Copper Horn — the inn at Copperhorn Post where the royal couriers eat and sleep between runs.
+Composition: a warm low-beamed inn room with a big hearth; a battered copper courier's horn hanging on a hook over the bar; tables of travellers; a young courier lifting the horn to blow it while the room cheers.
+Camera angle: from a corner table, across the room to the bar.
+Details to include: mud-spattered riding boots drying by the fire; mail satchels on pegs; tankards and stew bowls; a slate board with only chalk marks (no letters); the yard and stables seen through a window.
+Lighting and time of day: evening, firelight and lamplight.
+Mood: warm, rowdy, tradition.
+Magic: magic is real and everyday in this world — a self-filling kettle on the hearth hook; lamps that brighten when the door opens. Never portals or rift gates.
+People: couriers, carters, soldiers and the halfling cook; humans, dwarves, half-elves, an orc and beastkin of mixed looks. Indoors, close enough to see what they are doing, but natural candid figures, not portraits.
+Who lives here: the postmaster and the staff; couriers sleep here one night at a time.
+Environment: a cold night outside, warmth inside.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; close-up portraits.
+
+=== Gullstone ===
+Save as: starhaven_places_image/gullstone.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: Village · fishing and salt on the Saltreach shore
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Gullstone — a fishing village of white cottages round a rock cove on the southern coast, facing a wide sea strait.
+Composition: a small rocky cove with white-washed stone cottages climbing the slope; fishing boats pulled up on the shingle; a huge pale gull-white boulder standing at the harbour mouth; shallow salt pans along the shore.
+Camera angle: from the cliff path above the cove, looking down and out to sea.
+Details to include: nets and lobster pots; fish split and drying on racks; gulls everywhere; a dwarf boat-builder's slipway with a half-built hull; salt raked into white heaps; a cart loaded with salt fish heading inland on the road.
+Lighting and time of day: dawn, cool clear light, the strait silver.
+Mood: hardy, quiet, weather-wise.
+Magic: magic is real and everyday in this world — on top of the great white stone a weather-reader hangs a line of coloured flags, and her rune-staff shows a faint swirl of the coming weather in the air above it. Never portals or rift gates.
+People: fisherfolk and salt-workers in oilskins and rolled sleeves; mostly humans and halflings with dwarf boat-builders, an orc hauling nets, and a few beastkin (one with only seal-dark round ears, one with a furred otter face). Small, candid.
+Who lives here: about 300 fisherfolk and salt-workers.
+Environment: salt wind, low dry scrub on the cliffs, a thin far haze of marsh mist along the coast to the west.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any creature in view other than gulls and fish.
+
+=== The Salt Pans ===
+Save as: starhaven_places_image/thesaltpans.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Gullstone   Kind: Salt pans
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Salt Pans at Gullstone — shallow sea-water pools along the shore where salt is made.
+Composition: a patchwork of square shallow pools divided by low clay walls along a flat shore, some pools mirror-bright with water, some crusted pure white; workers raking salt into heaps; the white stone and cove cottages in the background.
+Camera angle: low over the pans, a rake and a heap of salt in the foreground.
+Details to include: wooden rakes and baskets; white salt heaps; wheelbarrows; a sluice gate letting the tide in; gulls on the walls.
+Lighting and time of day: hot noon, hard white light, heat shimmer.
+Mood: patient labour, brightness.
+Magic: magic is real and everyday in this world — a heat-rune cut into the stone floor of each pan glows faint orange under the water, and steam rises so the salt dries in days instead of weeks. Never portals or rift gates.
+People: salt-workers in wide hats and rolled sleeves: humans, halflings, a dwarf and beastkin. Small, candid.
+Who lives here: the salt-workers of Gullstone.
+Environment: flat glittering shore, sea beyond.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Long Jetty ===
+Save as: starhaven_places_image/thelongjetty.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Reedholme   Kind: Jetty and fish market
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Long Jetty at Reedholme — a quarter-mile of planks running out into Sunvale Lake, where the morning fish market happens.
+Composition: a long narrow plank jetty on stilts stretching far out across the lake, lined with fish baskets and little stalls; at the far end two water-mages kneel at the edge.
+Camera angle: on the jetty itself, looking along its length toward the far end.
+Details to include: baskets of perch, carp and eels; buyers with handcarts; a child's bare feet dangling over the edge; reed mats laid as awnings; boats tied alongside.
+Lighting and time of day: sunrise, mist on the water, gold light.
+Mood: everyday, warm, quietly magical.
+Magic: magic is real and everyday in this world — a ring of faint blue light spreading across the lake from where the water-mages touch it; children racing along the planks to touch the ripple. Never portals or rift gates.
+People: fishers, buyers and children; humans and halflings with a few dwarves and beastkin. Natural candid figures, not portraits.
+Who lives here: the lake folk of Reedholme.
+Environment: still lake, reeds, mist, orchard hills.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Southern Junction ===
+Save as: starhaven_places_image/thesouthernjunction.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Ashfield   Kind: Grand railway station · being built 1060–61
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Southern Junction at Ashfield — the kingdom's new grand railway junction of the south, half-built round an older small depot on a sun-baked frontier plain.
+Composition: a huge vaulted iron-and-glass station hall, half finished: one end complete with glass roof, the other end still bare iron ribs under timber scaffolding; several tracks fanning in from different directions; a train standing at a platform inside the building site.
+Camera angle: wide, from a rise outside, three-quarter view of the hall with tracks converging toward it.
+Details to include: a crystal-powered train at the platform — the kingdom's arcane railway — carriages drawn by a crystal-powered engine glowing faintly blue (no smoke, no steam, no locomotive chimney); cranes and pulley rigs lifting glass panes; stacks of iron girders and stone blocks; the old low brick depot still in use at one side; a Karath caravan of camels unloading beside the tracks; dust, carts, a crater glow faint on the far horizon.
+Lighting and time of day: late afternoon, hot amber light, long shadows through the iron ribs.
+Mood: ambition, a kingdom on the move, building fast.
+Magic: magic is real and everyday in this world — dwarf engineers fusing girders with blue rune-light at the joints; glowing grid conduits beside the tracks charging the engine. Never portals or rift gates.
+People: builders, porters, passengers and soldiers of many races: humans, dwarves (women without beards), half-elves, half-orcs, halflings, beastkin of mixed looks, and Karath merchants in desert silks. Small in frame, candid, busy.
+Who lives here: Ashfield's frontier folk, the station builders, and every traveller to the south.
+Environment: dry plain, dust, a wide hot sky.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; smoke or steam from the engine; a finished, tidy station.
+
+########################################################################
+## Older Atlas places and POIs still without an image (16 new prompts)
+########################################################################
+
+=== Skerry Steps ===
+Save as: starhaven_places_image/skerrysteps.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Skerrow   Kind: Terraced district
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Skerry Steps — the terraced district of Skerrow, a naval harbour town on the north-west coast, where switchback ramps climb from the quay to the ridge keep.
+Composition: a steep hillside of tiled townhouses and sail lofts stacked in terraces, linked by zig-zag stone ramps and stairs, a grey stone keep on the ridge at the top, the quay market and moored warships at the bottom.
+Camera angle: from the harbour water, looking up the whole slope.
+Details to include: sailcloth drying from loft windows; handcarts on the ramps; washing lines; gulls; fish and rope stalls on the quay; navy sailors climbing the ramps.
+Lighting and time of day: windy grey morning, a break of cold sun on the roofs.
+Mood: salty, steep, hard-working.
+Magic: magic is real and everyday in this world — rune-lamps on the ramp corners that stay lit in the rain; a sailmaker's needle stitching by itself. Never portals or rift gates.
+People: sailors, sailmakers, quay traders and children; humans, dwarves, halflings, orcs, half-elves and beastkin of mixed looks. Small, candid.
+Who lives here: Skerrow's townsfolk and the navy.
+Environment: north-west sea coast, cold grey water, rocky headlands.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Frostbitten Few ===
+Save as: starhaven_places_image/thefrostbittenfew.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — The Coldmarch   Kind: Adventurer party · A-rank
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Frostbitten Few — four veteran adventurers who pull lost patrols out of the snow on the Coldmarch, a frozen high plain in the far north.
+Composition: four figures roped together in a line crossing a white plain in a blizzard, dragging a sled with a rescued soldier wrapped in furs; a waystation's lantern far off.
+Camera angle: low, from behind and to one side, the party small against the storm.
+Details to include: fur-lined cloaks crusted with ice; snowshoes; a long probe pole; a signal horn; frost on beards; mittened hands (some with missing fingers, shown subtly).
+Lighting and time of day: white-out blizzard at dusk.
+Mood: grim, loyal, enduring.
+Magic: magic is real and everyday in this world — a warm-rune glowing orange on the sled cover keeping the rescued man alive; a lantern with a steady blue flame that the wind can't blow out. Never portals or rift gates.
+People: four veterans of different races — a human, a dwarf (woman, no beard), an orc and a beastkin with a full snow-leopard face. Seen far off, backs or profiles to camera.
+Who lives here: nobody lives out here; the party works out of the Coldmarch Waystation.
+Environment: a flat frozen plain, wind-driven snow, low dark sky.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; close-up faces; a cast of only humans.
+
+=== The Ninth Ember ===
+Save as: starhaven_places_image/theninthember.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Ashfield   Kind: Adventurer party · S-rank
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Ninth Ember — one of the kingdom's few S-rank adventurer parties, crater specialists who have reached the floor of the glowing Ashfield crater and come back.
+Composition: a party of five roping down the inner wall of a vast crater, the crater floor far below glowing a faint ember red through drifting haze.
+Camera angle: from the crater rim, looking down past the anchored ropes at the party on the wall.
+Details to include: climbing ropes and iron pitons; sealed sample jars on belts; glowing cracks in the rock; heat shimmer; an Arcanum scholar waiting at the rim with instruments.
+Lighting and time of day: night, the crater's red glow lighting everything from below.
+Mood: awe, danger, mastery.
+Magic: magic is real and everyday in this world — protective ward-sigils glowing on the party's armour; a mage holding a sphere of cool blue light against the heat. Never portals or rift gates.
+People: five adventurers of mixed races (human, elf, dwarf, half-orc, beastkin with fox ears only), seen small on the rock wall.
+Who lives here: the party lives in Ashfield between descents.
+Environment: black glassy rock, ember-red haze, a starry sky above the rim.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; close-up faces.
+
+=== The Dune Wardens ===
+Save as: starhaven_places_image/thedunewardens.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Ashfield   Kind: Adventurer party · A-rank
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Dune Wardens — Karath and Starhaven adventurers who escort the caravans across the Singing Dunes; they have never lost a caravan.
+Composition: a long camel caravan crossing a great curved dune at sunset, with a handful of mounted escorts riding the crest above it, watching the horizon.
+Camera angle: long lens from a neighbouring dune, the caravan strung across the frame.
+Details to include: camels loaded with bales and spice chests; the escorts in desert wraps over light armour, bows and curved swords; sand blowing off the crests; distant rock spires.
+Lighting and time of day: golden sunset, long blue shadows across the sand.
+Mood: vigilant, proud, timeless.
+Magic: magic is real and everyday in this world — a Karath sand-mage smoothing a path through a drift with a wave of shimmering air; the dunes faintly 'singing', shown as fine sand lifting in ripples. Never portals or rift gates.
+People: Karath merchants and drivers; escorts of mixed races (Karath humans, a half-elf, an orc, a beastkin with a full jackal head). Small, candid.
+Who lives here: the escorts work out of Ashfield and Karath City.
+Environment: the Singing Dunes, huge golden sand ridges, a hot hazy sky.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Mist-Hound Kennels ===
+Save as: starhaven_places_image/themisthoundkennels.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Veilmarsh Observation Post   Kind: Kennels
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Mist-Hound Kennels — the kennels at Veilmarsh Observation Post for the hound units that patrol the mist line of the southern marsh.
+Composition: a timber-and-stone kennel yard on the edge of a misty marsh, rows of runs, handlers bringing big grey hounds back from patrol along a boardwalk out of the mist.
+Camera angle: from inside the kennel yard looking out to the boardwalk and the mist wall.
+Details to include: big lean grey hounds with leather harness; handlers with long staves and lanterns; water troughs; a watch platform on stilts above; reeds and black water.
+Lighting and time of day: early morning, thick mist, lanterns glowing.
+Mood: watchful, quiet, uneasy.
+Magic: magic is real and everyday in this world — rune-collars on the hounds glowing faint green; a handler's lantern that burns brighter when something moves in the mist. Never portals or rift gates.
+People: handlers of mixed races: humans, a half-orc, a halfling, beastkin with only wolf ears and one with a full wolf face. Small, candid.
+Who lives here: the Observation Post's handlers and their hounds.
+Environment: the edge of the Veilmarsh: reeds, still black water, a wall of white mist.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any monster in the mist.
+
+=== The Canal Rats ===
+Save as: starhaven_places_image/thecanalrats.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Westreach   Kind: Adventurer party · B-rank
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Canal Rats — five young Westreach-born adventurers, the town's favourite rising party, who cleared the Undercity Warrens in record time.
+Composition: five young adventurers climbing out of a canal-side drain grate into a crowded evening street, muddy and grinning, while townsfolk and rookies gather to cheer them.
+Camera angle: from the street, three-quarter view of the grate and the crowd.
+Details to include: a stone canal with moored boats; dripping lanterns; patched second-hand armour; a sack of loot; a smaller kid copying their pose; a guild clerk with a tally board (no text).
+Lighting and time of day: evening, lamplight on wet cobbles.
+Mood: cheeky, joyful, hometown pride.
+Magic: magic is real and everyday in this world — one of them with a glowing rune-knife; a mana lamp floating behind the healer. Never portals or rift gates.
+People: five young adventurers of different races: a halfling (the leader), a human, a half-elf, an orc and a beastkin with rat-like round ears only; townsfolk of every race around them. Natural candid figures, not portraits.
+Who lives here: Westreach's frontier townsfolk.
+Environment: a frontier canal town, stone and dark timber, rain clearing.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; close-up portraits.
+
+=== The Last Fare's Hall ===
+Save as: starhaven_places_image/thelastfareshall.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — Saddlestone Keep   Kind: Company hall
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Last Fare's Hall — the escort company's hall inside the outer ring of Saddlestone Keep, a frontier fort on the south-west border.
+Composition: a long timber-and-stone hall interior; one entire wall covered top to bottom in small hand-written marks in neat rows, unreadable at this distance; escorts at a long table checking gear; a fire at the end.
+Camera angle: from the doorway, down the length of the hall with the marked wall on one side.
+Details to include: saddles and harness on racks; travel cloaks on pegs; a quartermaster at a desk with a ledger; a lantern held up to the wall by someone adding a new mark; a few marks near the top with a small extra sign beside them.
+Lighting and time of day: evening firelight.
+Mood: quiet pride, memory, duty.
+Magic: magic is real and everyday in this world — a mana lamp that brightens as it is carried along the wall; a ward-rune over the door. Never portals or rift gates.
+People: escorts and the quartermaster: humans, a dwarf, a half-elf and beastkin of mixed looks. Indoors, natural candid figures, not portraits.
+Who lives here: the escort company of Saddlestone Keep.
+Environment: a frontier fort on grass country, wind outside.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; readable names or letters on the wall.
+
+=== The Veilwater ===
+Save as: starhaven_places_image/theveilwater.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: River
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Veilwater — a slow brown river of the southern lowlands that winds past fields and into a misty marsh before the sea.
+Composition: a wide lazy brown river curving through flat farmland toward a pale wall of marsh mist on the horizon; a wooden watch platform on the bank.
+Camera angle: high on the bank, long lens down the river toward the mist.
+Details to include: willow trees; a flat-bottomed punt; cattle drinking; hemp fields; a lone watcher on the platform with a horn.
+Lighting and time of day: hazy afternoon, heavy warm air.
+Mood: slow, sleepy, with a hint of unease at the far end.
+Magic: magic is real and everyday in this world — a ward-post on the bank glowing faint green where the mist begins. Never portals or rift gates.
+People: a punter, a farmer, a watcher; humans, a halfling and a beastkin. Very small.
+Who lives here: farm folk upriver; the Observation Posts at the marsh end.
+Environment: flat warm lowlands, reeds, mist on the horizon.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Retting Pools ===
+Save as: starhaven_places_image/therettingpools.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — The Veilwater   Kind: River pools
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Retting Pools — shallow pools off the upper Veilwater where Hempstead soaks its hemp before the rope-walk.
+Composition: a row of shallow muddy pools beside the river, bundles of hemp stalks weighted under the water with stones, workers wading in to turn them.
+Camera angle: low, from the pool edge.
+Details to include: stacked hemp bundles; drying racks; carts of wet hemp; a long rope-walk shed in the distance; flies in the heat.
+Lighting and time of day: hot summer morning.
+Mood: hard, smelly, honest work.
+Magic: magic is real and everyday in this world — a hedge-witch's charm-bundle hanging on a post to keep the flies off, faintly shimmering. Never portals or rift gates.
+People: workers of mixed races with sleeves and trousers rolled: humans, halflings, an orc, beastkin. Small, candid.
+Who lives here: Hempstead's rope-makers.
+Environment: flat farmland, river, haze.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Mist Mouth ===
+Save as: starhaven_places_image/themistmouth.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — The Veilwater   Kind: River mouth
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Mist Mouth — where the Veilwater runs into the Veilmarsh and nobody can say where the river stops and the marsh begins.
+Composition: a river widening into a maze of reeds and black water channels, disappearing into thick white mist; an abandoned marker post leaning in the water.
+Camera angle: from a small boat at water level, looking into the mist.
+Details to include: drowned trees; floating lily pads; a broken fence of old ward-posts; a heron; ripples with no visible cause.
+Lighting and time of day: grey dawn, silent.
+Mood: eerie, still, watchful.
+Magic: magic is real and everyday in this world — the old ward-posts still glow very faintly blue under moss. Never portals or rift gates.
+People: none, or one tiny figure in a distant boat.
+Who lives here: nobody.
+Environment: the Veilmarsh: reeds, black water, white mist.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any monster or creature other than the heron.
+
+=== The Marchwater ===
+Save as: starhaven_places_image/themarchwater.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: River
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Marchwater — the only river in the kingdom that flows out of it: it leaves a lake, runs west across open grass country and fades into the steppe over the border.
+Composition: a clear river winding west across huge open grassland under an enormous sky, a lake behind it at the start, the grass going on forever to the horizon.
+Camera angle: high, from a low hill, the river snaking away to the horizon.
+Details to include: horses grazing by the water; a scout post on a rise; a distant lone rider on a far hill; wind combing the grass.
+Lighting and time of day: late afternoon, wind, big clouds with sun breaking through.
+Mood: open, free, lonely, a border feeling.
+Magic: magic is real and everyday in this world — a border ward-stone by the bank glowing faint amber. Never portals or rift gates.
+People: a scout, a horse herder; tiny in the frame.
+Who lives here: herders and border scouts.
+Environment: endless grass steppe, a wide sky.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Last Ford ===
+Save as: starhaven_places_image/thelastford.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — The Marchwater   Kind: Border ford
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Last Ford — the last shallow crossing of the Marchwater on Starhaven's side of the border, watched by a scout post on the bank.
+Composition: a wide shallow ford of the river over gravel, a small timber scout tower on the near bank, and beyond the water nothing but grassland to the horizon.
+Camera angle: from behind the scout tower, looking across the ford.
+Details to include: hoof-prints in the mud; a hitching rail with two scout horses; a signal mirror on the tower; a ford marker of stacked stones.
+Lighting and time of day: clear cold dawn.
+Mood: watchful, tense, quiet.
+Magic: magic is real and everyday in this world — a scout's far-seeing glass with a faint blue rune rim; a ward-stone at the water's edge. Never portals or rift gates.
+People: two scouts of mixed races (a human and a beastkin with only hawk-feathered ears), small.
+Who lives here: the border scouts.
+Environment: endless steppe grass, a low sun.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Lumenrun ===
+Save as: starhaven_places_image/thelumenrun.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: River
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Lumenrun — a short, quick river running south through the Lumenfield territory to the south coast, a few miles west of a great fortress.
+Composition: a fast clear river tumbling over stones through rough country, a dark fortress on a rise far off to one side, the sea glinting at the end.
+Camera angle: low on the bank, the water rushing past in the foreground.
+Details to include: white water; scrub and boulders; a patrol path along the bank; a stone footbridge.
+Lighting and time of day: bright cool morning.
+Mood: clean, alert, guarded.
+Magic: magic is real and everyday in this world — a faint shimmer over the water where a ward-line crosses it. Never portals or rift gates.
+People: a two-person patrol on the path, tiny.
+Who lives here: nobody; patrols from the fortress.
+Environment: rough southern coast country, wind, salt air.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Sampling Steps ===
+Save as: starhaven_places_image/thesamplingsteps.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas — The Lumenrun   Kind: River steps
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Sampling Steps — stone steps down to the Lumenrun where an officer of the Veil Watch fills a sealed jar of river water every week.
+Composition: worn stone steps going down into a quick clear river; an officer in a dark uniform crouching on the bottom step filling a glass jar; an escort waiting at the top.
+Camera angle: from across the river, looking at the steps.
+Details to include: a case of sealed jars; a wax seal and a ledger on a stone ledge; moss on the steps; a small carved marker stone with only symbols.
+Lighting and time of day: early morning, mist on the water.
+Mood: careful, routine, quietly serious.
+Magic: magic is real and everyday in this world — the jar's seal-rune glowing faint blue as it closes; the water in the jar checked against a small glowing crystal. Never portals or rift gates.
+People: the officer and an escort of mixed races (a half-elf and a dwarf), small.
+Who lives here: nobody; the Veil Watch comes weekly.
+Environment: southern river country, cool morning.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; readable writing.
+
+=== Sunvale Lake ===
+Save as: starhaven_places_image/sunvalelake.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: Lake
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Sunvale Lake — a warm shallow lake in the southern lowlands, ringed with reed beds, with a stilt village on its north shore and orchard hills beyond.
+Composition: a wide calm lake ringed with golden reeds, the small stilt village of Reedholme on the far shore, terraced orchard hills behind it.
+Camera angle: from the reeds on the south shore, looking across the water.
+Details to include: fishing boats; ducks and herons; lily pads; reed cutters in the shallows; a faint far ring of light spreading on the water.
+Lighting and time of day: sunset, warm gold on still water.
+Mood: peaceful, warm, plentiful.
+Magic: magic is real and everyday in this world — a slow ring of faint blue light spreading across the lake from the village jetty, where the water-mages stir it. Never portals or rift gates.
+People: reed cutters and fishers, tiny in frame; humans and halflings.
+Who lives here: the lake folk of Reedholme.
+Environment: warm southern lowlands, orchards, haze.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== Lake Bridlewick ===
+Save as: starhaven_places_image/lakebridlewick.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Atlas   Kind: Lake
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Lake Bridlewick — a long grey lake on the edge of the open frontier grasslands, where a river leaves under an old stone bridge.
+Composition: a long grey lake in open grass country, horses being swum in the shallows by riders, the stone bridge of Marchbridge at the far end where the river flows out.
+Camera angle: from the near shore at water level, the horses splashing in the foreground.
+Details to include: horses up to their chests in water; riders bareback; a hay cart on the shore; smithy smoke rising from the bridge town.
+Lighting and time of day: summer morning, bright, wind on the water.
+Mood: fresh, lively, frontier work.
+Magic: magic is real and everyday in this world — a rider's palm glowing faint green as she calms a young horse in the water. Never portals or rift gates.
+People: riders and grooms of mixed races: humans, a halfling, beastkin with only horse ears and one with a full horse head. Small, candid.
+Who lives here: horse breeders from Bridlewick and folk from Marchbridge.
+Environment: open frontier grassland, wide sky.
+Avoid: people posing; close-up faces; a cast of only humans; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; modern objects (electric lights, wire fences, steel buildings, plastic); churches, crosses, altars or religious symbols; cartoon or painterly look; oversaturated colour; any creature in view other than horses and water birds.
+
+########################################################################
+## Village POIs — prompts brought back from the file's history, fixed (22)
+########################################################################
+
+=== Oaksmane Crystal ===
+Save as: starhaven_places_image/oaksmanecrystal.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Oaksmane   Kind: Projection crystal
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Oaksmane Crystal — projection crystal, in the village Oaksmane (Lower Industrial Territories — now under the Crown).
+What it is: A projection crystal of the kingdom's broadcast network, in the Fountain Square.
+Wider setting — Oaksmane: The factory town where Rayden Cale grew up in a collapsing orphanage — now part of the kingdom and rebuilding under the King's personal charter. It has become Starhaven's leather town: tanneries, leatherworks, leather armourers and strapmakers supply the army and half the kingdom, and new food fields ring the town where the slums used to be.
+Composition: A wide view of the square or plaza with the great crystal mounted high as the focal point, the city around it.
+Details to include: a huge faceted crystal on a carved stone or iron mount, a faint glow and light-motes, crowds as small figures looking up, surrounding rooftops.
+Environment: industrial country — foundry chimneys and smoke, brick and iron buildings, rail lines and cranes, soot-darkened stone, an orange glow from furnaces under a hazy sky.
+Architecture: Starhaven's established look, matching the other images of the kingdom — a dark, grand high-fantasy stone city: weathered grey and charcoal stone, soaring towers and slender spires, pointed and round arches, grand domed halls, clock towers, steep dark slate roofs, wrought-iron lanterns, heavy carved detail, mist between the buildings and mountains on the horizon. Subtle accents from the kingdom's many peoples appear only in details, never taking over: some carved stone balconies and scalloped arches, a few blue-tiled domes, the odd gently upturned roof edge on a market hall, dwarven geometric reliefs and bronze fittings, elven curved woodwork and climbing ivy. It must NOT look Indian, Chinese, Japanese or Persian overall — it is one consistent dark fantasy kingdom.
+Lighting and time of day: dusk, with the crystal glowing softly against the darkening sky.
+Mood: wondrous, civic.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and races (humans, dwarves, elves, halflings, orcs), walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera.
+Avoid: any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Westreach Crystal ===
+Save as: starhaven_places_image/westreachcrystal.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Westreach   Kind: Projection crystal
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Westreach Crystal — projection crystal, in the village Westreach (Western Frontier — now under the Crown).
+What it is: A projection crystal of the kingdom's broadcast network. In front of the old Guild Hall.
+Wider setting — Westreach: The older adventurers' town of the western frontier, now part of the kingdom and rebuilt with Crown money into the place every new adventurer starts. Its guild handles the easy frontier jobs — sewers, escorts, pest contracts, first dungeons — and the town itself has been made deliberately beautiful: lantern-lit canals, clean streets and cheap beds.
+Composition: A wide view of the square or plaza with the great crystal mounted high as the focal point, the city around it.
+Details to include: a huge faceted crystal on a carved stone or iron mount, a faint glow and light-motes, crowds as small figures looking up, surrounding rooftops.
+Environment: the kingdom of Starhaven — pale stone and dark timber architecture, slate roofs, iron lanterns, temperate weather.
+Architecture: Starhaven's established look, matching the other images of the kingdom — a dark, grand high-fantasy stone city: weathered grey and charcoal stone, soaring towers and slender spires, pointed and round arches, grand domed halls, clock towers, steep dark slate roofs, wrought-iron lanterns, heavy carved detail, mist between the buildings and mountains on the horizon. Subtle accents from the kingdom's many peoples appear only in details, never taking over: some carved stone balconies and scalloped arches, a few blue-tiled domes, the odd gently upturned roof edge on a market hall, dwarven geometric reliefs and bronze fittings, elven curved woodwork and climbing ivy. It must NOT look Indian, Chinese, Japanese or Persian overall — it is one consistent dark fantasy kingdom.
+Lighting and time of day: dusk, with the crystal glowing softly against the darkening sky.
+Mood: wondrous, civic.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and races (humans, dwarves, elves, halflings, orcs), walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera.
+Avoid: any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Amberfield Crystal ===
+Save as: starhaven_places_image/amberfieldcrystal.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Amberfield   Kind: Projection crystal
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Amberfield Crystal — projection crystal, in the village Amberfield (Southern Agricultural Corridor — near Rookthorn).
+What it is: A projection crystal of the kingdom's broadcast network. By the great windmill.
+Wider setting — Amberfield: A wheat village of golden fields and one great windmill that grinds flour for Rookthorn and half the south.
+Composition: A wide view of the square or plaza with the great crystal mounted high as the focal point, the village around it.
+Details to include: a huge faceted crystal on a carved stone or iron mount, a faint glow and light-motes, crowds as small figures looking up, surrounding rooftops.
+Environment: the warm south — rolling golden fields and vineyards, honey-coloured stone and terracotta roofs, cypress and olive trees, a soft warm haze.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: dusk, with the crystal glowing softly against the darkening sky.
+Mood: wondrous, civic.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and races (humans, dwarves, elves, halflings, orcs), walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera.
+Avoid: any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Amberfield School ===
+Save as: starhaven_places_image/amberfieldschool.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Amberfield   Kind: School
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Amberfield School — school, in the village Amberfield (Southern Agricultural Corridor — near Rookthorn).
+What it is: The Amberfield school.
+Wider setting — Amberfield: A wheat village of golden fields and one great windmill that grinds flour for Rookthorn and half the south.
+Composition: An interior view of a classroom in the middle of a lesson.
+Camera angle: a close, intimate view of one busy corner, the rest of the room glimpsed beyond. (Similar places use different angles — keep to this one.)
+Details to include: exactly what the description says — a teacher at the front, children of many races at wooden desks with slates, one reading aloud, one with a hand up, one whispering to a friend, a map on the wall (no readable text), a stove, light through tall windows. Show the people up close enough to read what they are doing, but still as natural candid figures, not portraits.
+Environment: the warm south — rolling golden fields and vineyards, honey-coloured stone and terracotta roofs, cypress and olive trees, a soft warm haze.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: soft daylight from tall windows.
+Mood: solid, proud, a place of learning the town is proud of.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Farm villages”): mostly Humans and halflings; also Dwarves, elves, orcs, beastkin farmhands. The breadbasket (Ironmane, Rootholm, Amberfield and the rest): farmers, carters, market women in sturdy country clothes. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Amberfield Green ===
+Save as: starhaven_places_image/amberfieldgreen.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Amberfield   Kind: Park & playground
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Amberfield Green — park & playground, in the village Amberfield (Southern Agricultural Corridor — near Rookthorn).
+What it is: The best known of Amberfield's parks. A village green with a playground and an open-air training ground.
+Wider setting — Amberfield: A wheat village of golden fields and one great windmill that grinds flour for Rookthorn and half the south.
+Composition: A wide view across the green, the playground and the training ground in the midground, the town around its edges.
+Camera angle: from across water or an open square, with its reflection or a wide foreground. (Similar places use different angles — keep to this one.)
+Details to include: paths and lawns, a timber playground (swings, a climbing frame, a see-saw) with children playing, a training ground at one side with straw practice dummies and weapon racks and a few small figures sparring, benches, old trees, lanterns. Little moments of life among the crowd: a bard singing on an upturned crate; a wedding party passing with ribbons and music.
+Environment: the warm south — rolling golden fields and vineyards, honey-coloured stone and terracotta roofs, cypress and olive trees, a soft warm haze.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: after rain, wet reflective surfaces and a breaking sky.
+Mood: relaxed, everyday, a place the whole town uses.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Farm villages”): mostly Humans and halflings; also Dwarves, elves, orcs, beastkin farmhands. The breadbasket (Ironmane, Rootholm, Amberfield and the rest): farmers, carters, market women in sturdy country clothes. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Amberfield Produce Stalls ===
+Save as: starhaven_places_image/amberfieldproducestalls.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Amberfield   Kind: Fruit & veg market
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Amberfield Produce Stalls — fruit & veg market, in the village Amberfield (Southern Agricultural Corridor — near Rookthorn).
+What it is: The best known of Amberfield's produce markets. Fresh bread from the windmill flour, and vegetables from the corridor farms.
+Wider setting — Amberfield: A wheat village of golden fields and one great windmill that grinds flour for Rookthorn and half the south.
+Composition: A street-level wide view of the place and its surroundings, the shopfront or stalls in the midground with goods spilling out, the street receding into depth.
+Camera angle: from down a narrow side lane, the building framed by the walls on either side. (Similar places use different angles — keep to this one.)
+Details to include: awnings, crates and baskets of goods, hanging wares, scales and counters, carts, shoppers and porters as small figures, puddles and cobbles. Little moments of life among the crowd: an apprentice dropping a stack of parcels; a bard singing on an upturned crate.
+Environment: the warm south — rolling golden fields and vineyards, honey-coloured stone and terracotta roofs, cypress and olive trees, a soft warm haze.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: a bright, clear morning, crisp light, chimney smoke rising straight up.
+Mood: busy, prosperous, everyday life.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Farm villages”): mostly Humans and halflings; also Dwarves, elves, orcs, beastkin farmhands. The breadbasket (Ironmane, Rootholm, Amberfield and the rest): farmers, carters, market women in sturdy country clothes. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Amberfield Smithy & Farrier ===
+Save as: starhaven_places_image/amberfieldsmithyandfarrier.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Amberfield   Kind: Smithy & farrier
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Amberfield Smithy & Farrier — smithy & farrier, in the village Amberfield (Southern Agricultural Corridor — near Rookthorn).
+What it is: Ploughshares, sickles and horseshoes.
+Wider setting — Amberfield: A wheat village of golden fields and one great windmill that grinds flour for Rookthorn and half the south.
+Composition: An interior view of the smithy, the forge fire at its heart.
+Camera angle: from behind the counter or workbench, looking out at the customers or visitors. (Similar places use different angles — keep to this one.)
+Details to include: exactly what the description says — the smith mid-strike at the anvil with sparks flying, an apprentice at the bellows, tools racked on the walls, finished pieces hanging, a customer waiting at the door, a rune flaring faintly on the metal as the hammer falls. Show the people up close enough to read what they are doing, but still as natural candid figures, not portraits.
+Environment: the warm south — rolling golden fields and vineyards, honey-coloured stone and terracotta roofs, cypress and olive trees, a soft warm haze.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: forge glow and daylight from the open door.
+Mood: industrious, practical, the sound of work.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Farm villages”): mostly Humans and halflings; also Dwarves, elves, orcs, beastkin farmhands. The breadbasket (Ironmane, Rootholm, Amberfield and the rest): farmers, carters, market women in sturdy country clothes. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Hollowbrook Crystal ===
+Save as: starhaven_places_image/hollowbrookcrystal.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Hollowbrook Orchards   Kind: Projection crystal
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Hollowbrook Crystal — projection crystal, in the village Hollowbrook Orchards (Central Kingdom).
+What it is: A projection crystal of the kingdom's broadcast network. In the cider-press yard.
+Wider setting — Hollowbrook Orchards: An orchard village of nine hundred apple trees. Its cider is sold in every Hearthrow tavern.
+Composition: A wide view of the square or plaza with the great crystal mounted high as the focal point, the village around it.
+Details to include: a huge faceted crystal on a carved stone or iron mount, a faint glow and light-motes, crowds as small figures looking up, surrounding rooftops.
+Environment: gentle farm hills near Starhold — apple orchards, hedges, a stream, farmhouses.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: dusk, with the crystal glowing softly against the darkening sky.
+Mood: wondrous, civic.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and races (humans, dwarves, elves, halflings, orcs), walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera.
+Avoid: any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Hollowbrook School ===
+Save as: starhaven_places_image/hollowbrookschool.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Hollowbrook Orchards   Kind: School
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Hollowbrook School — school, in the village Hollowbrook Orchards (Central Kingdom).
+What it is: The Hollowbrook school.
+Wider setting — Hollowbrook Orchards: An orchard village of nine hundred apple trees. Its cider is sold in every Hearthrow tavern.
+Composition: An interior view of a classroom in the middle of a lesson.
+Camera angle: from beside a window, daylight falling across the scene from one side. (Similar places use different angles — keep to this one.)
+Details to include: exactly what the description says — a teacher at the front, children of many races at wooden desks with slates, one reading aloud, one with a hand up, one whispering to a friend, a map on the wall (no readable text), a stove, light through tall windows. Show the people up close enough to read what they are doing, but still as natural candid figures, not portraits.
+Environment: gentle farm hills near Starhold — apple orchards, hedges, a stream, farmhouses.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: soft daylight from tall windows.
+Mood: solid, proud, a place of learning the town is proud of.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Farm villages”): mostly Humans and halflings; also Dwarves, elves, orcs, beastkin farmhands. The breadbasket (Ironmane, Rootholm, Amberfield and the rest): farmers, carters, market women in sturdy country clothes. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Hollowbrook Green ===
+Save as: starhaven_places_image/hollowbrookgreen.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Hollowbrook Orchards   Kind: Park & playground
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Hollowbrook Green — park & playground, in the village Hollowbrook Orchards (Central Kingdom).
+What it is: The best known of Hollowbrook Orchards' parks. A village green with a playground and an open-air training ground.
+Wider setting — Hollowbrook Orchards: An orchard village of nine hundred apple trees. Its cider is sold in every Hearthrow tavern.
+Composition: A wide view across the green, the playground and the training ground in the midground, the town around its edges.
+Camera angle: from down a narrow side lane, the building framed by the walls on either side. (Similar places use different angles — keep to this one.)
+Details to include: paths and lawns, a timber playground (swings, a climbing frame, a see-saw) with children playing, a training ground at one side with straw practice dummies and weapon racks and a few small figures sparring, benches, old trees, lanterns. Little moments of life among the crowd: a big orc carrying two small children on his shoulders; kids playing a chasing game.
+Environment: gentle farm hills near Starhold — apple orchards, hedges, a stream, farmhouses.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: early morning, low golden sun and long shadows, mist lifting.
+Mood: relaxed, everyday, a place the whole town uses.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Farm villages”): mostly Humans and halflings; also Dwarves, elves, orcs, beastkin farmhands. The breadbasket (Ironmane, Rootholm, Amberfield and the rest): farmers, carters, market women in sturdy country clothes. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Hollowbrook Produce Stalls ===
+Save as: starhaven_places_image/hollowbrookproducestalls.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Hollowbrook Orchards   Kind: Fruit & veg market
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Hollowbrook Produce Stalls — fruit & veg market, in the village Hollowbrook Orchards (Central Kingdom).
+What it is: The best known of Hollowbrook Orchards' produce markets. Apples, cider and orchard honey.
+Wider setting — Hollowbrook Orchards: An orchard village of nine hundred apple trees. Its cider is sold in every Hearthrow tavern.
+Composition: A street-level wide view of the place and its surroundings, the shopfront or stalls in the midground with goods spilling out, the street receding into depth.
+Camera angle: framed through an archway, gate or overhanging branches in the foreground. (Similar places use different angles — keep to this one.)
+Details to include: awnings, crates and baskets of goods, hanging wares, scales and counters, carts, shoppers and porters as small figures, puddles and cobbles. Little moments of life among the crowd: a halfling napping in a patch of sun; a big orc carrying two small children on his shoulders.
+Environment: gentle farm hills near Starhold — apple orchards, hedges, a stream, farmhouses.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: a light drizzle, damp air, people with hoods up.
+Mood: busy, prosperous, everyday life.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Farm villages”): mostly Humans and halflings; also Dwarves, elves, orcs, beastkin farmhands. The breadbasket (Ironmane, Rootholm, Amberfield and the rest): farmers, carters, market women in sturdy country clothes. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Hollowbrook Smithy & Farrier ===
+Save as: starhaven_places_image/hollowbrooksmithyandfarrier.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Hollowbrook Orchards   Kind: Smithy & farrier
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Hollowbrook Smithy & Farrier — smithy & farrier, in the village Hollowbrook Orchards (Central Kingdom).
+What it is: Orchard ladders, pruning hooks and horseshoes.
+Wider setting — Hollowbrook Orchards: An orchard village of nine hundred apple trees. Its cider is sold in every Hearthrow tavern.
+Composition: An interior view of the smithy, the forge fire at its heart.
+Camera angle: a close, intimate view of one busy corner, the rest of the room glimpsed beyond. (Similar places use different angles — keep to this one.)
+Details to include: exactly what the description says — the smith mid-strike at the anvil with sparks flying, an apprentice at the bellows, tools racked on the walls, finished pieces hanging, a customer waiting at the door, a rune flaring faintly on the metal as the hammer falls. Show the people up close enough to read what they are doing, but still as natural candid figures, not portraits.
+Environment: gentle farm hills near Starhold — apple orchards, hedges, a stream, farmhouses.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: forge glow and daylight from the open door.
+Mood: industrious, practical, the sound of work.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Farm villages”): mostly Humans and halflings; also Dwarves, elves, orcs, beastkin farmhands. The breadbasket (Ironmane, Rootholm, Amberfield and the rest): farmers, carters, market women in sturdy country clothes. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Saltreed Crystal ===
+Save as: starhaven_places_image/saltreedcrystal.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Saltreed   Kind: Projection crystal
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Saltreed Crystal — projection crystal, in the village Saltreed (Coast north of Saltmere).
+What it is: A projection crystal of the kingdom's broadcast network. On a post by the reed-boat yard.
+Wider setting — Saltreed: A fishing village of reed boats and oyster beds up the coast from Saltmere.
+Composition: A wide view of the square or plaza with the great crystal mounted high as the focal point, the village around it.
+Details to include: a huge faceted crystal on a carved stone or iron mount, a faint glow and light-motes, crowds as small figures looking up, surrounding rooftops.
+Environment: a low reed-marsh coast up from Saltmere — tall golden reeds, tidal creeks and mudflats, oyster beds marked by rows of stakes, a grey-green sea and a wide sky, sea mist, gulls and herons.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: dusk, with the crystal glowing softly against the darkening sky.
+Mood: wondrous, civic.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and races (humans, dwarves, elves, halflings, orcs), walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera.
+Avoid: any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Saltreed School ===
+Save as: starhaven_places_image/saltreedschool.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Saltreed   Kind: School
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Saltreed School — school, in the village Saltreed (Coast north of Saltmere).
+What it is: The Saltreed school.
+Wider setting — Saltreed: A fishing village of reed boats and oyster beds up the coast from Saltmere.
+Composition: An interior view of a classroom in the middle of a lesson.
+Camera angle: from a raised gallery, stair or loft, looking down into the room. (Similar places use different angles — keep to this one.)
+Details to include: exactly what the description says — a teacher at the front, children of many races at wooden desks with slates, one reading aloud, one with a hand up, one whispering to a friend, a map on the wall (no readable text), a stove, light through tall windows. Show the people up close enough to read what they are doing, but still as natural candid figures, not portraits.
+Environment: a low reed-marsh coast up from Saltmere — tall golden reeds, tidal creeks and mudflats, oyster beds marked by rows of stakes, a grey-green sea and a wide sky, sea mist, gulls and herons.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom. Coastal signature: salt-weathered dark stone, tarred timber, harbour walls and lighthouses under a grey sea sky.
+Lighting and time of day: soft daylight from tall windows.
+Mood: solid, proud, a place of learning the town is proud of.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Coast villages”): mostly Humans and halflings; also Dwarves (boat-builders), orcs, a few sea-going elves. Fisherfolk, salt-workers and pearl-divers in oilskins and rolled sleeves, nets and boats. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Saltreed Green ===
+Save as: starhaven_places_image/saltreedgreen.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Saltreed   Kind: Park & playground
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Saltreed Green — park & playground, in the village Saltreed (Coast north of Saltmere).
+What it is: The best known of Saltreed's parks. A village green with a playground and an open-air training ground.
+Wider setting — Saltreed: A fishing village of reed boats and oyster beds up the coast from Saltmere.
+Composition: A wide view across the green, the playground and the training ground in the midground, the town around its edges.
+Camera angle: from far back, the building small within its wider surroundings. (Similar places use different angles — keep to this one.)
+Details to include: paths and lawns, a timber playground (swings, a climbing frame, a see-saw) with children playing, a training ground at one side with straw practice dummies and weapon racks and a few small figures sparring, benches, old trees, lanterns. Little moments of life among the crowd: a street performer juggling for a small crowd of children; a pedlar showing trinkets from his pack.
+Environment: a low reed-marsh coast up from Saltmere — tall golden reeds, tidal creeks and mudflats, oyster beds marked by rows of stakes, a grey-green sea and a wide sky, sea mist, gulls and herons.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom. Coastal signature: salt-weathered dark stone, tarred timber, harbour walls and lighthouses under a grey sea sky.
+Lighting and time of day: overcast midday, soft even light, rich colour in the stone and wood.
+Mood: relaxed, everyday, a place the whole town uses.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Coast villages”): mostly Humans and halflings; also Dwarves (boat-builders), orcs, a few sea-going elves. Fisherfolk, salt-workers and pearl-divers in oilskins and rolled sleeves, nets and boats. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Saltreed Produce Stalls ===
+Save as: starhaven_places_image/saltreedproducestalls.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Saltreed   Kind: Fruit & veg market
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Saltreed Produce Stalls — fruit & veg market, in the village Saltreed (Coast north of Saltmere).
+What it is: The best known of Saltreed's produce markets. Fish, oysters and coastal vegetables.
+Wider setting — Saltreed: A fishing village of reed boats and oyster beds up the coast from Saltmere.
+Composition: A street-level wide view of the place and its surroundings, the shopfront or stalls in the midground with goods spilling out, the street receding into depth.
+Camera angle: from a high window or rooftop opposite, looking down at an angle. (Similar places use different angles — keep to this one.)
+Details to include: awnings, crates and baskets of goods, hanging wares, scales and counters, carts, shoppers and porters as small figures, puddles and cobbles. Little moments of life among the crowd: an apprentice dropping a stack of parcels; an old woman feeding birds from a bench.
+Environment: a low reed-marsh coast up from Saltmere — tall golden reeds, tidal creeks and mudflats, oyster beds marked by rows of stakes, a grey-green sea and a wide sky, sea mist, gulls and herons.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom. Coastal signature: salt-weathered dark stone, tarred timber, harbour walls and lighthouses under a grey sea sky.
+Lighting and time of day: after rain, wet reflective surfaces and a breaking sky.
+Mood: busy, prosperous, everyday life.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Coast villages”): mostly Humans and halflings; also Dwarves (boat-builders), orcs, a few sea-going elves. Fisherfolk, salt-workers and pearl-divers in oilskins and rolled sleeves, nets and boats. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Saltreed Smithy ===
+Save as: starhaven_places_image/saltreedsmithy.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Saltreed   Kind: Smithy
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Saltreed Smithy — smithy, in the village Saltreed (Coast north of Saltmere).
+What it is: Boat nails, oyster rakes and anchors.
+Wider setting — Saltreed: A fishing village of reed boats and oyster beds up the coast from Saltmere.
+Composition: An interior view of the smithy, the forge fire at its heart.
+Camera angle: a low angle at a child's eye height, looking up at the people at work. (Similar places use different angles — keep to this one.)
+Details to include: exactly what the description says — the smith mid-strike at the anvil with sparks flying, an apprentice at the bellows, tools racked on the walls, finished pieces hanging, a customer waiting at the door, a rune flaring faintly on the metal as the hammer falls. Show the people up close enough to read what they are doing, but still as natural candid figures, not portraits.
+Environment: a low reed-marsh coast up from Saltmere — tall golden reeds, tidal creeks and mudflats, oyster beds marked by rows of stakes, a grey-green sea and a wide sky, sea mist, gulls and herons.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom. Coastal signature: salt-weathered dark stone, tarred timber, harbour walls and lighthouses under a grey sea sky.
+Lighting and time of day: forge glow and daylight from the open door.
+Mood: industrious, practical, the sound of work.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Coast villages”): mostly Humans and halflings; also Dwarves (boat-builders), orcs, a few sea-going elves. Fisherfolk, salt-workers and pearl-divers in oilskins and rolled sleeves, nets and boats. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Shepherd's Rest Crystal ===
+Save as: starhaven_places_image/shepherdsrestcrystal.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Shepherd's Rest   Kind: Projection crystal
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Shepherd's Rest Crystal — projection crystal, in the village Shepherd's Rest (Greypeak Highlands).
+What it is: A projection crystal of the kingdom's broadcast network. On the village green.
+Wider setting — Shepherd's Rest: A highland village of sheep, wool and cheese on the green slopes below Greypeak.
+Composition: A wide view of the square or plaza with the great crystal mounted high as the focal point, the village around it.
+Details to include: a huge faceted crystal on a carved stone or iron mount, a faint glow and light-motes, crowds as small figures looking up, surrounding rooftops.
+Environment: high mountain country — rugged peaks and cliffs, wind-bent grass, grey stone buildings with slate roofs, low clouds drifting through the valleys, crisp thin light.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: dusk, with the crystal glowing softly against the darkening sky.
+Mood: wondrous, civic.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and races (humans, dwarves, elves, halflings, orcs), walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera.
+Avoid: any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Shepherd's Rest School ===
+Save as: starhaven_places_image/shepherdsrestschool.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Shepherd's Rest   Kind: School
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Shepherd's Rest School — school, in the village Shepherd's Rest (Greypeak Highlands).
+What it is: The Shepherd's Rest school.
+Wider setting — Shepherd's Rest: A highland village of sheep, wool and cheese on the green slopes below Greypeak.
+Composition: An interior view at eye level of the busy main room, people in the middle of what they do here, with depth through doorways, arches or windows.
+Camera angle: a wide, straight-on view down the length of the room. (Similar places use different angles — keep to this one.)
+Details to include: a high-ceilinged classroom with tall arched windows, a teacher at a big slate board drawing a map of the kingdom (no readable writing), rows of worn wooden desks with children of clearly mixed races — pointed-eared elf children, a stocky little dwarf girl with braids, a small green orc boy with tiny tusks, a halfling, a horned beastkin child, a few humans — some eagerly raising hands, one passing a note, one asleep on a book, two whispering — satchels on hooks, an abacus, a globe, a stove in the corner, a cat on the windowsill.
+Environment: high mountain country — rugged peaks and cliffs, wind-bent grass, grey stone buildings with slate roofs, low clouds drifting through the valleys, crisp thin light.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: warm lamplight and soft daylight from the windows.
+Mood: warm, busy, a little mischievous — school as it really is.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Inside, people go about it in relaxed, natural groups — talking, working, laughing, absorbed in what they are doing — seen at a modest scale, never posed for the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Greypeak Highlands”): mostly Highland orcs and goblins (the Grimwall peoples); also Humans, dwarves. Highland clans in furs and bone beads; shamans; mountain caravans. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Shepherd's Rest Green ===
+Save as: starhaven_places_image/shepherdsrestgreen.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Shepherd's Rest   Kind: Park & playground
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Shepherd's Rest Green — park & playground, in the village Shepherd's Rest (Greypeak Highlands).
+What it is: The best known of Shepherd's Rest's parks. A village green with a playground and an open-air training ground.
+Wider setting — Shepherd's Rest: A highland village of sheep, wool and cheese on the green slopes below Greypeak.
+Composition: A wide view across the green, the playground and the training ground in the midground, the town around its edges.
+Camera angle: from street level across the road, people passing in the foreground. (Similar places use different angles — keep to this one.)
+Details to include: paths and lawns, a timber playground (swings, a climbing frame, a see-saw) with children playing, a training ground at one side with straw practice dummies and weapon racks and a few small figures sparring, benches, old trees, lanterns. Little moments of life among the crowd: kids playing a chasing game; friends doubled over laughing at a joke.
+Environment: high mountain country — rugged peaks and cliffs, wind-bent grass, grey stone buildings with slate roofs, low clouds drifting through the valleys, crisp thin light.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: early morning, low golden sun and long shadows, mist lifting.
+Mood: relaxed, everyday, a place the whole town uses.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Greypeak Highlands”): mostly Highland orcs and goblins (the Grimwall peoples); also Humans, dwarves. Highland clans in furs and bone beads; shamans; mountain caravans. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Shepherd's Rest Produce Stalls ===
+Save as: starhaven_places_image/shepherdsrestproducestalls.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Shepherd's Rest   Kind: Fruit & veg market
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Shepherd's Rest Produce Stalls — fruit & veg market, in the village Shepherd's Rest (Greypeak Highlands).
+What it is: The best known of Shepherd's Rest's produce markets. Fresh fruit and vegetables from the local farms.
+Wider setting — Shepherd's Rest: A highland village of sheep, wool and cheese on the green slopes below Greypeak.
+Composition: A street-level wide view of the place and its surroundings, the shopfront or stalls in the midground with goods spilling out, the street receding into depth.
+Camera angle: a low angle from the ground, looking up at the building. (Similar places use different angles — keep to this one.)
+Details to include: awnings, crates and baskets of goods, hanging wares, scales and counters, carts, shoppers and porters as small figures, puddles and cobbles. Little moments of life among the crowd: a cat stalking pigeons; a pedlar showing trinkets from his pack.
+Environment: high mountain country — rugged peaks and cliffs, wind-bent grass, grey stone buildings with slate roofs, low clouds drifting through the valleys, crisp thin light.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: blue-hour dusk, the first lanterns being lit.
+Mood: busy, prosperous, everyday life.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Greypeak Highlands”): mostly Highland orcs and goblins (the Grimwall peoples); also Humans, dwarves. Highland clans in furs and bone beads; shamans; mountain caravans. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.
+
+=== Shepherd's Rest Smithy & Farrier ===
+Save as: starhaven_places_image/shepherdsrestsmithyandfarrier.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Shepherd's Rest   Kind: Smithy & farrier
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on stone, timber, iron, glass, cloth and foliage; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Shepherd's Rest Smithy & Farrier — smithy & farrier, in the village Shepherd's Rest (Greypeak Highlands).
+What it is: Shears, crooks, bells and horseshoes.
+Wider setting — Shepherd's Rest: A highland village of sheep, wool and cheese on the green slopes below Greypeak.
+Composition: An interior view at eye level of the busy main room, people in the middle of what they do here, with depth through doorways, arches or windows.
+Camera angle: from one corner, a long diagonal view across the whole room. (Similar places use different angles — keep to this one.)
+Details to include: inside the workshop — a glowing forge or kiln, a master at the anvil or bench mid-strike with sparks or shavings flying, apprentices hauling stock and pumping bellows, half-finished work on every surface, tools racked on the walls, a customer leaning on the counter haggling, a water bucket hissing, shafts of smoky light from high windows.
+Environment: high mountain country — rugged peaks and cliffs, wind-bent grass, grey stone buildings with slate roofs, low clouds drifting through the valleys, crisp thin light.
+Architecture: rural Starhaven, true to a real medieval countryside — modest timber-framed and stone cottages, barns and workshops, thatched or slate roofs, a stone well, a watermill or windmill where fitting, dry-stone walls, wooden fences and muddy cart tracks; buildings of one or two storeys, made from the local stone and timber the environment above describes. Weathered, lived-in and practical, never grand: no towers, spires, domes or palace-like halls. Small touches from the kingdom's peoples are fine (dwarven stonework, elven carved wood) but it stays one consistent dark-fantasy kingdom.
+Lighting and time of day: warm lamplight and soft daylight from the windows.
+Mood: hot, loud, skilled, alive with work.
+Magic: magic is real and everyday in this world — show it subtly where it fits: rune-lit doors and seals, softly glowing mana lamps, enchanted objects, a mage at work with faint light at their hands. Never portals or rift gates.
+People: a natural, varied, sparse-to-moderate crowd seen small — mixed clothes and colours, different ages and a real, clearly visible mix of races — at least half of them obviously not human: pointed-eared elves, short stocky bearded dwarves, green- and grey-skinned tusked orcs, big hulking grey-hided trolls, horned and furred beastmen, little halflings — side by side with humans, each race easy to tell apart at a glance — this is a fantasy adventurers' world, so a few adventurers in worn armour with swords, axes, bows and staves mingle with townsfolk; walking, talking, carrying things and browsing in every direction, in loose groups and gaps. Never in rows, never uniform cloaks, never all facing the camera. Inside, people go about it in relaxed, natural groups — talking, working, laughing, absorbed in what they are doing — seen at a modest scale, never posed for the camera. Clothing true to the medieval era — wool, linen, leather and fur; tunics, hoods, cloaks, aprons and boots — never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Greypeak Highlands”): mostly Highland orcs and goblins (the Grimwall peoples); also Humans, dwarves. Highland clans in furs and bone beads; shamans; mountain caravans. Still a mixed kingdom — several races clearly visible.
+Crowd note: avoid rows of identical hooded robes or cloaks standing still and facing the same way. People wear varied everyday clothes in real colours, are of clearly different races, and are busy — walking, talking, carrying, working, laughing — in loose groups facing every direction.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small background figures for scale only); crowds standing in rows or grids, identical or uniformly cloaked figures, figures all facing the camera, army-like formations (unless the place is a military parade or drill); modern objects (cars, power lines, plastic, neon, guns, steam locomotives); churches, crosses, altars, shrines or religious symbols; architecture that reads as fully Indian, Chinese, Japanese or Persian; cartoon or painterly look; oversaturated colour.

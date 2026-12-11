@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-944 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+948 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -361,6 +361,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Iker Etxeberria | card: Known Names |
 | Ilario Vantelle | card: Early Years |
 | Ilhavri Tessamar | card: Dummy Legends |
+| Ilinca Popa | Atlas keeper |
 | Ilka \ | card: Guild & Citizens |
 | Illen | card: Commander, unit commander |
 | Ilsa Garrow | card: Court & Scholars, Atlas keeper |
@@ -707,6 +708,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Sael Okoye | card: Commander, unit commander |
 | Saffi Redhollow | card: Guild & Citizens, Atlas keeper |
 | Sahreti Dazmurel | card: Dummy Legends |
+| Sakari Ojala | Atlas keeper |
 | Samir al-Dusk | card: Allied Nations, unit commander |
 | Samira Haddad | card: Commander, unit commander |
 | Sanjeev Pillai | card: Commander, unit commander |
@@ -850,6 +852,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Tova | card: Known Names |
 | Troll Tribe | unit commander |
 | Tsegaye Deepwell | card: Allied Nations |
+| Tupaq Condori | Atlas keeper |
 | Tuuli Veil | card: Early Years |
 | Ugo Ferrante | card: Commander |
 | Ulfrid Hammergrip | card: Allied Nations |
@@ -865,6 +868,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Vaelmark Athenaeum | unit commander |
 | Vaelric Duskryn | card: Dummy Legends ⚠ shared first name |
 | Vaelric Morvayne | card: Dummy Legends ⚠ shared first name |
+| Vailea Fonua | Atlas keeper |
 | Valdran Ironholt | card: Dummy Legends |
 | Valtor Crane | card: Commander, Atlas keeper |
 | Vantelor Veldrath | card: Dummy Legends |
@@ -1076,3 +1080,7 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Seda, Haukur, Nives Brusca, Contessa, Bastone | Frontier Road crew: wolf-kin chain-woman, dwarf digger, Ottavio's daughter (9, Sugarbrook), his two mules (What the Road Found, 1060) |
 | The Goldwake Charter | Public charter for Goldwake: old quarter and aqueduct kept, staged mining, water mage sets the depth (What the Road Found, 1060) |
 | Teuila, the man who counted, the Teeth, the Oyster & Oar parade | Kittiwake marine sergeant (burned), the slavers' overseer (unnamed, Skerrow cells), the rocks at Gullwreck Cove (The Ice Carts, 1060) |
+| Reedholme, Marchbridge (the Autumn Horse Fair, the Shoeing Row), Copperhorn Post (the Copper Horn), Gullstone (the Salt Pans) | Four small Atlas sites filling the inland map gaps (vault §0y, 2026-12-11) |
+| The North Junction, the Southern Junction, the Northern / Eastern / Coast / Western / Frontier / Southern Line, the north cross-line | Kingdom plan rail layer and grand junctions (2026-12-11) |
+| The Havenfire Road, the Coalition Road, the Arcanum Road, the Frosthold Road, the Strait Road, the Gilded Way, the Post Road, the Anvil Road, the Grain Road, the Remount Road, the Plough Road, the Mistward Road, the Causeway Road, the Orchard Road, the Mulberry Road | Kingdom plan road names (2026-12-11, vault §0y) |
+| Dunewatch | The dunes fort's name (user, 2026-12-11); Atlas fort at (258,358), home of the Sandwake Riders |

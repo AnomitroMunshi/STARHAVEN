@@ -49,22 +49,3 @@ You are painting character portraits for a dark-fantasy kingdom called Starhaven
 ## Elderwood units are ready but not used in a chronicle until The Elderwood Arrives (spring 1061).
 ########################################################################
 
-=== Makoa (Headman of the four-armed refugees) ===
-Save as: starhaven_chars_image/makoa.png
-PROMPT:
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A tall, gaunt man of about 45 with FOUR ARMS (two pairs of shoulders, one above the other), skin like dark bronze, close-cropped black hair going grey, deep-set tired eyes, pale iron shackle scars on all four wrists. A plain undyed fisherman's tunic and a long cloak thrown back; his two lower forearms bound in fresh linen splints; a cord with knots round his neck. A slender blue bird with a long serpent-like neck perches on his upper left shoulder. Magic: the bird's feathers glow faintly blue in the dusk. Setting: a cliff top above a narrow rocky cove at sunset, looking out over a grey western sea.
-
-=== Yetunde Balogun (Captain, Skerrow squadron of the Tideguard) ===
-Save as: starhaven_chars_image/yetundebalogun.png
-PROMPT:
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A very tall, very dark-skinned human woman of 40 with a shaved head and a calm, hard face. A salt-stained navy-blue Tideguard coat over a light mail shirt, a bandage showing at her side under the coat, sea boots, a long iron-headed boat-hook held like a walking stick. Magic: a white rune-lamp beam sweeping across the water behind her. Setting: night on a shingle beach between two black rocks, patrol cutters closing in on a burning flagless ship, blurred.
-
-=== Cormac Dunphy (the carter with the cough) ===
-Save as: starhaven_chars_image/cormacdunphy.png
-PROMPT:
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A small, grey, worn-out human man of about 40, Irish features, stubble, red-rimmed eyes, a scarf wound round his throat, a carter's patched coat. He holds a pole with two lit lamps over his shoulder. Magic: the lamps burn with a faint steady rune-glow that the wind cannot move. Setting: a cliff path above two black sea rocks on a moonless night, low cloud.
-
-=== Lucjan Sobczak (ice-haulier of Saltreed, captured 1060) ===
-Save as: starhaven_chars_image/lucjansobczak.png
-PROMPT:
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, overcast or low-key dramatic lighting, extremely detailed textures on skin, metal, leather and fabric, sharp focus on the character, softly blurred detailed background. Vertical 2:3 composition, 1024x1536, three-quarter to full-body view, character centered and filling most of the frame. No text, no watermark, no border, no logo. A broad, prosperous, red-faced human man of 55, Polish features, thinning fair hair, a bloodied broken nose and a gap in his teeth, a good wool coat now torn and wet, wrists in iron manacles. Behind him, a carting-yard sign reading nothing legible and a dark doorway into a cold ice-house lined with straw. Magic: faint frost-rune marks glowing on the ice-house lintel. Setting: a fishing village yard at grey dawn, guards' lamps, blurred.

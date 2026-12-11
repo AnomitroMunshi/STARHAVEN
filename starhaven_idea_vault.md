@@ -238,7 +238,7 @@ The user made Varn Ashclaw's farewell its own arc, separate from Brek's funeral.
 - [Suggested] The real argument: authorization. Rayden was 800 miles away from Ironpass. The Council lets the fort commander plus Rhegar wake a posted Guardian without the King. Rayden agrees first, which tells the room what Ironpass did to him.
 
 **New forts and cities at the Council** (all from §0c and §0h; only ordered or named here):
-- The dunes fort at (258, 358) is ordered; water decides the site; name still open.
+- The dunes fort at (258, 358) is ordered; water decides the site. **Named Dunewatch (user, 2026-12-11)**; Atlas entry added. In 1060 stories people still call it "the dunes fort".
 - Saddlestone: "one unfinished fort in the south-west" is raised; the commander's chair stays empty until Edda Rensh.
 - Skerrow: the harbour chain and repair berth are funded.
 - The road survey and water survey are ordered (Renzo's new ministry; the water-finder; Ronan Haldvik recruited). That is what finds Goldwake in 1060.
@@ -355,6 +355,54 @@ Three empty areas where new cities will grow. Nothing is built or named yet; don
 | North | (−25, −150) | Central uplands, halfway between Starhold and Frosthold, west of the Frostrun | Houndsford 53 mi, Silver Swan North Depot 69 mi, the Glass Road 71 mi, Red Orchard Valley 89 mi |
 | North-east (the NE fortified city) | (190, −145) | Between the Frostrun and the Velmora border, north of Eastlamp | the Cradle of the Six 83 mi, Teaglen 106 mi, Eastlamp 176 mi; ~90 mi from the hills where Velmora's war-mages stand |
 | South coast (the dunes fort) | (258, 358), as planned | The coastal corner where the Singing Dunes meet the Saltreach shore; the fort grows into a city | Lumenfield HQ ~75 mi, the Karath Caravan Road ~57 mi, the Lumenrun ~72 mi, Sancthaven ~172 mi |
+
+### §0y. Four small sites for the inland gaps ✅ ADDED to the Atlas + COORDS 2026-12-11
+
+The map's four biggest inland gaps, each filled by one small place with one job. The bigger gaps on the border (Ironpass, Velmora, the Northern Wilds, the Stormmassif) stay wild on purpose. These are villages, not arcs: use them in passing in kingdom-in-motion chronicles. All four exist before 1059. Names were checked against NAMES_USED.md on 2026-12-11. Add each one to the Atlas and COORDS only after the user approves it.
+
+| Site | COORDS | Type | Gap it fills | Nearest places |
+|---|---|---|---|---|
+| **Reedholme** (lake town) | (16, 206), north shore of Sunvale Lake | village | Southern centre, 93 mi empty | Sunvale Orchards ~81 mi, Vinehallow ~85 mi, the Saffron Terraces ~90 mi |
+| **Marchbridge** (bridge town, autumn horse fair) | (−200, 206), where the Marchwater leaves Lake Bridlewick | village | South-west, 92 mi empty | Bridlewick ~66 mi, Saddlestone Keep ~103 mi, Amberfield ~140 mi |
+| **Copperhorn Post** (relay station) | (135, 65), on the Goldgate–Bargemouth road, about a third of the way from Goldgate | outpost | East centre, 86 mi empty | the Lantern Hand ~75 mi, Goldgate ~99 mi, Eastlamp ~120 mi |
+| **Gullstone** (fishing village) | (45, 388), on the Saltreach shore | village | South coast, 88 mi empty | Ashfield ~87 mi, Veilmarsh Observation Post ~89 mi, the Veilwater mouth ~97 mi |
+
+**Reedholme.** About 600 people, mostly humans and halflings. It was founded in 1049. Reeve **Ilinca Popa** runs it with the lake council.
+- **Work:** lake fish (perch, eel, carp), reed thatch and reed mats.
+- **Supplies:** fish to Sunvale Orchards, Vinehallow and Silkmoor; thatch to the southern farm villages.
+- **What it looks like:** a village on stilts and jetties, with reed roofs and boats tied under the houses.
+- **Everyday magic:** two hired water-mages keep the lake from going stale in the hot months. Each morning they stir it from the end of the long jetty, and children race to touch the ripple when it reaches the shore.
+- **Place inside:** *The Long Jetty*, a quarter-mile of planks where the morning stirring and the fish market happen.
+- **Hook:** in a dry summer the orchards ask to draw lake water for irrigation. The water-mages say the lake can't spare it.
+
+**Marchbridge.** About 700 people, mostly humans, with halflings and dwarves; the dwarves are the bridge masons. It was founded in 1053. Bridgewarden **Tupaq Condori** keeps the bridge and takes the toll.
+- **Work:** a stone bridge, a toll, smithies and the **Autumn Horse Fair**.
+- **How it differs from Bridlewick:** Bridlewick's Spring Horse Fair sells riding horses and remounts. Marchbridge's Autumn Horse Fair sells heavy draught and cart horses to the grain farms, after the harvest is in. The two fairs are friendly rivals.
+- **Supplies:** draught horses to the Southern Agricultural Corridor and shoes and tack to carters.
+- **Everyday magic:** the bridge's keystone has a warding rune that warms the road in winter, so the crossing never ices. Carters stop on it to warm their feet.
+- **Place inside:** *The Shoeing Row*, ten forges in a line that run day and night during fair week.
+- **Hook:** a Kessrin buyer turns up at the autumn fair with good coin, and the Picket Scouts want to know why steppe riders need plough horses.
+
+**Copperhorn Post.** About 80 people, mostly humans, with beastkin stable hands and a halfling cook. It was founded in 1050. Postmaster **Sakari Ojala** runs it for the royal post.
+- **Work:** a crown post-horse relay where riders change horses. It also has an inn, a stable for 60 horses and a smithy.
+- **Supplies:** fresh horses and beds for couriers, carters and soldiers on the Goldgate–Bargemouth road.
+- **Everyday magic:** a message-bell in the yard rings by itself when a courier comes within a mile, because riders carry its twin token. The fresh horse is saddled before the rider arrives.
+- **Place inside:** *The Copper Horn*, the inn. The courier's horn hangs over the bar, and every royal rider blows it once on their first run.
+- **Hook (kingdom in motion):** in 1060 the Post sees more army couriers than ever, and Ojala starts keeping a quiet tally of which units are moving where.
+
+**Gullstone.** About 300 people, mostly humans and halflings, with dwarf boat-builders. It was founded in 1047. Headwoman **Vailea Fonua** leads it.
+- **Work:** strait fishing (mackerel, sea bream), salt pans and dried fish.
+- **Supplies:** salt fish to Ashfield and the Silver Swan East Depot. It is the only fresh fish for Ashfield's caravanserai.
+- **What it looks like:** white cottages around a rock cove, with a big gull-white stone at the harbour mouth that gives the village its name.
+- **Everyday magic:** a weather-reader on the stone hangs coloured flags each dawn to show whether the strait is safe. Nobody sails against a red flag, not even the army.
+- **Place inside:** *The Salt Pans*, shallow pools along the shore that a heat-rune dries in days instead of weeks.
+- **Hook:** the mist from the Veilmarsh, about 90 mi west, sometimes drifts down the coast, and on those mornings the boats don't go out.
+
+**Settled (user gave a free hand, 2026-12-11):** (1) The Goldgate–Bargemouth road (the Post Road) is now on the map, and so is the whole road network: Kingdom plan → "Roads & highways" checkbox, data in MP_STORY.roads. (2) The Kessrin buyer stays as an open hook. (3) Atlas entries only; they have no units, so no coverage rows.
+
+**Railways and grand junctions (user, 2026-12-11):** "Railways & grand junctions" checkbox, data in MP_STORY.rails/junctions.
+
+**Road names (2026-12-11):** Havenfire Road (Starhold–Ironpass; Ironpass was Havenfire), Coalition Road (Starhold–Saltmere, the 1042 march), Arcanum Road (Starhold–Vaelmark–Westreach–Skerrow), Frosthold Road, Strait Road (the east-coast road), Gilded Way (Starhold–Goldgate), Post Road (Goldgate–Bargemouth, named for Copperhorn Post), Anvil Road (Goldgate–Forgehaven), Grain Road (Starhold–Rookthorn), Remount Road (Henhallow–Sugarbrook–Bridlewick–Saddlestone), Plough Road (Acornholt–Marchbridge–Saddlestone), Mistward Road (Ashfield–Veilhold–Goldwake), Causeway Road, Orchard Road (via Reedholme and Sunvale), Mulberry Road (Sancthaven–Silkmoor). Story names were kept. The short spurs (Gullstone road, Teaglen road) stay unnamed. The lines come from each Atlas place's trainStation. The junctions are **Central** = Starhold Central, **East** = Forgehaven Iron Yards, **West** = Vaelmark Arcane Station (all three exist), **South** = the Southern Junction at Ashfield, *being built 1060–61* around the old Eastern Depot (a kingdom-in-motion beat), and **North** = the North Junction, *planned with the north city* (−25,−150) on a planned cross-line Stonemarsh → north city → north-east city. The Southern Line now stops at Reedholme Halt. The Goldwake branch is still planned.
 
 ### §0w. Before Starhaven: the Sundered Age realms and an old map (user ask 2026-12-09) ✅ WRITTEN 2026-12-09 as `before-starhaven`
 
