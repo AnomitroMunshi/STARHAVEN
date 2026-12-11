@@ -56215,17 +56215,117 @@ function closeArmyModal() {
   document.body.style.overflow = '';
 }
 
-// Location picker: fill it once, grouped by kind of place, most important kinds first
+const ATLAS_AREAS = [
+  'Central Starhaven', 'Northern Starhaven', 'Greypeak Highlands & Northwest',
+  'Western Starhaven & Ashen Sea', 'Eastern Starhaven', 'Southern Agricultural Corridor',
+  'Southwestern Frontier', 'Southern Lowlands & Saltreach Coast', 'Southeastern Coast & Frontier',
+  'Across Starhaven', 'Classified Locations', 'Other Locations',
+];
+function atlasParent(loc) {
+  const region = (loc.region || '').toLowerCase();
+  let match;
+  LOCATIONS.forEach(parent => {
+    if (parent === loc || parent.kingdom !== loc.kingdom || (match && match.name.length >= parent.name.length)) return;
+    const name = parent.name.toLowerCase();
+    if (region === name || region.startsWith(name + ' ')) match = parent;
+  });
+  return match;
+}
+function atlasAnchor(loc) {
+  const visited = new Set([loc]);
+  let parent = atlasParent(loc);
+  while (parent && !visited.has(parent)) {
+    visited.add(parent);
+    loc = parent;
+    parent = atlasParent(loc);
+  }
+  return loc;
+}
+function atlasArea(loc, anchor = atlasAnchor(loc)) {
+  if (loc.kingdom) return loc.kingdom;
+  const region = anchor.region || '';
+  if (/^(kingdom[- ]wide|travelling)/i.test(region)) return 'Across Starhaven';
+  if (/^classified/i.test(region)) return 'Classified Locations';
+  if (/^southern agricultural corridor/i.test(region)) return 'Southern Agricultural Corridor';
+  const coords = WORLD.COORDS[anchor.name] || WORLD.COORDS[loc.name];
+  if (!coords) return 'Other Locations';
+  const [x, y] = coords;
+  // The Kingdom Plan uses east-positive x and south-positive y.
+  if (x < -125 && y <= -95) return 'Greypeak Highlands & Northwest';
+  if (y <= -145) return 'Northern Starhaven';
+  if (x <= -100 && y >= 185) return 'Southwestern Frontier';
+  if (x >= 180 && y >= 100) return 'Southeastern Coast & Frontier';
+  if (y >= 130) return 'Southern Lowlands & Saltreach Coast';
+  if (x <= -125) return 'Western Starhaven & Ashen Sea';
+  if (x >= 125) return 'Eastern Starhaven';
+  return 'Central Starhaven';
+}
+function atlasNameOrder(a, b) {
+  return a.replace(/^The /i, '').localeCompare(b.replace(/^The /i, ''), 'en') ||
+    a.localeCompare(b, 'en');
+}
+function atlasGroups(locations, places = []) {
+  const included = new Set(locations);
+  const byLocation = new Map();
+  locations.forEach(loc => byLocation.set(loc, []));
+  places.forEach(p => {
+    if (!byLocation.has(p.parent)) byLocation.set(p.parent, []);
+    byLocation.get(p.parent).push(p);
+  });
+  const areas = new Map();
+  byLocation.forEach((localPlaces, loc) => {
+    const anchor = atlasAnchor(loc);
+    const area = atlasArea(loc, anchor);
+    if (!areas.has(area)) areas.set(area, []);
+    areas.get(area).push({
+      loc, anchor, showLocation: included.has(loc),
+      places: localPlaces.sort((a, b) => atlasNameOrder(a.name, b.name)),
+    });
+  });
+  const areaOrder = [...ATLAS_AREAS, ...[...areas.keys()].filter(area => !ATLAS_AREAS.includes(area)).sort(atlasNameOrder)];
+  return areaOrder.filter(area => areas.has(area)).map(area => {
+    const groups = areas.get(area);
+    groups.sort((a, b) => (a.anchor.type !== 'capital') - (b.anchor.type !== 'capital') ||
+      atlasNameOrder(a.anchor.name, b.anchor.name) ||
+      (a.loc !== a.anchor) - (b.loc !== b.anchor) ||
+      atlasNameOrder(a.loc.name, b.loc.name));
+    return [area, groups];
+  });
+}
+function atlasLocalCards(groups) {
+  let html = '', singleCards = [];
+  const flush = () => {
+    if (singleCards.length) html += `<div class="atlas-grid">${singleCards.join('')}</div>`;
+    singleCards = [];
+  };
+  groups.forEach(({loc, showLocation, places}) => {
+    const cards = [...(showLocation ? [locCard(loc)] : []), ...places.map(placeCard)];
+    if (!places.some(p => p.name !== loc.name)) { singleCards.push(...cards); return; }
+    flush();
+    html += `<h3 class="place-parent-hdr">${compEsc(loc.name)}</h3><div class="atlas-grid">${cards.join('')}</div>`;
+  });
+  flush();
+  return html;
+}
+function atlasGeographyHtml(locations, places) {
+  return atlasGroups(locations, places).map(([area, groups]) => {
+    const count = groups.reduce((total, g) => total + Number(g.showLocation) + g.places.length, 0);
+    return `<div class="sub-hdr" style="margin-top:32px"><h2 class="sub-hdr-title">${compEsc(area)}</h2><span class="sub-hdr-cnt">${count}</span></div>` +
+      atlasLocalCards(groups);
+  }).join('');
+}
+
+// Location picker uses the same geography as the cards.
 function atlasLocInit() {
   const sel = document.getElementById('atlas-loc');
   if (!sel || sel.options.length > 1) return;
-  const order = [['capital','Capital'],['city','Cities'],['naval','Naval'],['fort','Forts'],['frontier','Frontier'],['village','Villages & Towns'],['district','Districts'],['outpost','Outposts'],['historic','Historic'],['landmark','Landmarks'],['river','Rivers & Lakes'],['route','Trade Routes']];
-  sel.innerHTML += order.map(([ty, label]) => {
-    const locs = LOCATIONS.filter(l => l.type === ty && (l.places || []).length).sort((a, b) => a.name.localeCompare(b.name));
-    return locs.length ? `<optgroup label="${label}">${locs.map(l => `<option value="${l.name.replace(/"/g, '&quot;')}">${l.name}</option>`).join('')}</optgroup>` : '';
-  }).join('');
+  sel.innerHTML += atlasGroups(LOCATIONS.filter(l => l.places?.length)).map(([area, groups]) =>
+    `<optgroup label="${compEsc(area).replace(/"/g, '&quot;')}">${groups.map(({loc}) =>
+      `<option value="${compEsc(loc.name).replace(/"/g, '&quot;')}">${compEsc(loc.name)}</option>`).join('')}</optgroup>`
+  ).join('');
   sel.value = atlasLoc;
-  document.getElementById('atlas-loc-list').innerHTML = [...sel.querySelectorAll('option[value]:not([value=""])')].map(o => `<option value="${o.value}">`).join('');
+  document.getElementById('atlas-loc-list').innerHTML = [...sel.querySelectorAll('option[value]:not([value=""])')]
+    .map(o => `<option value="${compEsc(o.value).replace(/"/g, '&quot;')}">`).join('');
 }
 // Type-to-search for the location picker: picking a name selects it
 function atlasLocPick(inp) {
@@ -56235,12 +56335,11 @@ function atlasLocPick(inp) {
   sel.value = atlasLoc = opt.value; inp.value = ''; inp.blur();
   atlasRender(atlasFilter === 'places' ? 'all' : atlasFilter);
 }
-// One location only: its card, the districts that belong to it (region starts with its name), and all their places
+// One location only: its card, the districts that belong to it, and their places.
 function atlasLocRender(container, cnt, cnt2, q) {
   const L = LOCATIONS.find(l => l.name === atlasLoc);
   if (!L) { atlasLoc = ''; atlasRender(atlasFilter); return; }
-  const low = L.name.toLowerCase();
-  const kids = LOCATIONS.filter(l => l !== L && (l.region || '').toLowerCase().startsWith(low));
+  const kids = LOCATIONS.filter(l => atlasParent(l) === L);
   const locs = [L, ...kids.filter(l => !q || [l.name, l.desc, (l.tags || []).join(' ')].join(' ').toLowerCase().includes(q))];
   const names = new Set([L.name, ...kids.map(l => l.name)]);
   let places = placesMatching(q).filter(p => names.has(p.parent.name) && p.parent.name !== p.name);
@@ -56248,12 +56347,8 @@ function atlasLocRender(container, cnt, cnt2, q) {
   if (cnt) cnt.textContent = locs.length;
   if (cnt2) cnt2.textContent = `${L.name} only · ${locs.length} location${locs.length === 1 ? '' : 's'} · ${places.length} places`;
   let html = `<div class="s-content"><div class="sub-hdr" style="margin-top:24px"><h2 class="sub-hdr-title">📍 ${L.name}</h2><span class="sub-hdr-cnt">${L.region || ''}</span>
-    <button class="tab-btn" style="margin-left:auto" onclick="atlasLoc='';document.getElementById('atlas-loc').value='';atlasRender(atlasFilter)">✕ Show all locations</button></div>
-    <div class="atlas-grid">${locs.map(l => locCard(l)).join('')}</div>`;
-  PLACE_CATS.concat([['other', '📍 Other Places']]).forEach(([key, label]) => {
-    const inCat = places.filter(p => placeCat(p) === key); if (!inCat.length) return;
-    html += `<div class="sub-hdr" style="margin-top:40px"><h2 class="sub-hdr-title">${label}</h2><span class="sub-hdr-cnt">${inCat.length}</span></div><div class="atlas-grid">${inCat.map(placeCard).join('')}</div>`;
-  });
+    <button class="tab-btn" style="margin-left:auto" onclick="atlasLoc='';document.getElementById('atlas-loc').value='';atlasRender(atlasFilter)">✕ Show all locations</button></div>`;
+  html += atlasGroups(locs, places).map(([, groups]) => atlasLocalCards(groups)).join('');
   if (!places.length) html += '<p style="color:var(--text3);font-style:italic;padding:20px 0">No places here match.</p>';
   container.innerHTML = html + '</div>';
 }
@@ -56284,6 +56379,7 @@ function atlasRender(filter, btn) {
     const matchQ    = !q ||
       loc.name.toLowerCase().includes(q) ||
       loc.region.toLowerCase().includes(q) ||
+      atlasArea(loc).toLowerCase().includes(q) ||
       (loc.desc||'').toLowerCase().includes(q) ||
       (loc.tags||[]).some(t => t.toLowerCase().includes(q));
     return matchType && matchQ;
@@ -56300,60 +56396,25 @@ function atlasRender(filter, btn) {
     return;
   }
 
-  const typeOrder  = ['capital','city','fort','naval','frontier','district','village','outpost','historic','landmark','river','route'];
-  const typeLabels = {
-    capital:'Capital', city:'Cities', fort:'Fortresses & Citadels',
-    naval:'Naval Bases', frontier:'Frontier Territories', district:'Districts & Estates',
-    village:'Villages & Towns', outpost:'Outposts', historic:'Historic Sites & Battlefields', landmark:'Landmarks, Leisure & Tourism', river:'Rivers, Lakes & Bridges', route:'Trade Routes',
-  };
-  const grouped = {};
-  typeOrder.forEach(t => { grouped[t] = []; });
-  list.forEach(loc => { if (grouped[loc.type]) grouped[loc.type].push(loc); });
-
-  let html = '<div class="s-content">';
-  typeOrder.forEach(type => {
-    const group = grouped[type];
-    if (!group || !group.length) return;
-    if (atlasFilter === 'all') {
-      html += `
-        <div class="sub-hdr" style="margin-top:32px">
-          <h2 class="sub-hdr-title">${typeLabels[type]||type}</h2>
-          <span class="sub-hdr-cnt">${group.length}</span>
-        </div>`;
-    }
-    html += `<div class="atlas-grid">${group.map(loc => locCard(loc)).join('')}</div>`;
-  });
-  if (places.length) {  // ALL: notable places grouped by what they are
-    PLACE_CATS.concat([['other', '📍 Other Places']]).forEach(([key, label]) => {
-      const inCat = places.filter(p => placeCat(p) === key); if (!inCat.length) return;
-      html += `<div class="sub-hdr" style="margin-top:40px"><h2 class="sub-hdr-title">${label}</h2><span class="sub-hdr-cnt">${inCat.length}</span></div><div class="atlas-grid">${inCat.map(placeCard).join('')}</div>`;
-    });
-  }
-  html += '</div>';
-  container.innerHTML = html;
+  container.innerHTML = '<div class="s-content">' + atlasGeographyHtml(list, places) + '</div>';
 }
 
 // Abroad: foreign places (cards with a kingdom), one section per kingdom, filtered by the kingdom dropdown
 function atlasAbroadRender(container, cnt2, q) {
   const abroad = LOCATIONS.filter(l => l.kingdom);
-  const kings = [...new Set(abroad.map(l => l.kingdom))].sort((a, b) => a.localeCompare(b));
+  const kings = [...new Set(abroad.map(l => l.kingdom))].sort(atlasNameOrder);
   const sel = document.getElementById('atlas-kingdom');
-  if (sel && sel.options.length !== kings.length + 1) sel.innerHTML = '<option value="">🌍 All kingdoms</option>' + kings.map(k => `<option value="${k}">${k}</option>`).join('');
+  if (sel && sel.options.length !== kings.length + 1) sel.innerHTML = '<option value="">🌍 All kingdoms</option>' +
+    kings.map(k => `<option value="${compEsc(k).replace(/"/g, '&quot;')}">${compEsc(k)}</option>`).join('');
   if (sel) sel.value = atlasKingdom;
   const list = abroad.filter(l => (!atlasKingdom || l.kingdom === atlasKingdom) &&
     (!q || [l.name, l.region, l.desc || '', l.kingdom, ...(l.tags || [])].join(' ').toLowerCase().includes(q)));
   if (cnt2) cnt2.textContent = list.length + ' places abroad';
-  let html = '<div class="s-content">';
-  kings.forEach(k => {
-    const g = list.filter(l => l.kingdom === k).sort((a, b) => a.name.localeCompare(b.name));
-    // its notable places (POIs) follow its cards
-    const pl = placesMatching(q).filter(p => p.parent.kingdom === k && (!atlasKingdom || atlasKingdom === k) && p.parent.name !== p.name);
-    if (g.length || pl.length) html += `<div class="sub-hdr" style="margin-top:32px"><h2 class="sub-hdr-title">${k}</h2><span class="sub-hdr-cnt">${g.length} · ${pl.length} places</span></div>`
-      + (g.length ? `<div class="atlas-grid">${g.map(loc => locCard(loc)).join('')}</div>` : '')
-      + (pl.length ? `<div class="atlas-grid" style="margin-top:14px">${pl.map(placeCard).join('')}</div>` : '');
-  });
-  if (!html.includes('sub-hdr')) html += '<p style="color:var(--text3);font-style:italic;padding:20px 0">No places abroad match your search.</p>';
-  container.innerHTML = html + '</div>';
+  const places = placesMatching(q).filter(p => p.parent.kingdom &&
+    (!atlasKingdom || p.parent.kingdom === atlasKingdom) && p.parent.name !== p.name);
+  const html = atlasGeographyHtml(list, places);
+  container.innerHTML = '<div class="s-content">' +
+    (html || '<p style="color:var(--text3);font-style:italic;padding:20px 0">No places abroad match your search.</p>') + '</div>';
 }
 
 // Notable places: one card per place, image from starhaven_places_image/<slug>.jpg
@@ -56492,7 +56553,8 @@ function placeMore(b) {
   b.textContent = open ? 'See less ▴' : 'See more ▾';
 }
 function placesMatching(q) {
-  return allPlaces().filter(p => !q || [p.name, p.kind, p.desc, p.keeper, p.parent.name, p.parent.region].join(' ').toLowerCase().includes(q));
+  return allPlaces().filter(p => !q ||
+    [p.name, p.kind, p.desc, p.keeper, p.parent.name, p.parent.region, atlasArea(p.parent)].join(' ').toLowerCase().includes(q));
 }
 // Place partitions — first matching rule wins, so the order matters (dungeons before ruins-as-landmarks, banks before trade, etc.)
 const PLACE_CATS = [
@@ -56531,46 +56593,17 @@ function placesRender(container, cnt2, q, cat) {
   const list = placesMatching(q).filter(p => !cat || placeCat(p) === cat);
   if (cnt2) cnt2.textContent = list.length + ' places';
   if (!list.length) { container.innerHTML = '<div class="s-content"><p style="color:var(--text3);font-style:italic;padding:20px 0">No places match your search.</p></div>'; return; }
-  container.innerHTML = '<div class="s-content">' + placesHtml(list) + '</div>';
+  container.innerHTML = '<div class="s-content">' + atlasGeographyHtml([], list) + '</div>';
 }
-// Schools & Academies tab: every school, college, academy and training ground, grouped by what it teaches (first match wins)
+// Schools & Academies: geographic browse view of campuses, schools and training grounds.
 const SCHOOL_RE = /school|academ|college|universit|faculty|arcanum|institute|cadet|novice|training|practice keep/;
-const SCHOOL_CATS = [
-  ['mil',   '⚔️ Military Academies & War Schools', /military|officer|naval academy|spy school|war college|cadet/],
-  ['magic', '✨ Magic & Healing',                   /magic|arcanum|healer|healing|mage/],
-  ['uni',   '🏛️ Colleges & Faculties', /universit|college|faculty|founders' hall/],
-  ['train', '🛡️ Training Grounds & Yards',          /training/],
-  ['arts',  '🎨 Arts, Crafts & Special Schools',     /art school|choir|sailing|guild school|academy/],
-  ['town',  '📖 Town & Village Schools',             /./],
-];
 function schoolsRender(container, cnt2, q) {
   const unis = LOCATIONS.filter(l => /universit|college|academ|arcanum|school/i.test(l.name) &&
-    (!q || [l.name, l.region, l.desc || ''].join(' ').toLowerCase().includes(q)));
+    (!q || [l.name, l.region, l.desc || '', atlasArea(l)].join(' ').toLowerCase().includes(q)));
   const list = placesMatching(q).filter(p => SCHOOL_RE.test(((p.kind || '') + ' ' + p.name).toLowerCase()) && !/library/i.test(p.kind || ''));
   if (cnt2) cnt2.textContent = (unis.length + list.length) + ' schools & academies';
   if (!unis.length && !list.length) { container.innerHTML = '<div class="s-content"><p style="color:var(--text3);font-style:italic;padding:20px 0">No schools match your search.</p></div>'; return; }
-  let html = '<div class="s-content">';
-  if (unis.length) html += `<div class="sub-hdr" style="margin-top:32px"><h2 class="sub-hdr-title">🎓 Universities &amp; Campuses</h2><span class="sub-hdr-cnt">${unis.length}</span></div><div class="atlas-grid">${unis.map(locCard).join('')}</div>`;
-  const cat = p => SCHOOL_CATS.find(([, , re]) => re.test(((p.kind || '') + ' ' + p.name).toLowerCase()))[0];
-  SCHOOL_CATS.forEach(([key, label]) => {
-    const inCat = list.filter(p => cat(p) === key).sort((a, b) => a.group.localeCompare(b.group)); if (!inCat.length) return;
-    html += `<div class="sub-hdr" style="margin-top:40px"><h2 class="sub-hdr-title">${label}</h2><span class="sub-hdr-cnt">${inCat.length}</span></div><div class="atlas-grid">${inCat.map(placeCard).join('')}</div>`;
-  });
-  container.innerHTML = html + '</div>';
-}
-function placesHtml(list) {
-  const typeOrder  =['capital','city','fort','naval','frontier','district','village','outpost','historic','landmark','river','route'];
-  const typeLabels = { capital:'Capital', city:'Cities', fort:'Fortresses & Citadels', naval:'Naval Bases', frontier:'Frontier Territories', district:'Districts & Estates', village:'Villages & Towns', outpost:'Outposts', historic:'Historic Sites & Battlefields', landmark:'Landmarks, Leisure & Tourism', river:'Rivers, Lakes & Bridges', route:'Trade Routes' };
-  let html = '';
-  typeOrder.forEach(type => {
-    const inType = list.filter(p => p.parent.type === type); if (!inType.length) return;
-    html += `<div class="sub-hdr" style="margin-top:32px"><h2 class="sub-hdr-title">${typeLabels[type]}</h2><span class="sub-hdr-cnt">${inType.length}</span></div>`;
-    const parents = [...new Set(inType.map(p => p.group))].sort();
-    parents.forEach(pn => {
-      html += `<p class="place-parent-hdr">${pn}</p><div class="atlas-grid">${inType.filter(p => p.group === pn).map(placeCard).join('')}</div>`;
-    });
-  });
-  return html;
+  container.innerHTML = '<div class="s-content">' + atlasGeographyHtml(unis, list) + '</div>';
 }
 
 function locCard(loc) {
