@@ -44,38 +44,3 @@ You are painting character portraits for a dark-fantasy kingdom called Starhaven
 
 
 
-########################################################################
-## READY ENOUGH (autumn 1060 – winter 1060–61) — 5 Known Names
-## Save in starhaven_chars_image/, then run: python tools/optimize_images.py
-## (Jorgen Skarde, Selim Aydın and Stavros Kallis graduated from Dummy Legends and keep their existing dummy-legend-*.webp portraits.)
-########################################################################
-
---- Biret Gaup (Known Names · Wildblood root-warden, Eastlamp Floor Watch) — Save as biretgaup.png ---
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, low-key dramatic dusk lighting, extremely detailed textures on skin, bark, wool and leather, sharp focus on the character, softly blurred detailed background. Vertical 2:3, 1024x1536, three-quarter to full-body view, character centered. No text, no watermark, no border, no logo.
-A Wildblood dwarf woman, a root-warden of the forest city, about 4 ft tall, very broad and heavy, big hands, NO beard or stubble. A broad, weathered, patient face; bark-brown skin with a faint woody grain; grey-gold hair in thick braids tied with cord and dry leaves. Bare feet on the grass. She wears a plain moss-green wool tunic, a leather apron with a pouch of seeds and a coil of root-twine, and stands with one palm flat on the bark of a young tree, eyes half shut, listening. Practical clothing, nothing revealing.
-Magic: faint green light running along the roots under the grass toward her bare feet.
-Setting: a ring of young trees round a low stone fort on open grassland at dusk, a lit lamp tower on the fort's bastion behind her.
-
---- Anouk Verbeek (Known Names · Wall Sweeper gun-captain, Ironpass) — Save as anoukverbeek.png ---
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, low-key dramatic lighting, extremely detailed textures on skin, bronze, stone and leather, sharp focus on the character, softly blurred detailed background. Vertical 2:3, 1024x1536, three-quarter to full-body view, character centered. No text, no watermark, no border, no logo.
-A stocky human woman in her thirties of Dutch descent, a river-port gun-captain. Broad face, freckles, pale eyes, short straw-blond hair under a padded gunner's cap, powder-black smudged on one cheek, grey and tired but upright. She wears a heavy leather gunner's jerkin over a padded coat; her right shoulder is thickly bandaged and her right arm is in a sling; in her left hand she holds an iron gun-rammer upright like a staff. Practical gear, nothing revealing.
-Magic: a thin amber rune glowing in the stone floor at her feet and running down into the wall.
-Setting: a stone gun alcove set low in a huge fortress wall, a short bronze wall gun in its cradle beside her, snow and smoke drifting past the opening.
-
---- Dawa Tamang (Known Names · Void Hound, Ironpass counter-tunnels) — Save as dawatamang.png ---
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, low-key lantern lighting, extremely detailed textures on skin, leather, rock and steel, sharp focus on the character, softly blurred detailed background. Vertical 2:3, 1024x1536, three-quarter to full-body view, character centered. No text, no watermark, no border, no logo.
-A short, wiry human man in his thirties of Nepali (Himalayan) descent, a mercenary monster-hunter. A calm, weathered face, dark narrow eyes, black hair tied back, very still. His left forearm is splinted and bound in linen. He wears mismatched hunter's leathers and a padded coat he bought himself, a stick of white chalk tucked behind one ear and a silver-edged hunting blade at his hip, and he kneels with his good palm flat against the tunnel wall, listening.
-Magic: a faint silver shine along the blade's edge in the dark.
-Setting: a narrow timber-propped counter-tunnel lit by one lantern, a small iron bell hanging on a spring from the roof, chalk circles marked on the rock.
-
---- Tafsut Ameziane (Known Names · mage-healer of Dunewatch) — Save as tafsutameziane.png ---
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, low-key lamplight, extremely detailed textures on skin, cloth and stone, sharp focus on the character, softly blurred detailed background. Vertical 2:3, 1024x1536, three-quarter to full-body view, character centered. No text, no watermark, no border, no logo.
-A human woman healer in her forties of Amazigh (North African Berber) descent. A quiet, composed face, dark steady eyes, faint blue tattoo marks on her chin, a pale headwrap, and a sand-coloured healer's robe with the sleeves rolled to the elbow and blood on the cuffs. Her steady hands are held open in front of her. Practical clothing, nothing revealing.
-Magic: a soft warm golden light in her palms, as if closing a wound.
-Setting: the inside of a half-built pale stone keep at night, one oil lamp on a crate, sand blowing past an open doorway.
-
---- Duarte Seabra (Known Names · crew-chief, second tank workshop, Forgehaven) — Save as duarteseabra.png ---
-Photorealistic dark-fantasy character portrait, cinematic film still, desaturated moody color grade, low-key dramatic forge lighting, extremely detailed textures on skin, iron, leather and soot, sharp focus on the character, softly blurred detailed background. Vertical 2:3, 1024x1536, three-quarter to full-body view, character centered. No text, no watermark, no border, no logo.
-A big, patient human fitter in his forties of Portuguese descent. A broad calm face, a heavy black moustache going grey, soot in the creases of his hands and round his eyes. He wears a leather work apron over a shirt with the sleeves rolled up, a notebook and a stub of pencil in his breast pocket, and rests one big hand on the iron dozer blade of a squat armoured tank.
-Magic: faint rune-light glowing along the tank's riveted seams.
-Setting: a long workshop shed with a high roof, sparks and chains, a crane overhead, and through the open hatch of a second armoured vehicle, stretcher racks inside.
