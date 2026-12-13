@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-955 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+959 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -177,6 +177,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Cyrus Vexley | card: Court & Scholars, Atlas keeper |
 | Dace Merrow | card: Guild & Citizens |
 | Dael Ashe | card: Commander |
+| Daniyar Zhakupov | card: Commander |
 | Dante | card: Mercenaries & Legends |
 | Dara Stenn | card: Commander |
 | Darian Wolfe | card: Early Years |
@@ -218,7 +219,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Drevak | card: Known Enemies |
 | Drogar Stonefang | card: Tribes & Clans, unit commander |
 | Drokha Bloodtusk | card: Tribes & Clans, unit commander |
-| Duarte Seabra | card: Known Names |
+| Duarte Seabra | card: Known Names, Atlas keeper |
 | Dunmar Underlow | card: Guild & Citizens |
 | Duo Contract | unit commander |
 | Durak Stonemark | card: Allied Nations |
@@ -378,6 +379,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Indra Bluehand | card: Guild & Citizens, Atlas keeper |
 | Inga Snowmantle | card: Guild & Citizens, Atlas keeper |
 | Ingrid Skyward | card: Mercenaries & Legends |
+| Inti Choque | card: Commander |
 | Ione Brasswick | Atlas keeper ⚠ shared first name |
 | Ione Gale | card: Court & Scholars, Atlas keeper ⚠ shared first name |
 | Iorven Cindervale | card: Dummy Legends |
@@ -414,7 +416,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Jory Swiftoar | card: Guild & Citizens, Atlas keeper |
 | Josefa Reyne | card: Guild & Citizens, Atlas keeper |
 | Joss Brannoch | card: Court & Scholars, Atlas keeper |
-| Jurgis Valaitis | card: Commander |
+| Jurgis Valaitis | card: Commander, Atlas keeper |
 | Kaan Torul | card: Known Enemies |
 | Kadrin Emberforge | card: Known Enemies, unit commander |
 | Kael Varric | card: The Eleven, unit commander |
@@ -561,7 +563,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Nikos Stavrou | card: Commander |
 | Nilufar Saidova | card: Commander |
 | Nimeriel Ashbough | card: Commander, unit commander |
-| Nizar al-Jabri | card: Allied Nations |
+| Nizar al-Jabri | card: Allied Nations, Atlas keeper |
 | Nkem Saltvane | card: Guild & Citizens, Atlas keeper |
 | Nkiru Gearhart | card: Guild & Citizens, Atlas keeper |
 | Nnamdi Brightseam | card: Allied Nations |
@@ -589,7 +591,8 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ögedei Kessir | card: Dummy Legends |
 | Oksana Ashanvil | card: Guild & Citizens |
 | Old Ada Brine | Atlas keeper |
-| Olla Marsh | card: Commander |
+| Olla Marsh | card: Commander ⚠ shared first name |
+| Olla Marsh\ | Atlas keeper ⚠ shared first name |
 | Ollo Brask | card: Guild & Citizens, Atlas keeper |
 | Olumide Bankole | card: Commander, unit commander |
 | Oluwaseun Bello | card: Commander |
@@ -632,6 +635,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Pen Aldric | card: Guild & Citizens, Atlas keeper |
 | Personal Command | unit commander |
 | Petra Allus | card: Commander, Atlas keeper, unit commander |
+| Phan Quoc Thanh | card: Commander |
 | Pieter Vandermeer | card: Court & Scholars |
 | Pillar of Bob Vale | unit commander ⚠ shared first name |
 | Pillar of Kael Varric | unit commander ⚠ shared first name |
@@ -670,7 +674,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ren Dael | card: Commander, unit commander |
 | Renna Copperfist | card: Allied Nations, unit commander ⚠ shared first name |
 | Renna Oswick | unit commander ⚠ shared first name |
-| Renzo Fal | card: Court & Scholars |
+| Renzo Fal | card: Court & Scholars, Atlas keeper |
 | Reshmara Tulqesh | card: Dummy Legends |
 | Reva Duskwalk | card: Tribes & Clans ⚠ shared first name |
 | Reva Stallforth | unit commander ⚠ shared first name |
@@ -1096,3 +1100,232 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Dumisani Khoza, Kaito Morishita, Bolat Seitkali, Siosaia Havili, Tupac Ochoa, Rahel Gebremedhin, Kahurangi Ruatapu | Rank-and-file on the Compendium Honour Roll, late autumn 1060 (1st Heavy Spearmen; 4th Heavy Crossbowmen; Ironmane Lancers with the Fifth; Tide Engineers; 2nd Light Infantry scout; 3rd Field Army surgeon; Fifth medic) |
 | Kjell Grue †, Hodan Elmi † | Ironpass Wall Guard dwarf (104) who died covering Anouk Verbeek at the first Wall Sweeper trial; Sandwake Rider killed by the Dune Mother's young at Dunewatch (Ready Enough, 1060) |
 | The second workshop, the false bell, the rope town | Forgehaven's second tank shed (Duarte Seabra); the tunnel bell rung from below to lure crews; Olla Marsh's full-size rope-and-lath model of the outer ring at Eastlamp (Ready Enough) |
+| Daniyar Zhakupov, Inti Choque, Phan Quoc Thanh; the Eastward Lances; the door charge | Colonel and the two Lance-Captains of the Third's new heavy cavalry (unit card, raised from 1061); its drill of riding out through the Third's "Open!" door |
+
+## Formation officers
+
+| Name | Post |
+|---|---|
+| Sahra Belkacem | Ironpack Screen Leader (West) · Ironpass Front |
+| Mihaela Bradeanu | Dusk Corps Company Captain · Ironpass Front |
+| Eirik Stensrud | Ironpack Screen Leader (East) · Ironpass Front |
+| Masego Dlamini | Heavy Spearmen, 1st Regiment Colonel · Ironpass Front |
+| Ansel Kerrick | Heavy Infantry, 1st Regiment Colonel · Ironpass Front |
+| Zora Vukelić | Heavy Infantry, 2nd Regiment Colonel · Ironpass Front |
+| Palesa Mokoena | Heavy Infantry, 3rd Regiment Colonel · Ironpass Front |
+| Tobias Harfen | Heavy Infantry, 4th Regiment Colonel · Ironpass Front |
+| Kofi Adjei | Heavy Spearmen, 2nd Regiment Colonel · Ironpass Front |
+| Aysel Karaca | Chariot Runners Contingent Captain · Ironpass Front |
+| Ragna Aasheim | Heavy Archers, 1st Company Captain · Ironpass Front |
+| Faris Rachidi | Heavy Archers, 2nd Company Captain · Ironpass Front |
+| Darya Kalinina | Heavy Archers, 3rd Company Captain · Ironpass Front |
+| Namhla Zungu | Heavy Archers, 4th Company Captain · Ironpass Front |
+| Egil Storvik | Heavy Archers, 5th Company Captain · Ironpass Front |
+| Lian Shuqin | Jade Crossbow Contingent Captain · Ironpass Front |
+| Narek Vardanyan | Vaelmark Arcane Cannon Section A Captain, Ironpass · Ironpass Front |
+| Adelheid Kranz | Forgepact Mortar Section 1 Chief · Ironpass Front |
+| Petru Moldovan | Forgepact Mortar Section 2 Chief · Ironpass Front |
+| Sanaz Jahanbani | Vaelmark Arcane Cannon Section B Captain, Ironpass · Ironpass Front |
+| Emil Cernat | Forgepact Cannon Section B Chief · Ironpass Front |
+| Samira Bensaid | Stonethrow Battery Captain, Ironpass · Ironpass Front |
+| Ishaan Bhasin | 1st Army Battlemage Company Captain · Ironpass Front |
+| Reka Balogh | Runebreakers Detachment Captain · Ironpass Front |
+| Tomi Adeyinka | Fang Order Detachment Captain · Ironpass Front |
+| Ntsika Mthembu | Heavy Spearmen, 3rd Regiment Colonel · Ironpass Front |
+| Alis Penmynydd | Heavy Infantry, 5th Regiment Colonel · Ironpass Front |
+| Ianto Prys | Heavy Infantry, 6th Regiment Colonel · Ironpass Front |
+| Tendai Mlambo | Heavy Spearmen, 4th Regiment Colonel · Ironpass Front |
+| Sovan Rathana | Ironveil Spear Battalion Captain · Ironpass Front |
+| Luka Vrančić | Warbreakers, 1st Regiment Colonel · Ironpass Front |
+| Anika Ravn | Warbreakers, 2nd Regiment Colonel · Ironpass Front |
+| Yassin El Idrissi | Warbreakers, 3rd Regiment Colonel · Ironpass Front |
+| Dagna Klev | Warbreakers, 4th Regiment Colonel · Ironpass Front |
+| Feride Ekinci | Assault Cavalry Left Wing Leader · Ironpass Front |
+| Sami Tuncel | Assault Cavalry Right Wing Leader · Ironpass Front |
+| Amina Warsame | Mercy Riders Captain, Ironpass · Ironpass Front |
+| Vigdis Nørholm | Ironwall, 1st Phalanx Captain · Ironpass Front |
+| Merek Tallowfen | Ironwall, 2nd Phalanx Captain · Ironpass Front |
+| Leontina Botez | Ironwall, 3rd Phalanx Captain · Ironpass Front |
+| Mpho Mahlangu | Ironwall, 4th Phalanx Captain · Ironpass Front |
+| Sigrun Vatne | Ironwall, 5th Phalanx Captain · Ironpass Front |
+| Pavel Nester | Ironwall, 6th Phalanx Captain · Ironpass Front |
+| Laleh Mehrabi | Ironwall, 7th Phalanx Captain · Ironpass Front |
+| Mahit Kesar | Vanari Shock Infantry Captain · Ironpass Front |
+| Devyani Palash | Kodandin Captain · Ironpass Front |
+| Kavish Udayan | Vanari Thunder Riders Leader · Ironpass Front |
+| Olek Burski | Scorpio Batteries Senior Chief, Ironpass · Ironpass Front |
+| Liisa Kenttä | Polybolus Batteries Senior Chief, Ironpass · Ironpass Front |
+| Ruben Saldanha | Carroballista Batteries Senior Chief, Ironpass · Ironpass Front |
+| Goran Kovačič | Iron Talon Batteries Senior Chief, Ironpass · Ironpass Front |
+| Zainab Nwosu | Dawnplate Senior Cell Priest, Ironpass · Ironpass Front |
+| Ylva Granholm | Ironwall Guard Company Captain for Kael · Ironpass Front |
+| Matej Velek | Iron Tide Detachment Captain · Ironpass Front |
+| Eliska Hrubá | Grey Rite Vigil Cell Leader, Ironpass · Ironpass Front |
+| Soraya Darzi | Ninth Sky Senior Section Leader, Ironpass · Ironpass Front |
+| Kharun Bristleback | Eastern Beastmen Berserkers Hunt-Leader · Second Army |
+| Tovak Slatehorn | Gauntlet War-Band 2 Elder · Second Army |
+| Ursha Flintmane | Gauntlet War-Band 3 Elder · Second Army |
+| Borgun Greyvest | Gauntlet War-Band 4 Elder · Second Army |
+| Vionna Serevain | Rime-Mortar Sled Section A Captain · Northern Front |
+| Nargiza Tursun | Light Cavalry West Wing Leader · Second Army |
+| Oren Mizrachi | Northern Slingers Half-Company Captain · Second Army |
+| Ilvara Selkivair | Whitecoat Stalkers Leader · Northern Front |
+| Inês Valente | Light Infantry, 1st Regiment Colonel · Second Army |
+| Rui Antunes | Light Infantry, 2nd Regiment Colonel · Second Army |
+| Bilqis Sulayman | Light Infantry, 3rd Regiment Colonel · Second Army |
+| Vasco Meireles | Light Infantry, 4th Regiment Colonel · Second Army |
+| Mereana Te Rito | Medium Infantry, 1st Regiment Colonel · Second Army |
+| Lopeti Vakalahi | Medium Infantry, 2nd Regiment Colonel · Second Army |
+| Niko Paea | Medium Infantry, 3rd Regiment Colonel · Second Army |
+| Tiare Marama | Medium Infantry, 4th Regiment Colonel · Second Army |
+| Veizra Morlaith | Frostlock Gunners Second Company Captain · Northern Front |
+| Pavani Kulkarni | Archers, 1st Company Captain · Second Army |
+| Nishant Varma | Archers, 2nd Company Captain · Second Army |
+| Roshni Ahluwalia | Archers, 3rd Company Captain · Second Army |
+| Deepak Sivaram | Archers, 4th Company Captain · Second Army |
+| Lucília Branco | 2nd Army Battlemage Company Captain · Second Army |
+| Vaelren Issovar | Rime-Mortar Sled Section B Captain · Northern Front |
+| Marjeta Zupan | Stonethrow Centre Battery Captain, Second Army · Second Army |
+| Talar Sevag | Vaelmark Arcane Cannon Section A Captain, Second Army · Second Army |
+| Nelida Quispe | Ashen Guard Healer-Captain, Second Army · Second Army |
+| Arvid Nyberg | Coldmarch Ironline Second-Half Officer · Second Army |
+| Maleko Aho | Medium Infantry, 5th Regiment Colonel · Second Army |
+| Brynja Sørli | Silver Swan Mounted Crossbows Captain, North · Second Army |
+| Hrafn Ketilsson | Silver Swan Pursuit Riders Captain, North · Second Army |
+| Aigerim Kusain | Dawnlancers’ Wings Right Squad Leader · Second Army |
+| Eryndel Sarnith | Rime-Mortar Sled Section C Captain · Northern Front |
+| Bashir Rahmani | Vaelmark Arcane Cannon Section B Captain, Second Army · Second Army |
+| Erbol Sarsen | Light Cavalry East Wing Leader · Second Army |
+| Hinewai Ropata | Medium Infantry, 6th Regiment Colonel · Second Army |
+| Danica Veselin | Scorpio Batteries Senior Chief, Second Army · Second Army |
+| Ilya Nedelin | Polybolus Batteries Senior Chief, Second Army · Second Army |
+| Rita Figueiral | Carroballista Batteries Senior Chief, Second Army · Second Army |
+| Bojan Trifunović | Iron Talon Batteries Senior Chief, Second Army · Second Army |
+| Savitri Menon | Ninth Sky Senior Section Leader, Second Army · Second Army |
+| Nyota Kilonzo | Stormrider Senior Flight Leader · Second Army |
+| Imani Masuku | Dawnplate Senior Cell Priest, Second Army · Second Army |
+| Mirek Sýkora | Grey Rite Vigil Cell Leader, Second Army · Second Army |
+| Joana Seabra | Stonethrow West Battery Captain · Second Army |
+| Qiao Lanying | Jade Crossbow Left Half Captain · Second Army |
+| Zhou Wenbo | Jade Crossbow Right Half Captain · Second Army |
+| Solvej Østby | Silver Swan East Detachment Rider-Captain · Second Army |
+| Dário Vilela | Stonethrow East Battery Captain · Second Army |
+| Anahit Sarkisian | Vaelmark Arcane Cannon Section C Captain, Second Army · Second Army |
+| Fadumo Barre | Mercy Riders Captain, Second Army · Second Army |
+| Ildikó Sárközi | Dawn Templars, 1st Knight-Captain · Dunewatch |
+| Maksim Orlovets | Dawn Templars, 2nd Knight-Captain · Dunewatch |
+| Clara Vinter | Pyrelight Archers Captain · Dunewatch |
+| Baraka Wekesa | Dawn Templars, 3rd Knight-Captain · Dunewatch |
+| Ragnvald Stene | Silver Swan Mounted Crossbows Captain, East · Dunewatch |
+| Ingeborg Dahlvik | Silver Swan Pursuit Riders Captain, East · Dunewatch |
+| Aisling Mac Ruaidhrí | Third Heavy Spearmen, 1st Regiment Colonel · Dunewatch |
+| Agnieszka Wójcik | Pikemen, 1st Regiment Colonel · Dunewatch |
+| Akosua Nyarko | Third Heavy Infantry, 1st Regiment Colonel · Dunewatch |
+| Konrad Wilczyński | Pikemen, 2nd Regiment Colonel · Dunewatch |
+| Sena Amegashie | Third Heavy Infantry, 2nd Regiment Colonel · Dunewatch |
+| Zofia Kaczmarek | Pikemen, 3rd Regiment Colonel · Dunewatch |
+| Diarmuid Kavanagh | Third Heavy Spearmen, 2nd Regiment Colonel · Dunewatch |
+| Milena Božić | Crossbowmen, 1st Company Captain · Dunewatch |
+| Hana Darwish | Ashbow Archers, 1st Company Captain · Dunewatch |
+| Nenad Ljubić | Crossbowmen, 2nd Company Captain · Dunewatch |
+| Omar Kattan | Ashbow Archers, 2nd Company Captain · Dunewatch |
+| Vesna Ristić | Crossbowmen, 3rd Company Captain · Dunewatch |
+| Dima Qadri | Ashbow Archers, 3rd Company Captain · Dunewatch |
+| Nikola Šarić | Crossbowmen, 4th Company Captain · Dunewatch |
+| Tariq Nassar | Ashbow Archers, 4th Company Captain · Dunewatch |
+| Jasna Ivančić | Crossbowmen, 5th Company Captain · Dunewatch |
+| Aram Derian | Vaelmark Arcane Cannon Section A Captain, Dunewatch · Dunewatch |
+| Mouna Chafik | Stonethrow West Battery Captain, Dunewatch · Dunewatch |
+| Ilona Szabados | Stonethrow East Battery Captain, Dunewatch · Dunewatch |
+| Jumana Kartal | Vaelmark Arcane Cannon Section B Captain, Dunewatch · Dunewatch |
+| Nuala Maguire | Third Heavy Spearmen, 3rd Regiment Colonel · Dunewatch |
+| Kwadwo Baah | Third Heavy Infantry, 3rd Regiment Colonel · Dunewatch |
+| Esi Quansah | Third Heavy Infantry, 4th Regiment Colonel · Dunewatch |
+| Yaw Tettey | Third Heavy Infantry, 5th Regiment Colonel · Dunewatch |
+| Abla Agbenyo | Third Heavy Infantry, 6th Regiment Colonel · Dunewatch |
+| Fiachra O’Byrne | Third Heavy Spearmen, 4th Regiment Colonel · Dunewatch |
+| Renu Khatri | Starhaven Mammoth Corps Senior Herd-Leader, Dunewatch · Dunewatch |
+| Kobby Ansong | Third Heavy Infantry, 7th Regiment Colonel · Dunewatch |
+| Boran Aydemir | Chariot Runners Contingent Captain, Dunewatch · Dunewatch |
+| Salma al-Mazri | Karath Mammoth Herd Captain · Dunewatch |
+| Nadim al-Barqi | Karath Desert Archers Captain · Dunewatch |
+| Hind al-Zahiri | Karath Camelknights Leader · Dunewatch |
+| Zaki al-Mutairi | Karath Desert Cavalry Leader · Dunewatch |
+| Araba Gyasi | Third Heavy Infantry, 8th Regiment Colonel · Dunewatch |
+| Viktoria Baran | Scorpio Batteries Senior Chief, Dunewatch · Dunewatch |
+| Janek Sobotka | Polybolus Batteries Senior Chief, Dunewatch · Dunewatch |
+| Nelson Tavares | Carroballista Batteries Senior Chief, Dunewatch · Dunewatch |
+| Jelena Barišić | Iron Talon Batteries Senior Chief, Dunewatch · Dunewatch |
+| Irena Aliev | Ninth Sky Senior Section Leader, Dunewatch · Dunewatch |
+| Rukaya Karim | Dawnplate Senior Cell Priest, Dunewatch · Dunewatch |
+| Sorrel Veck | Grey Rite Vigil Cell Leader, Dunewatch · Dunewatch |
+| Mavri Reedscar | Feral Hunters Leader · Greenveil |
+| Branna Flintgrove | Stoneclaw Brutes Leader · Greenveil |
+| Vaska Flintwhisker | Thornfang Cat Corps Lead Handler · Greenveil |
+| Tarek Howlfen | Dire Wolf Handler Corps Lead Handler · Greenveil |
+| Aylin Keskin | Closing Wings Left Wing Leader · Greenveil |
+| Nemat Sarwari | Light Infantry, 1st Company Captain · Greenveil |
+| Farzana Zaman | Light Infantry, 2nd Company Captain · Greenveil |
+| Nima Gharakhani | Light Infantry, 3rd Company Captain · Greenveil |
+| Ji-won Han | Halberdiers, 1st Regiment Colonel · Greenveil |
+| Ursina Falchi | Medium Infantry, 1st Regiment Colonel · Greenveil |
+| Ruggero Venturi | Medium Infantry, 2nd Regiment Colonel · Greenveil |
+| Serafina Vitale | Medium Infantry, 3rd Regiment Colonel · Greenveil |
+| Gyeong-su Bae | Halberdiers, 2nd Regiment Colonel · Greenveil |
+| Iveta Holanová | Heavy Crossbowmen, 1st Company Captain · Greenveil |
+| Šimon Královec | Heavy Crossbowmen, 2nd Company Captain · Greenveil |
+| Božena Hradská | Heavy Crossbowmen, 3rd Company Captain · Greenveil |
+| Samet Yildirim | Vaelmark Arcane Cannon Section A Captain, Greenveil |
+| Ivara Greyquill | Stonethrow West Battery Captain, Greenveil |
+| Kavita Deshpande | 4th Army Battlemage Company Captain · Greenveil |
+| Meryem Aksu | Stonethrow Centre Battery Captain, Greenveil |
+| Feryn Skyrill | Vaelmark Arcane Cannon Section B Captain, Greenveil |
+| Ognjen Radin | Stonethrow East Battery Captain, Greenveil |
+| Dario Mancuso | Medium Infantry, 4th Regiment Colonel · Greenveil |
+| Leda Barone | Medium Infantry, 5th Regiment Colonel · Greenveil |
+| Ordrik Mosswhistle | Mosshorn Rhino Corps Lead Handler · Greenveil |
+| Vera Stennel | War Bear Corps Lead Handler · Greenveil |
+| Signe Vesterby | Silver Swan Mounted Crossbows Captain, West · Greenveil |
+| Karl Järvinen | Silver Swan Pursuit Captain, West · Greenveil |
+| Lethira Fenwillow | Moonveil Wardens Watch Captain · Greenveil |
+| Evaren Neralune | Moonveil Wardens Bow-Line Captain · Greenveil |
+| Arvela Thornnettle | Greenveil Sentinel Guards Captain · Greenveil |
+| Kessi Gearfern | Scorpio Batteries Senior Chief, Greenveil |
+| Tomaso Lenci | Polybolus Batteries Senior Chief, Greenveil |
+| Nalda Crossmane | Carroballista Batteries Senior Chief, Greenveil |
+| Mirodan Kester | Iron Talon Batteries Senior Chief, Greenveil |
+| Liora Basrin | Ninth Sky Senior Section Leader, Greenveil |
+| Amanir Osei | Dawnplate Senior Cell Priest, Greenveil |
+| Kavela Umberweft | Grey Rite Vigil Cell Leader, Greenveil |
+| Narin Besim | Outrider West Wing Leader · Kessrin Marches |
+| Ysolde Stubblefield | Grass Skirmishers, 1st Company Captain · Kessrin Marches |
+| Ezran Korr | Southern Slingers Captain · Kessrin Marches |
+| Hessa Rookgrain | Grass Skirmishers, 2nd Company Captain · Kessrin Marches |
+| Wren Alderbar | Grass Skirmishers, 3rd Company Captain · Kessrin Marches |
+| Rosamund Gristmere | Spearmen, 1st Company Captain · Kessrin Marches |
+| Kosei Aramaki | Medium Infantry, 1st Regiment Officer · Kessrin Marches |
+| Dara Oatbridge | Spearmen, 2nd Company Captain · Kessrin Marches |
+| Hamid Rahmani | Heavy Infantry Officer · Kessrin Marches |
+| Adina Mielcu | Spearmen, 3rd Company Captain · Kessrin Marches |
+| Jelka Furrowmere | Medium Infantry, 2nd Regiment Officer · Kessrin Marches |
+| Branik Beltstone | Spearmen, 4th Company Captain · Kessrin Marches |
+| Ngozi Nwankpa | Medium Infantry, 3rd Regiment Officer · Kessrin Marches |
+| Milosh Bregan | Pavise Crossbowmen, 1st Company Captain · Kessrin Marches |
+| Cerys Harveston | Longbow Archers, 1st Company Captain · Kessrin Marches |
+| Bryn Shearvale | Pavise Crossbowmen, 2nd Company Captain · Kessrin Marches |
+| Emese Váradi | Pavise Crossbowmen, 3rd Company Captain · Kessrin Marches |
+| Tavren Larkswill | Longbow Archers, 2nd Company Captain · Kessrin Marches |
+| Skara Flintstrap | Bolt Carts, Section A Chief · Kessrin Marches |
+| Ilya Rakitin | Bombard Battery, Section B Chief · Kessrin Marches |
+| Saara Kivistö | Snare Battery, Section B Chief · Kessrin Marches |
+| Javed Ansari | Bolt Carts, Section B Chief · Kessrin Marches |
+| Zofia Mirecka | Bolt Carts, Section C Chief · Kessrin Marches |
+| Burak Demirci | Outrider East Wing Leader · Kessrin Marches |
+| Liv Fjalstad | Silver Swan South Detachment Rider-Captain · Kessrin Marches |
+| Nikolai Stenmark | Silver Swan Mounted Crossbows Captain, South · Kessrin Marches |
+| Eirik Svalheim | Silver Swan Pursuit Riders Captain, South · Kessrin Marches |
+| Magda Kalusz | Iron Tide Detachment Captain, Southern Front · Kessrin Marches |
+| Miren Arostegui | Ninth Sky Senior Section Leader, Southern Front · Kessrin Marches |
+| Tesfay Kidane | Dawnplate Senior Cell Priest, Southern Front · Kessrin Marches |
+| Dagr Carrstone | Varathos Warband Senior Leader · Saddlestone |
+| Marika Saller | Ironmane Lancers, Second Squadron Captain · Saddlestone |

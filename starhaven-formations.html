@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starhaven — Formations</title>
+<style>
+  :root { --bg: #07080B; --panel: #0E1016; --border2: #242830; --parchment: #E4DCC6; --muted: #8A857A; --gold: #C6A03C; --gold-dim: #685218; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--parchment); font: 15px/1.5 Georgia, 'Times New Roman', serif; }
+  .top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 16px; padding: 12px 20px; background: linear-gradient(#0E1016, #0B0D12); border-bottom: 1px solid var(--border2); flex-wrap: wrap; }
+  .top h1 { margin: 0; font-size: 17px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); font-weight: normal; }
+  .top a { color: var(--muted); text-decoration: none; font-size: 12px; }
+  .top a:hover { color: var(--gold); }
+  main { max-width: 1280px; margin: 0 auto; padding: 24px 20px 60px; }
+  .intro { max-width: 820px; color: var(--muted); }
+  .intro b { color: var(--parchment); font-weight: normal; }
+  h2 { color: var(--gold); font-weight: normal; letter-spacing: .08em; text-transform: uppercase; font-size: 14px; margin: 36px 0 12px; border-bottom: 1px solid var(--border2); padding-bottom: 6px; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
+  .toc a { padding: 5px 11px; border: 1px solid var(--border2); border-radius: 6px; color: var(--parchment); text-decoration: none; font-size: 13px; background: var(--panel); }
+  .toc a:hover { border-color: var(--gold-dim); color: var(--gold); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 22px; align-items: start; }
+  figure { margin: 0; background: var(--panel); border: 1px solid var(--border2); border-radius: 8px; padding: 10px; scroll-margin-top: 70px; }
+  figure img { width: 100%; display: block; border-radius: 4px; background: #fff; }
+  figcaption { color: var(--muted); font-size: 13px; padding: 8px 4px 2px; }
+  figcaption a { color: var(--gold); }
+  figure.wide { margin: 0 0 22px; }
+  figure.wide object { width: 100%; display: block; border-radius: 4px; background: #F4F0E4; }
+  .rules { max-width: 980px; color: var(--muted); font-size: 14px; }
+  .rules b { color: var(--parchment); font-weight: normal; }
+  table.att { border-collapse: collapse; margin: 10px 0 0; font-size: 13px; color: var(--parchment); }
+  table.att th, table.att td { border: 1px solid var(--border2); padding: 6px 10px; text-align: left; vertical-align: top; }
+  table.att th { color: var(--gold); font-weight: normal; background: var(--panel); }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>⚑ Formations</h1>
+  <a href="starhaven-unit-map.html">🗺 Unit Map</a>
+  <a href="starhaven-unit-wiki.html">Unit wiki</a>
+  <a href="starhaven_wiki.html">Main wiki</a>
+</div>
+<main>
+  <p class="intro">How Starhaven stands in battle. Each front is one <b>field army</b> with the <b>special units</b> it borrows (see Who stands where), and the <b>allies</b> that border that front. Every field army carries <b>healers, battlemages and counter-mages</b>. Fort garrisons are shown with a dashed edge: they hold their walls and do not march. Every Starhaven and allied unit card in the unit wiki is placed in one of these charts; rival powers are not.</p>
+  <div class="toc">
+    <a href="#f1">1 · Ironpass</a><a href="#f2a">2 · North</a><a href="#f2b">2b · Warm</a><a href="#f3">3 · East &amp; Dunes</a><a href="#f4">4 · Central Reserve</a>
+    <a href="#f5">5 · South</a><a href="#f6">6 · Sea</a><a href="#f7">7 · Grand Reserve</a><a href="#f8">Open ground</a><a href="#f9">Grand Battle Line</a>
+  </div>
+
+  <h2>Who stands where</h2>
+  <div class="rules">
+    <p><b>The Eleven.</b> A Pillar does not stand inside a field army's line; they fight beside it as <b>their own wing</b>. On the Ironpass front Kael Varric and the Ironwall are the anvil and the 1st Army is the hammer, while Ironpass is held by its garrison under Warden Brek Stonefall. Every army also gets detachments from the Pillars' corps (battlemages, healers, Runebreakers, scouts). In a battle of several armies each Pillar present commands their own wing with their own army and bodyguard, placed by what they do: Kael anchors the centre, Thorin the forest wing, Lyria the scouts and bows, Velkan's wing (Pyrewing, the 180 Drake Riders under Sorin Vael and Kai's Arcane Artillery, which fight as one strike: salvo first, drakes into the gap) and Elysia the magic and countermagic, Aurelia the air, Seraphine the aid line, Cain the guns and the Wrought, Bob the relay at command, Nyx unseen, and the King with Rhegar in the reserve.</p>
+    <p><b>Named units are special units.</b> Named cavalry and beast units (the Black Charge, Ironmane Lancers, Windlance, the Ashstride, the Chariot Runners, the Primal Vanguard's beasts, the Beast Corps) belong to a Pillar or to Rhegar's reserve. An army borrows them for a campaign. The standing loans below are the usual ones.</p>
+    <table class="att">
+      <tr><th>Army</th><th>Own cavalry</th><th>Usual loans (cavalry and beasts)</th><th>Why</th></tr>
+      <tr><td>1st · Doran Ashe</td><td>Assault Cavalry 3,000</td><td>Black Bastions 3,600 (Rhegar's; card: 1st and 3rd primary) · Iron Tide 60 tanks (the Ironpass detachment) · Ashstride Warband 875 · a Chariot Runners contingent · guns: the Forgepact Battery (Rhegar), an Arcane Cannon battery (Vaelmark), a Stonethrow battery with Voidbane shot</td><td>Strong already; needs scouting and pursuit horse.</td></tr>
+      <tr><td>2nd · Clea Halvorsen</td><td>Light Cavalry 2,500 · Dawnlancers 4,320 · Windlance 1,125 (attached)</td><td>Beastmen Berserkers of the East 720</td><td>The best-horsed army; the Berserkers' card is for mountain and forest fronts.</td></tr>
+      <tr><td>3rd · Haldor Rock</td><td>Recurve Company 500 · Lampriders 144 · Eastward Lances (from 1061)</td><td>Starhaven Mammoth Corps 88</td><td>Biggest army with the least horse; the mammoths hit hard on the Velhold grass until both Lances are raised.</td></tr>
+      <tr><td>4th · Veyra Tal</td><td>none (guard 96)</td><td>Closing Wings 1,920 · Mosshorn Rhino Corps 75 · a War Bear Corps detachment (50 handlers, 250 bears) · Silver Swan West</td><td>No horse of its own; Starhold base, and Greenveil's beasts are nearest.</td></tr>
+      <tr><td>5th · Edda Rensh</td><td>Heavy Lancers 600 · Light Cavalry 1,500 · Cairn Riders 60</td><td>Starhaven War Elephant Corps 56 · Silver Swan South</td><td>Smallest and newest army, facing Kessrin horse raiders; horses that have never met elephants will not face them.</td></tr>
+      <tr><td>Holy Knights · Brynhild Voss</td><td>Radiant Cavaliers 1,440</td><td>Not any army's own: the order (Sancthaven, White Citadel) goes where a front needs it. Main body (Dawn Templars, Saintguard, Pyrelight Archers, Radiant Cavaliers) with the 3rd on the east, under Seraphine Mire's wing · Exorcist Knights with the 2nd in the north (Sancthaven and Frosthold) · Relic Wardens' company holds at Ironpass · Dawnplate cells in every army</td><td>Sancthaven is the nearest base to the Dunes; against undead or demons the Relic Wardens and Exorcist Knights go first.</td></tr>
+    </table>
+    <p><b>Mages in every army.</b> Each field army has its own battlemage company (since the Winter Council of 1059, under Dael Ashe's exams), and Ninth Sky battlemage sections are embedded in its front regiments: first cast a shield, then counter-cast. The Drake Riders are never split between armies; they fly only with Velkan's wing.</p>
+    <p><b>Allies, mercenaries and Solo Legends.</b> Allies join where their land touches the front and send only the units that front needs (the Vanari send Shrinkhal for the Titans, not the whole clan); an ally drawn with a dashed edge comes only if asked and answering. Mercenary companies and Solo Legends are hired per campaign and can appear in any formation, placed by what their card says they do.</p>
+    <p><b>Cain's Iron Legion</b> marches on its own, by rail on the siege train, and joins a battle as its own wing under Cain or Iron-Marshal Bane Crux: the Iron Tide's tanks, the Ironframe Corps and, only with the King's word, the Wrought. Tanks are slow, so they go where the rails and the Iron Road go. The one standing loan is the 60 tanks already posted at Ironpass, which ride with the 1st and open the breach for the Warbreakers. The second workshop's armoured carriers and engineer tanks go with whichever army the siege train is serving.</p>
+    <p>Stay with their Pillar or post: the rest of the Primal Vanguard (Thorin), the Silver Moon Elk Riders (Lyria), the Black Charge (the King's reserve), the Aethran Colossi (Rhegar), Snowtusk Cavalry and Highfold Mercy (Frosthold garrison).</p>
+  </div>
+
+  <h2>Battle maps (hover a gold marker for names)</h2>
+  <figure class="wide" id="f1"><object type="image/svg+xml" data="unit%20formation/formations/starhaven-battlemap-1-first-army.svg" aria-label="Formation 1, Ironpass Front battle map"></object>
+    <figcaption>Formation 1 · Ironpass Front: Kael Varric and the Ironwall hold the left as the anvil, the 1st Field Army breaks the centre with tanks and the Warbreakers, the Vanari come if Rudra answers. <a href="unit%20formation/formations/starhaven-battlemap-1-first-army.svg" target="_blank">Open full size</a></figcaption></figure>
+
+  <figure class="wide" id="f2a"><object type="image/svg+xml" data="unit%20formation/formations/starhaven-battlemap-2a-second-army-north.svg" aria-label="Formation 2a, Northern Front battle map"></object>
+    <figcaption>Formation 2a · Northern Front: Clea Halvorsen's 2nd Army on the snow north of Frosthold. Aurelia Vex holds the sky, the Gauntlet Army holds the west on its own front, Frostspire brings guns that fire in the cold, the Dawnlancers break the line. <a href="unit%20formation/formations/starhaven-battlemap-2a-second-army-north.svg" target="_blank">Open full size</a></figcaption></figure>
+  <figure class="wide" id="f2b"><object type="image/svg+xml" data="unit%20formation/formations/starhaven-battlemap-2b-second-army-warm.svg" aria-label="Formation 2b, the 2nd Army in warm country battle map"></object>
+    <figcaption>Formation 2b · the same army in warm open country (east, south, the dunes' edge): Arcane Cannon and Stonethrow in place of the frost guns, Jade crossbows on the line ends, water carts in the camp. <a href="unit%20formation/formations/starhaven-battlemap-2b-second-army-warm.svg" target="_blank">Open full size</a></figcaption></figure>
+  <figure class="wide" id="f3"><object type="image/svg+xml" data="unit%20formation/formations/starhaven-battlemap-3-third-army.svg" aria-label="Formation 3, East and the Dunes battle map"></object>
+    <figcaption>Formation 3 · East and the Dunes: Haldor Rock's 3rd Army holds the Caravan Road at Dunewatch. Pikes and spears behind a stake line, the Eastward Lances charge through the door, Seraphine Mire's wing (the Holy Knights and the Ashen Guard) holds the left, Karath the open sand on the right. <a href="unit%20formation/formations/starhaven-battlemap-3-third-army.svg" target="_blank">Open full size</a></figcaption></figure>
+  <figure class="wide" id="f4"><object type="image/svg+xml" data="unit%20formation/formations/starhaven-battlemap-4-fourth-army.svg" aria-label="Formation 4, Central Reserve battle map"></object>
+    <figcaption>Formation 4 · Central Reserve: Veyra Tal's 4th Army at the Greywood's edge gives ground on purpose while the Closing Wings ride wide and shut the door. Thorin Blackroot holds the forest wing, Lyria Valen's scouts and bows watch from the copse, the Broken Crown Company hits once the wings close. <a href="unit%20formation/formations/starhaven-battlemap-4-fourth-army.svg" target="_blank">Open full size</a></figcaption></figure>
+  <h2>The five fronts</h2>
+  <div class="grid">
+    <figure id="f5"><a href="unit%20formation/formations/starhaven-formation-5-southern-front.svg" target="_blank"><img src="unit%20formation/formations/starhaven-formation-5-southern-front.svg" alt="Formation 5, Southern Front" loading="lazy"></a>
+      <figcaption>5th Field Army at Goldwake with House Silverhorn, Eldridge from across the ocean and the Sable Conclave's dead. <a href="unit%20formation/formations/starhaven-battlemap-5a-fifth-army-saddlestone.svg" target="_blank">Saddlestone battle map</a> · <a href="unit%20formation/formations/starhaven-battlemap-5b-fifth-army-general.svg" target="_blank">Southern Front battle map</a></figcaption></figure>
+  </div>
+
+  <h2>Sea and reserve</h2>
+  <div class="grid">
+    <figure id="f6"><a href="unit%20formation/formations/starhaven-formation-6-sea-command.svg" target="_blank"><img src="unit%20formation/formations/starhaven-formation-6-sea-command.svg" alt="Formation 6, Sea Command" loading="lazy"></a>
+      <figcaption>Ships cannot stand in a land line, so the navy and the island allies form their own command.</figcaption></figure>
+    <figure id="f7"><a href="unit%20formation/formations/starhaven-formation-7-grand-reserve.svg" target="_blank"><img src="unit%20formation/formations/starhaven-formation-7-grand-reserve.svg" alt="Formation 7, Grand Reserve" loading="lazy"></a>
+      <figcaption>Rayden Cale, Bob Vale and Cain Drakhar with the Crown's reserve, the siege train and the hire pool. Sent only where a front breaks.</figcaption></figure>
+  </div>
+
+  <h2>Battle plans</h2>
+  <div class="grid">
+    <figure id="f8"><a href="unit%20formation/formations/starhaven-formation-8-open-ground-battle.svg" target="_blank"><img src="unit%20formation/formations/starhaven-formation-8-open-ground-battle.svg" alt="Open-ground battle template" loading="lazy"></a>
+      <figcaption>When two formations fight together in open country: each army keeps its own wing and its own healers, and the senior marshal commands.</figcaption></figure>
+    <figure id="f9"><a href="unit%20formation/formations/starhaven-formation-9-grand-battle-line.svg" target="_blank"><img src="unit%20formation/formations/starhaven-formation-9-grand-battle-line.svg" alt="Grand Battle Line" loading="lazy"></a>
+      <figcaption>Everyone on one field: northern forces on the left, southern and desert forces on the right, the hammer held back behind the centre.</figcaption></figure>
+  </div>
+</main>
+</body>
+</html>

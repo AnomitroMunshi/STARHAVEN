@@ -41,6 +41,3 @@ You are painting character portraits for a dark-fantasy kingdom called Starhaven
 7. Show the "Magic:" line as a small, subtle glow or effect, and the "Setting:" line as a softly blurred background.
 8. No text, letters, logos, watermarks, borders or frames in the image.
 
-
-
-

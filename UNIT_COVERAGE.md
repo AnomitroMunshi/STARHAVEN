@@ -48,6 +48,8 @@ Ironveil Trebuchet Battery, Rampart — Siege Tower Division, Groundbreaker — 
 
 **The Tied Moot (1054, Stonemark civil war)** — ✅ written 2026-11-27 (`the-tied-moot`): Ironbreakers (Stonemark), Stonemark Bulwark, Longbeards (Stonemark), Gram Stons, Brak Graymaw, Thunderers, Kuku Gunriders, Mountain Engineers, The Ironwhirl Squadron (first flight), The Forgepact Battery (first war), Groundbreaker — Tunnel Assault Corps, Redtunnel Corps, Tunnel-Voice Rusk, Runebreakers, Redspire Clan, Kraag Half-Ear, The Skyspear Valkyries (walked the contract), and the ten new Tied Moot units.  
 
+**The Third Gets Horse (after Take Back the Outer Ring, 1061)** — new card 2026-12-13, not written yet: **The Eastward Lances** (3rd Field Army heavy cavalry, 2,880 in two Lances; Colonel Daniyar Zhakupov, Lance-Captains Inti Choque and Phan Quoc Thanh; Ironmane Chargers; the "door charge" through the Third's "Open!"). Beat: after the retake Haldor asks for heavy horse (nobody could ride out for Brek in 1059), Rhegar signs, the First Lance is raised at Eastlamp in 1061, the Second in 1062. Needs a unit image (`unitImages/eastward-lances.webp`).
+
 ## 1b. Image-batch cards (added 2026-12-04): none has appeared yet
 
 Units, villains, Dummy Legends and beasts made from the user's image batch (placeholder images; story threads in vault §0t). Arcs are [Suggested] fits from the §0 order; "not planned" means it needs an arc of its own. Check this list when outlining any arc.

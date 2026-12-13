@@ -1,0 +1,832 @@
+{
+  "1": {
+    "markers": {
+      "Ironpack handlers: leader not named · Ironpack founder Kaida Ironbone": [
+        "Sahra Belkacem",
+        "Eirik Stensrud"
+      ],
+      "Dusk Corps company: captain not named · Dusk Corps: Nerys Ashborne": [
+        "Mihaela Bradeanu"
+      ],
+      "Heavy Spearmen 1: regimental colonel not named in the wiki · Heavy Spearmen commander: Colonel Thandiwe Ngcobo": [
+        "Masego Dlamini"
+      ],
+      "Heavy Infantry 1: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Ifor Bevan": [
+        "Ansel Kerrick"
+      ],
+      "Heavy Infantry 2: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Ifor Bevan": [
+        "Zora Vukelić"
+      ],
+      "Heavy Infantry 3: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Ifor Bevan": [
+        "Palesa Mokoena"
+      ],
+      "Heavy Infantry 4: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Ifor Bevan": [
+        "Tobias Harfen"
+      ],
+      "Heavy Spearmen 2: regimental colonel not named in the wiki · Heavy Spearmen commander: Colonel Thandiwe Ngcobo": [
+        "Kofi Adjei"
+      ],
+      "Chariot Runners contingent: captain not named · pool allocated by Rhegar Thorne (250 chariots across the field armies)": [
+        "Aysel Karaca"
+      ],
+      "Heavy Archers 1: company captain not named in the wiki · Heavy Archers commander: Captain Henrik Sjöberg": [
+        "Ragna Aasheim"
+      ],
+      "Heavy Archers 2: company captain not named in the wiki · Heavy Archers commander: Captain Henrik Sjöberg": [
+        "Faris Rachidi"
+      ],
+      "Heavy Archers 3: company captain not named in the wiki · Heavy Archers commander: Captain Henrik Sjöberg": [
+        "Darya Kalinina"
+      ],
+      "Heavy Archers 4: company captain not named in the wiki · Heavy Archers commander: Captain Henrik Sjöberg": [
+        "Namhla Zungu"
+      ],
+      "Heavy Archers 5: company captain not named in the wiki · Heavy Archers commander: Captain Henrik Sjöberg": [
+        "Egil Storvik"
+      ],
+      "Jade Crossbow contingent: captain not named · pool allocated by Rhegar Thorne": [
+        "Lian Shuqin"
+      ],
+      "Arcane Cannon section A, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Narek Vardanyan"
+      ],
+      "Forgepact mortar section 1 (4 mortars): section chief not named · Forgepact Battery: Colonel Dessa Marrow": [
+        "Adelheid Kranz"
+      ],
+      "Forgepact mortar section 2 (4 mortars): section chief not named · Forgepact Battery: Colonel Dessa Marrow": [
+        "Petru Moldovan"
+      ],
+      "Arcane Cannon section B, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Sanaz Jahanbani"
+      ],
+      "Forgepact Battery, cannon section B (6 cannon): section chief not named · Forgepact Battery: Colonel Dessa Marrow": [
+        "Emil Cernat"
+      ],
+      "Stonethrow battery (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt": [
+        "Samira Bensaid"
+      ],
+      "The 1st Army's own battlemage company (every field army has one since the Winter Council of 1059): captain not named · passed Commander Dael Ashe's exams": [
+        "Ishaan Bhasin"
+      ],
+      "Runebreakers 450: captain not named · Runebreakers: Cassia Vayne · Rune-Shield Guard: Shield-Captain Wiebke Brandl": [
+        "Reka Balogh"
+      ],
+      "Fang Order detachment: captain not named · Order Master Cray, under Zareth Kull": [
+        "Tomi Adeyinka"
+      ],
+      "Heavy Spearmen 3: regimental colonel not named in the wiki · Heavy Spearmen commander: Colonel Thandiwe Ngcobo": [
+        "Ntsika Mthembu"
+      ],
+      "Heavy Infantry 5: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Ifor Bevan": [
+        "Alis Penmynydd"
+      ],
+      "Heavy Infantry 6: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Ifor Bevan": [
+        "Ianto Prys"
+      ],
+      "Heavy Spearmen 4: regimental colonel not named in the wiki · Heavy Spearmen commander: Colonel Thandiwe Ngcobo": [
+        "Tendai Mlambo"
+      ],
+      "Ironveil battalion: captain not named · Ironveil Spear Corps: Drel Voss": [
+        "Sovan Rathana"
+      ],
+      "Warbreakers 1st Regiment: regimental colonel not named in the wiki · Warbreakers: Sever Aldric": [
+        "Luka Vrančić"
+      ],
+      "Warbreakers 2nd Regiment: regimental colonel not named in the wiki · Warbreakers: Sever Aldric": [
+        "Anika Ravn"
+      ],
+      "Warbreakers 3rd Regiment: regimental colonel not named in the wiki · Warbreakers: Sever Aldric": [
+        "Yassin El Idrissi"
+      ],
+      "Warbreakers 4th Regiment: regimental colonel not named in the wiki · Warbreakers: Sever Aldric": [
+        "Dagna Klev"
+      ],
+      "Left wing leader not named · Assault Cavalry: Colonel Bayram Aksoy": [
+        "Feride Ekinci"
+      ],
+      "Right wing leader not named · Assault Cavalry: Colonel Bayram Aksoy": [
+        "Sami Tuncel"
+      ],
+      "Mercy Riders: captain not named · Ashen Guard, Seraphine Mire": [
+        "Amina Warsame"
+      ],
+      "Ironwall phalanx 1: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Vigdis Nørholm"
+      ],
+      "Ironwall phalanx 2: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Merek Tallowfen"
+      ],
+      "Ironwall phalanx 3: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Leontina Botez"
+      ],
+      "Ironwall phalanx 4: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Mpho Mahlangu"
+      ],
+      "Ironwall phalanx 5: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Sigrun Vatne"
+      ],
+      "Ironwall phalanx 6: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Pavel Nester"
+      ],
+      "Ironwall phalanx 7, detached to guard the camp and the aid posts: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Laleh Mehrabi"
+      ],
+      "Vanari Shock Infantry (gorilla-blooded, iron gada): captain not named · High Chieftain Rudra Vanar": [
+        "Mahit Kesar"
+      ],
+      "The Kodandin, Vanari archers: captain not named · High Chieftain Rudra Vanar": [
+        "Devyani Palash"
+      ],
+      "Vanari Thunder Riders on Thunderfang great cats: leader not named · High Chieftain Rudra Vanar": [
+        "Kavish Udayan"
+      ]
+    },
+    "groups": {
+      "**Scorpio battery chiefs** (one per infantry and spear regiment, 10 on this map) — Field Artillery Division; Orvin Slate is the corps' named gunner": "Olek Burski",
+      "**Polybolus battery chiefs** (2) — Field Artillery Division": "Liisa Kenttä",
+      "**Carroballista battery chiefs** (2, one per cavalry wing) — Field Artillery Division": "Ruben Saldanha",
+      "**Iron Talon battery chiefs** (6) — corps head Bogdan Ashvane": "Goran Kovačič",
+      "**Dawnplate cell priest-leaders** — Warband of the Dawnplate": "Zainab Nwosu",
+      "**Captain of the Ironwall guard company round Kael** — Ironwall": "Ylva Granholm",
+      "**Vanari Shock Infantry, Kodandin and Thunder Rider leaders** — under Rudra Vanar (ally)": "Mahit Kesar, Devyani Palash, Kavish Udayan",
+      "**Iron Tide tank captains** (spearhead 30, second wave 15, reserve 15) — Iron Legion, Cain Drakhar / Bane Crux": "Matej Velek",
+      "**Grey Rite Vigil Cell leader** — under Elysia Nocturne and Seraphine Mire": "Eliska Hrubá",
+      "**Ninth Sky battlemage section leaders** (4, in the front regiments) — Commander Dael Ashe": "Soraya Darzi"
+    }
+  },
+  "2a": {
+    "markers": {
+      "Beastmen Berserkers of the East with their Ironboars, lent by Rhegar: hunt-leader not named in the wiki": [
+        "Kharun Bristleback"
+      ],
+      "Gauntlet Army war-band 2: war-band elder not named in the wiki · War-Elder Vrakas Stonehide": [
+        "Tovak Slatehorn"
+      ],
+      "Gauntlet Army war-band 3: war-band elder not named in the wiki · War-Elder Vrakas Stonehide": [
+        "Ursha Flintmane"
+      ],
+      "Gauntlet Army war-band 4: war-band elder not named in the wiki · War-Elder Vrakas Stonehide": [
+        "Borgun Greyvest"
+      ],
+      "Rime-Mortar War-Sleds, section A (10 sleds, snow-elk teams, frost shells): sled-captain not named · Frostspire Dominion, Sovereign Eirathra Veyl Frostborne": [
+        "Vionna Serevain"
+      ],
+      "Light Cavalry, west wing: wing leader not named · Light Cavalry: Captain Aziz Rahimov": [
+        "Nargiza Tursun"
+      ],
+      "Northern Slingers, second half: half-company captain not named · Captain Ezra Ben-Ami": [
+        "Oren Mizrachi"
+      ],
+      "Whitecoat Stalkers (Frostspire hunters with snow-cats): leader not named · they hunt the enemy's scouts": [
+        "Ilvara Selkivair"
+      ],
+      "Light Infantry 1: regimental colonel not named in the wiki · Light Infantry commander: Colonel Tiago Carvalho": [
+        "Inês Valente"
+      ],
+      "Light Infantry 2: regimental colonel not named in the wiki · Light Infantry commander: Colonel Tiago Carvalho": [
+        "Rui Antunes"
+      ],
+      "Light Infantry 3: regimental colonel not named in the wiki · Light Infantry commander: Colonel Tiago Carvalho": [
+        "Bilqis Sulayman"
+      ],
+      "Light Infantry 4: regimental colonel not named in the wiki · Light Infantry commander: Colonel Tiago Carvalho": [
+        "Vasco Meireles"
+      ],
+      "Medium Infantry 1: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Mereana Te Rito"
+      ],
+      "Medium Infantry 2: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Lopeti Vakalahi"
+      ],
+      "Medium Infantry 3: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Niko Paea"
+      ],
+      "Medium Infantry 4: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Tiare Marama"
+      ],
+      "Frostlock Gunners, second company: company captain not named · Drazmera Mavroth": [
+        "Veizra Morlaith"
+      ],
+      "Archers 1: company captain not named in the wiki · Archers commander: Captain Meenakshi Raghunathan": [
+        "Pavani Kulkarni"
+      ],
+      "Archers 2: company captain not named in the wiki · Archers commander: Captain Meenakshi Raghunathan": [
+        "Nishant Varma"
+      ],
+      "Archers 3: company captain not named in the wiki · Archers commander: Captain Meenakshi Raghunathan": [
+        "Roshni Ahluwalia"
+      ],
+      "Archers 4: company captain not named in the wiki · Archers commander: Captain Meenakshi Raghunathan": [
+        "Deepak Sivaram"
+      ],
+      "The 2nd Army's own battlemage company: captain not named · passed Commander Dael Ashe's exams": [
+        "Lucília Branco"
+      ],
+      "Rime-Mortar War-Sleds, section B (10 sleds, snow-elk teams, frost shells): sled-captain not named · Frostspire Dominion, Sovereign Eirathra Veyl Frostborne": [
+        "Vaelren Issovar"
+      ],
+      "Stonethrow battery (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt": [
+        "Marjeta Zupan"
+      ],
+      "Arcane Cannon section A, lent from Vaelmark (mana-fired, so the cold does not stop it): section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Talar Sevag"
+      ],
+      "Ashen Guard detachment (combat healers, Seraphine Mire): healer-captain not named": [
+        "Nelida Quispe"
+      ],
+      "Coldmarch Ironline, second half: officer not named · Colonel Ulrik Lund": [
+        "Arvid Nyberg"
+      ],
+      "Medium Infantry 5: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Maleko Aho"
+      ],
+      "Silver Swan Mounted Crossbowmen, North: captain not named · Rider-Captain Hekla Torfadóttir": [
+        "Brynja Sørli"
+      ],
+      "Silver Swan Pursuit Riders, North: captain not named · Rider-Captain Hekla Torfadóttir": [
+        "Hrafn Ketilsson"
+      ],
+      "The Wings (Second Lance), right squad: squad leader not named · Lance-Captain Nilufar Saidova": [
+        "Aigerim Kusain"
+      ],
+      "Rime-Mortar War-Sleds, section C (10 sleds, snow-elk teams, frost shells): sled-captain not named · Frostspire Dominion, Sovereign Eirathra Veyl Frostborne": [
+        "Eryndel Sarnith"
+      ],
+      "Arcane Cannon section B, lent from Vaelmark (mana-fired, so the cold does not stop it): section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Bashir Rahmani"
+      ],
+      "Light Cavalry, east wing: wing leader not named · Light Cavalry: Captain Aziz Rahimov": [
+        "Erbol Sarsen"
+      ],
+      "Medium Infantry 6: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Hinewai Ropata"
+      ]
+    },
+    "groups": {
+      "**Scorpio battery chiefs** (4, one per Medium Infantry regiment in the first line) — Field Artillery Division; Orvin Slate is the corps' named gunner": "Danica Veselin",
+      "**Polybolus battery chiefs** (2) — Field Artillery Division": "Ilya Nedelin",
+      "**Carroballista battery chiefs** (2, with the cavalry) — Field Artillery Division": "Rita Figueiral",
+      "**Iron Talon battery chiefs** (6) — corps head Bogdan Ashvane": "Bojan Trifunović",
+      "**Ninth Sky battlemage section leaders** (4, in the first-line regiments) — Commander Dael Ashe": "Savitri Menon",
+      "**Stormrider flight leaders** (8 flights of 12) — Pillar Aurelia Vex": "Nyota Kilonzo",
+      "**Dawnplate cell priest-leaders** — Warband of the Dawnplate": "Imani Masuku",
+      "**Grey Rite Vigil Cell leader** — under Elysia Nocturne and Seraphine Mire": "Mirek Sýkora"
+    }
+  },
+  "2b": {
+    "markers": {
+      "Beastmen Berserkers of the East with their Ironboars, lent by Rhegar: hunt-leader not named in the wiki": [
+        "Kharun Bristleback"
+      ],
+      "Gauntlet Army war-band 2: war-band elder not named in the wiki · War-Elder Vrakas Stonehide": [
+        "Tovak Slatehorn"
+      ],
+      "Gauntlet Army war-band 3: war-band elder not named in the wiki · War-Elder Vrakas Stonehide": [
+        "Ursha Flintmane"
+      ],
+      "Gauntlet Army war-band 4: war-band elder not named in the wiki · War-Elder Vrakas Stonehide": [
+        "Borgun Greyvest"
+      ],
+      "Stonethrow battery west (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt": [
+        "Joana Seabra"
+      ],
+      "Light Cavalry, west wing: wing leader not named · Light Cavalry: Captain Aziz Rahimov": [
+        "Nargiza Tursun"
+      ],
+      "Northern Slingers, second half: half-company captain not named · Captain Ezra Ben-Ami": [
+        "Oren Mizrachi"
+      ],
+      "Light Infantry 1: regimental colonel not named in the wiki · Light Infantry commander: Colonel Tiago Carvalho": [
+        "Inês Valente"
+      ],
+      "Light Infantry 2: regimental colonel not named in the wiki · Light Infantry commander: Colonel Tiago Carvalho": [
+        "Rui Antunes"
+      ],
+      "Light Infantry 3: regimental colonel not named in the wiki · Light Infantry commander: Colonel Tiago Carvalho": [
+        "Bilqis Sulayman"
+      ],
+      "Light Infantry 4: regimental colonel not named in the wiki · Light Infantry commander: Colonel Tiago Carvalho": [
+        "Vasco Meireles"
+      ],
+      "Jade Crossbow contingent, left half: captain not named · pool allocated by Rhegar Thorne": [
+        "Qiao Lanying"
+      ],
+      "Medium Infantry 1: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Mereana Te Rito"
+      ],
+      "Medium Infantry 2: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Lopeti Vakalahi"
+      ],
+      "Medium Infantry 3: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Niko Paea"
+      ],
+      "Medium Infantry 4: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Tiare Marama"
+      ],
+      "Jade Crossbow contingent, right half: captain not named · pool allocated by Rhegar Thorne": [
+        "Zhou Wenbo"
+      ],
+      "Archers 1: company captain not named in the wiki · Archers commander: Captain Meenakshi Raghunathan": [
+        "Pavani Kulkarni"
+      ],
+      "Archers 2: company captain not named in the wiki · Archers commander: Captain Meenakshi Raghunathan": [
+        "Nishant Varma"
+      ],
+      "Archers 3: company captain not named in the wiki · Archers commander: Captain Meenakshi Raghunathan": [
+        "Roshni Ahluwalia"
+      ],
+      "Archers 4: company captain not named in the wiki · Archers commander: Captain Meenakshi Raghunathan": [
+        "Deepak Sivaram"
+      ],
+      "The 2nd Army's own battlemage company: captain not named · passed Commander Dael Ashe's exams": [
+        "Lucília Branco"
+      ],
+      "Arcane Cannon section A, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Talar Sevag"
+      ],
+      "Stonethrow battery (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt": [
+        "Marjeta Zupan"
+      ],
+      "Arcane Cannon section B, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Bashir Rahmani"
+      ],
+      "Ashen Guard detachment (combat healers, Seraphine Mire): healer-captain not named": [
+        "Nelida Quispe"
+      ],
+      "Coldmarch Ironline, second half: officer not named · Colonel Ulrik Lund": [
+        "Arvid Nyberg"
+      ],
+      "Medium Infantry 5: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Maleko Aho"
+      ],
+      "Silver Swan Lance Corps of the front it fights on (East or South detachment): rider-captain not named on this map · Silver Swan Corps: Reva Stallforth": [
+        "Solvej Østby"
+      ],
+      "Silver Swan Mounted Crossbowmen, North: captain not named · Silver Swan Corps: Reva Stallforth": [
+        "Brynja Sørli"
+      ],
+      "Silver Swan Pursuit Riders, North: captain not named · Silver Swan Corps: Reva Stallforth": [
+        "Hrafn Ketilsson"
+      ],
+      "The Wings (Second Lance), right squad: squad leader not named · Lance-Captain Nilufar Saidova": [
+        "Aigerim Kusain"
+      ],
+      "Stonethrow battery east (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt": [
+        "Dário Vilela"
+      ],
+      "Arcane Cannon section C, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Anahit Sarkisian"
+      ],
+      "Light Cavalry, east wing: wing leader not named · Light Cavalry: Captain Aziz Rahimov": [
+        "Erbol Sarsen"
+      ],
+      "Medium Infantry 6: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Malia Kahale": [
+        "Hinewai Ropata"
+      ],
+      "Mercy Riders detachment (Ashen Guard): captain not named · Seraphine Mire": [
+        "Fadumo Barre"
+      ]
+    },
+    "groups": {
+      "**Scorpio battery chiefs** (4, one per Medium Infantry regiment in the first line) — Field Artillery Division; Orvin Slate is the corps' named gunner": "Danica Veselin",
+      "**Polybolus battery chiefs** (2) — Field Artillery Division": "Ilya Nedelin",
+      "**Carroballista battery chiefs** (2, with the cavalry) — Field Artillery Division": "Rita Figueiral",
+      "**Iron Talon battery chiefs** (6) — corps head Bogdan Ashvane": "Bojan Trifunović",
+      "**Ninth Sky battlemage section leaders** (4, in the first-line regiments) — Commander Dael Ashe": "Savitri Menon",
+      "**Stormrider flight leaders** (8 flights of 12) — Pillar Aurelia Vex": "Nyota Kilonzo",
+      "**Dawnplate cell priest-leaders** — Warband of the Dawnplate": "Imani Masuku",
+      "**Grey Rite Vigil Cell leader** — under Elysia Nocturne and Seraphine Mire": "Mirek Sýkora"
+    }
+  },
+  "3": {
+    "markers": {
+      "Dawn Templars 1: knight-captain not named in the wiki (Edda Rensh led the order until she took the 5th in 1061) · Holy Knights: Brynhild Voss": [
+        "Ildikó Sárközi"
+      ],
+      "Dawn Templars 2: knight-captain not named in the wiki (Edda Rensh led the order until she took the 5th in 1061) · Holy Knights: Brynhild Voss": [
+        "Maksim Orlovets"
+      ],
+      "Pyrelight Archers (consecrated crossbows): captain not named · Holy Knights: Brynhild Voss": [
+        "Clara Vinter"
+      ],
+      "Dawn Templars 3: knight-captain not named in the wiki (Edda Rensh led the order until she took the 5th in 1061) · Holy Knights: Brynhild Voss": [
+        "Baraka Wekesa"
+      ],
+      "Silver Swan Lance Corps, East detachment: rider-captain not named · Silver Swan Corps: Reva Stallforth": [
+        "Solvej Østby"
+      ],
+      "Silver Swan Mounted Crossbowmen, East: captain not named · Silver Swan Corps: Reva Stallforth": [
+        "Ragnvald Stene"
+      ],
+      "Silver Swan Pursuit Riders, East: captain not named · Silver Swan Corps: Reva Stallforth": [
+        "Ingeborg Dahlvik"
+      ],
+      "Heavy Spearmen 1: regimental colonel not named in the wiki · Heavy Spearmen commander: Colonel Ruairí Ó Dálaigh · ground-spikes planted in the seams": [
+        "Aisling Mac Ruaidhrí"
+      ],
+      "Pikemen 1: regimental colonel not named in the wiki · Pikemen commander: Colonel Dariusz Kowalczyk · 18-foot pikes, they open the door for the Lances": [
+        "Agnieszka Wójcik"
+      ],
+      "Heavy Infantry 1: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Kwabena Owusu": [
+        "Akosua Nyarko"
+      ],
+      "Pikemen 2: regimental colonel not named in the wiki · Pikemen commander: Colonel Dariusz Kowalczyk · 18-foot pikes, they open the door for the Lances": [
+        "Konrad Wilczyński"
+      ],
+      "Heavy Infantry 2: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Kwabena Owusu": [
+        "Sena Amegashie"
+      ],
+      "Pikemen 3: regimental colonel not named in the wiki · Pikemen commander: Colonel Dariusz Kowalczyk · 18-foot pikes, they open the door for the Lances": [
+        "Zofia Kaczmarek"
+      ],
+      "Heavy Spearmen 2: regimental colonel not named in the wiki · Heavy Spearmen commander: Colonel Ruairí Ó Dálaigh · ground-spikes planted in the seams": [
+        "Diarmuid Kavanagh"
+      ],
+      "Crossbowmen 1: company captain not named in the wiki · Crossbowmen commander: Colonel Stojan Radović · the teeth: armour-piercing, slow": [
+        "Milena Božić"
+      ],
+      "Ashbow Archers 1: company captain not named in the wiki · Ashbow Archers commander: Captain Samira Haddad · ten arrows a minute": [
+        "Hana Darwish"
+      ],
+      "Crossbowmen 2: company captain not named in the wiki · Crossbowmen commander: Colonel Stojan Radović · the teeth: armour-piercing, slow": [
+        "Nenad Ljubić"
+      ],
+      "Ashbow Archers 2: company captain not named in the wiki · Ashbow Archers commander: Captain Samira Haddad · ten arrows a minute": [
+        "Omar Kattan"
+      ],
+      "Crossbowmen 3: company captain not named in the wiki · Crossbowmen commander: Colonel Stojan Radović · the teeth: armour-piercing, slow": [
+        "Vesna Ristić"
+      ],
+      "Ashbow Archers 3: company captain not named in the wiki · Ashbow Archers commander: Captain Samira Haddad · ten arrows a minute": [
+        "Dima Qadri"
+      ],
+      "Crossbowmen 4: company captain not named in the wiki · Crossbowmen commander: Colonel Stojan Radović · the teeth: armour-piercing, slow": [
+        "Nikola Šarić"
+      ],
+      "Ashbow Archers 4: company captain not named in the wiki · Ashbow Archers commander: Captain Samira Haddad · ten arrows a minute": [
+        "Tariq Nassar"
+      ],
+      "Crossbowmen 5: company captain not named in the wiki · Crossbowmen commander: Colonel Stojan Radović": [
+        "Jasna Ivančić"
+      ],
+      "Arcane Cannon section A, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Aram Derian"
+      ],
+      "Stonethrow battery west: captain not named · Stonethrow Corps: Vera Holt": [
+        "Mouna Chafik"
+      ],
+      "Stonethrow battery east: captain not named · Stonethrow Corps: Vera Holt": [
+        "Ilona Szabados"
+      ],
+      "Arcane Cannon section B, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Jumana Kartal"
+      ],
+      "Heavy Spearmen 3: regimental colonel not named in the wiki · Heavy Spearmen commander: Colonel Ruairí Ó Dálaigh · ground-spikes planted in the seams": [
+        "Nuala Maguire"
+      ],
+      "Heavy Infantry 3: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Kwabena Owusu": [
+        "Kwadwo Baah"
+      ],
+      "Heavy Infantry 4: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Kwabena Owusu": [
+        "Esi Quansah"
+      ],
+      "Heavy Infantry 5: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Kwabena Owusu": [
+        "Yaw Tettey"
+      ],
+      "Heavy Infantry 6: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Kwabena Owusu": [
+        "Abla Agbenyo"
+      ],
+      "Heavy Spearmen 4: regimental colonel not named in the wiki · Heavy Spearmen commander: Colonel Ruairí Ó Dálaigh · ground-spikes planted in the seams": [
+        "Fiachra O’Byrne"
+      ],
+      "Starhaven Mammoth Corps, lent to the Third (Rashid's own gift, 1048): Tusk-Master Deven Ashkari · herd-leaders not named": [
+        "Renu Khatri"
+      ],
+      "Heavy Infantry 7: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Kwabena Owusu": [
+        "Kobby Ansong"
+      ],
+      "Chariot Runners contingent: captain not named · pool allocated by Rhegar Thorne": [
+        "Boran Aydemir"
+      ],
+      "Karath Mammoths with six-archer towers: herd captain not named · Sultan Rashid al-Kavar": [
+        "Salma al-Mazri"
+      ],
+      "Desert Archers contingent (composite bows, fire from horseback): captain not named · Sultan Rashid al-Kavar": [
+        "Nadim al-Barqi"
+      ],
+      "Fighting Camelknights (war camels unsettle untrained horses): leader not named · Sultan Rashid al-Kavar": [
+        "Hind al-Zahiri"
+      ],
+      "Desert Cavalry (Sandrunner horses): leader not named · Sultan Rashid al-Kavar": [
+        "Zaki al-Mutairi"
+      ],
+      "Heavy Infantry 8: regimental colonel not named in the wiki · Heavy Infantry commander: Colonel Kwabena Owusu": [
+        "Araba Gyasi"
+      ]
+    },
+    "groups": {
+      "**Scorpio battery chiefs** (5, with the front heavy infantry and spear regiments) — Field Artillery Division; Orvin Slate is the corps' named gunner": "Viktoria Baran",
+      "**Polybolus battery chiefs** (2) — Field Artillery Division": "Janek Sobotka",
+      "**Carroballista battery chiefs** (2, with the Lances and the Cavaliers) — Field Artillery Division": "Nelson Tavares",
+      "**Iron Talon battery chiefs** (6) — corps head Bogdan Ashvane": "Jelena Barišić",
+      "**Ninth Sky battlemage section leaders** (3, in the front heavy infantry) — Commander Dael Ashe": "Irena Aliev",
+      "**Mammoth Corps herd-leaders and mahouts** — Tusk-Master Deven Ashkari (Starhaven Mammoth & War Elephant Corps)": "Renu Khatri",
+      "**Dawnplate cell priest-leaders** — Warband of the Dawnplate": "Rukaya Karim",
+      "**Grey Rite Vigil Cell leader** — under Elysia Nocturne and Seraphine Mire": "Sorrel Veck"
+    }
+  },
+  "4": {
+    "markers": {
+      "Feral Hunters (Primal Vanguard skirmishers): leader not named · Thorin Blackroot": [
+        "Mavri Reedscar"
+      ],
+      "Stoneclaw Brutes (Stoneborn of the Greywood Sanctuary): leader not named · Thorin Blackroot · they break what the Guardians hold": [
+        "Branna Flintgrove"
+      ],
+      "Thornfang Cat Corps (fastest beasts in the Primal Vanguard): lead handler not named · Thorin Blackroot": [
+        "Vaska Flintwhisker"
+      ],
+      "Dire Wolf Handler Corps (Greenveil Defense Forces): lead handler not named": [
+        "Tarek Howlfen"
+      ],
+      "The Closing Wings, left wing (960): wing leader not named · Commander Ravza Dorn (Rhegar's reserve, lent to the 4th)": [
+        "Aylin Keskin"
+      ],
+      "Light Infantry 1: company captain not named in the wiki · Light Infantry commander: Captain Wahid Noorzai": [
+        "Nemat Sarwari"
+      ],
+      "Light Infantry 2: company captain not named in the wiki · Light Infantry commander: Captain Wahid Noorzai": [
+        "Farzana Zaman"
+      ],
+      "Light Infantry 3: company captain not named in the wiki · Light Infantry commander: Captain Wahid Noorzai": [
+        "Nima Gharakhani"
+      ],
+      "Halberdiers 1: regimental colonel not named in the wiki · Halberdiers commander: Colonel Joon-ho Park · axe, spear, hammer and hook in one": [
+        "Ji-won Han"
+      ],
+      "Medium Infantry 1: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Chiara Benedetti": [
+        "Ursina Falchi"
+      ],
+      "Medium Infantry 2: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Chiara Benedetti": [
+        "Ruggero Venturi"
+      ],
+      "Medium Infantry 3: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Chiara Benedetti": [
+        "Serafina Vitale"
+      ],
+      "Halberdiers 2: regimental colonel not named in the wiki · Halberdiers commander: Colonel Joon-ho Park · axe, spear, hammer and hook in one": [
+        "Gyeong-su Bae"
+      ],
+      "Heavy Crossbowmen 1: company captain not named in the wiki · Heavy Crossbowmen commander: Colonel Ludmila Horáková · they break the formation, the halberds finish it": [
+        "Iveta Holanová"
+      ],
+      "Heavy Crossbowmen 2: company captain not named in the wiki · Heavy Crossbowmen commander: Colonel Ludmila Horáková · they break the formation, the halberds finish it": [
+        "Šimon Královec"
+      ],
+      "Heavy Crossbowmen 3: company captain not named in the wiki · Heavy Crossbowmen commander: Colonel Ludmila Horáková · they break the formation, the halberds finish it": [
+        "Božena Hradská"
+      ],
+      "Arcane Cannon section A, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Samet Yildirim"
+      ],
+      "Stonethrow battery west (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt": [
+        "Ivara Greyquill"
+      ],
+      "The 4th Army's own battlemage company: captain not named · passed Commander Dael Ashe's exams": [
+        "Kavita Deshpande"
+      ],
+      "Stonethrow battery centre (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt": [
+        "Meryem Aksu"
+      ],
+      "Arcane Cannon section B, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)": [
+        "Feryn Skyrill"
+      ],
+      "Stonethrow battery east (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt": [
+        "Ognjen Radin"
+      ],
+      "Medium Infantry 4: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Chiara Benedetti": [
+        "Dario Mancuso"
+      ],
+      "Medium Infantry 5: regimental colonel not named in the wiki · Medium Infantry commander: Colonel Chiara Benedetti": [
+        "Leda Barone"
+      ],
+      "Mosshorn Rhino Corps, lent from the Primal Vanguard: lead handler not named · they break formations": [
+        "Ordrik Mosswhistle"
+      ],
+      "War Bear Corps detachment (50 handlers, 250 bears), lent from the Primal Vanguard: lead handler not named": [
+        "Vera Stennel"
+      ],
+      "Silver Swan Mounted Crossbowmen, West: captain not named · Marshal-Rider Caelen Voss": [
+        "Signe Vesterby"
+      ],
+      "Silver Swan Pursuit Riders, West: captain not named · Marshal-Rider Caelen Voss": [
+        "Karl Järvinen"
+      ],
+      "Moonveil Wardens watch detachment (≈1,000 of the 5,000; the rest watch the other fronts): captain not named · Silent Wardens, Lyria Valen": [
+        "Lethira Fenwillow"
+      ],
+      "Moonveil Wardens bow detachment (≈2,000 of the 5,000): captain not named · Silent Wardens, Lyria Valen": [
+        "Evaren Neralune"
+      ],
+      "Sentinel Guards (Greenveil's treeline wall), holding the camp on home ground: captain not named": [
+        "Arvela Thornnettle"
+      ]
+    },
+    "groups": {
+      "**Scorpio battery chiefs** (5, with the first-line regiments) — Field Artillery Division; Orvin Slate is the corps' named gunner": "Kessi Gearfern",
+      "**Polybolus battery chiefs** (2) — Field Artillery Division": "Tomaso Lenci",
+      "**Carroballista battery chiefs** (2, with the Closing Wings) — Field Artillery Division": "Nalda Crossmane",
+      "**Iron Talon battery chiefs** (6) — corps head Bogdan Ashvane": "Mirodan Kester",
+      "**Ninth Sky battlemage section leaders** (3, in the first-line Medium Infantry) — Commander Dael Ashe": "Liora Basrin",
+      "**Dawnplate cell priest-leaders** — Warband of the Dawnplate": "Amanir Osei",
+      "**Grey Rite Vigil Cell leader** — under Elysia Nocturne and Seraphine Mire": "Kavela Umberweft"
+    }
+  },
+  "5a": {
+    "markers": {
+      "Light Cavalry (Outriders), west wing: wing leader not named · 5th Field Army (Bridlewick horses)": [
+        "Narin Besim"
+      ],
+      "Grass Skirmishers 1 (Light Infantry): company captain not named · they hide in the crops and ambush at fords and gates": [
+        "Ysolde Stubblefield"
+      ],
+      "Southern Slingers (Saddlestone, round the Harvest Beacons): captain not named": [
+        "Ezran Korr"
+      ],
+      "Grass Skirmishers 2 (Light Infantry): company captain not named": [
+        "Hessa Rookgrain"
+      ],
+      "Grass Skirmishers 3 (Light Infantry): company captain not named": [
+        "Wren Alderbar"
+      ],
+      "Spearmen 1: company captain not named in the wiki · 5th Field Army spearmen (Field Marshal Edda Rensh) · the hedge horses will not close on": [
+        "Rosamund Gristmere"
+      ],
+      "Medium Infantry 1: officer not named in the wiki · 5th Field Army (Field Marshal Edda Rensh)": [
+        "Kosei Aramaki"
+      ],
+      "Spearmen 2: company captain not named in the wiki · 5th Field Army spearmen (Field Marshal Edda Rensh) · the hedge horses will not close on": [
+        "Dara Oatbridge"
+      ],
+      "Heavy Infantry: officer not named in the wiki · 5th Field Army (Field Marshal Edda Rensh)": [
+        "Hamid Rahmani"
+      ],
+      "Spearmen 3: company captain not named in the wiki · 5th Field Army spearmen (Field Marshal Edda Rensh) · the hedge horses will not close on": [
+        "Adina Mielcu"
+      ],
+      "Medium Infantry 2: officer not named in the wiki · 5th Field Army (Field Marshal Edda Rensh)": [
+        "Jelka Furrowmere"
+      ],
+      "Spearmen 4: company captain not named in the wiki · 5th Field Army spearmen (Field Marshal Edda Rensh) · the hedge horses will not close on": [
+        "Branik Beltstone"
+      ],
+      "Medium Infantry 3: officer not named in the wiki · 5th Field Army (Field Marshal Edda Rensh)": [
+        "Ngozi Nwankpa"
+      ],
+      "Pavise Crossbowmen 1: company captain not named in the wiki · they shoot the horses, not the riders": [
+        "Milosh Bregan"
+      ],
+      "Longbow Archers 1: company captain not named in the wiki · hill-farm longbows that shoot back at horse archers": [
+        "Cerys Harveston"
+      ],
+      "Pavise Crossbowmen 2: company captain not named in the wiki · they shoot the horses, not the riders": [
+        "Bryn Shearvale"
+      ],
+      "Pavise Crossbowmen 3: company captain not named in the wiki · they shoot the horses, not the riders": [
+        "Emese Váradi"
+      ],
+      "Longbow Archers 2: company captain not named in the wiki · hill-farm longbows that shoot back at horse archers": [
+        "Tavren Larkswill"
+      ],
+      "Bolt Carts, section A (12 carts): section chief not named · 5th Field Army": [
+        "Skara Flintstrap"
+      ],
+      "Bombard Battery, section B (6 bombards): section chief not named · Engineer-Artillerist Tessara Flint": [
+        "Ilya Rakitin"
+      ],
+      "Snare Battery, section B (12 bolas and net throwers): section chief not named · Battery-Master Eero Lahti": [
+        "Saara Kivistö"
+      ],
+      "Bolt Carts, section B (12 carts): section chief not named · 5th Field Army": [
+        "Javed Ansari"
+      ],
+      "Bolt Carts, section C (12 carts): section chief not named · 5th Field Army": [
+        "Zofia Mirecka"
+      ],
+      "Light Cavalry (Outriders), east wing: wing leader not named · 5th Field Army": [
+        "Burak Demirci"
+      ],
+      "Silver Swan Lance Corps, South detachment (Saddlestone depot, rotational): rider-captain not named · Silver Swan Corps: Reva Stallforth": [
+        "Liv Fjalstad"
+      ],
+      "Silver Swan Mounted Crossbowmen, South: captain not named · Reva Stallforth": [
+        "Nikolai Stenmark"
+      ],
+      "Silver Swan Pursuit Riders, South: captain not named · Reva Stallforth": [
+        "Eirik Svalheim"
+      ],
+      "Ironmane Lancers, second squadron: squadron captain not named · covers the keep gate while the families go in": [
+        "Marika Saller"
+      ]
+    },
+    "groups": {
+      "**Bolt Cart section chiefs** (3) — 5th Field Army": "Skara Flintstrap, Javed Ansari, Zofia Mirecka",
+      "**Ninth Sky battlemage section leaders** (3, in the Heavy and Medium Infantry) — Commander Dael Ashe": "Miren Arostegui",
+      "**Dawnplate cell priest-leaders** — Warband of the Dawnplate": "Tesfay Kidane",
+      "**Varathos giant warband leaders** — Kira (representative to Starhaven), Elder Dravan": "Dagr Carrstone"
+    }
+  },
+  "5b": {
+    "markers": {
+      "Light Cavalry (Outriders), west wing: wing leader not named · 5th Field Army (Bridlewick horses)": [
+        "Narin Besim"
+      ],
+      "Grass Skirmishers 1 (Light Infantry): company captain not named · they hide in the crops and ambush at fords and gates": [
+        "Ysolde Stubblefield"
+      ],
+      "Southern Slingers (Saddlestone, round the Harvest Beacons): captain not named": [
+        "Ezran Korr"
+      ],
+      "Grass Skirmishers 2 (Light Infantry): company captain not named": [
+        "Hessa Rookgrain"
+      ],
+      "Grass Skirmishers 3 (Light Infantry): company captain not named": [
+        "Wren Alderbar"
+      ],
+      "Spearmen 1: company captain not named in the wiki · 5th Field Army spearmen (Field Marshal Edda Rensh) · the hedge horses will not close on": [
+        "Rosamund Gristmere"
+      ],
+      "Medium Infantry 1: officer not named in the wiki · 5th Field Army (Field Marshal Edda Rensh)": [
+        "Kosei Aramaki"
+      ],
+      "Spearmen 2: company captain not named in the wiki · 5th Field Army spearmen (Field Marshal Edda Rensh) · the hedge horses will not close on": [
+        "Dara Oatbridge"
+      ],
+      "Heavy Infantry: officer not named in the wiki · 5th Field Army (Field Marshal Edda Rensh)": [
+        "Hamid Rahmani"
+      ],
+      "Spearmen 3: company captain not named in the wiki · 5th Field Army spearmen (Field Marshal Edda Rensh) · the hedge horses will not close on": [
+        "Adina Mielcu"
+      ],
+      "Medium Infantry 2: officer not named in the wiki · 5th Field Army (Field Marshal Edda Rensh)": [
+        "Jelka Furrowmere"
+      ],
+      "Spearmen 4: company captain not named in the wiki · 5th Field Army spearmen (Field Marshal Edda Rensh) · the hedge horses will not close on": [
+        "Branik Beltstone"
+      ],
+      "Medium Infantry 3: officer not named in the wiki · 5th Field Army (Field Marshal Edda Rensh)": [
+        "Ngozi Nwankpa"
+      ],
+      "Pavise Crossbowmen 1: company captain not named in the wiki · they shoot the horses, not the riders": [
+        "Milosh Bregan"
+      ],
+      "Longbow Archers 1: company captain not named in the wiki · hill-farm longbows that shoot back at horse archers": [
+        "Cerys Harveston"
+      ],
+      "Pavise Crossbowmen 2: company captain not named in the wiki · they shoot the horses, not the riders": [
+        "Bryn Shearvale"
+      ],
+      "Pavise Crossbowmen 3: company captain not named in the wiki · they shoot the horses, not the riders": [
+        "Emese Váradi"
+      ],
+      "Longbow Archers 2: company captain not named in the wiki · hill-farm longbows that shoot back at horse archers": [
+        "Tavren Larkswill"
+      ],
+      "Bolt Carts, section A (12 carts): section chief not named · 5th Field Army": [
+        "Skara Flintstrap"
+      ],
+      "Bombard Battery, section B (6 bombards): section chief not named · Engineer-Artillerist Tessara Flint": [
+        "Ilya Rakitin"
+      ],
+      "Snare Battery, section B (12 bolas and net throwers): section chief not named · Battery-Master Eero Lahti": [
+        "Saara Kivistö"
+      ],
+      "Bolt Carts, section B (12 carts): section chief not named · 5th Field Army": [
+        "Javed Ansari"
+      ],
+      "Bolt Carts, section C (12 carts): section chief not named · 5th Field Army": [
+        "Zofia Mirecka"
+      ],
+      "Light Cavalry (Outriders), east wing: wing leader not named · 5th Field Army": [
+        "Burak Demirci"
+      ],
+      "Silver Swan Lance Corps, South detachment (Saddlestone depot, rotational): rider-captain not named · Silver Swan Corps: Reva Stallforth": [
+        "Liv Fjalstad"
+      ],
+      "Silver Swan Mounted Crossbowmen, South: captain not named · Reva Stallforth": [
+        "Nikolai Stenmark"
+      ],
+      "Silver Swan Pursuit Riders, South: captain not named · Reva Stallforth": [
+        "Eirik Svalheim"
+      ],
+      "Ironmane Lancers, second squadron: squadron captain not named · held back to catch what the first flushes out": [
+        "Marika Saller"
+      ]
+    },
+    "groups": {
+      "**Bolt Cart section chiefs** (3) — 5th Field Army": "Skara Flintstrap, Javed Ansari, Zofia Mirecka",
+      "**Ninth Sky battlemage section leaders** (3, in the Heavy and Medium Infantry) — Commander Dael Ashe": "Miren Arostegui",
+      "**Dawnplate cell priest-leaders** — Warband of the Dawnplate": "Tesfay Kidane",
+      "**Iron Tide tank captains** (front 24, second 16) — Iron Legion, Cain Drakhar": "Magda Kalusz"
+    }
+  }
+}
