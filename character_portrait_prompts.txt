@@ -28,7 +28,7 @@ You are painting character portraits for a dark-fantasy kingdom called Starhaven
    - Halfling: about 3.5 ft tall, human-like with a child's height and an adult's face, often bare feet.
    - Drakari / half-Drakari: tall and lean, amber-gold eyes with vertical slit pupils, faint bronze dragon-scale patterning at temples, jaw and neck.
    - Shadekin: deep grey-charcoal skin, large dark-adapted eyes, a still, unreadable face.
-   - Half-celestial: human, with a faint golden sheen on the skin and a soft inner light in the eyes.
+   - Half-celestial: human, with a faint golden sheen on the skin and a soft inner light in the eyes. Bob Vale and Seraphine Mire are Starhaven's only Half-Celestials.
    - Stonehide beastman: huge, grey stone-like hide, heavy brow, small tusks, braided mane.
 4. Beastkin (animal-folk) come in THREE looks. The prompt tells you which; follow it exactly:
    a) Light: a human face and body with the animal's ears, tail and eyes (for example hare ears, cat ears and slit pupils, deer ears and small antlers, fawn spots on the cheeks).

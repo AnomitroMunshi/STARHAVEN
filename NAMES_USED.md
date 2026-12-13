@@ -1152,6 +1152,14 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Laleh Mehrabi | Ironwall, 7th Phalanx Captain · Ironpass Front |
 | Mahit Kesar | Vanari Shock Infantry Captain · Ironpass Front |
 | Ojas Vatsal | Vanari Warriors Captain · Open-ground battle (Formation 8) |
+| Tarun Vasavi | Vanari TreeRunners Captain · Grand Battle Line (Formation 9) |
+| Rukmini Achal | Baboon Vanari War-Leader · Grand Battle Line (Formation 9) |
+| Ilmari Routasalo | Icecrown Guard Captain · Grand Battle Line (Formation 9) |
+| Edwyn Harrowgate | Ironmere Royal Archers Commander · Grand Battle Line (Formation 9) |
+| Brannoc Varst | Ironmere Royal Heavy Cavalry Commander · Grand Battle Line (Formation 9) |
+| Ihsan al-Qadiri | Karath Desert Sword & Shield Captain · Grand Battle Line (Formation 9) |
+| Oswin Thale | Lord-General · Ironmere Field Contingent · Grand Battle Line (Formation 9) |
+| Wendeline Brandvold | Ironmere Shock Heavy Infantry Commander · Grand Battle Line (Formation 9) |
 | Devyani Palash | Kodandin Captain · Ironpass Front |
 | Kavish Udayan | Vanari Thunder Riders Leader · Ironpass Front |
 | Olek Burski | Scorpio Batteries Senior Chief, Ironpass · Ironpass Front |

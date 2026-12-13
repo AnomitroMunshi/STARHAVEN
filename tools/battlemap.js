@@ -9,6 +9,12 @@ const C = { // fill, stroke, text
   heal: ['#DDF0F3', '#2B7F8E', '#1D5963'], sup: ['#E8E8E8', '#5E5E5E', '#3A3A3A'],
   cmd: ['#FFF1CC', '#B08A1E', '#6B5208'], wall: ['#D9D4C7', '#6B6252', '#4A4335'],
   merc: ['#EFE3CF', '#7A5A2A', '#5A3F14'], solo: ['#FFE9A8', '#8A5A00', '#5A3A00'],
+  known: ['#E8EAEE', '#5A6270', '#3A404A'], // Known Name from the unit wiki (not a Solo Legend)
+  // one colour per ally on the grand line (dashed like every ally)
+  a_vanari: ['#E5EBCF', '#5D7A1E', '#40541A'], a_elder: ['#E2E6F5', '#4E5DA8', '#353F78'], a_highland: ['#EADBD0', '#7A4B33', '#553322'],
+  a_frost: ['#DCEEF7', '#2F7FA8', '#1E5875'], a_stone: ['#F5E2CC', '#B0621A', '#7A4210'], a_iron: ['#DFE4EC', '#4A5F80', '#334258'],
+  a_karath: ['#F7E9C6', '#B07A0E', '#7A5408'], a_sable: ['#E6DCE3', '#6E2A55', '#4C1C3A'], a_silver: ['#DDF0E0', '#2E8B46', '#1F6030'],
+  a_sangui: ['#EED3D9', '#7A1730', '#540F20'], a_vara: ['#DDE8E6', '#3D6B66', '#2A4A46'], a_bear: ['#E9DFD3', '#5C4030', '#3F2B20'],
 };
 const F = 'font-family="Helvetica, Arial, sans-serif"';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -25,7 +31,7 @@ const standard = (cx, cy) => tip('Undying Colors standard bearer, 3rd rank: the 
 // A block of `n` companies (ovals) in `rows` rows, icon above, label below.
 function block(b) {
   const [fill, stroke, ink] = C[b.k], { x, y, w, h, n, rows = 2 } = b, per = Math.ceil(n / rows), out = [];
-  out.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${fill}" stroke="${stroke}" stroke-width="1.6"${b.dash ? ' stroke-dasharray="5 3"' : ''}/>`);
+  out.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${fill}" stroke="${stroke}" stroke-width="1.6"${b.dash || b.k.startsWith('a_') ? ' stroke-dasharray="5 3"' : ''}/>`);
   const cw = (w - 8) / per, ch = (h - 8) / rows;
   for (let i = 0; i < n; i++) {
     const r = Math.floor(i / per), c = i % per;
@@ -44,14 +50,14 @@ function block(b) {
 // Cavalry wedge pointing at the enemy (up); commander with lance at the tip.
 function wedge(b) {
   const [fill, stroke, ink] = C[b.k], { cx, y, w, h } = b, out = [];
-  out.push(`<path d="M${cx} ${y} L${cx + w / 2} ${y + h} L${cx - w / 2} ${y + h} Z" fill="${fill}" stroke="${stroke}" stroke-width="1.6"/>`);
+  out.push(`<path d="M${cx} ${y} L${cx + w / 2} ${y + h} L${cx - w / 2} ${y + h} Z" fill="${fill}" stroke="${stroke}" stroke-width="1.6"${b.k.startsWith('a_') ? ' stroke-dasharray="5 3"' : ''}/>`);
   for (let r = 1; r < 6; r++) {
     const yy = y + 10 + r * (h - 14) / 5.5, half = (yy - y) / h * w / 2 - 7;
     for (let xx = cx - half; xx <= cx + half + 0.1; xx += 12) out.push(`<ellipse cx="${xx}" cy="${yy}" rx="4" ry="2.6" fill="none" stroke="${stroke}" stroke-width="0.9"/>`);
   }
   out.push(tip(b.who, `<circle cx="${cx}" cy="${y - 10}" r="13" fill="transparent"/><circle cx="${cx}" cy="${y - 6}" r="5" fill="#E2B33C" stroke="${stroke}" stroke-width="1.3"/><path d="M${cx + 3} ${y - 2} L${cx + 14} ${y - 30}" stroke="${stroke}" stroke-width="1.6"/><path d="M${cx + 14} ${y - 30} l-1 6 l4 -2 Z" fill="${stroke}"/>`));
   out.push(glyph('horse', cx - 22, y - 18, stroke));
-  if (b.k !== 'ally') out.push(standard(cx, y + h * 0.62));
+  if (b.k !== 'ally' && !b.k.startsWith('a_')) out.push(standard(cx, y + h * 0.62));
   out.push(text(cx, y + h + 13, b.name, { fill: ink, bold: true }));
   if (b.sub) out.push(text(cx, y + h + 26, b.sub, { size: 10, fill: '#555' }));
   return out.join('');
@@ -109,7 +115,8 @@ function guardSquare(cx, cy) {
   return out.join('');
 }
 // Solo Legend: one person, a gold disc with a star.
-const solo = (cx, cy, name, who) => tip(who, `<circle cx="${cx}" cy="${cy}" r="10" fill="${C.solo[0]}" stroke="${C.solo[1]}" stroke-width="1.6"/>${glyph('star', cx, cy, C.solo[1], 0.75)}`) + text(cx, cy + 22, name, { size: 10.5, bold: true, fill: C.solo[2] });
+const pillar = (cx, cy, name, who) => tip(who, `<circle cx="${cx}" cy="${cy}" r="13" fill="${C.cmd[0]}" stroke="${C.cmd[1]}" stroke-width="2.2"/>${glyph('crown', cx, cy, C.cmd[1], 0.8)}`) + text(cx, cy + 25, name, { size: 11, bold: true, fill: C.cmd[2] }) + text(cx, cy + 37, 'Pillar of the Eleven', { size: 9.5, fill: '#8A6D1E' });
+const solo = (cx, cy, name, who, kn) => { const c = kn ? C.known : C.solo; return tip(who, `<circle cx="${cx}" cy="${cy}" r="10" fill="${c[0]}" stroke="${c[1]}" stroke-width="1.6"/>${glyph(kn ? 'sword' : 'star', cx, cy, c[1], 0.75)}`) + text(cx, cy + 22, name, { size: 10.5, bold: true, fill: c[2] }); };
 // Fortified camp: ditch and palisade, tents, a gate facing the field.
 function camp(x, y, w, h, label = 'FORTIFIED CAMP · ditch and palisade dug by the Shield Wall Engineers · aid posts, wagons, siege park, remounts') {
   const st = C.wall[1], out = [`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="#EDE6D2" stroke="${st}" stroke-width="2.2" stroke-dasharray="3 3"/>`, `<rect x="${x - 6}" y="${y - 6}" width="${w + 12}" height="${h + 12}" rx="8" fill="none" stroke="#B9AE92" stroke-width="1"/>`];
@@ -718,7 +725,7 @@ const f4 = {
     { k: 'own', icon: 'sword', x: 760, y: 550, w: 160, h: 54, n: 8, cap: 'Col.', who: 'Medium Infantry 4: regimental colonel not named in the wiki\nMedium Infantry commander: Colonel Chiara Benedetti', name: 'Medium Infantry 4', sub: '2,600' },
     { k: 'spec', icon: 'sword', x: 940, y: 550, w: 130, h: 54, n: 2, rows: 1, cap: 'Capt.', who: 'Blade-Captain Chiyo Takeda, Longblade Strike Corps · Dawnsteel Order, with Koren\'s Command Guard (36)', name: 'Dawnsteel Longblades', sub: '600 + guard 36' },
     { raw: tip('Blade-Marshal Koren Ashveil, Dawnsteel Order', `<circle cx="1005" cy="540" r="5" fill="#E2B33C" stroke="#0F6E56" stroke-width="1.2"/>`) },
-    { raw: solo(1090, 640, 'Yami Holloway', 'Yami Holloway, mercenary rogue attached to the Dawnsteel Order on contracts nobody expects to survive') },
+    { raw: solo(1090, 640, 'Yami Holloway', 'Yami Holloway, Twice-Dead, Solo Legend: death-threshold operative, goes in with the Dawnsteel Order on contracts nobody expects to survive') },
     { k: 'own', icon: 'sword', x: 1130, y: 550, w: 160, h: 54, n: 8, cap: 'Col.', who: 'Medium Infantry 5: regimental colonel not named in the wiki\nMedium Infantry commander: Colonel Chiara Benedetti', name: 'Medium Infantry 5', sub: '2,600' },
     { k: 'spec', icon: 'paw', x: 1320, y: 556, w: 120, h: 40, n: 3, rows: 1, cap: false, who: 'Mosshorn Rhino Corps, lent from the Primal Vanguard: lead handler not named · they break formations', name: 'Mosshorn Rhinos', sub: '75 · lent' },
     { k: 'spec', icon: 'paw', x: 1460, y: 556, w: 160, h: 40, n: 5, rows: 1, cap: false, who: 'War Bear Corps detachment (50 handlers, 250 bears), lent from the Primal Vanguard: lead handler not named', name: 'War Bears', sub: '50 handlers · 250 bears' },
@@ -1216,7 +1223,7 @@ const f8 = {
     { wedge: 1, k: 'spec', cx: 1100, y: 640, w: 150, h: 76, who: 'Commander Ravza Dorn, the Closing Wings, right wing (960): the encirclement from Velkan\'s old battle record', name: 'Closing Wings, right', sub: '960 · Ravza Dorn' },
     { k: 'cmd', icon: 'banner', x: 600, y: 780, w: 180, h: 30, n: 6, rows: 1, cap: 'FM', who: 'Field Marshal Veyra Tal (also Minister of Diplomacy) with her Elite Cavalry Guard (80 + 16 in reserve)', name: 'Veyra Tal + Guard 96', sub: 'Undying Colors' },
     { k: 'merc', icon: 'sword', x: 830, y: 772, w: 200, h: 44, n: 8, rows: 2, cap: 'Gen.', who: 'Captain-General Aldric Morne, the Broken Crown Company (mercenary, permanent Starhaven retainer, 12,000): a contingent for the counter-punch once the wings have closed', name: 'Broken Crown Company', sub: '2,400 of 12,000 · mercenary' },
-    { raw: solo(380, 800, 'Yami Holloway', 'Yami Holloway, mercenary rogue attached to the Dawnsteel Order on contracts nobody expects to survive') },
+    { raw: solo(380, 800, 'Yami Holloway', 'Yami Holloway, Twice-Dead, Solo Legend: death-threshold operative, goes in with the Dawnsteel Order on contracts nobody expects to survive') },
     // ---- the anvil (centre)
     IW(1, 1215, 262), IW(2, 1345, 262), { raw: guardSquare(1540, 289) }, IW(3, 1620, 262), IW(4, 1750, 262),
     { raw: solo(1540, 196, 'Garek Tyrant', 'Garek Tyrant, Solo Legend: frontline immovable, attrition specialist · stands in the Ironwall\'s front line') },
@@ -1269,10 +1276,325 @@ const f8 = {
   ],
 };
 
+// ---- Formation 9: the Grand Battle Line (general, no arc): every field army, the corps and every ally that can reach the field ----
+// Scale changes here: 1 oval ≈ 500 men. Blocks are packed left to right inside each army's zone (no hand coordinates).
+// mixed = false: each ally holds its own stretch by its border (9). mixed = true: the same troops dealt along the line by role (9b).
+function grandLine(mixed) {
+  const Y = { air: 100, screen: 178, front: 252, ranged: 356, guns: 436, second: 516, wing: 620, cmd: 770, res: 870, res2: 972 };
+  const nOf = men => Math.max(1, Math.round(men / 500));
+  const tw = (s, px) => (s || '').length * px;
+  // block, wedge, solo, tanks, fixed-size raw
+  const B = (k, icon, men, name, sub, who, o = {}) => {
+    const n = o.n || nOf(men), rows = o.rows || (n <= 6 ? 1 : n <= 18 ? 2 : 3), per = Math.ceil(n / rows);
+    return { t: 'b', k, icon, men: o.men === undefined ? men : o.men, n, rows, w: o.w || Math.max(54, per * 11 + 8), h: rows === 1 ? 24 : rows * 12 + 8, name, sub, who, cap: o.cap === undefined ? '' : o.cap, dash: k === 'ally' ? 1 : 0 };
+  };
+  const V = (k, men, name, sub, who, o = {}) => { const w = o.w || Math.round(Math.min(170, 64 + Math.sqrt(men) * 1.7)); return { t: 'v', k, men: o.men === undefined ? men : o.men, w, h: Math.round(w * 0.5), name, sub, who }; };
+  const S = (name, who) => ({ t: 's', w: 24, name, who, men: 0 });
+  const K = (name, who) => ({ t: 's', kn: 1, w: 24, name, who: who + ' · Known Name (unit wiki)', men: 0 });
+  const P = (name, who) => ({ t: 'p', w: 28, name, sub: 'Pillar of the Eleven', who, men: 0 });
+  const T = (count, cols, name, sub, who) => ({ t: 'k', count, cols, w: cols * 14 + 7, name, sub, who, men: 0 });
+  const slot = it => Math.max(it.w, tw(it.name, 6.4), tw(it.sub, 5.4)) + 18;
+
+  const NE = 'High Chieftain Rudra Vanar', HC = 'Highland Coalition (no single commander)', FD = 'Frostspire Dominion, Sovereign Eirathra Veyl Frostborne', SM = 'Stonemark Holds, Commander Brokk Graniteborn';
+  const IM = 'Kingdom of Ironmere', KS = 'Karath Sultanate, Commander Samir al-Dusk', EW = 'Elderwood Sovereignty, Military Commander Vessari Veydrith', SC = 'Sable Conclave, Arch-Necromancer Sorvane Nullis', HS = 'House Silverhorn, Lord-Marshal Cassian Silverhorn';
+
+  let sectors = [
+    { title: 'VANARI (ally)', task: 'Far left, by the hills: turn the enemy\'s right.', fill: '#E3EBD9', rows: {
+      screen: [B('ally', 'sling', 2000, 'Vanari TreeRunners', '2,000', `Tarun Vasavi, Vanari TreeRunners (langur-blooded skirmishers: spears, blowpipes, slings) · ${NE}`)],
+      front: [B('ally', 'sword', 4000, 'Vanari Warriors', '4,000', `Ojas Vatsal, Vanari Warriors · ${NE}`), B('ally', 'hammer', 1000, 'Shock Infantry', '1,000 · iron gada', `Mahit Kesar, Vanari Shock Infantry (gorilla-blooded) · ${NE}`)],
+      ranged: [B('ally', 'bow', 1500, 'The Kodandin', '1,500', `Devyani Palash, the Kodandin (Vanari archers) · ${NE}`)],
+      second: [B('ally', 'dagger', 500, 'Baboon Vanari', '500 · duellists', `Rukmini Achal, Baboon Vanari (light shock raiders, they seek single combat) · ${NE}`)],
+      wing: [V('ally', 600, 'Thunder Riders', '600 · great cats', `Kavish Udayan, Vanari Thunder Riders on Thunderfang great cats · ${NE}`)],
+      cmd: [B('ally', 'crown', 100, 'Rudra + Elites', '100', `High Chieftain Rudra Vanar with the Vanari Elites (100, Titan-forged gadas, no two alike)`, { n: 2 }), S('Shrinkhal', 'Shrinkhal, the Chained Warrior (Vanari): holds a Titan with hands and chains so the Titanbreaker crews can work'), S('Aranyak', 'Aranyak, Solo Legend, Titan Keeper (Vanari): walks with Shrinkhal'), S('Sarang', 'Sarang, Solo Legend, Vanari TreeRunner: scouts the crossings')],
+    } },
+    { title: 'ELDERWOOD (ally)', task: 'One decisive fight, then off the field.', fill: '#DDEBDA', rows: {
+      screen: [B('ally', 'eye', 1400, 'Elderwood Leafwalkers', '1,400 · scouts', `Vessari Veydrith's Leafwalkers (Wood Elf scouts) · ${EW}`)],
+      front: [B('ally', 'sword', 5000, 'Moonblade Guard', '5,000', `Vessari Veydrith, Moonblade Guard (Moon Elf swordsmen) · ${EW}`)],
+      ranged: [B('ally', 'bow', 6000, 'Elderwood Longbows', '6,000', `Vessari Veydrith, Elderwood Longbows (Moon Elf sentinels) · ${EW}`, { rows: 2 })],
+      guns: [B('mage', 'star', 5, 'Whitebough Circle', '5 archmages', 'The Whitebough Circle (five High Elf archmages): one can hold a ward at a failing gate · sent by Elder-Queen Vaela Brightleaf', { n: 1 }), B('mage', 'star', 200, 'Starreaders', '200', 'The Starreaders (High Elf star-lore mages): weather for the march, wards on the camp at night · Vaela Brightleaf', { n: 1 })],
+      second: [B('ally', 'sword', 1200, 'Thornblade Dancers', '1,200', `Othlira Thalovar, Thornblade Dancers (Wild Elf blade-dancers): in where the line has opened · ${EW}`)],
+      wing: [V('ally', 1600, 'Moonhorn Riders', '1,600 · elk, bowriders', `Vessari Veydrith, Moonhorn Riders on Silver Moon Elks, with the Moonhorn Bowriders · ${EW}`)],
+      cmd: [B('ally', 'crown', 0, 'Vessari Veydrith', 'Elderwood command', 'Military Commander Vessari Veydrith leads the Elderwood host; Elder-Queen Vaela Brightleaf stays in the Elderwood', { n: 1 })],
+    } },
+    { title: 'HIGHLAND COALITION (ally)', task: 'Every clan under its own chief; nobody commands them all.', fill: '#EDE1D4', rows: {
+      screen: [B('ally', 'sling', 1000, 'Goblin Skirmishers', '1,000 of 2,600', `Grik, Goblin Skirmishers & Archers · ${HC}`)],
+      front: [B('ally', 'paw', 500, 'Red-Skinned Trolls', '500 · take the first volley', `Kaszrek, Red-Skinned Troll Tribe: the reckless vanguard that absorbs the first fire · ${HC}`), B('ally', 'sword', 1600, 'Blue Orc Clans', '1,600 · waves', `Kragh Skullsplitter, Blue Skinned Orc berserker clans: no formation, wave pressure · ${HC}`), B('ally', 'tower', 1500, 'Blackfang Shieldguards', '1,500 · the anchor', `Kethra Blackfang, Blackfang Shieldguards (spear, shield, polearm): the Coalition's defensive anchor · ${HC}`), B('ally', 'sword', 1250, 'Redspire Clan', '1,250', `Karsh Redspire, Redspire Clan (peak veterans) · ${HC}`)],
+      ranged: [B('ally', 'bow', 1000, 'Hobgoblin Warbows', '1,000', `Grik, Hobgoblin Warbow Corps · ${HC}`)],
+      second: [B('ally', 'hammer', 600, 'Half-Orc Barbarians', '600', `Threska, Half-Orc Barbarians · ${HC}`), B('ally', 'sword', 600, 'Mountain Berserkers', '600', `Korga, Mountain Berserkers (they train every day) · ${HC}`), B('ally', 'hammer', 250, 'Ogre Brutes', '250', `Drokha Bloodtusk, Ogre Brutes · ${HC}`)],
+      wing: [V('ally', 500, 'Hyena Riders', '500', `Drokha Bloodtusk, Hyena Riders: fast harassment · ${HC}`), V('ally', 250, 'Bull War Riders', '250', `Drokha Bloodtusk, Bull War Riders: heavy beast charge · ${HC}`)],
+      cmd: [B('ally', 'crown', 960, 'Drogar + Ancestor Guard', '960 · first among equals', `Drogar Stonefang (Stonefang Clan), first among equals, with his Ancestor Guard (960)`), B('ally', 'star', 92, 'Stonefang Shamans', '92', `Grik and Drogar Stonefang, Stonefang Shamans (ritual support) · ${HC}`), S('Vurd Shatterknee', 'Vurd Shatterknee (Half-Orc Barbarians): bad knee, still front line'), S('Kraag Half-Ear', 'Kraag Half-Ear (Redspire Clan)')],
+    } },
+    { title: 'FROSTSPIRE (ally)', task: 'Marshal Talvela holds; the Ice-Mages lock the ground.', fill: '#E1EAF0', rows: {
+      air: [B('ally', 'wing', 60, 'Snowwing Riders', '60 · great owls', `Field commander Tavrika Huurveld, Snowwing Riders · ${FD}`, { n: 3 })],
+      front: [B('ally', 'sword', 6000, 'Winter Guard', '6,000 of 12,000', `Marshal Oskari Talvela, the Frostspire Winter Guard (half the standing army) · ${FD}`), B('ally', 'tower', 1000, 'Icecrown Guard', '1,000', `Captain Ilmari Routasalo, the Icecrown Guard (Frostborn veterans in the heaviest rime-plate) · ${FD}`)],
+      ranged: [B('ally', 'bow', 4000, 'Rimeguard Axe-Bows', '4,000', `Drazmera Mavroth, Rimeguard Axe-Bows · ${FD}`), B('ally', 'gun', 1500, 'Frostlock Gunners', '1,500', `Drazmera Mavroth, Frostlock Gunners (rune-spark long guns) · ${FD}`)],
+      guns: [B('mage', 'star', 300, 'Ice-Mages', '300', `Archmage Saga Rimvald, Frostspire Ice-Mages · ${FD}`, { n: 3 })],
+      second: [B('ally', 'tower', 24, 'Glacierwalkers', '24 ice giants', `The Glacierwalkers (24 giants of living ice, walked out by Eirathra's binding) · ${FD}`, { n: 3 })],
+      wing: [V('ally', 800, 'Aurora Lancers', '800', `Field commander Sivren Huurveld, Aurora Lancers · ${FD}`)],
+      cmd: [B('ally', 'crown', 200, 'Eirathra + Wardens', '200', 'Sovereign Eirathra Veyl Frostborne with the Frostborn Wardens (200): "If Starhaven calls, winter itself will answer."', { n: 2 }), S('Osveth Edravane', 'Osveth Edravane, Solo Legend (Frostspire): snow archer and trapper'), S('Vesna Kallio', 'Vesna Kallio, the Frostcaller (Frostspire): snow creatures that live a few hours')],
+    } },
+    { title: 'STONEMARK (ally)', task: 'Brokk\'s host: the dwarf shield wall does not move.', fill: '#E6E2D8', rows: {
+      air: [B('ally', 'wing', 20, 'Ironwhirl Squadron', '20 gyrocopters', `Chief Engineer Torka Ironwhirl, the Ironwhirl Squadron · ${SM}`, { n: 3 })],
+      screen: [B('ally', 'spear', 1000, 'Hammerers', '1,000', `Captain Yorna Cinderhelm, Hammerers (axes and spears) · ${SM}`)],
+      front: [B('ally', 'tower', 3750, 'Stonemark Bulwark', '3,750', `Captain Brak Graymaw, Stonemark Bulwark (very heavy) · ${SM}`), B('ally', 'hammer', 6250, 'Ironbreakers', '6,250', `Captain Ulfrid Hammergrip, Ironbreakers (hammer and shield) · ${SM}`), B('ally', 'tower', 1500, 'Highcairn Oathguard', '1,500', `Lord Brondrith Thrennox, Highcairn Oathguard · ${SM}`)],
+      ranged: [B('ally', 'xbow', 1875, 'Quarrelers', '1,875', `Captain Renna Copperfist, Quarrelers · ${SM}`), B('ally', 'gun', 750, 'Thunderers', '750', `Captain Borg Brassvein, Thunderers (blunderbusses) · ${SM}`)],
+      guns: [B('ally', 'gun', 50, 'War Wagons', '50 wagons', `Captain Thrak Flintjaw, Ironfort War Wagons · ${SM}`, { n: 5 })],
+      second: [B('ally', 'hammer', 2500, 'Longbeards', '2,500', `Captain Molgrim Coalbeard, Longbeards (great hammers) · ${SM}`)],
+      wing: [V('ally', 3000, 'Kuku Gunriders', '3,000', `Captain Bjarni Redcrest, Kuku Gunriders · ${SM}`)],
+      cmd: [B('ally', 'crown', 36, 'Brokk + Guard 36', 'Stonemark command', `Commander Brokk Graniteborn with his Command Guard (Captain Fenna Stoutkeg)`, { n: 1 }), S('Korrun Ashvein', 'Korrun Ashvein, Solo Legend, Highcairn\'s champion'), S('Edrithal Ulnovar', 'Edrithal Ulnovar, Solo Legend, siege-crossbow marksman'), S('Gram Stons', 'Gram Stons (Longbeards), 213 years old and still in the front line')],
+    } },
+    { title: 'IRONMERE (ally)', task: 'Landed at Dawncliff under Oswin Thale; the King stays home.', fill: '#E2E5EA', rows: {
+      front: [B('ally', 'sword', 5200, 'Ironmere Veterans', '5,200 of 15,600', `Lord-General Oswin Thale, who commands the Ironmere contingent, at the head of the Ironmere Veterans (the tradition Rhegar built from) · ${IM}, sent by King Aldric Vorn`), B('ally', 'hammer', 5200, 'Shock Heavy Infantry', '5,200', `Wendeline Brandvold, Ironmere Shock Heavy Infantry · ${IM}`)],
+      ranged: [B('ally', 'bow', 2600, 'Royal Archers', '2,600', `Edwyn Harrowgate, Royal Archers · ${IM}`)],
+      guns: [B('mage', 'star', 300, 'Academy Battlemages', '300', `Ironmere Academy Battlemages (ward the infantry, lay smoke, signal with light) · Lord-General Oswin Thale`, { n: 3 })],
+      wing: [V('ally', 1875, 'Royal Heavy Cavalry', '1,875', `Brannoc Varst, Royal Heavy Cavalry · ${IM}`)],
+      cmd: [S('Roland Ashguard', 'Roland Ashguard, Royal Champion of Ironmere: his shield has never been pierced')],
+    } },
+    { title: 'THE SECOND · Clea Halvorsen', task: 'Speed: the screen first, then the Dawnlancers.', fill: '#EFE6D2', rows: {
+      air: [B('spec', 'wing', 12, 'Veilwatch Aerie', '12', 'Aerie-Captain Ryn Vael, Veilwatch Aerie, Skywarden Corps', { n: 2 })],
+      screen: [B('own', 'spear', 10400, 'Light Infantry', '10,400', 'Colonel Tiago Carvalho, 2nd Army Light Infantry: javelins, then back through the lanes', { rows: 2 }), B('own', 'sling', 2500, 'Northern Slingers', '2,500', 'Captain Ezra Ben-Ami, Northern Slingers')],
+      front: [B('own', 'sword', 15600, 'Medium Infantry', '15,600', 'Colonel Malia Kahale, 2nd Army Medium Infantry'), B('own', 'sword', 4375, 'Coldmarch Ironline', '4,375', 'Colonel Ulrik Lund, Coldmarch Ironline: the wave that widens the breach')],
+      ranged: [B('own', 'bow', 5200, 'Archers', '5,200', 'Captain Meenakshi Raghunathan, 2nd Army Archers', { rows: 1 })],
+      guns: [B('mage', 'star', 120, 'Battlemages', 'the 2nd\'s own', 'Lucília Branco, the 2nd Army\'s own battlemage company', { n: 3 }), B('sup', 'gun', 0, 'Stonethrow', 'Voidbane', 'Marjeta Zupan, Stonethrow battery · Stonethrow Corps: Vera Holt', { n: 3 }), B('merc', 'star', 92, 'Silverchain', '92 · merc', 'Arcanist-General Mael Sorn, Silverchain Mages (mercenary) · contract: Thessaly Arkwright', { n: 2 })],
+      second: [B('spec', 'sword', 3600, 'Ashrunners', '3,600', 'Rush-Captain Iven Dusken, the Ashrunners: into the gap'), B('spec', 'cross', 720, 'Exorcist Knights', '720', 'Knight-Captain Constance Whitlock, Exorcist Knights (Holy Knights)'), B('spec', 'paw', 720, 'Beastmen Berserkers', '720 + Ironboars', 'Kharun Bristleback, Beastmen Berserkers of the East')],
+      wing: [V('own', 2500, 'Light Cavalry', '2,500', 'Captain Aziz Rahimov, 2nd Army Light Cavalry'), V('own', 1440, 'Point · 1st Lance', '1,440', 'Lance-Commander Aera Coldwind at the tip of the Point, the Dawnlancers'), V('own', 1440, 'Wings · 2nd Lance', '1,440', 'Lance-Captain Nilufar Saidova, the Wings'), V('own', 1440, 'Depth · 3rd Lance', '1,440', 'Lance-Captain Rasmus Kask, the Depth: reserve, then the pursuit'), V('own', 1125, 'Windlance', '1,125', 'Irae Duskwind, Windlance Cavalry (mounted archers)'), V('spec', 1875, 'Silver Swan North', '1,875', 'Rider-Captain Hekla Torfadóttir, Silver Swan North (lances, crossbows, pursuit) · Reva Stallforth'), V('merc', 1500, 'Red Bone Cavalry', '1,500 · merc', 'Ride-Captain Dusk Ferren, Red Bone Cavalry (mercenary)')],
+      cmd: [P('Thorin Blackroot', 'Thorin Blackroot, Pillar, Lord of Greenveil: the Primal Vanguard waits in the reserve behind this stretch; Sylvaine Duskroot guards him'), B('cmd', 'banner', 96, 'Clea Halvorsen + 96', 'forward, by doctrine', 'Field Marshal Clea Halvorsen with her Elite Cavalry Guard (80 + 16)', { n: 3 }), S('Lyss Anven', 'Lyss Anven, Solo Legend: precision archery, long-range elimination'), S('Iskar Valanthe', 'Iskar Valanthe, Solo Legend, glaive-dancer and griffon rider')],
+      res: [B('spec', 'paw', 15600, 'Gauntlet Army', '15,600 · five war-bands', 'War-Elder Vrakas Stonehide, the Gauntlet Army (five war-bands of 3,120, unarmed beastmen)'), B('spec', 'paw', 1875, 'Ashpaw Volunteers', '1,875', 'War-Chief Brex Ashpaw, Ashpaw Volunteers')],
+      res2: [B('spec', 'tower', 1000, 'Woodborn Guardians', '1,000', 'Root-Watcher Sylen, Woodborn Guardians · Primal Vanguard, Thorin Blackroot'), B('spec', 'hammer', 2500, 'Stoneclaw Brutes', '2,500', 'Branna Flintgrove, Stoneclaw Brutes · Thorin Blackroot'), B('spec', 'paw', 1250, 'War Bears', '250 handlers · 1,250 bears', 'Vera Stennel, War Bear Corps · Thorin Blackroot', { men: 250 }), B('spec', 'paw', 563, 'Beasts', 'cats, rhinos, hunters', 'Vaska Flintwhisker (Thornfang Cats), Ordrik Mosswhistle (Mosshorn Rhinos), Mavri Reedscar (Feral Hunters) · Thorin Blackroot'), B('spec', 'crown', 180, 'Thorin + RootFang', '180', 'Thorin Blackroot leads the RootFang (180) himself, with the Rootcaller Shamans (138) · Primal Vanguard reserve', { n: 2 })],
+    } },
+    { title: 'THE CENTRE · Kael Varric holds the line', task: 'The Ironwall and the 1st: the anvil never gives ground.', fill: '#E7E3D6', rows: {
+      air: [B('spec', 'wing', 12, 'Dawnwatch Aerie', '12', 'Aerie-Captain Sola Dren, Dawnwatch Aerie, Skywarden Corps', { n: 2 }), B('spec', 'wing', 96, 'Stormriders', '96 griffins', 'Pillar Aurelia Vex, Stormriders (8 flights of 12) · Senior Flight Leader Nyota Kilonzo', { n: 4 }), B('spec', 'wing', 60, 'Skyhammer', '60', 'Tazira Windmere, Skyhammer flight (16 griffins, 40 heavy drakes) · Aurelia Vex\'s authorization', { n: 3 }), B('mage', 'wing', 216, 'Drake Riders', '216', 'Captain Sorin Vael, Ninth Sky Corps Drake Riders · Velkan Drake', { n: 3 })],
+      screen: [B('spec', 'eye', 5000, 'Moonveil Wardens', '5,000 · Lyria Valen', 'Lethira Fenwillow and Evaren Neralune, Moonveil Wardens · Pillar Lyria Valen, Silent Wardens', { rows: 1 })],
+      front: [B('own', 'spear', 10400, 'Heavy Spearmen', '10,400', 'Colonel Thandiwe Ngcobo, 1st Army Heavy Spearmen'), B('wall', 'sword', 25000, 'The Ironwall', '25,000 · Kael Varric', 'Pillar Kael Varric, the Ironwall: seven phalanxes, very heavy infantry'), B('own', 'sword', 23400, 'Heavy Infantry', '23,400', 'Colonel Ifor Bevan, 1st Army Heavy Infantry')],
+      ranged: [B('own', 'bow', 6500, 'Heavy Archers', '6,500', 'Captain Henrik Sjöberg, 1st Army Heavy Archers', { rows: 1 }), B('mage', 'star', 1800, 'Runebreakers', '1,800 · 450 per army', 'Cassia Vayne, the Runebreakers (450 with each army) · Rune-Shield Guard: Wiebke Brandl')],
+      guns: [B('sup', 'gun', 0, 'Forgepact Battery', '12 cannon · 8 mortars', 'Colonel Dessa Marrow, Forgepact Battery · with Brokk Graniteborn', { n: 5 }), B('mage', 'gun', 1875, 'Arcane Artillery', '1,875 · + Arcane Cannon', 'Arch-Battlemage Kai, Arcane Artillery Corps · Velkan Drake', { rows: 1 })],
+      second: [B('spec', 'hammer', 14400, 'Warbreakers', '14,400 · four regiments', 'Sever Aldric, the Warbreakers (4 regiments of 3,600)'), B('spec', 'hammer', 700, 'Grundhammer + Ironhold', '200 + 500', 'Forge-Captain Hrefna Anvilsong, Grundhammer Forge Team, with Guard-Captain Urzog Blackmaul\'s Ironhold Guard')],
+      wing: [V('own', 3000, 'Assault Cavalry', '3,000', 'Colonel Bayram Aksoy, 1st Army Assault Cavalry (Dreadmaw mounts)'), V('merc', 500, 'Ashstride Warband', '500 · centaurs', 'Chief Veth Sunreach, the Ashstride Warband (lent by Rhegar)')],
+      cmd: [P('Kael Varric', 'Kael Varric, Pillar of the Wall, Minister of Defense: holds the line from inside the Ironwall'), P('Lyria Valen', 'Lyria Valen, Pillar, spymaster: her Moonveil Wardens are out in front; Kiyu Otari guards her'), P('Velkan Drake', 'Velkan Drake, Pillar, Grand Arcanist: the Ninth Sky Corps, the Arcane Artillery and every army\'s battlemages'), P('Aurelia Vex', 'Aurelia Vex, Pillar, Sky Commander: the Stormriders and the Skyhammer fly on her word'), B('cmd', 'banner', 96, 'Doran Ashe + 96', 'guard: Dagny Strand', 'Field Marshal Doran Ashe · guard captain and deputy: Dagny Strand', { n: 3 }), B('wall', 'crown', 300, 'Kael\'s guard company', 'he did not ask for it', 'Captain Ylva Granholm, the Ironwall company round Kael Varric', { n: 1 }), S('Garek Tyrant', 'Garek Tyrant, Solo Legend: stands in the Ironwall\'s front line'), S('Barek Kade', 'Barek Kade, Solo Legend: elemental fighter for open ground'), S('Torak', 'Torak, Solo Legend, contracted to Zareth Kull\'s Void Breakers')],
+      res: [B('own', 'sword', 13000, '4th · Medium Infantry', '13,000', 'Colonel Chiara Benedetti, 4th Army Medium Infantry'), B('own', 'spear', 5000, '4th · Halberdiers', '5,000', 'Colonel Joon-ho Park, 4th Army Halberdiers'), B('own', 'xbow', 4550, '4th · Heavy Crossbows', '4,550', 'Colonel Ludmila Horáková, 4th Army Heavy Crossbowmen'), B('own', 'spear', 7800, '4th · Light Infantry', '7,800', 'Captain Wahid Noorzai, 4th Army Light Infantry'), B('cmd', 'banner', 96, 'Veyra Tal + 96', 'the 4th goes where the line bends', 'Field Marshal Veyra Tal with her Elite Cavalry Guard: the 4th is the line\'s reserve', { n: 3 })],
+      res2: [B('spec', 'sword', 960, 'Closing Wings', '1,920', 'Commander Ravza Dorn, the Closing Wings (two wings of 960)', { men: 1920, n: 4 }), B('merc', 'paw', 69, 'Void Hounds', '69 · merc', 'Commander Cren Voss, the Void Hounds (mercenary)', { n: 1 }), B('merc', 'sword', 1000, 'Iron Reavers', '1,000 · merc', 'Commander Grena Vashk, Iron Reavers (mercenary): shock and pursuit'), B('spec', 'sword', 3600, 'Black Bastions', '3,600', 'Bastion-Captain Magnus Ödegaard, Black Bastions')],
+    } },
+    { title: 'THE HAMMER · Rayden Cale', task: 'Held back; it goes only through the breach.', fill: '#F2E2DA', rows: {
+      front: [B('ally', 'tower', 120, 'Varathos Giants', '120 · twelve feet tall', 'Kira, with the Varathos Giant Warriors (120, each fights like a squad) · Alliance of Varathos, Elder Dravan', { n: 4, men: 120 }), { t: 'k', count: 40, cols: 10, w: 147, name: 'Iron Tide, first wave', sub: '40 tanks · first through', who: 'Petr Ashforge, Iron Tide first wave (40 tanks) · Iron Legion: Cain Drakhar, Iron-Marshal Bane Crux', men: 0 }, B('ally', 'sling', 30, 'Stone-Throwers', '30', 'Varathos Stone-Throwers (30): carved stones to three hundred yards · Kira', { n: 2 })],
+      second: [{ t: 'k', count: 60, cols: 15, w: 217, name: 'Iron Tide, main body', sub: '60 tanks + Cain on Mournfang', who: 'Iron Tide main body (60 tanks, Cain Drakhar on Mournfang); 180 more hold Ironpass and the other fronts', men: 0 }, P('Cain Drakhar', 'Cain Drakhar, Pillar, Minister of Industry and the Arsenal, on Mournfang with the Iron Tide'), B('spec', 'hammer', 600, 'Ironframe Corps', '600 · Bane Crux', 'Iron-Marshal Bane Crux, the Ironframe Corps (Cain\'s augmented heavy infantry)'), B('spec', 'tower', 12, 'The Wrought', '12 · Rayden\'s word', 'The Wrought (12), Cain Drakhar\'s direct command: Rayden must authorise them', { n: 2 }), B('ally', 'hammer', 60, 'Bearkin of Frosthold', '≈60 · Bjorr\'s people', 'Bjorr Runebane with the Bearkin he gathered from across the continents, now settled at Frosthold: independent allies who answer Rayden in battle · Rayden points them at the gate, monster or champion that must stop existing', { n: 2 }), S('Bjorr Runebane', 'Bjorr Runebane, the Runebear (Bearkin legend, Worldsplitter): leads his own Bearkin, never wasted holding a line')],
+      wing: [V('spec', 720, 'Black Charge I', '720 · Vespera', 'Vespera Drakewynn, Captain of the Black Charge, first wedge, with Bartek, her second-in-command'), V('spec', 720, 'Black Charge II', '720', 'Zoraida Velasco, Black Charge, second wedge · Vespera Drakewynn'), V('spec', 600, 'Ironmane Lancers', '600 · Dresh', 'Dresh Ironmane, the Ironmane Lancers (600 active; 360 stay at Ironmane Fields)'), V('ally', 300, 'Sanguine Lancers', '300 · Ilyana', 'Princess Ilyana Sanguinar at the head of her Sanguine Lancers · House Sanguinar')],
+      screen: [B('spec', 'dagger', 575, 'Null Blades', '575 · kill officers early', 'Nyx Ravel, the Null Blades: out ahead of the hammer to kill enemy officers before the lines meet'), P('Nyx Ravel', 'Nyx Ravel, Pillar, Intelligence Chief, with his Null Blades')],
+      cmd: [P('Rayden Cale', 'Rayden Cale, King and Pillar: he leads the hammer through the breach himself'), B('spec', 'banner', 480, 'Rayden + Dawnguard', '480 · into the gap', 'Captain Daven Holt, the Dawnguard (480): Rayden Cale\'s own guard'), B('spec', 'dagger', 80, 'Crown Shadows', '80', 'Commander Kira Voss, the Crown Shadows: never far from the King', { n: 1 }), S('Caedran Morveil', 'Caedran Morveil, royal bodyguard and champion-killer'), S('Elyndra Valeheart', 'Elyndra Valeheart, S+ archmage attached to Rayden'), S('Mirova', 'Mirova, Solo Legend: infiltration and erasure')],
+      res: [P('Bob Vale', 'Bob Vale, Pillar of the Bond: holds the Soul Link beside Rhegar, with Rhoswen Halloway, his bodyguard'), B('cmd', 'banner', 300, 'Rhegar Thorne', 'inside the Silver Shields', 'Grand Marshal Rhegar Thorne commands the field from inside the Silver Shields (300, Shield-Captain Urgran Ashmaw) · Bob Vale holds the Soul Link', { n: 4 }), B('spec', 'sword', 600, 'Oath-Axes', '600', 'Oath-Captain Arkady Volkov, the Oath-Axes'), B('spec', 'tower', 800, 'Shieldline', '800', 'Samira Kaarim, Hammerguard Shieldline'), B('spec', 'hammer', 400, 'Cinderhand', '400', 'Haldren Coalmere, Hammerguard Cinderhand'), B('spec', 'sword', 1200, 'Doomcleavers', '1,200', 'Commander Fosho Tanachi, the Doomcleavers'), B('spec', 'bow', 1800, 'Last Hollow', '1,800 · bowmen', 'Captain Harlan Stane, Bowmen of the Last Hollow'), B('mage', 'star', 240, 'Drakekin', '240 · fire', 'Flamewarden Riasa Tem, Drakekin Pyromancers', { n: 1 })],
+      res2: [P('Elysia Nocturne', 'Elysia Nocturne, Pillar, Minister of the Void Watch: she watches this field, and our own side, for the Void'), B('mage', 'eye', 0, 'Grey Rite Vigil Cell', 'watches our own side', 'Eliska Hrubá, the Grey Rite Vigil Cell · Elysia Nocturne and Seraphine Mire', { n: 1 }), V('spec', 600, 'Requiem Wardens', '600', 'Nahla Veyd, the Requiem Wardens (heavy shock cavalry, Mercy Doctrine)', { w: 90 }), B('spec', 'gun', 75, 'Longmark', '75 rifles', 'Taran Kestervale, Milena Orzhek and Esko Ironstep, the Longmark (Ironlock Longrifles)', { n: 3 }), B('sup', 'xbow', 6, 'Skyhunter Lances', '6 launchers', 'Skyhunter Lance Battery with the Skymark Corps: only against a threat in the sky · triple authorization', { n: 2 }), B('spec', 'paw', 27, 'Aethran Colossi', '27 Fangwalkers', 'Commander Riva Trid, the Aethran Colossi', { n: 2 }), B('ally', 'sword', 1700, 'House Sanguinar', '1,700', 'Iskra Radovan (Ebon Shieldwall 800), Veselin Crnjak (Nightlance 450), Sorin Velisar (Duskbow 300), Mara Vukosava (Moonfang 150) · Princess Ilyana Sanguinar')],
+    } },
+    { title: 'THE THIRD + HOLY KNIGHTS · Haldor Rock', task: 'The wall that holds: nothing comes through.', fill: '#EDE5D5', rows: {
+      air: [B('spec', 'wing', 12, 'Stormwatch Aerie', '12', 'Aerie-Captain Tobin Cress, Stormwatch Aerie, Skywarden Corps', { n: 2 })],
+      front: [B('own', 'spear', 10400, 'Heavy Spearmen', '10,400', 'Colonel Ruairí Ó Dálaigh, 3rd Army Heavy Spearmen'), B('own', 'sword', 20000, 'Heavy Infantry', '20,000 (6,000 hold Eastlamp)', 'Colonel Kwabena Owusu, 3rd Army Heavy Infantry · Haldor Rock fights in this line'), B('own', 'spear', 7800, 'Pikemen', '7,800', 'Colonel Dariusz Kowalczyk, 3rd Army Pikemen'), B('spec', 'cross', 10000, 'Dawn Templars', '10,000', 'Ildikó Sárközi, Maksim Orlovets and Baraka Wekesa, Dawn Templars · Holy Knights: Brynhild Voss')],
+      ranged: [B('own', 'xbow', 6500, 'Crossbowmen', '6,500', 'Colonel Stojan Radović, 3rd Army Crossbowmen', { rows: 1 }), B('own', 'bow', 5200, 'Ashbow Archers', '5,200', 'Captain Samira Haddad, Ashbow Archers', { rows: 1 }), B('spec', 'xbow', 600, 'Pyrelight', '600', 'Clara Vinter, Pyrelight Archers · Holy Knights')],
+      guns: [B('mage', 'star', 120, 'Battlemages', 'the 3rd\'s own', 'Battle-Captain Mahsa Karimi, the Third\'s own Battlemage Company', { n: 3 }), B('sup', 'gun', 0, 'Stonethrow', 'Voidbane', 'Mouna Chafik and Ilona Szabados, Stonethrow batteries · Vera Holt', { n: 3 })],
+      second: [B('spec', 'tower', 3600, 'Saintguard', '3,600', 'Knight-Captain Odran Vell, the Saintguard (heaviest plate in the order)'), B('spec', 'cross', 720, 'Relic Wardens', '720', 'Holy Knights, Relic Wardens · Brynhild Voss'), B('merc', 'spear', 900, 'Skyspear Valkyries', '900 · merc', 'Warqueen Lola Skyward, the Skyspear Valkyries, with Ingrid Skyward in field command and their champion Marika Goldspear')],
+      wing: [V('own', 2880, 'Eastward Lances', '2,880', 'First Lance Inti Choque and Second Lance Phan Quoc Thanh, the Eastward Lances'), V('spec', 1440, 'Radiant Cavaliers', '1,440 · Sacred Charge', 'Knight-Captain Gaspard Levesque, Radiant Cavaliers'), V('own', 500, 'Recurve Company', '500', 'Captain Oyunchimeg, Recurve Company of the Third (horse archers)'), B('spec', 'paw', 88, 'Mammoth Corps', '88', 'Tusk-Master Deven Ashkari, Starhaven Mammoth Corps (Rashid\'s gift, 1048) · herd-leader Renu Khatri', { n: 4, men: 88 })],
+      cmd: [B('cmd', 'banner', 96, 'Gerd + Guard 96', 'runs the army', 'Senior Colonel Gerd runs the army while Haldor is in the line · Brek Tane Elite Infantry Guard, Captain Wairimu Kagwe', { n: 3 }), B('cmd', 'cross', 0, 'Brynhild Voss', 'Holy Knights', 'Brynhild Voss, commander of the Holy Knights', { n: 1, men: 0 }), S('Ha-eun Seo', 'Ha-eun Seo, Rock\'s Five'), S('Csilla Baranyi', 'Csilla Baranyi, Rock\'s Five (tracker)'), S('Kavin Selvaraj', 'Kavin Selvaraj, Rock\'s Five (grenadier)'), S('Talon & Hex', 'Talon & Hex, mercenary duo'), S('Dante', 'Dante, Solo Legend: lames the front of the enemy')],
+      res: [B('merc', 'sword', 12000, 'Broken Crown Company', '12,000 · merc', 'Captain-General Aldric Morne, the Broken Crown Company (mercenary, permanent retainer)'), B('merc', 'tower', 1250, 'Shields of Lumenfield', '1,100 + 150', 'Cova Drell, the Shields of Lumenfield (1,100), with Petra Allus and Petra\'s Ashen Vanguard (150)', { men: 1250 })],
+      res2: [B('spec', 'hammer', 3000, 'Ironbreaker Mace Corps', '3,000', 'Ironbreaker Mace Corps'), B('spec', 'spear', 1100, 'Dawnsteel Order', '1,100', 'Blade-Marshal Koren Ashveil, the Dawnsteel Order (Glaives, Longblades, Dawnbows)'), B('spec', 'dagger', 960, 'Dusk Corps', '960', 'Nerys Ashborne, the Dusk Corps'), B('spec', 'paw', 750, 'Ironpack', '750 + 3,750 hounds', 'Kaida Ironbone, the Ironpack')],
+    } },
+    { title: 'THE FIFTH + SILVERHORN · Edda Rensh', task: 'The hedge and the guns: no horse closes on it.', fill: '#EFE8D0', rows: {
+      air: [B('spec', 'wing', 12, 'Sunwatch Aerie', '12', 'Aerie-Captain Wulan Santoso, Sunwatch Aerie, Skywarden Corps', { n: 2 })],
+      screen: [B('own', 'spear', 3000, 'Light Infantry', '3,000', 'Ysolde Stubblefield, Hessa Rookgrain and Wren Alderbar, 5th Army Light Infantry (Grass Skirmishers)'), B('ally', 'bow', 2500, 'Willowmere Rangers', '2,500', `Ranger-Captain Wrenna Willowmere, Willowmere Rangers · ${HS}`)],
+      front: [B('own', 'spear', 4000, 'Spearmen', '4,000 · the hedge', 'Rosamund Gristmere, Dara Oatbridge, Adina Mielcu and Branik Beltstone, 5th Army Spearmen'), B('own', 'sword', 6000, 'Medium Infantry', '6,000', 'Kosei Aramaki, Jelka Furrowmere and Ngozi Nwankpa, 5th Army Medium Infantry'), B('own', 'sword', 2500, 'Heavy Infantry', '2,500', 'Hamid Rahmani, 5th Army Heavy Infantry'), B('ally', 'spear', 4000, 'Verdant Spearguard', '4,000', `Shieldmaiden Rosalind Thornfield, Verdant Spearguard · ${HS}`), B('ally', 'sword', 2500, 'Silverhorn Blades', '2,500', `Silverhorn Blades, with Gurn Bramblefist's Thornridge hammer-warband · ${HS}`)],
+      ranged: [B('own', 'xbow', 3000, 'Pavise Crossbows', '3,000', 'Milosh Bregan, Bryn Shearvale and Emese Váradi, 5th Army Pavise Crossbowmen'), B('own', 'bow', 2000, 'Longbows', '2,000', 'Cerys Harveston and Tavren Larkswill, 5th Army Longbow Archers'), B('own', 'gun', 800, 'Thunderlock Gunners', '800', 'Captain Wojtek Kral, Thunderlock Gunners')],
+      guns: [B('sup', 'gun', 0, 'Bombards ×12', 'Tessara Flint', 'Engineer-Artillerist Tessara Flint (Solo Legend), Bombard Battery (12), with Ilya Rakitin', { n: 4 }), B('sup', 'xbow', 0, 'Bolt Carts ×36', '', 'Skara Flintstrap, Javed Ansari and Zofia Mirecka, Bolt Carts', { n: 4 }), B('own', 'wheel', 0, 'Snare ×24', 'bolas, nets', 'Battery-Master Eero Lahti, the Snare Battery, with Saara Kivistö', { n: 3 }), B('mage', 'star', 1240, 'Mages', '240 + Sunspire 1,000', `Captain Ugo Ferrante, 5th Army Mage Company (240), beside Court Mage Elowen Sunspire's Sunspire Battlemages (1,000) · ${HS}`, { n: 3 })],
+      wing: [V('own', 1500, 'Light Cavalry', '1,500', 'Narin Besim and Burak Demirci, 5th Army Light Cavalry (Outriders)'), V('own', 600, 'Heavy Lancers', '600 · finish, never chase', 'Lance-Captain Hyun-woo Baek, Heavy Lancers'), V('spec', 1875, 'Silver Swan South', '1,875', 'Liv Fjalstad, Nikolai Stenmark and Eirik Svalheim, Silver Swan South · Reva Stallforth'), B('spec', 'paw', 56, 'War Elephants', '56', 'Mahout-Captain Sanjeev Pillai, Starhaven War Elephant Corps', { n: 3, men: 56 })],
+      cmd: [B('cmd', 'banner', 96, 'Edda + Dawnplate 96', 'deputy Fyodor Lazarev', 'Field Marshal Edda Rensh with her Dawnplate Guard (96) · Deputy Fyodor Lazarev', { n: 3 }), B('ally', 'crown', 0, 'Cassian Silverhorn', 'Silverhorn command', 'Lord-Marshal Cassian Silverhorn, who signed the alliance with his own hand', { n: 1 }), S('Signe Krogh', 'Signe Krogh, Solo Legend of the Fifth: curse detonator'), S('Ser Corwin', 'Ser Corwin Leonhart, Champion of the Verdant Crown'), S('Gurn Bramblefist', 'Gurn Bramblefist, War-Chief of the Thornridge hill-tribes')],
+      res: [B('spec', 'spear', 15000, 'Ironveil Spear Corps', '15,000', 'Drel Voss, the Ironveil Spear Corps (Halberdiers with it) · Sovan Rathana\'s battalion among them')],
+      res2: [B('merc', 'sword', 800, 'Stormwing Brotherhood', '800 + 120 griffins', 'Wing-Commander Tessa Skarne, the Stormwing Brotherhood (mercenary)')],
+    } },
+    { title: 'KARATH (ally)', task: 'Samir al-Dusk: the desert horse swings wide.', fill: '#F3E6CF', rows: {
+      front: [B('ally', 'sword', 5200, 'Desert Sword & Shield', '5,200', `Ihsan al-Qadiri, Desert Sword & Shield Infantry · ${KS}`)],
+      ranged: [B('ally', 'bow', 5200, 'Desert Archers', '5,200', `Nadim al-Barqi, Desert Archers · ${KS}`)],
+      second: [B('ally', 'tower', 50, 'Karath Mammoths', '50 · archer towers', `Salma al-Mazri, Karath Mammoths · ${KS}`, { n: 4, men: 50 })],
+      wing: [V('ally', 2500, 'Desert Cavalry', '2,500', `Zaki al-Mutairi, Desert Cavalry · ${KS}`), V('ally', 1250, 'Camelknights', '1,250', `Hind al-Zahiri, Fighting Camelknights · ${KS}`)],
+      cmd: [B('ally', 'crown', 48, 'Samir + Guard 48', 'Karath command', 'Commander Samir al-Dusk with his Command Guard (48)', { n: 1 }), S('Zafir', 'Zafir, Crown Prince of Karath, Sand Golem Conduit')],
+    } },
+    { title: 'SABLE CONCLAVE (ally)', task: 'The dead hold the outer flank; they cannot rout.', fill: '#E6E0EA', rows: {
+      front: [B('ally', 'sword', 10000, 'Skeleton Infantry', '10,000', `Corvane, Skeleton Infantry: the absorbing wave · ${SC}`)],
+      second: [B('ally', 'wheel', 460, 'Bone Chariots', '460', `Sable Bone Chariots: Sorvane's hammer, through the gaps · ${SC}`)],
+      wing: [V('ally', 2300, 'Revenant Knights', '2,300', `Sir Obinna Greyne, field voice of the Revenant Knights · ${SC}`)],
+      cmd: [B('ally', 'skull', 230, 'Sorvane + Undead Guard', '230', 'Arch-Necromancer Sorvane Nullis with his Undead Guard (230)', { n: 1 })],
+    } },
+  ];
+
+  // Pillars and Solo Legends stand where they fight, beside their own unit, not in one command row
+  const MOVE = {
+    'Shrinkhal': ['front', 'Vanari Warriors'], 'Aranyak': ['front', 'Shrinkhal'], 'Sarang': ['screen', 'Vanari TreeRunners'],
+    'Vurd Shatterknee': ['second', 'Half-Orc Barbarians'], 'Kraag Half-Ear': ['front', 'Redspire Clan'],
+    'Osveth Edravane': ['ranged', 'Rimeguard Axe-Bows'], 'Vesna Kallio': ['guns', 'Ice-Mages'],
+    'Korrun Ashvein': ['front', 'Highcairn Oathguard'], 'Edrithal Ulnovar': ['ranged', 'Quarrelers'], 'Gram Stons': ['second', 'Longbeards'],
+    'Roland Ashguard': ['front', 'Ironmere Veterans'],
+    'Thorin Blackroot': ['res2', 'Thorin + RootFang'], 'Lyss Anven': ['ranged', 'Archers'], 'Iskar Valanthe': ['air', 'Veilwatch Aerie'],
+    'Kael Varric': ['front', 'The Ironwall'], 'Garek Tyrant': ['front', 'The Ironwall'], 'Lyria Valen': ['screen', 'Moonveil Wardens'], 'Velkan Drake': ['guns', 'Arcane Artillery'],
+    'Aurelia Vex': ['air', 'Stormriders'], 'Barek Kade': ['second', 'Warbreakers'], 'Torak': ['second', 'Grundhammer + Ironhold'],
+    'Mirova': ['screen', 'Null Blades'],
+    'Ha-eun Seo': ['second', 'Relic Wardens'], 'Csilla Baranyi': ['second', 'Ha-eun Seo'], 'Kavin Selvaraj': ['second', 'Csilla Baranyi'],
+    'Talon & Hex': ['second', 'Skyspear Valkyries'], 'Dante': ['ranged', 'Pyrelight'],
+    'Signe Krogh': ['ranged', 'Thunderlock Gunners'], 'Ser Corwin': ['front', 'Verdant Spearguard'], 'Gurn Bramblefist': ['front', 'Silverhorn Blades'],
+    'Zafir': ['second', 'Karath Mammoths'],
+  };
+  for (const s of sectors) for (const it of [...(s.rows.cmd || [])]) {
+    const m = MOVE[it.name]; if (!m) continue;
+    const row = (s.rows[m[0]] ||= []), at = row.findIndex(x => x.name === m[1]);
+    s.rows.cmd.splice(s.rows.cmd.indexOf(it), 1); row.splice(at < 0 ? row.length : at + 1, 0, it);
+  }
+  // Solo Legends, bodyguards and mercenaries that only lived in tooltips or were missing: each beside its own unit
+  const EXTRA = [
+    ['THE CENTRE', 'screen', 'Lyria Valen', S('Kiyu Otari', 'Kiyu Otari, Solo Legend, Lyria Valen\'s bodyguard')],
+    ['THE CENTRE', 'screen', 'Kiyu Otari', S('Vael Noss', 'Vael "Nightwind" Noss, Tier 3 Starshot (Dawnscope Corps): shoots officers from beyond the line')],
+    ['THE CENTRE', 'air', 'Aurelia Vex', S('Tharos Avarakai', 'Tharos Avarakai, the Black Tempest: aerial boarder and mage-hunter, rides with the Stormriders')],
+    ['THE CENTRE', 'second', 'Torak', S('Vorn Ashcaller', 'Vorn Ashcaller, S-Rank adventurer, Void Breaker contractor: goes where Torak goes')],
+    ['THE SECOND', 'res2', 'Thorin Blackroot', S('Sylvaine Duskroot', 'Sylvaine Duskroot, Solo Legend, Thorin Blackroot\'s bodyguard')],
+    ['THE SECOND', 'res2', 'Sylvaine Duskroot', B('merc', 'eye', 620, 'Greywood Wardens', '620 · merc', 'Warden-Prime Sela Ashbark, the Greywood Wardens (mercenary): monster suppression, Void-touched containment · with the Primal Vanguard')],
+    ['THE HAMMER', 'cmd', 'Elyndra Valeheart', S('Bramm Calder', 'Bramm Calder, Solo Legend, Royal Overwatch Marksman: watches over the King')],
+    ['THE HAMMER', 'res', 'Bob Vale', S('Rhoswen Halloway', 'Rhoswen Halloway, Solo Legend, Bob Vale\'s bodyguard')],
+    ['THE HAMMER', 'second', 'Bjorr Runebane', S('Aruksha', 'Aruksha, the First Fang: spear sage and primordial-monster hunter, sent at whatever the enemy brings that is too big for a line')],
+    ['THE THIRD', 'second', 'Skyspear Valkyries', S('Marika Goldspear', 'Marika Goldspear, champion of the Skyspear Valkyries: answers every single-combat challenge')],
+    ['THE THIRD', 'res2', 'Dawnsteel Order', S('Yami Holloway', 'Yami Holloway, Twice-Dead, Solo Legend: death-threshold operative, goes in with the Dawnsteel Order')],
+    ['THE SECOND', 'second', 'Ashrunners', K('"Twice-Burned" Gareth', '"Twice-Burned" Gareth, the Ashrunners: survived two collapses in one week, first through the wall on the third')],
+    ['THE SECOND', 'front', 'Coldmarch Ironline', K('Maren Coldhand', 'Maren Coldhand, Coldmarch Ironline: cold-march veteran, four exposures the medics called fatal')],
+    ['THE SECOND', 'res2', 'Thorin + RootFang', K('Fenrik', 'Fenrik, dire wolf of the RootFang: lost his handler Garruk and follows Thorin Blackroot, unasked')],
+    ['THE CENTRE', 'guns', 'Forgepact Battery', K('Orvin Slate', 'Orvin Slate, Scorpio Field Batteries: works out bolt trajectories in his head, no instruments; the Scorpios ride with the first-line regiments')],
+    ['THE FIFTH', 'res', 'Ironveil Spear Corps', K('Tenn "Wallpost" Ferryn', 'Tenn "Wallpost" Ferryn, Ironveil Spear Corps: eleven years in the same place in the third rank')],
+    ['THE HAMMER', 'res', 'Rhegar Thorne', B('spec', 'eye', 1500, 'Reedwalkers', '1,500 · off the roster', 'Reed-Captain Laleh Sadeghi, the Reedwalkers: Rhegar Thorne\'s own wetland reserve, never on the published order of battle; sent where the ground is wet')],
+    ['THE HAMMER', 'res', 'Reedwalkers', K('Koa Ashcord', 'Koa Ashcord, the Reedwalkers: half-elf wetland navigator, not promoted; finds the way by smell and the water underfoot')],
+    ['THE FIFTH', 'guns', 'Bombards ×12', S('Tessara Flint', 'Tessara Flint, Solo Legend, Engineer-Artillerist of the Fifth: lays the bombards herself')],
+  ];
+  // Known Names who command their unit: print the name under it rather than a second marker
+  const UNDER = { 'Stonemark Bulwark': 'Brak Graymaw', 'Revenant Knights': 'Sir Obinna Greyne', 'Woodborn Guardians': 'Root-Watcher Sylen', 'Willowmere Rangers': 'Wrenna Willowmere', 'Verdant Spearguard': 'Rosalind Thornfield' };
+  for (const it of sectors.flatMap(x => Object.values(x.rows).flat())) { if (UNDER[it.name]) it.sub = `${it.sub} · ${UNDER[it.name]}`; if (it.name === 'Mages' && /Elowen/.test(it.who)) it.sub = '240 + Elowen Sunspire 1,000'; }
+  for (const [sec, row, after, it] of EXTRA) { const s = sectors.find(x => x.title.startsWith(sec)), list = (s.rows[row] ||= []), at = list.findIndex(x => x.name === after); list.splice(at < 0 ? list.length : at + 1, 0, it); }
+  // each ally its own colour
+  const KEY = { 'VANARI': 'a_vanari', 'ELDERWOOD': 'a_elder', 'HIGHLAND': 'a_highland', 'FROSTSPIRE': 'a_frost', 'STONEMARK': 'a_stone', 'IRONMERE': 'a_iron', 'KARATH': 'a_karath', 'SABLE': 'a_sable' };
+  for (const s of sectors) { const k = Object.entries(KEY).find(([t]) => s.title.startsWith(t)); for (const it of Object.values(s.rows).flat()) if (it.k === 'ally') it.k = k ? k[1] : /Silverhorn/.test(it.who) ? 'a_silver' : /Sanguinar/.test(it.who) ? 'a_sangui' : /Varathos/.test(it.who) ? 'a_vara' : /Bearkin/.test(it.who) ? 'a_bear' : 'ally'; }
+  if (mixed) sectors = remix(sectors);
+  // ---- pack: each row of each sector left to right, sectors side by side
+  const X0 = 20, items = [], pre = [], guns = [], posts = [];
+  let x = X0;
+  const bounds = [];
+  for (const s of sectors) {
+    const widths = Object.fromEntries(Object.entries(s.rows).map(([r, its]) => [r, its.reduce((a, it) => a + slot(it), 0)]));
+    const sw = Math.max(...Object.values(widths)) + 16;
+    bounds.push([x, sw, s]);
+    for (const [r, its] of Object.entries(s.rows)) {
+      let cx = x + (sw - widths[r]) / 2;
+      for (const it of its) {
+        const sl = slot(it), mid = cx + sl / 2, y = Y[r] + (r === 'cmd' && its.indexOf(it) % 2 ? 20 : 0);
+        if (it.t === 'b') { items.push({ raw: block({ ...it, x: Math.round(mid - it.w / 2), y }) }); if (r === 'guns') guns.push(mid); }
+        else if (it.t === 'v') items.push({ raw: wedge({ ...it, cx: Math.round(mid), y }) });
+        else if (it.t === 's') items.push({ raw: solo(Math.round(mid), y + 12, it.name, it.who, it.kn) });
+        else if (it.t === 'p') items.push({ raw: pillar(Math.round(mid), y + 12, it.name, it.who) });
+        else if (it.t === 'k') { const rows = Math.ceil(it.count / it.cols); items.push({ raw: tanks(Math.round(mid - it.w / 2), y, it.cols, rows, it.who, it.name, it.sub, true, it.count) }); }
+        if (r === 'cmd' && it.t === 'b' && ['cmd', 'ally', 'wall'].includes(it.k) || it.name === 'Rhegar Thorne') posts.push([it.name, Math.round(mid), y]);
+        it.x = mid; cx += sl;
+      }
+    }
+    x += sw + 10;
+  }
+  const W = Math.round(x + 140);
+  const men = sectors.flatMap(s => Object.values(s.rows).flat()).reduce((a, it) => a + (it.men || 0), 0);
+  const hammer = bounds.find(b => b[2].title.startsWith('THE HAMMER')), bx = Math.round(hammer[0] + hammer[1] / 2);
+  pre.push('<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555" fill-opacity="0.5"/></marker></defs>');
+  for (const [bx0, sw, s] of bounds) pre.push(zone(bx0, sw, s.fill, s.title, s.task, 84, 1080));
+  if (mixed) { const [, rx, ry] = posts.find(p => p[0] === 'Rhegar Thorne'); pre.push(text(rx, ry + 64, 'SINGLE COMMAND', { size: 10, bold: true, fill: '#6B5208' })); }
+  pre.push(text(bx, 98, '✕ breach point', { size: 11, bold: true, fill: '#8C2F2F' }));
+  // guns in range of the breach fire on it; guns out on the wings fire on what faces them
+  for (const gx of guns) if (Math.abs(gx - bx) < 1700) pre.push(`<line x1="${Math.round(gx)}" y1="${Y.guns}" x2="${bx}" y2="96" stroke="#A32D2D" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="3 5"/>`);
+  const left = bounds[0], right = bounds[bounds.length - 1];
+  pre.push(arrow(`M${bx} 590 L${bx} 340`, '#0F6E56')); // the hammer follows the first tank wave into the breach
+  pre.push(arrow(`M${left[0] + 40} 700 Q${left[0] - 10} 400 ${left[0] + 60} 112`, '#993C1D'));
+  pre.push(arrow(`M${right[0] + right[1] + 20} 700 Q${right[0] + right[1] + 80} 400 ${right[0] + right[1] + 20} 112`, '#993C1D'));
+  const CAMP = ('FORTIFIED CAMP · every army\'s aid posts side by side, the Iron Road railhead, wagons, remounts, the parked siege train; each army and each ally keeps its own healers');
+  // camp contents, packed in one row
+  const campRow = [
+    P('Seraphine Mire', 'Seraphine Mire, Pillar of the Eleven, Minister of Healing and Purification: she runs the Ashen Guard from the aid posts'),
+    S('Orsik', 'Orsik, the wall behind the Saintess: Seraphine Mire\'s personal guard'),
+    B('heal', 'cross', 0, 'Ashen Guard', '5,000 healers · Seraphine Mire', 'Pillar Seraphine Mire, the Ashen Guard (5,000 combat healers), with Orsik, her guard · Healer-Captain Fatou Diallo · Battle Wardens: Lena Crest', { n: 6 }),
+    B('heal', 'horse', 0, 'Mercy Riders', 'the three-minute promise', 'Mercy Riders (Ashen Guard): reach any fallen soldier on a held field within three minutes', { n: 4 }),
+    B('heal', 'cross', 0, 'Apothecary Corps', '+ Prof. Sonku, Folarin Adeyemi', 'Apothecary Corps: Isolde Cren · Prof. Sonku and Folarin Adeyemi (Rock\'s Five) work here', { n: 4 }),
+    B('heal', 'cross', 0, 'Hearthveil Healers', '240', 'Healer-Captain Losana Tuilagi, Hearthveil Field Healers (Vaelmark)', { n: 2 }),
+    B('ally', 'banner', 0, 'Allied aid posts', 'every ally\'s own', 'The allies\' own healers and wagons, beside ours: Stonemark, Frostspire, Ironmere, Karath, the Elderwood, Silverhorn, the Coalition and the Vanari (the Sable Conclave needs none)', { n: 4 }),
+    B('sup', 'eye', 0, 'Crystal Relay', 'Bob Vale + Rhoswen', 'Projection Crystal Relay and Thread-Runners (Resonance Corps) · Pillar Bob Vale with Rhoswen Halloway, his bodyguard', { n: 3 }),
+    B('sup', 'hammer', 0, 'Iron Road railhead', 'Senn Aldric', 'Iron Road Corps: one supply column per army · Senn Aldric', { n: 5 }),
+    B('sup', 'hammer', 0, 'Engineers', 'Brennick · Oreheart', 'Shield Wall Engineers (Commander Calla Brennick) and Stonemark\'s Mountain Engineers (Captain Ista Oreheart): they dug the camp', { n: 4 }),
+    B('sup', 'tower', 0, 'Siege train (parked)', 'only for a siege', 'The siege train, parked: trebuchets, onagers, towers, rams', { n: 4 }),
+    B('sup', 'hammer', 1000, 'Groundbreaker', '1,000 · sappers', 'Tunnel-Captain Veld Ashe, Groundbreaker (800 combat sappers, 200 siege engineers): with the siege train, for the next wall'),
+    K('Tunnel-Voice Rusk', 'Tunnel-Voice Rusk, Groundbreaker: taps the tunnel wall twice and tells you what is on the other side'),
+    B('own', 'sword', 600, 'Ember Company', '600 · camp guard', 'Ember-Captain Sadia Siddiqui, the Ember Company (Rhegar\'s own): guard the camp and the King\'s road'),
+    B('merc', 'tower', 140, 'The Unbroken Line', '140 · on trial', 'Commander Elina, the Unbroken Line (on the Grand Marshal\'s review): guard the railhead', { n: 1 }),
+  ];
+  const cw = campRow.reduce((a, it) => a + slot(it), 0) + 80, cx0 = Math.round(bx - cw / 2);
+  let cx = cx0 + 40;
+  for (const it of campRow) { const sl = slot(it); if (it.t === 'p' || it.t === 's') { items.push({ raw: (it.t === 'p' ? pillar : solo)(Math.round(cx + sl / 2), 1168, it.name, it.who, it.kn) }); cx += sl; continue; } items.push({ raw: block({ ...it, x: Math.round(cx + (sl - it.w) / 2), y: 1150 }) }); cx += sl; }
+  pre.push(camp(cx0, 1110, cw, 200, CAMP));
+  const campMen = campRow.reduce((a, it) => a + (it.men || 0), 0);
+  return {
+    file: mixed ? 'starhaven-battlemap-9b-grand-battle-line-mixed.svg' : 'starhaven-battlemap-9-grand-battle-line.svg',
+    bg: '#F4F0E2',
+    title: mixed ? 'Formation 9b — The Grand Battle Line, mixed (general): the same armies dealt along the line by role' : 'Formation 9 — The Grand Battle Line (general): every field army, the corps and the allies on one field',
+    sub: `Grand Marshal Rhegar Thorne commands from the reserve · Kael Varric holds the centre · Rayden Cale keeps the hammer for the breach · ${mixed ? 'one command: Rhegar commands the whole line, and every marshal and allied commander passes his orders to their own blocks · Starhaven and allied blocks alternate along the line; all the horse rides on the two wings' : 'northern allies on the left, southern and desert allies on the right, each by its own border'} · about ${Math.round((men + campMen) / 1000)},000 on the field, a third of them held back in the reserve rows`,
+    W, H: 1420,
+    enemy: '▲  ENEMY LINE  ▲',
+    oval: '1 oval ≈ 500 men (two companies)',
+    lines: [[110, 'AIR'], [190, 'SCREEN'], [272, 'FIRST LINE'], [370, 'RANGED'], [448, 'GUNS'], [538, 'SECOND LINE'], [655, 'WINGS · HAMMER'], [790, 'COMMAND · LEGENDS'], [895, 'RESERVE'], [995, 'DEEP RESERVE'], [1200, 'CAMP']],
+    pre, post: [], items,
+    legend: [['own', 'field armies'], ['wall', 'Ironwall (Kael)'], ['spec', 'corps and special units'], ['merc', 'mercenary'], ['solo', 'Solo Legend'], ['known', 'Known Name'], ['mage', 'mages'], ['heal', 'healers'], ['sup', 'support, guns'], ['cmd', 'command, Pillars'], ['a_vanari', 'Vanari'], ['a_elder', 'Elderwood'], ['a_highland', 'Highland Coalition'], ['a_frost', 'Frostspire'], ['a_stone', 'Stonemark'], ['a_iron', 'Ironmere'], ['a_karath', 'Karath'], ['a_silver', 'Silverhorn'], ['a_sangui', 'House Sanguinar'], ['a_vara', 'Varathos'], ['a_bear', 'Bearkin'], ['a_sable', 'Sable Conclave'], ['ally', 'allies (dashed)']],
+    foot: mixed ? [
+      'Hover a gold marker for the officer; the units, numbers and officers are the same as on Formation 9. Here the blocks are dealt along the line by role, one nation after another, so Starhaven and allied blocks alternate: no ally holds a stretch alone, and if one breaks, its neighbours on both sides are someone else.',
+      'Every block is still one unit of one nation with its own officer. Infantry fill the two mixed centres beside the Ironwall, every army\'s horse rides on the two wings, the guns stand together in front of the centre, and each army\'s commander stands in the stretch that holds most of its troops. Rhegar commands the whole field; nobody else commands a stretch. The cost: more messengers, more signals, more languages, so the Undying Colors lanterns and the Crystal Relay carry his orders.',
+      'The hammer, the reserve rows, the camp and everything left off the field are as on Formation 9.',
+    ] : [
+      'Hover a gold marker for the officer; Starhaven officers are the same as on Formations 1–8. Every unit stands where its own army map put it. Two reserve rows: each army keeps its own, and Rhegar\'s direct reserve, the 4th, the Gauntlet Army, the Primal Vanguard, the Broken Crown and the Ironveil corps wait behind the hammer.',
+      'Allies send what can reach the field: Stonemark and the Vanari and the Coalition all they brought; Ironmere landed part of its army by sea; the Elderwood sent Vessari Veydrith\'s field host (the Grove Wardens stay in the trees, where their magic works); Karath its alliance contingent. Not here: Eldridge (across the southern sea), the Golden Coast, the sea allies (Thalassian League, Coral Archipelago, Mirren, Kethravai) and Sea Command, which hold the coasts.',
+      'All eleven Pillars are on this field (gold crowns), and every Starhaven Solo Legend and mercenary company except the Blackshore Corsairs (at sea) and the Last Fare (Saddlestone\'s families). Every fort keeps its garrison, the Void watch at Lumenfield is held by its own wardens while Elysia watches this field, and 180 of the Iron Tide\'s 280 tanks stay on the other fronts. Guns near the centre fire on the breach point; guns out on the wings fire on what faces them.',
+    ],
+  };
+}
+
+// 9b: deal every row's blocks along the line by role, taking one nation's block after another's.
+function remix(S) {
+  const H = S.find(s => s.title.startsWith('THE HAMMER')), others = S.filter(s => s !== H);
+  const Z = {
+    LW: { title: 'LEFT WING · horse of every army', task: 'All the cavalry, nation beside nation; they ride wide together.', fill: '#ECE6D6', rows: {} },
+    LC: { title: 'LEFT CENTRE · mixed line', task: 'Starhaven blocks between allied blocks: no ally holds a stretch alone.', fill: '#EFE6D2', rows: {} },
+    C: { title: 'THE CENTRE · Kael Varric', task: 'The Ironwall, more mixed blocks and the guns: the anvil never gives ground.', fill: '#E7E3D6', rows: {} },
+    RC: { title: 'RIGHT CENTRE · mixed line', task: 'Starhaven blocks between allied blocks: no ally holds a stretch alone.', fill: '#EFE6D2', rows: {} },
+    RW: { title: 'RIGHT WING · horse of every army', task: 'All the cavalry, nation beside nation; they ride wide together.', fill: '#ECE6D6', rows: {} },
+  };
+  const byRow = {};
+  for (const s of others) for (const [r, its] of Object.entries(s.rows)) for (const it of its) (byRow[r] ||= []).push([s.title, it]);
+  // one block from each nation in turn
+  const mix = list => { const g = new Map(); for (const e of list) (g.get(e[0]) || g.set(e[0], []).get(e[0])).push(e); const out = []; while (out.length < list.length) for (const a of g.values()) if (a.length) out.push(a.shift()); return out; };
+  const home = new Map(); // nation -> zone -> men, to seat each commander
+  const add = (z, r, [n, it]) => { (Z[z].rows[r] ||= []).push(it, ...(it.fol || [])); const m = home.get(n) || new Map(); m.set(z, (m.get(z) || 0) + (it.men || 0)); home.set(n, m); };
+  // a Pillar, legend or Known Name placed beside a unit moves with that unit
+  const tag = it => it.t === 's' || it.t === 'p';
+  for (const r in byRow) if (r !== 'cmd') byRow[r] = byRow[r].filter((e, i, a) => { if (!tag(e[1])) return true; let j = i - 1; while (j >= 0 && tag(a[j][1]) && a[j][0] === e[0]) j--; if (j < 0 || a[j][0] !== e[0]) return true; (a[j][1].fol ||= []).push(e[1]); return false; });
+  const pillars = [];
+  for (const r in byRow) if (r !== 'cmd') { pillars.push(...byRow[r].filter(([, it]) => it.t === 'p').map(e => [r, e])); byRow[r] = byRow[r].filter(([, it]) => it.t !== 'p'); }
+  const deal = (r, zones, list = byRow[r] || []) => mix(list).forEach((e, i) => add(zones[i % zones.length], r, e));
+  const front = byRow.front || [], wall = front.filter(([, it]) => it.name === 'The Ironwall');
+  wall.forEach(e => add('C', 'front', e));
+  deal('front', ['LC', 'C', 'RC'], front.filter(e => !wall.includes(e)));
+  for (const r of ['screen', 'ranged', 'guns', 'res', 'res2']) deal(r, ['LC', 'C', 'RC']);
+  deal('second', ['LC', 'RC']);
+  deal('wing', ['LW', 'RW']); // first echelon
+  for (const z of ['LW', 'RW']) { const w = Z[z].rows.wing; Z[z].rows.res = w.splice(Math.ceil(w.length / 2)); } // second echelon rides behind
+  deal('air', ['LW', 'LC', 'C', 'RC', 'RW']);
+  for (const [r, [n, it]] of pillars) { const m = home.get(n); const z = m ? [...m].sort((a, b) => b[1] - a[1])[0][0] : 'C'; (Z[z].rows[r] ||= []).unshift(it); }
+  deal('cmd', ['LW', 'LC', 'C', 'RC', 'RW'], (byRow.cmd || []).filter(([, it]) => it.t === 's')); // Solo Legends go where the fighting is
+  for (const [n, it] of (byRow.cmd || []).filter(([, it]) => it.t !== 's')) { if (it.t === 'b') it.who += ' · under Rhegar Thorne\'s single command: takes his orders and passes them to this army\'s blocks along the line'; const m = home.get(n); const z = m ? [...m].sort((a, b) => b[1] - a[1])[0][0] : 'C'; (Z[z].rows.cmd ||= []).push(it); }
+  return [Z.LW, Z.LC, Z.C, H, Z.RC, Z.RW];
+}
+const f9 = grandLine(false), f9b = grandLine(true);
+
 if (require.main === module) {
   const dir = process.argv[2] || '.';
   const assignments = require('./formation-officers.json');
-  const maps = [f1, f2n, f2, f3, f4, f5, f5b, f6, f7, f8];
+  const maps = [f1, f2n, f2, f3, f4, f5, f5b, f6, f7, f8, f9, f9b];
   const todo = ['# Unnamed officers on the battle maps', '', 'Generated by `node tools/battlemap.js "unit formation/formations"`. Entries with a named officer or group lead are removed.', ''];
   let openCount = 0;
   for (const m of maps) {

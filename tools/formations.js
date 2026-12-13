@@ -370,7 +370,7 @@ if (require.main === module) {
   const OUT = process.argv[2];
   fs.mkdirSync(OUT, { recursive: true });
   // formations already redrawn as battle maps by tools/battlemap.js are no longer drawn here
-  const REPLACED = new Set(['1', '2', '3', '4', '5', '6', '7', '8']);
+  const REPLACED = new Set(['1', '2', '3', '4', '5', '6', '7', '8', '9']);
   for (const f of forms.filter(f => !REPLACED.has(f.file.split('-')[0]))) {
     const svg = draw(f);
     if (svg.includes('undefined')) throw new Error('bad box in ' + f.file);
