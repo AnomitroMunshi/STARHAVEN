@@ -1151,6 +1151,7 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Pavel Nester | Ironwall, 6th Phalanx Captain · Ironpass Front |
 | Laleh Mehrabi | Ironwall, 7th Phalanx Captain · Ironpass Front |
 | Mahit Kesar | Vanari Shock Infantry Captain · Ironpass Front |
+| Ojas Vatsal | Vanari Warriors Captain · Open-ground battle (Formation 8) |
 | Devyani Palash | Kodandin Captain · Ironpass Front |
 | Kavish Udayan | Vanari Thunder Riders Leader · Ironpass Front |
 | Olek Burski | Scorpio Batteries Senior Chief, Ironpass · Ironpass Front |
@@ -1329,3 +1330,26 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Tesfay Kidane | Dawnplate Senior Cell Priest, Southern Front · Kessrin Marches |
 | Dagr Carrstone | Varathos Warband Senior Leader · Saddlestone |
 | Marika Saller | Ironmane Lancers, Second Squadron Captain · Saddlestone |
+| Neris Vekari | Marine Boarding Corps Captain · Sea Command |
+| Sorcha Merrin | Dawncliff Shore Watch Captain · Sea Command |
+| Levan Ashkeel | Swiftwake Scouts Senior Group Leader · Sea Command |
+| Karina Zorich | Dawncliff Ramships Senior Squadron Captain · Sea Command |
+| Hrodin Kettlewake | Stormcaller Bombards Senior Section Captain · Sea Command |
+| Yara Mastwick | Cinderwake Fireship Captain · Sea Command |
+| Danu Saltford | Tideborn Transport Convoy Master · Sea Command |
+| Elyra Stormfen | Arcanum Tidewatch Senior Sea Mage · Sea Command |
+| Marek Breakshoal | Tideguard Harbour Squadron Captain · Sea Command |
+| Taran Kestervale | Longmark, Section 1 Leader · Grand Reserve |
+| Milena Orzhek | Longmark, Section 2 Leader · Grand Reserve |
+| Esko Ironstep | Longmark, Section 3 Leader · Grand Reserve |
+| Samira Kaarim | Hammerguard Shieldline Captain · Grand Reserve |
+| Nuray Demirel | Runebreakers Reserve Captain · Grand Reserve |
+| Zoraida Velasco | Black Charge Second Wedge Leader · Grand Reserve |
+| Haldren Coalmere | Hammerguard Cinderhand Captain · Grand Reserve |
+| Veselin Crnjak | Nightlance Cohort Captain · Grand Reserve |
+| Iskra Radovan | Ebon Shieldwall Captain · Grand Reserve |
+| Sorin Velisar | Duskbow Corps Captain · Grand Reserve |
+| Mara Vukosava | Moonfang Pack Captain · Grand Reserve |
+| Nahla Veyd | Requiem Wardens Commander · Grand Reserve |
+| Petr Ashforge | Iron Tide Senior Group Captain · Grand Reserve |
+| Tazira Windmere | Skyhammer Flight Leader · Grand Reserve |

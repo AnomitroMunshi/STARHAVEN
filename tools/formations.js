@@ -223,7 +223,7 @@ const forms = [
                       ['Glaive Formation', '720 · Dawnsteel', 'c'], ['Longblade Strike', '600 · Dawnsteel', 'c'], ['Spire Guard', '2,400 · guns escort', 'c']]],
       ['Ranged', [['Heavy Crossbowmen', '4,550', 'o'], ['Warden Archers', '1,950 · Greenveil', 'a'], ['Dawnbow Archers', '375 · Dawnsteel', 'c'],
                   ['Tower Crossbowmen', '1,800 · Vaelmark', 'c']]],
-      ['Cavalry and beasts', [['Ironmane Lancers', '960 · Dresh Ironmane', 'v'], ['Silver Swan West', 'lance · xbow · pursuit', 'v'], ['Silver Moon Elk', '188 riders', 'v'],
+      ['Cavalry and beasts', [['Ironmane Lancers', '600 + 360 reserve · Dresh', 'v'], ['Silver Swan West', 'lance · xbow · pursuit', 'v'], ['Silver Moon Elk', '188 riders', 'v'],
                               ['War Bear Corps', '1,250 bears', 'c'], ['Mosshorn Rhinos', '75', 'c'], ['Thornfang Cats', '188', 'c'],
                               ['The RootFang', '180 · Fenrik', 'c'], ['Forest Golems', '28', 'c'], ['Dire Wolf Handlers', '230 · Greenveil', 'a'],
                               ['Forest Elk Cavalry', 'Greenveil', 'a']]],
@@ -292,13 +292,13 @@ const forms = [
     rows: [
       ['Pillars and their guards', [['Rayden Cale', 'Pillar of the Dawn', 'p'], ['Bob Vale', 'Pillar of the Bond', 'p'], ['Cain Drakhar', 'Pillar of Iron', 'p'],
                                     ['Caedran Morveil', "Rayden's guard", 'p'], ['Rhoswen Halloway', "Bob Vale's guard", 'p'], ['Rhegar Thorne', 'Grand Marshal', 's'],
-                                    ['The Dawnguard', '480 · Daven Holt', 'c'], ['Crown Shadows', '92 · with Rayden', 'c'], ['Elyndra Valeheart', 'Crown mage', 'm'],
+                                    ['The Dawnguard', '480 · Daven Holt', 'c'], ['Crown Shadows', '80 · with Rayden', 'c'], ['Elyndra Valeheart', 'Crown mage', 'm'],
                                     ['Bramm Calder', 'Crown archer', 'c'], ["Vale's Voice", '10 · soul-link', 'm'], ['Vespera Drakewynn', 'commands Black Charge', 'c']]],
       ['House Sanguinar (rides with the Crown)', [['Ilyana Sanguinar', 'Rayden\'s partner', 'a'], ['Ebon Shieldwall', '800', 'a'], ['Nightlance Cohort', '450', 'a'],
                                                  ['Sanguine Lancers', '300', 'a'], ['Duskbow Corps', '300', 'a'], ['Moonfang Pack', '150', 'a']]],
       ['Hammer', [['Black Charge', '1,440 cataphracts', 'v'], ['Iron Tide', '350 tanks', 'c'], ['Ironframe Corps', '1,080', 'c'],
                   ['The Wrought', '12 · Rayden must authorise', 'c'], ['Closing Wings', '1,920', 'v'], ['Requiem Wardens', '600', 'v'],
-                  ['Ashstride Warband', '875', 'v'], ['Aethran Colossi', '27 · Saltmere', 'c'], ['Red Bone Cavalry', '1,500 · hired', 'v']]],
+                  ['Ashstride Warband', '500', 'v'], ['Aethran Colossi', '27 · Saltmere', 'c'], ['Red Bone Cavalry', '1,500 · hired', 'v']]],
       ['Reserve infantry', [['Black Bastions', '3,600', 'c'], ['The Doomcleavers', '1,200', 'c'], ['The Oath-Axes', '600', 'c'],
                             ['The Ember Company', '600', 'c'], ['Shieldline', '800 · Hammerguard', 'c'], ['Cinderhand', '400 · Hammerguard', 'c'],
                             ['The Reedwalkers', '1,500 · Koa Ashcord', 'c'], ['Iron Reavers', '1,000 · hired', 'c'], null]],
@@ -315,7 +315,7 @@ const forms = [
       ['Hire pool (on contract)', [['Skyspear Valkyries', '900 · Marika Goldspear', 's'], ['Shields of Lumenfield', '1,100', 's'], ["Petra's Vanguard", '150 · see F1', 's'],
                                    ['Silverchain Mages', '92', 'm'], ['Void Hounds', '69', 's'], ['The Unbroken Line', '140', 's'],
                                    ['Talon & Hex', '2', 's'], ['Barek Kade', 'shock', 's'], ['Lyss Anven', 'archer', 's']]],
-      ['Holds Starhold (does not march)', [['Stormreach Guardian', 'Reserve vault', 'g'], ['The Silver Shields', '600 · Ashfield border', 'g']]],
+      ['Holds Starhold (does not march)', [['Stormreach Guardian', 'Reserve vault', 'g'], ['The Silver Shields', '300 · Rhegar\'s guard', 'g']]],
     ], foot: ['Solo Legends (Aruksha, Tharos Avarakai) go wherever the hunt or the storm is; they are not tied to a formation.'] },
 
   { file: '8-open-ground-battle', own: 'o', enemy: 1, cols: ['LEFT WING', 'CENTRE', 'RIGHT WING'],
@@ -370,7 +370,7 @@ if (require.main === module) {
   const OUT = process.argv[2];
   fs.mkdirSync(OUT, { recursive: true });
   // formations already redrawn as battle maps by tools/battlemap.js are no longer drawn here
-  const REPLACED = new Set(['1', '2', '3', '4']);
+  const REPLACED = new Set(['1', '2', '3', '4', '5', '6', '7', '8']);
   for (const f of forms.filter(f => !REPLACED.has(f.file.split('-')[0]))) {
     const svg = draw(f);
     if (svg.includes('undefined')) throw new Error('bad box in ' + f.file);

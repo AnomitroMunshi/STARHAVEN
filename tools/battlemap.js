@@ -76,6 +76,7 @@ function map(m) {
   out.push(...(m.pre || []));
   out.push(`<g transform="translate(${m.dx || 0} 0)">`, ...m.items.map(draw), '</g>');
   out.push(...(m.wing || []).map(draw));
+  out.push(...(m.post || []));
   // legend + foot
   const ly = H - 70;
   out.push(`<line x1="20" y1="${ly - 16}" x2="${W - 20}" y2="${ly - 16}" stroke="#CFC6AE"/>`);
@@ -140,8 +141,12 @@ const f1 = {
   file: 'starhaven-battlemap-1-first-army.svg',
   title: 'Formation 1 — Ironpass Front: the Ironwall holds, the First Army breaks (open ground)',
   W: 2420, H: 1260, dx: 540,
-  sub: 'Doran Ashe\'s 1st Army (~43,400) with Warbreakers, Black Bastions, 60 tanks, Ashstride, chariots · Kael and the Ironwall (25,000) as the anvil · mercenaries Void Hounds, Iron Reavers · Solo Legends Garek Tyrant, Barek Kade, Torak · Vanari if Rudra answers',
+  sub: 'Doran Ashe\'s 1st Army (~43,400) with Warbreakers, Black Bastions, 60 tanks, Ashstride, chariots · Kael and the Ironwall (25,000) as the anvil · mercenaries Void Hounds, Iron Reavers · Solo Legends Garek Tyrant, Barek Kade, Torak (Vanari legends Shrinkhal, Aranyak, Sarang) · Vanari if Rudra answers',
   enemy: '▲  ENEMY  ▲',
+  post: [
+    solo(2150, 668, 'Aranyak', 'Aranyak, Solo Legend, Titan Keeper (Vanari): has sat at the Kneeling Titan\'s knee since 1054; walks with Shrinkhal when a Titan has to be held · comes only if Rudra answers'),
+    solo(2250, 740, 'Sarang', 'Sarang, Solo Legend, Vanari TreeRunner: scouts the crossings and builds routes a whole column can follow · comes only if Rudra answers'),
+  ],
   pre: [
     '<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555" fill-opacity="0.5"/></marker></defs>',
     zone(20, 560, '#E9E1C9', 'THE ANVIL · Kael Varric and the Ironwall', 'Hold here and never give ground. The enemy is pinned against this wall.'),
@@ -200,7 +205,7 @@ const f1 = {
     // chariots on the open left wing, in front of the second line
     { k: 'spec', icon: 'wheel', x: 50, y: 395, w: 170, h: 24, n: 6, rows: 1, cap: 'Capt.', who: 'Chariot Runners contingent: captain not named · pool allocated by Rhegar Thorne (250 chariots across the field armies)', name: 'Chariot Runners contingent', sub: 'open-ground strike · javelins' },
     // the Ashstride centaurs guard the right flank
-    { wedge: 1, k: 'spec', cx: 1440, y: 500, w: 150, h: 70, who: 'Chief Veth Sunreach, the Ashstride Warband', name: 'Ashstride Warband (centaurs)', sub: '875 · Veth Sunreach · lent by Rhegar' },
+    { wedge: 1, k: 'spec', cx: 1440, y: 500, w: 150, h: 70, who: 'Chief Veth Sunreach, the Ashstride Warband', name: 'Ashstride Warband (centaurs)', sub: '500 · Veth Sunreach · lent by Rhegar' },
     // Iron Talon batteries in the gaps between first-line blocks
     ...[383, 573, 763, 953, 1143, 1300].map(x => ({ battery: 1, k: 'sup', x, y: 322, name: '' })),
     { raw: tip('Iron Talon Batteries ×6 (anti-air): Bogdan Ashvane', text(1311, 352, 'Iron Talon ×6', { size: 9, fill: '#555' })) },
@@ -276,8 +281,11 @@ const f2n = {
   file: 'starhaven-battlemap-2a-second-army-north.svg',
   title: 'Formation 2a — Northern Front: the Second Army\'s Speed Doctrine (snow plain north of Frosthold)',
   W: 2420, H: 1300,
-  sub: 'Clea Halvorsen\'s 2nd Army (~45,000 with Windlance) · Aurelia Vex and the Stormriders in the sky · the Gauntlet Army on its own front · Frostspire guns and Ice-Mages · Silver Swan North · mercenaries Red Bone Cavalry, Silverchain Mages · Solo Legends Iskar Valanthe, Vorn Ashcaller, Lyss Anven',
+  sub: 'Clea Halvorsen\'s 2nd Army (~45,000 with Windlance) · Aurelia Vex and the Stormriders in the sky · the Gauntlet Army on its own front · Frostspire guns and Ice-Mages · Silver Swan North · mercenaries Red Bone Cavalry, Silverchain Mages · Solo Legends Iskar Valanthe, Vorn Ashcaller, Lyss Anven, Osveth Edravane (Frostspire)',
   enemy: '▲  ENEMY: whatever comes down from the north (Vel\'Nathar)  ▲',
+  post: [
+    solo(930, 150, 'Osveth Edravane', 'Osveth Edravane, Solo Legend, snow archer and trapper of Frostspire: comes with the Frostspire contingent and hunts the enemy\'s scouts in the snow'),
+  ],
   pre: [
     '<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555" fill-opacity="0.5"/></marker></defs>',
     zone(20, 580, '#EFE2D0', 'THE GAUNTLET · Vrakas Stonehide\'s own front', 'Grapple and break whatever comes down the west side. No blades.', 160, 920),
@@ -343,7 +351,7 @@ const f2n = {
     { k: 'ally', icon: 'star', x: 790, y: 560, w: 110, h: 24, n: 3, rows: 1, dash: 1, cap: 'Head', who: 'Frostspire Ice-Mages (300): Saga Rimvald, head of the Ice-Mages · they lock the ground under the enemy and freeze the stream to cross it', name: 'Ice-Mages', sub: '300 · Saga Rimvald' },
     SLED(960, 560, 'B'),
     { k: 'sup', icon: 'gun', x: 1080, y: 560, w: 80, h: 24, n: 3, rows: 1, cap: 'Capt.', who: 'Stonethrow battery (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt', name: 'Stonethrow', sub: 'Voidbane' },
-    { k: 'merc', icon: 'star', x: 1190, y: 560, w: 100, h: 24, n: 2, rows: 1, cap: 'Gen.', who: 'Silverchain Mages (mercenary, 92): Arcanist-General Mael Sorn · ward-breaking and counter-magic', name: 'Silverchain', sub: '92 · mercenary' },
+    { k: 'merc', icon: 'star', x: 1190, y: 560, w: 100, h: 24, n: 2, rows: 1, cap: 'Gen.', who: 'Silverchain Mages (mercenary, 92): Arcanist-General Mael Sorn · contract by Arch-Contractor Thessaly Arkwright · ward-breaking and counter-magic', name: 'Silverchain', sub: '92 · mercenary' },
     { raw: solo(1335, 572, 'Vorn Ashcaller', 'Vorn Ashcaller, S-rank adventurer and Void Breaker contractor: goes where the Void shows itself') },
     { k: 'mage', icon: 'gun', x: 1528, y: 560, w: 70, h: 24, n: 2, rows: 1, cap: 'Capt.', who: 'Arcane Cannon section A, lent from Vaelmark (mana-fired, so the cold does not stop it): section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)', name: 'Arcane ×2', sub: 'lent' },
     { k: 'heal', icon: 'cross', x: 1400, y: 560, w: 110, h: 24, n: 3, rows: 1, cap: false, who: 'Ashen Guard detachment (combat healers, Seraphine Mire): healer-captain not named', name: 'Combat Healers', sub: 'forward aid' },
@@ -463,7 +471,7 @@ const f2 = {
 
     { k: 'mage', icon: 'gun', x: 960, y: 560, w: 70, h: 24, n: 2, rows: 1, cap: 'Capt.', who: 'Arcane Cannon section A, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)', name: 'Arcane ×2', sub: 'lent' },
     { k: 'sup', icon: 'gun', x: 1080, y: 560, w: 80, h: 24, n: 3, rows: 1, cap: 'Capt.', who: 'Stonethrow battery (Voidbane payload): captain not named · Stonethrow Corps: Vera Holt', name: 'Stonethrow', sub: 'Voidbane' },
-    { k: 'merc', icon: 'star', x: 1190, y: 560, w: 100, h: 24, n: 2, rows: 1, cap: 'Gen.', who: 'Silverchain Mages (mercenary, 92): Arcanist-General Mael Sorn · ward-breaking and counter-magic', name: 'Silverchain', sub: '92 · mercenary' },
+    { k: 'merc', icon: 'star', x: 1190, y: 560, w: 100, h: 24, n: 2, rows: 1, cap: 'Gen.', who: 'Silverchain Mages (mercenary, 92): Arcanist-General Mael Sorn · contract by Arch-Contractor Thessaly Arkwright · ward-breaking and counter-magic', name: 'Silverchain', sub: '92 · mercenary' },
     { raw: solo(1335, 572, 'Vorn Ashcaller', 'Vorn Ashcaller, S-rank adventurer and Void Breaker contractor: goes where the Void shows itself') },
     { k: 'mage', icon: 'gun', x: 1528, y: 560, w: 70, h: 24, n: 2, rows: 1, cap: 'Capt.', who: 'Arcane Cannon section B, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)', name: 'Arcane ×2', sub: 'lent' },
     { k: 'heal', icon: 'cross', x: 1400, y: 560, w: 110, h: 24, n: 3, rows: 1, cap: false, who: 'Ashen Guard detachment (combat healers, Seraphine Mire): healer-captain not named', name: 'Combat Healers', sub: 'forward aid' },
@@ -567,7 +575,7 @@ const f3 = {
     T_DT(1, 40, 250), { k: 'spec', icon: 'cross', x: 205, y: 250, w: 200, h: 54, n: 12, cap: 'Capt.', who: 'Knight-Captain Odran Vell, the Saintguard (heaviest plate in the order): holds what cannot be allowed to fall · Brynhild Voss\'s shield', name: 'Saintguard', sub: '3,600' }, T_DT(2, 420, 250),
     { raw: solo(305, 190, 'Brynhild Voss', 'Brynhild Voss, the Saint of the Final Bastion: fights in front of her Saintguard; plants the Aegis for Sanctuary of Valor') },
     { k: 'spec', icon: 'xbow', x: 60, y: 350, w: 120, h: 26, n: 2, rows: 1, cap: 'Capt.', who: 'Pyrelight Archers (consecrated crossbows): captain not named · Holy Knights: Brynhild Voss', name: 'Pyrelight Archers', sub: '600' },
-    { k: 'merc', icon: 'spear', x: 230, y: 350, w: 150, h: 26, n: 3, rows: 1, cap: 'Queen', who: 'Warqueen Lola Skyward, the Skyspear Valkyries (all-female free company, one campaign at a time): they have never lost a formation fight they were paid in full to hold · plug the seam to the Third', name: 'Skyspear Valkyries', sub: '900 · mercenary' },
+    { k: 'merc', icon: 'spear', x: 230, y: 350, w: 150, h: 26, n: 3, rows: 1, cap: 'Queen', who: 'Warqueen Lola Skyward, the Skyspear Valkyries (all-female free company, one campaign at a time), with Warqueen Ingrid Skyward in field command and their champion Marika Goldspear: they have never lost a formation fight they were paid in full to hold · plug the seam to the Third', name: 'Skyspear Valkyries', sub: '900 · mercenary' },
     { k: 'heal', icon: 'cross', x: 430, y: 350, w: 130, h: 26, n: 3, rows: 1, cap: 'Cmdr.', who: 'Battle-Warden Lena Crest, Ashen Battle Wardens: healers who advance with the line', name: 'Battle Wardens', sub: 'heal on the move' },
     T_DT(3, 205, 440),
     { raw: solo(500, 470, 'Seraphine Mire', 'Seraphine Mire, Pillar of the Heart: commands the left wing. The Holy Knights fight under Brynhild; the Ashen Guard keeps the three-minute promise for the whole field') },
@@ -838,8 +846,8 @@ const f5 = {
     { k: 'merc', icon: 'sword', x: 1735, y: 700, w: 120, h: 22, n: 2, rows: 1, cap: 'Capt.', who: 'Fare Captain Catalina Valcobre, the Last Fare (mercenary escort company, standing Crown contract at Saddlestone): they bring the Marches farms and the Bridlewick families inside the keep, every passenger by name', name: 'The Last Fare', sub: '≈60 · families to the gate' },
     { k: 'spec', icon: 'wing', x: 980, y: 680, w: 90, h: 20, n: 3, rows: 1, cap: false, who: 'Aerie-Captain Wulan Santoso · Sunwatch Aerie (12 Ashwing riders), Skywarden Corps', name: 'Sunwatch Aerie', sub: '' },
     // ---- the keep and the heavy horse (right)
-    { wedge: 1, k: 'spec', cx: 1800, y: 290, w: 120, h: 66, who: 'Dresh Ironmane, the Ironmane Lancers, first squadron (posted south before harvest, ~400 mi from Ironmane Fields): heavy lances against horse archers pinned on the walls', name: 'Ironmane Lancers I', sub: '480 · Dresh' },
-    { wedge: 1, k: 'spec', cx: 1800, y: 420, w: 120, h: 66, who: 'Ironmane Lancers, second squadron: squadron captain not named · covers the keep gate while the families go in', name: 'Ironmane Lancers II', sub: '480 · the gate' },
+    { wedge: 1, k: 'spec', cx: 1800, y: 290, w: 120, h: 66, who: 'Dresh Ironmane, the Ironmane Lancers, first squadron (300 of the 600 active; 360 more stay in reserve at Ironmane Fields; posted south before harvest, ~400 mi from Ironmane Fields): heavy lances against horse archers pinned on the walls', name: 'Ironmane Lancers I', sub: '300 · Dresh' },
+    { wedge: 1, k: 'spec', cx: 1800, y: 420, w: 120, h: 66, who: 'Ironmane Lancers, second squadron: squadron captain not named · covers the keep gate while the families go in', name: 'Ironmane Lancers II', sub: '300 · the gate' },
     { k: 'spec', icon: 'eye', x: 1960, y: 640, w: 120, h: 22, n: 2, rows: 1, cap: 'Capt.', who: 'Captain Iva Renn, Picket Scouts (Rhegar\'s reserve), acting warden of Saddlestone until Edda took command', name: 'Picket Scouts', sub: 'Iva Renn' },
     { k: 'sup', icon: 'banner', x: 2110, y: 640, w: 150, h: 22, n: 3, rows: 1, cap: false, who: 'The Marches farm families and the Bridlewick families, brought inside the keep under Khulan\'s Rule', name: 'Families inside', sub: 'Khulan\'s Rule' },
     { wedge: 1, k: 'spec', cx: 2100, y: 270, w: 140, h: 70, who: 'Silver Swan Lance Corps, South detachment (Saddlestone depot, rotational): rider-captain not named · Silver Swan Corps: Reva Stallforth', name: 'Silver Swan South lances', sub: 'lent' },
@@ -933,8 +941,8 @@ const f5b = {
     { raw: tanks(1770, 420, 8, 2, 'Iron Tide detachment, second group: 16 tanks · Detachment Captain Magda Kalusz · Iron Legion', 'second group, 16', 'turns the flank', 1) },
     { raw: tip('Cain Drakhar, Pillar of Iron, in Ironspine (the first tank ever built): commands the tank wing himself', `<circle cx="1790" cy="236" r="13" fill="transparent"/><circle cx="1790" cy="236" r="7" fill="#E2B33C" stroke="#0F6E56" stroke-width="1.6"/>${glyph('crown', 1790, 236, '#0F6E56', 0.55)}`) + text(1790, 224, 'Cain in Ironspine', { size: 10, bold: true, fill: '#085041' }) },
     { k: 'spec', icon: 'hammer', x: 1760, y: 500, w: 200, h: 40, n: 2, rows: 1, cap: 'I-M', who: 'Iron-Marshal Bane Crux (Cain\'s first full augmentation; commands the Iron Legion under Cain, but not the Wrought) with the Ironframe Corps, half the corps (300 of 600): steel fused into their frames, every one augmented by Cain himself · Iron Legion Augmentation Corps · they walk behind the tanks and clear what the tanks stop', name: 'Ironframe Corps', sub: '300 of 600 · with the tanks' },
-    { wedge: 1, k: 'spec', cx: 2010, y: 600, w: 120, h: 66, who: 'Dresh Ironmane, the Ironmane Lancers, first squadron (lent; posted south for the harvest): charges beside the tanks', name: 'Ironmane Lancers I', sub: '480 · Dresh' },
-    { wedge: 1, k: 'spec', cx: 2200, y: 600, w: 120, h: 66, who: 'Ironmane Lancers, second squadron: squadron captain not named · held back to catch what the first flushes out', name: 'Ironmane Lancers II', sub: '480 · held back' },
+    { wedge: 1, k: 'spec', cx: 2010, y: 600, w: 120, h: 66, who: 'Dresh Ironmane, the Ironmane Lancers, first squadron (300 of the 600 active; 360 more stay in reserve at Ironmane Fields; lent; posted south for the harvest): charges beside the tanks', name: 'Ironmane Lancers I', sub: '300 · Dresh' },
+    { wedge: 1, k: 'spec', cx: 2200, y: 600, w: 120, h: 66, who: 'Ironmane Lancers, second squadron: squadron captain not named · held back to catch what the first flushes out', name: 'Ironmane Lancers II', sub: '300 · held back' },
     { wedge: 1, k: 'spec', cx: 2100, y: 270, w: 140, h: 70, who: 'Silver Swan Lance Corps, South detachment (Saddlestone depot, rotational): rider-captain not named · Silver Swan Corps: Reva Stallforth', name: 'Silver Swan South lances', sub: 'lent' },
     { k: 'spec', icon: 'xbow', x: 2030, y: 400, w: 120, h: 24, n: 3, rows: 1, cap: 'Capt.', who: 'Silver Swan Mounted Crossbowmen, South: captain not named · Reva Stallforth', name: 'Swan crossbows', sub: '' },
     { k: 'spec', icon: 'horse', x: 2180, y: 400, w: 120, h: 24, n: 3, rows: 1, cap: 'Capt.', who: 'Silver Swan Pursuit Riders, South: captain not named · Reva Stallforth', name: 'Swan pursuit', sub: '' },
@@ -953,10 +961,318 @@ const f5b = {
   ],
 };
 
+
+// ---- Formation 6: Sea Command, a general fleet action off a friendly coast (Valtor Crane's doctrine) ----
+// Ships drawn one by one (1 hull = 1 ship), absolute coords; hulls point at the enemy (up).
+function ships(x, y, cols, rows, k, who, label, sub, o = {}) {
+  const [fill, stroke, ink] = C[k], out = [], count = o.count || cols * rows, sx = o.sx || 13, sy = o.sy || 19;
+  for (let i = 0; i < count; i++) {
+    const r = Math.floor(i / cols), c = i % cols, cx = x + c * sx + (r % 2) * sx / 2, cy = y + r * sy;
+    out.push(`<path d="M${cx} ${cy - 7} Q${cx + 4.5} ${cy - 3} ${cx + 3.6} ${cy + 6} L${cx - 3.6} ${cy + 6} Q${cx - 4.5} ${cy - 3} ${cx} ${cy - 7} Z" fill="${o.fire ? '#F3C9A0' : fill}" stroke="${stroke}" stroke-width="1"${o.dash ? ' stroke-dasharray="2 1.5"' : ''}/>`);
+  }
+  out.push(captain(x - 10, y, stroke, '', who));
+  const w = (cols - 1) * sx + (rows > 1 ? sx / 2 : 0), lx = x + w / 2, ly = y + (rows - 1) * sy + 22;
+  out.push(text(lx, ly, label, { bold: true, fill: ink }));
+  if (sub) out.push(text(lx, ly + 13, sub, { size: 10, fill: '#555' }));
+  return out.join('');
+}
+const island = (cx, cy, rx, ry, label) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx + 10}" ry="${ry + 8}" fill="#CFE3EA" stroke="#9CC0CF" stroke-dasharray="3 3"/><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#E8DDBA" stroke="#B8A57A" stroke-width="1.2"/><ellipse cx="${cx - rx * 0.15}" cy="${cy - ry * 0.1}" rx="${rx * 0.6}" ry="${ry * 0.55}" fill="#BFD3A2" stroke="none"/>` + (label ? text(cx, cy + ry + 22, label, { size: 10, bold: true, fill: '#6B5A1A' }) : '');
+const shoal = (cx, cy, rx, ry, label) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#D6ECE6" stroke="#6FA99A" stroke-width="1.2" stroke-dasharray="2 4"/>` + Array.from({ length: 14 }, (_, i) => `<circle cx="${cx - rx * 0.7 + (i % 7) * rx * 0.23}" cy="${cy - ry * 0.3 + Math.floor(i / 7) * ry * 0.6}" r="2.2" fill="#8FC2B3"/>`).join('') + text(cx, cy + ry + 14, label, { size: 10, bold: true, fill: '#2F6E60' });
+const S6 = (i, x) => ({ raw: ships(x, 572, 5, 2, 'own', `Stormcaller Bombards, section ${i} (10 hulls): Senior Section Captain Hrodin Kettlewake · a seconded Arcanum Tidewatch sea mage rides every Stormcaller and steadies the deck · Dawnfleet, Admiral Valtor Crane`, `Stormcallers ${i}`, '10 · sea mage on each') });
+const f6 = {
+  file: 'starhaven-battlemap-6-sea-command.svg',
+  bg: '#E6EFF2',
+  title: 'Formation 6 — Sea Command (general): the Dawnfleet fights off a friendly coast, Valtor Crane\'s doctrine',
+  sub: 'The Dawnfleet (240 hulls) under Admiral Valtor Crane · the Thalassian League (ally) · Aurelia Vex in the sky · Admiral Syra Mael holds the coast with the Tideguard and the cliff batteries · the Blackshore Corsairs (mercenary) · Solo Legends Aruksha and Kaalahi, Tharos Avarakai',
+  W: 2420, H: 1300,
+  enemy: '▲  ENEMY FLEET  ▲',
+  oval: '1 hull mark = 1 ship',
+  lines: [[118, 'SCREEN'], [262, 'BATTLE LINE'], [400, 'FOLLOW-THROUGH'], [582, 'GUN LINE'], [740, 'FLAGSHIP · RESERVE'], [1000, 'COAST']],
+  pre: [
+    '<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555" fill-opacity="0.5"/></marker></defs>',
+    zone(20, 560, '#DCE8EE', 'WINDWARD · fire and the corsairs', 'Upwind and out of sight: the fireships go in only against a packed enemy; the corsairs take what runs.', 84, 880),
+    zone(600, 1100, '#E9EEF2', 'THE BREAK · the Dawnfleet', 'Scouts see first; the main line feints; fire, then the rams on one place; the guns all fire on that place.', 84, 880),
+    zone(1720, 680, '#DCE8EE', 'THE SCREEN · Thalassian League (ally)', 'The Second Fleet closes the way out; the reef shallows are a trap for anything too big to turn.', 84, 880),
+    text(1150, 98, '✕ breach point', { size: 11, bold: true, fill: '#8C2F2F' }),
+    // wind from the west: the fireships' drift line
+    `<path d="M40 170 h120" stroke="#4F7A96" stroke-width="2.5" marker-end="url(#ah)"/>` + text(40, 160, 'WIND (west)', { size: 10, bold: true, anchor: 'start', fill: '#4F7A96' }),
+    island(250, 470, 150, 70, 'the headland: the fireships wait in its lee'),
+    shoal(2120, 600, 190, 70, 'reef shallows: too shallow for a big hull to turn'),
+    // the friendly coast: cliffs, a harbour mouth, the anchorage
+    `<path d="M20 905 H2400 V1185 H20 Z" fill="#E8DDBA"/><path d="M20 905 ${Array.from({ length: 60 }, (_, i) => `L${20 + (i + 0.5) * 39.7} ${i % 2 ? 905 : 915} L${20 + (i + 1) * 39.7} 905`).join(' ')}" fill="none" stroke="#8A7A55" stroke-width="2"/>`,
+    `<path d="M620 905 Q620 1050 760 1070 L1240 1070 Q1380 1050 1380 905 Z" fill="#CFE3EA" stroke="#7FA7C2" stroke-width="1.5"/>`,
+    `<path d="M620 905 H1380" stroke="#555" stroke-width="2.5" stroke-dasharray="4 6"/>` + text(1000, 898, 'the harbour chain (drawn up only at night or if the line breaks)', { size: 10, fill: '#555' }),
+    text(30, 1175, 'THE HOME ANCHORAGE · cliff batteries, the harbour chain, the transports, ship surgeons ashore', { size: 11, bold: true, anchor: 'start', fill: '#4A4335' }),
+    // plan arrows
+    arrow('M830 238 L830 112', '#A32D2D'), arrow('M1310 238 L1310 112', '#A32D2D'),
+    arrow('M330 420 Q520 230 980 104', '#B5651D'),
+    arrow('M2150 128 Q2260 330 2150 530', '#0F6E56'),
+    // the guns: every section fires on the breach point
+    ...[700, 900, 1100, 1300, 1500].map(x => `<line x1="${x + 30}" y1="565" x2="1110" y2="96" stroke="#A32D2D" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="3 5"/>`),
+  ],
+  unnamed: [
+    '**Swiftwake Scout group leaders** (4) — Dawnfleet Auxiliary, Valtor Crane',
+    '**Ramship squadron captains** (3) — Dawnfleet, Valtor Crane',
+    '**Stormcaller Bombard section captains** (5) — Dawnfleet, paired with the Arcanum Tidewatch',
+    '**Cinderwake Fireship captain** — Dawnfleet Auxiliary',
+    '**Tideborn Transport convoy master** — Dawnfleet Auxiliary',
+    '**Arcanum Tidewatch senior sea mage** — Arcanum secondment, Saltmere',
+    '**Marine Boarding Corps captain** — Thalassian League, Admiral-King Crest Vane',
+    '**Tideguard harbour squadron captain** — Admiral Syra Mael',
+    '**Dawncliff Shore Watch captain** — Dawncliff Garrison',
+  ],
+  items: [
+    // ---- the screen: see-and-report, never fight
+    ...[[300, 'west'], [640, 'centre-left'], [1460, 'centre-right'], [2040, 'east']].map(([x, w], i) => ({ raw: ships(x, 118, 5, 2, 'own', `Swiftwake Scouts, ${w} group (10 hulls): Senior Group Leader Levan Ashkeel · see and report by lantern and flag, a Scout that fights has failed · Dawnfleet Auxiliary`, `Swiftwake Scouts ${i + 1}`, '10 · see, report, run') })),
+    // ---- the break: rams on one place, the Tidebreakers go through the hole
+    { raw: ships(770, 250, 10, 2, 'own', 'Dawncliff Ramships, 1st squadron (20 hulls): Senior Squadron Captain Karina Zorich · a Tidebreaker detachment is embarked on every Ramship: the sailors break the hull, the marines go through · Odessa Kalina', 'Ramships 1', '20 · Tidebreakers aboard') },
+    { raw: ships(1250, 250, 10, 2, 'own', 'Dawncliff Ramships, 2nd squadron (20 hulls): Senior Squadron Captain Karina Zorich · Tidebreakers embarked · Odessa Kalina', 'Ramships 2', '20 · Tidebreakers aboard') },
+    { raw: solo(1100, 200, 'Aurelia Vex on Zephyros', 'Aurelia Vex, Pillar of the Sky, on Zephyros (Elder Storm Dragon), with two Stormrider flights (24 War Griffins): her own wing over the fleet; the wind the fleet fights in is hers') },
+    { raw: tip('Two Stormrider flights (24 Storm Elves on War Griffins) · Senior Flight Leader Nyota Kilonzo · Pillar Aurelia Vex', [1040, 1160].map(x => [0, 1, 2, 3].map(j => glyph('wing', x + (j % 2) * 16 - 8, 150 + Math.floor(j / 2) * 14, '#1F4E73', 0.55)).join('')).join('')) },
+    { raw: tip('Odessa Kalina, Commander of the Tidebreaker Corps: goes in on the lead Ramship', `<circle cx="760" cy="226" r="7" fill="#E2B33C" stroke="#A32D2D" stroke-width="1.4"/>`) + text(752, 214, 'Odessa Kalina', { size: 10, bold: true, fill: '#6E1A1A', anchor: 'end' }) },
+    // follow-through: the Thalassian First Fleet comes in behind the rams
+    { raw: ships(960, 390, 12, 2, 'ally', 'Thalassian First Fleet (ships not counted on the card): Admiral-King Crest Vane · the League\'s offensive fleet, shallow-draft, comes in behind the Ramships', 'Thalassian First Fleet', 'ally · comes in behind the rams', { dash: 1 }) },
+    { k: 'ally', icon: 'sword', x: 1170, y: 452, w: 150, h: 24, n: 4, rows: 1, dash: 1, cap: 'Capt.', who: 'Marine Boarding Corps: captain not named · Thalassian League: over the rails with boarding axes and grapple hooks', name: 'Marine Boarding Corps', sub: 'ally · axe and hook' },
+    { raw: solo(1460, 410, 'Tharos Avarakai', 'Tharos Avarakai, Solo Legend: maritime infiltrator, aerial boarder, mage-hunter; goes for the enemy flagship\'s sea mages') },
+    // the gun line: sections spread across the rear, all firing on the breach point
+    S6(1, 700), S6(2, 900), S6(3, 1100), S6(4, 1300), S6(5, 1500),
+    // flagship and reserve
+    { raw: ships(1100, 720, 3, 1, 'cmd', 'Dawnfleet flagship group with Vaelmark arcane navigation · Admiral Valtor Crane, Admiral of the Dawnfleet · Undying Colors on the flagship', 'Valtor Crane · flagships', 'Vaelmark navigation', { sx: 18 }) + standard(1118, 700) },
+    { k: 'mage', icon: 'star', x: 1225, y: 706, w: 110, h: 22, n: 2, rows: 1, cap: false, who: 'Arcanum Tidewatch (Saltmere): Senior Sea Mage Elyra Stormfen · weather and hull warding from the flagship; the rest ride the Stormcallers', name: 'Arcanum Tidewatch', sub: 'wind and hull wards' },
+    { raw: ships(830, 740, 10, 2, 'own', 'Dawncliff Ramships, 3rd squadron (20 hulls), held back: Senior Squadron Captain Karina Zorich · Valtor\'s reserve, sent where the break opens or to save the rams\' boats', 'Ramships 3 (reserve)', '20 · held back') },
+    // ---- windward: fire and the corsairs
+    { raw: ships(150, 612, 10, 3, 'own', 'Cinderwake Fireships (30 hulls): Captain Yara Mastwick · oil and pitch, skeleton crews who set the drift and take to the boats; only against a packed enemy, never a spread line · Dawnfleet Auxiliary', 'Cinderwake Fireships', '30 · in the headland\'s lee', { fire: 1 }) },
+    { raw: ships(120, 270, 9, 2, 'merc', 'Admiral-for-Hire Sova Blacktide, the Blackshore Corsairs (18 vessels, 1,400): letters of marque, licensed at Tidegate Harbour; they chase what runs', 'Blackshore Corsairs', '18 · mercenary · chase what runs') },
+    // ---- the screen (right)
+    { raw: ships(1800, 250, 14, 2, 'ally', 'Thalassian Second Fleet (ships not counted on the card): Admiral-Consort Seren Vane · draws a screen across the way out; has never lost a defensive fleet', 'Thalassian Second Fleet', 'ally · closes the way out', { dash: 1 }) },
+    { raw: solo(2120, 585, 'Aruksha + Kaalahi', 'Aruksha, Solo Legend, Sarpathi spear-sage, with Kaalahi the serpent: waits on the reef for whatever the Scouts lead into the shallows') },
+    // ---- the coast (camp and guard)
+    { raw: ships(700, 960, 12, 5, 'sup', 'Tideborn Transports (60 hulls), unarmed, beach ramps at the bow · Convoy Master Danu Saltford · the Tidebreaker landing force is aboard · Dawnfleet Auxiliary', 'Tideborn Transports', '60 · never sail without escort', { sx: 14, sy: 16 }) },
+    { k: 'spec', icon: 'spear', x: 900, y: 1112, w: 150, h: 26, n: 6, rows: 1, cap: 'Cmdr', who: 'Commander Odessa Kalina\'s Tidebreaker Corps (5,000: 3,500 Dawncliff, 1,500 Saltmere): about 1,500 ride the Ramships, about 2,500 are the landing force on the Tideborn, the rest hold the harbours', name: 'Tidebreaker landing force', sub: '≈2,500 on the transports' },
+    { raw: ships(1060, 960, 10, 2, 'spec', 'The Tideguard, this harbour\'s squadron (20 of its 100 patrol cutters and sloops): Squadron Captain Marek Breakshoal · Admiral Syra Mael · guards the harbour mouth and the transports', 'Tideguard squadron', '20 of 100 · harbour guard') },
+    { raw: tip('Admiral Syra Mael, Tideguard Admiral, commands the cliff batteries and the harbour from the fortress: the sea and the cliff are one system', `<circle cx="1660" cy="930" r="8" fill="#E2B33C" stroke="#0F6E56" stroke-width="1.6"/>${glyph('crown', 1660, 930, '#0F6E56', 0.5)}`) + text(1660, 954, 'Syra Mael (the cliff fortress)', { size: 10, bold: true, fill: '#085041' }) },
+    { k: 'wall', icon: 'gun', x: 1440, y: 990, w: 150, h: 26, n: 4, rows: 1, cap: 'Capt.', who: 'Gun-Captain Ruben Dijkstra, the Sea Cannon Crew (cliff batteries): fire into the same stretch of water as the Stormcallers', name: 'Sea Cannon Crew', sub: 'cliff batteries' },
+    { k: 'wall', icon: 'tower', x: 1620, y: 990, w: 150, h: 26, n: 3, rows: 1, cap: 'Capt.', who: 'Chain-Captain Kerensa Mallory, the Harbour Chain Guard', name: 'Harbour Chain Guard', sub: 'the chain and the mole' },
+    { k: 'wall', icon: 'eye', x: 1800, y: 990, w: 130, h: 26, n: 3, rows: 1, cap: 'Capt.', who: 'Dawncliff Shore Watch: captain not named · Dawncliff Garrison', name: 'Shore Watch', sub: 'beaches and signal towers' },
+    { k: 'heal', icon: 'cross', x: 300, y: 1000, w: 170, h: 26, n: 4, rows: 1, cap: 'Capt.', who: 'Battle Warden Lena Crest (Field Ops) · Apothecary Corps detachment ashore; ship surgeons sail on every hull · Seraphine Mire', name: 'Apothecary Corps detachment', sub: 'ashore + ship surgeons' },
+  ],
+  legend: [['own', 'Dawnfleet'], ['spec', 'Tideguard, Tidebreakers'], ['ally', 'ally (Thalassian League)'], ['merc', 'mercenary'], ['solo', 'Solo Legend / Pillar'], ['mage', 'sea mages'], ['heal', 'healers'], ['sup', 'transports'], ['wall', 'cliff batteries'], ['cmd', 'command']],
+  foot: [
+    'Hover a gold marker for the officer\'s name. Card numbers: Dawnfleet 240 hulls = 40 Swiftwake Scouts + 60 Ramships + 50 Stormcaller Bombards + 30 Cinderwake Fireships + 60 Tideborn Transports · Tideguard 100 patrol vessels (one squadron per harbour) · Tidebreaker Corps 5,000 · Blackshore Corsairs 18 vessels / 1,400.',
+    'Doctrine (Valtor Crane, used at Forty Sails 1053): the Scouts see first; the main line feints; fire goes in only against a packed enemy; then the Ramships hit one place and the Tidebreakers go through; every gun, at sea and on the cliff, fires on that place. The Tidebreaker split (rams / transports / harbours) is a chart convention.',
+    'Not on this map: the Lanthorn Squadron (8 frigates) stays on the Sable gold convoys; the Golden Current, the Mirren Cutters, the Coral Archipelago and the Skyward Isles sail only when their own seas are hit; Eldridge is not asked. Stormriders: two of Aurelia\'s eight flights; the rest stay with the 2nd.',
+  ],
+};
+
+
+// ---- Formation 7: the Grand Reserve sent to a broken front (general; Rhegar commands, Rayden leads the charge) ----
+const broken = (x, w) => `<rect x="${x}" y="100" width="${w}" height="30" rx="3" fill="#E8E8E8" fill-opacity="0.7" stroke="#8A8A8A" stroke-width="1.2" stroke-dasharray="5 3"/>`;
+const wrought = (x, y) => tip('The Wrought: twelve iron constructs, each built by Cain and each with a name · Iron Legion, Cain Drakhar\'s direct command · they march only on Rayden\'s authorization, and answer only to Cain or to the Grand Marshal\'s key', Array.from({ length: 12 }, (_, i) => `<rect x="${x + (i % 6) * 22}" y="${y + Math.floor(i / 6) * 24}" width="16" height="18" rx="2" fill="#C9D6D2" stroke="#0F6E56" stroke-width="1.4"/><circle cx="${x + (i % 6) * 22 + 8}" cy="${y + Math.floor(i / 6) * 24 + 6}" r="2.5" fill="#0F6E56"/>`).join('')) + text(x + 60, y + 62, 'The Wrought', { bold: true, fill: '#085041' }) + text(x + 60, y + 75, '12 · only on Rayden\'s word', { size: 10, fill: '#555' });
+const LM = (i, x, y) => ({ k: 'spec', icon: 'gun', x, y, w: 80, h: 18, n: 3, rows: 1, cap: 'Capt.', who: `The Longmark, section ${i} (25 Ironlock Longrifles): section leader not named · Rhegar Thorne's direct reserve; 25 more rifles held back as replacements`, name: `Longmark ${i}`, sub: '25 rifles · on the rise' });
+const f7 = {
+  file: 'starhaven-battlemap-7-grand-reserve.svg',
+  bg: '#F3F0E6',
+  title: 'Formation 7 — Grand Reserve (general): the Crown\'s reserve goes where a front breaks',
+  sub: 'Grand Marshal Rhegar Thorne commands · Rayden Cale leads the Dawnguard and the Black Charge into the break · Bob Vale holds the Link · Cain Drakhar\'s Iron Legion is the Pillar wing · House Sanguinar (ally) · the Shields of Lumenfield, Petra\'s Ashen Vanguard and the Unbroken Line (mercenaries) · Solo Legends Lyss Anven, Bramm Calder, Mirova',
+  W: 2420, H: 1300,
+  enemy: '▲  ENEMY: pouring through the break  ▲',
+  oval: '1 oval ≈ a company (100–300)',
+  lines: [[120, 'BROKEN FRONT'], [250, 'THE LINE'], [420, 'SECOND LINE'], [600, 'COMMAND'], [730, 'RESERVE'], [1000, 'CAMP']],
+  pre: [
+    '<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555" fill-opacity="0.5"/></marker></defs>',
+    zone(20, 760, '#ECE6D6', 'THE PLUG · Rhegar\'s infantry', 'Hold the shoulders of the break so it gets no wider; the Shieldline holds alone if it must.', 84, 880),
+    zone(780, 880, '#F3E3D6', 'THE BREAK · the Crown', 'Rayden, the Dawnguard and the Black Charge go into the gap itself; House Sanguinar follows them in.', 84, 880),
+    zone(1660, 740, '#E0ECE6', 'THE IRON WING · Cain Drakhar (Pillar)', 'Tanks, the Ironframe and the Colossi roll up the enemy who came through.', 84, 880),
+    broken(40, 820), broken(1560, 820),
+    text(450, 119, 'the front army\'s line, falling back to re-form behind the plug', { size: 10, fill: '#555' }),
+    text(1970, 119, 'the front army\'s line, falling back to re-form', { size: 10, fill: '#555' }),
+    text(1210, 122, '⟵  THE BREAK  ⟶', { size: 13, bold: true, fill: '#8C2F2F' }),
+    hill(330, 180, 90, 22, ''), hill(2240, 180, 90, 22, ''), hill(330, 420, 80, 22, ''),
+    wood(450, 600, 150, 100, ''),
+    stream(2405, 160, 880),
+    camp(500, 920, 1420, 230, 'FORTIFIED CAMP · the Grand Reserve\'s camp: aid posts, the parked siege train, the Iron Legion workshop, the rail head'),
+    arrow('M960 200 L960 150 L1120 112', '#A32D2D'), arrow('M1450 200 L1450 150 L1300 112', '#A32D2D'),
+    arrow('M1780 200 Q1700 140 1560 128', '#0F6E56'),
+  ],
+  unnamed: [
+    '**Longmark section leaders** (3) — Rhegar Thorne\'s direct reserve',
+    '**Black Charge, second wedge leader** — Vespera Drakewynn',
+    '**Hammerguard Shieldline and Cinderhand captains** — Rhegar Thorne\'s direct reserve',
+    '**Requiem Wardens commander** — Rhegar Thorne\'s direct reserve',
+    '**Iron Tide group captains** (3) — Iron Legion, Cain Drakhar',
+    '**Skyhammer flight leader** — Aurelia Vex\'s authorization',
+    '**Runebreaker reserve captain** — Cassia Vayne',
+    '**House Sanguinar captains** (Ebon Shieldwall, Nightlance Cohort, Duskbow Corps, Moonfang Pack) — Princess Ilyana Sanguinar',
+  ],
+  items: [
+    // ---- the rises: snipers, a legend, the scouts
+    LM(1, 290, 172), LM(2, 2200, 172), LM(3, 290, 412),
+    { raw: solo(470, 182, 'Lyss Anven', 'Lyss Anven, Solo Legend: precision archer, long-range single-target contracts; she takes the enemy officers coming through the break') },
+    { k: 'spec', icon: 'eye', x: 560, y: 170, w: 120, h: 20, n: 3, rows: 1, cap: 'Capt.', who: 'Captain Iva Renn, Picket Scouts (150 in fifty three-scout cells): watch the shoulders so the break cannot widen unseen', name: 'Picket Scouts', sub: '150 · on the shoulders' },
+    // ---- the plug (left)
+    { k: 'spec', icon: 'sword', x: 60, y: 240, w: 200, h: 54, n: 4, cap: 'Capt.', who: 'Oath-Captain Arkady Volkov, the Oath-Axes (600, sworn to the throne): they hold anything that needs holding', name: 'Oath-Axes', sub: '600 · the left shoulder' },
+    { k: 'merc', icon: 'tower', x: 280, y: 240, w: 150, h: 54, n: 6, cap: 'Capt.', who: 'Cova Drell (day-to-day command; founder and supreme commander Petra Allus), the Shields of Lumenfield (1,100, mercenary, Seraphine Mire\'s standing retainer)', name: 'Shields of Lumenfield', sub: '1,100 · mercenary' },
+    { k: 'spec', icon: 'tower', x: 450, y: 240, w: 140, h: 54, n: 6, cap: 'Capt.', who: 'Hammerguard Shieldline (800): captain not named · built to hold ground alone, longer than any rotation · Rhegar Thorne\'s direct reserve', name: 'Shieldline', sub: '800 · holds alone' },
+    { k: 'spec', icon: 'sword', x: 610, y: 240, w: 150, h: 54, n: 6, cap: 'Cmdr', who: 'Commander Fosho Tanachi, the Doomcleavers (1,200 in 3 companies of 400): greatsword formation-breakers at the edge of the break', name: 'Doomcleavers', sub: '1,200 · 3 companies' },
+    { k: 'spec', icon: 'bow', x: 60, y: 400, w: 200, h: 40, n: 6, cap: 'Capt.', who: 'Captain Harlan Stane, Bowmen of the Last Hollow (1,800): every archer carries a sidearm and holds his own line', name: 'Bowmen of the Last Hollow', sub: '1,800' },
+    { k: 'mage', icon: 'star', x: 450, y: 408, w: 120, h: 24, n: 3, rows: 1, cap: 'Flame', who: 'Flamewarden Riasa Tem, Drakekin Pyromancers (240) · patron Velkan Drake: fire on the shoulders of the break', name: 'Drakekin Pyromancers', sub: '240 · fire' },
+    { k: 'mage', icon: 'star', x: 600, y: 408, w: 120, h: 24, n: 3, rows: 1, cap: 'Capt.', who: 'Runebreakers, reserve company (450): captain not named · Runebreakers, Cassia Vayne: break enemy wards and spells', name: 'Runebreakers', sub: '450 · counter-magic' },
+    { k: 'merc', icon: 'sword', x: 280, y: 520, w: 140, h: 30, n: 2, rows: 1, cap: 'Cmdr', who: 'Petra Allus (founder and supreme commander of the Shields of Lumenfield) with Petra\'s Ashen Vanguard (150, her personal command)', name: 'Petra\'s Ashen Vanguard', sub: '150 · with the Shields' },
+    { raw: solo(850, 160, 'Mirova', 'Mirova, Solo Legend (Goldgate contract): infiltration and erasure; goes through the break the other way, after the enemy\'s commanders') },
+    // ---- the break (centre): the Crown
+    { wedge: 1, k: 'spec', cx: 960, y: 210, w: 170, h: 90, who: 'Vespera Drakewynn, Captain of the Black Charge: first wedge (720 cataphracts), with Bartek, her second-in-command, riding behind her · Pillar Rayden Cale', name: 'Black Charge I', sub: '720 · Vespera' },
+    { k: 'spec', icon: 'banner', x: 1120, y: 236, w: 160, h: 54, n: 6, cap: 'Capt.', who: 'Captain Daven Holt, the Dawnguard (480): Rayden Cale\'s own guard, every one certified against Kael Varric\'s standard', name: 'Rayden Cale + Dawnguard', sub: '480 · into the gap' },
+    { raw: tip('Rayden Cale, the King, Pillar of the Dawn: leads the charge into the break himself', `<circle cx="1200" cy="263" r="12" fill="transparent"/><circle cx="1200" cy="263" r="9" fill="#E2B33C" stroke="#B08A1E" stroke-width="1.6"/>${glyph('crown', 1200, 263, '#6B5208', 0.6)}`) },
+    { wedge: 1, k: 'spec', cx: 1450, y: 210, w: 170, h: 90, who: 'Black Charge, second wedge (720 cataphracts): wedge leader not named · Vespera Drakewynn', name: 'Black Charge II', sub: '720' },
+    { raw: solo(1335, 222, 'Caedran Morveil', 'Caedran Morveil, Royal Bodyguard, greatsword knight, champion-killer: at Rayden\'s side') + solo(1335, 290, 'Elyndra Valeheart', 'Elyndra Valeheart, S+ Archmage, Royal Bodyguard directly attached to Rayden Cale') },
+    { k: 'spec', icon: 'dagger', x: 1130, y: 330, w: 140, h: 18, n: 3, rows: 1, cap: 'Cmdr', who: 'Commander Kira Voss, the Crown Shadows (80, Null Blades sub-unit): defensive only, never far from the King', name: 'Crown Shadows', sub: '80 · with the King' },
+    { k: 'spec', icon: 'hammer', x: 850, y: 400, w: 130, h: 40, n: 4, cap: 'Capt.', who: 'Hammerguard Cinderhand (400): captain not named · built to leave the line and go in with the charge · cindered war hammers from Cain\'s forge', name: 'Cinderhand', sub: '400 · follows the charge' },
+    { raw: solo(1010, 470, 'Bramm Calder', 'Bramm Calder, Solo Legend, Royal Overwatch Marksman: watches over the King from the rise') },
+    // House Sanguinar follows the Crown in
+    { wedge: 1, k: 'ally', cx: 1220, y: 400, w: 120, h: 66, who: 'Princess Ilyana Sanguinar, Rayden\'s partner, at the head of her Sanguine Lancers (300, vampire heavy cavalry)', name: 'Sanguine Lancers', sub: '300 · Ilyana · ally' },
+    { k: 'ally', icon: 'spear', x: 1320, y: 410, w: 120, h: 40, n: 3, dash: 1, cap: 'Capt.', who: 'The Nightlance Cohort (450, vampire polearm infantry, anti-cavalry): captain not named · House Sanguinar', name: 'Nightlance Cohort', sub: '450 · ally' },
+    { k: 'ally', icon: 'sword', x: 1460, y: 410, w: 150, h: 40, n: 5, dash: 1, cap: 'Capt.', who: 'The Ebon Shieldwall (800, vampire heavy infantry): captain not named · House Sanguinar', name: 'Ebon Shieldwall', sub: '800 · ally' },
+    { k: 'ally', icon: 'bow', x: 1320, y: 500, w: 120, h: 22, n: 2, rows: 1, dash: 1, cap: 'Capt.', who: 'Duskbow Corps (300, vampire archers and crossbows): captain not named · House Sanguinar', name: 'Duskbow Corps', sub: '300 · ally' },
+    { k: 'ally', icon: 'paw', x: 1460, y: 500, w: 110, h: 22, n: 1, rows: 1, dash: 1, cap: 'Capt.', who: 'Moonfang Pack (150, werewolves, the Princess\'s honour guard): captain not named · House Sanguinar', name: 'Moonfang Pack', sub: '150 · ally' },
+    { raw: tip('Skyhammer (60: 16 escort griffins, 40 heavy drakes, 4 reserve): Flight Leader Tazira Windmere · bombs the enemy columns behind the break · on Aurelia Vex\'s authorization', [1040, 1080, 1340, 1380].map(x => glyph('wing', x, 168, '#7A3E9D', 0.6)).join('')) + text(1210, 172, 'Skyhammer (60) over the break', { size: 10, bold: true, fill: '#55246F' }) },
+    // command
+    { k: 'spec', icon: 'tower', x: 1030, y: 566, w: 280, h: 98, n: 10, cap: 'S-Capt', who: 'Shield-Captain Urgran Ashmaw, the Silver Shields (300 Black Orc veterans, Rhegar\'s guard): the Silver Line, every shield offset to the right and locked edge to edge round the Grand Marshal', name: '', sub: '' },
+    { k: 'cmd', icon: 'banner', x: 1060, y: 590, w: 220, h: 30, n: 6, rows: 1, cap: 'G-M', who: 'Grand Marshal Rhegar Thorne commands the field · Bob Vale, Pillar of the Bond, holds the Soul Link with Vale\'s Voice (10) and the Projection Crystal Relay (10) · Rhoswen Halloway guards Bob Vale', name: 'Rhegar Thorne · Bob Vale + Vale\'s Voice', sub: 'inside the Silver Shields (300, Urgran Ashmaw)' },
+    // general reserve
+    { wedge: 1, k: 'spec', cx: 900, y: 680, w: 150, h: 80, who: 'The Requiem Wardens (600, heavy shock cavalry, Mercy Doctrine): commander not named · Rhegar sends them only to close a fight that is already lost, or to cover a withdrawal', name: 'Requiem Wardens', sub: '600 · close a lost fight' },
+    { k: 'sup', icon: 'xbow', x: 1110, y: 700, w: 130, h: 22, n: 3, rows: 1, cap: false, who: 'Skyhunter Lance Battery (6 launchers) with the Skymark Corps (12–18 marking mages): only against a threat in the sky nothing else can answer · triple authorization', name: 'Skyhunter Lances', sub: '6 · triple authorization' },
+    { raw: tip('The Stormreach Guardian, the one Guardian kept free to be sent anywhere (Winter Council, 1059): sleeps in the Grand Marshal\'s Reserve vault at Starhold; wakes only on Rayden\'s authorization', `<rect x="1300" y="696" width="34" height="34" rx="4" fill="#E8E8E8" stroke="#5E5E5E" stroke-width="1.6" stroke-dasharray="4 3"/>${glyph('tower', 1317, 713, '#5E5E5E', 0.9)}`) + text(1317, 746, 'Stormreach Guardian', { size: 10, bold: true, fill: '#3A3A3A' }) + text(1317, 759, 'only if Rayden wakes it', { size: 9.5, fill: '#555' }) },
+    // ---- the iron wing (right)
+    { raw: tanks(1700, 205, 10, 4, 'Iron Tide, first group: 40 tanks · Senior Group Captain Petr Ashforge · Iron Legion, Cain Drakhar', 'Iron Tide, 40', 'into the flank of the break', 1) },
+    { raw: tanks(1890, 205, 10, 4, 'Iron Tide, second group: 40 tanks · Senior Group Captain Petr Ashforge · Iron Legion', 'Iron Tide, 40', 'the moving wall', 1) },
+    { raw: wrought(2090, 212) },
+    { k: 'spec', icon: 'hammer', x: 1700, y: 400, w: 160, h: 40, n: 2, cap: 'I-M', who: 'Iron-Marshal Bane Crux with the other half of the Ironframe Corps (300 of 600): Cain\'s augmented heavy infantry, they go in where the tanks stop', name: 'Ironframe Corps', sub: '300 of 600 · Bane Crux' },
+    { raw: tip('Cain Drakhar, Pillar of Iron, on Mournfang (the war beast he has rebuilt over eleven years): rides with the Ironframe, as at Ironpass', `<circle cx="1900" cy="420" r="13" fill="transparent"/><circle cx="1900" cy="420" r="8" fill="#E2B33C" stroke="#0F6E56" stroke-width="1.6"/>${glyph('crown', 1900, 420, '#0F6E56', 0.55)}`) + text(1900, 446, 'Cain on Mournfang', { size: 10, bold: true, fill: '#085041' }) },
+    { raw: tanks(1960, 400, 10, 2, 'Iron Tide, third group: 20 tanks · Senior Group Captain Petr Ashforge · Iron Legion', 'Iron Tide, 20', 'held for the second push', 1) },
+    { k: 'spec', icon: 'paw', x: 2150, y: 400, w: 150, h: 40, n: 3, cap: 'Cmdr', who: 'Commander Riva Trid, the Aethran Colossi (27 riders on 27 Aethran Fangwalkers, the last of the Dominion\'s war titan corps) · under Rhegar Thorne', name: 'Aethran Colossi', sub: '27 Fangwalkers' },
+    // ---- camp
+    { k: 'spec', icon: 'sword', x: 300, y: 960, w: 150, h: 40, n: 4, cap: 'Capt.', who: 'Ember-Captain Sadia Siddiqui, the Ember Company (600, medium infantry, Rhegar\'s own): guard the camp and the King\'s road', name: 'Ember Company', sub: '600 · camp guard' },
+    { k: 'heal', icon: 'cross', x: 560, y: 965, w: 170, h: 26, n: 4, rows: 1, cap: false, who: 'Apothecary Corps reserve (Corps HQ) · Seraphine Mire', name: 'Apothecary reserve', sub: 'Corps HQ' },
+    { k: 'heal', icon: 'cross', x: 770, y: 965, w: 150, h: 26, n: 3, rows: 1, cap: false, who: 'Ashen Guard reserve from Sancthaven · Seraphine Mire', name: 'Ashen Guard reserve', sub: 'Sancthaven' },
+    { k: 'mage', icon: 'eye', x: 960, y: 965, w: 130, h: 26, n: 2, rows: 1, cap: false, who: 'Projection Crystal Relay Operators (10) · Pillar Bob Vale, Resonance Corps: link the camp to every command post', name: 'Crystal Relay', sub: '10 operators' },
+    { k: 'sup', icon: 'tower', x: 1130, y: 965, w: 220, h: 26, n: 6, rows: 1, cap: false, who: 'The siege train, parked: Trebuchet and Onager batteries, Stonethrow crews, siege towers, battering rams, the tunnel corps; it goes on only to a siege', name: 'Siege train (parked)', sub: 'only for a siege' },
+    { k: 'sup', icon: 'hammer', x: 1390, y: 965, w: 170, h: 26, n: 3, rows: 1, cap: false, who: 'Iron Legion field workshop and the rail head: fuel, shells, spare tracks', name: 'Iron Legion workshop', sub: 'rail head' },
+    { k: 'sup', icon: 'banner', x: 1600, y: 965, w: 150, h: 26, n: 3, rows: 1, cap: false, who: 'Wagons, remounts, the reserve\'s stores', name: 'Wagons and remounts', sub: '' },
+    { k: 'merc', icon: 'tower', x: 1775, y: 965, w: 120, h: 26, n: 1, rows: 1, cap: 'Cmdr', who: 'Commander Elina, the Unbroken Line (140, petitioning company from Goldgate, still under the Grand Marshal\'s review): set to guard the rail head while Rhegar watches them', name: 'The Unbroken Line', sub: '140 · on trial' },
+  ],
+  legend: [['spec', 'Crown and Grand Reserve'], ['ally', 'ally (House Sanguinar)'], ['merc', 'mercenary'], ['solo', 'Solo Legend'], ['mage', 'mages'], ['heal', 'healers'], ['sup', 'support'], ['cmd', 'command']],
+  foot: [
+    'Hover a gold marker for the officer\'s name. Card numbers: Black Charge 1,440 · Dawnguard 480 · Crown Shadows 80 · Silver Shields 300 · Oath-Axes 600 · Shields of Lumenfield 1,100 · Doomcleavers 1,200 · Shieldline 800 · Cinderhand 400 · Requiem Wardens 600 · Longmark 75 (+25 spare) · Iron Tide 280 tanks (100 here; 60 at Ironpass, the rest in workshops or posted) · Ironframe 600 (300 here).',
+    'The reserve is never sent whole: Rhegar sends what the break needs. Already lent, so not here: the Black Bastions, the Ashstride, the Iron Reavers and the Forgepact Battery (with the 1st), the Red Bone Cavalry (with the 2nd), the Closing Wings (with the 4th). Stays put: the Reedwalkers (wetlands only), the Mammoth and Elephant Corps (with the 3rd and the 5th), the hire pool not named here.',
+    'Pillar wing: Cain Drakhar\'s Iron Legion. Rayden and Bob Vale command and hold the Link; they are not a wing. The Wrought and the Stormreach Guardian march only on Rayden\'s authorization. Navy flags in the blocks: Undying Colors.',
+  ],
+};
+
+
+// ---- Formation 8: open-ground battle, two field armies together (general; the 1st and the 4th, Kael commands) ----
+// Starhaven blocks reuse the F1/F4 helpers and `who` strings, so their named officers carry over (formation-officers.json "8").
+const f8 = {
+  file: 'starhaven-battlemap-8-open-ground-battle.svg',
+  bg: '#F4F0E2',
+  title: 'Formation 8 — Open-ground battle (general): two field armies fight as one, with Stonemark and the Vanari',
+  sub: 'Kael Varric, the Pillar present, commands both · Veyra Tal\'s 4th on the left gives ground and closes the wings · the Ironwall is the anvil in the centre · Doran Ashe\'s 1st breaks the enemy on the right · Stonemark (left) and the Vanari (right) take the wings by their own borders · mercenaries Broken Crown Company, Iron Reavers · Solo Legends Garek Tyrant, Barek Kade, Yami Holloway, Torak',
+  W: 3300, H: 1330,
+  enemy: '▲  ENEMY LINE  ▲',
+  oval: '1 oval ≈ 300–325 men (a company)',
+  lines: [[196, 'SCREEN'], [262, 'FIRST LINE'], [380, 'ARCHERS'], [462, 'GUNS'], [546, 'SECOND LINE'], [690, 'WINGS · HAMMER'], [820, 'COMMAND · RESERVE'], [1040, 'CAMP']],
+  pre: [
+    '<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555" fill-opacity="0.5"/></marker></defs>',
+    zone(20, 290, '#E6E4DA', 'STONEMARK (ally)', 'Dwarf shields and the Kuku Gunriders hold the far left.', 84, 900),
+    zone(320, 870, '#EFE6D2', 'THE LEFT · Veyra Tal\'s 4th', 'Give ground on purpose; the Closing Wings ride wide and shut the door.', 84, 900),
+    zone(1200, 690, '#E7E3D6', 'THE ANVIL · Kael Varric (Pillar)', 'The Ironwall holds the centre and never gives ground.', 84, 900),
+    zone(1900, 1030, '#F2E2DA', 'THE HAMMER · Doran Ashe\'s 1st', 'Tanks and Warbreakers break the enemy on the right.', 84, 900),
+    zone(2940, 340, '#F4E4D8', 'VANARI (ally)', 'Turn the enemy\'s left; the Thunder Riders hunt the flank.', 84, 900),
+    text(2420, 98, '✕ breach point', { size: 11, bold: true, fill: '#8C2F2F' }),
+    hill(1980, 470, 160, 30, ''), hill(2700, 470, 160, 30, ''), hill(700, 488, 200, 30, ''),
+    wood(3180, 640, 90, 160, ''), stream(10, 120, 900),
+    camp(700, 940, 2100, 230, 'FORTIFIED CAMP · both armies\' aid posts side by side, wagons, the Iron Road columns, remounts; each army keeps its own healers'),
+    arrow('M400 640 Q200 330 400 112', '#A32D2D'), arrow('M2416 650 L2416 112', '#0F6E56'), arrow('M3080 640 Q3230 360 3060 112', '#993C1D'),
+    // every gun section fires on the breach point
+    ...[455, 660, 870, 1990, 2090, 2560, 2660, 2780].map(x => `<line x1="${x + 30}" y1="${x < 1000 ? 468 : 450}" x2="2420" y2="96" stroke="#A32D2D" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="3 5"/>`),
+  ],
+  post: [],
+  unnamed: [
+    '**Vanari Shock Infantry, Kodandin and Thunder Rider leaders** — under Rudra Vanar (ally)',
+  ],
+  items: [
+    // ---- Stonemark (far left)
+    { k: 'ally', icon: 'tower', x: 60, y: 238, w: 200, h: 54, n: 6, dash: 1, cap: 'Lord', who: 'Lord Brondrith Thrennox, the Highcairn Oathguard (1,500) · Stonemark Holds', name: 'Highcairn Oathguard', sub: '1,500 · ally' },
+    { wedge: 1, k: 'ally', cx: 160, y: 380, w: 170, h: 90, who: 'Captain Bjarni Redcrest, the Kuku Gunriders (3,000, beast cavalry with guns) · Stonemark Holds, Brokk Graniteborn', name: 'Kuku Gunriders', sub: '3,000 · ally' },
+    { raw: solo(90, 560, 'Korrun Ashvein', 'Korrun Ashvein, Solo Legend, Highcairn\'s champion (Stonemark): melee spellcaster; fights beside the Oathguard') + solo(230, 560, 'Edrithal Ulnovar', 'Edrithal Ulnovar, Solo Legend, Stonemark siege-crossbow marksman: put a rune-iron bolt into a Void Titan\'s neck at Greypeak (1059)') },
+    // ---- the 4th (left)
+    F_LI(1, 360), F_LI(2, 600), F_LI(3, 840),
+    { k: 'spec', icon: 'wing', x: 1075, y: 186, w: 90, h: 20, n: 3, rows: 1, cap: false, who: 'Aerie-Captain Wenna Voss · Ironwatch Aerie, Skywarden Corps (4th Field Army)', name: 'Ironwatch Aerie', sub: '' },
+    F_HB(1, 340, 262), F_MI(1, 502, 262, 1), F_MI(2, 674, 262, 1), F_MI(3, 846, 262, 1), F_HB(2, 1018, 262),
+    { ...F_HX(1, 400), y: 382 }, { ...F_HX(2, 620), y: 382 }, { ...F_HX(3, 840), y: 382 },
+    { k: 'mage', icon: 'star', x: 1020, y: 384, w: 110, h: 24, n: 3, rows: 1, cap: 'Capt.', who: 'The 4th Army\'s own battlemage company: captain not named · passed Commander Dael Ashe\'s exams', name: 'Battlemage company', sub: 'the 4th\'s own' },
+    { ...F_ST(455, 'west'), y: 470 }, { ...F_ST(870, 'east'), y: 470 }, { ...F_ST(660, 'centre'), y: 470 },
+    F_MI(4, 590, 560), F_MI(5, 930, 560),
+    { wedge: 1, k: 'spec', cx: 400, y: 640, w: 150, h: 76, who: 'The Closing Wings, left wing (960): wing leader not named · Commander Ravza Dorn (Rhegar\'s reserve, lent to the 4th)', name: 'Closing Wings, left', sub: '960 · ride wide, then close' },
+    { wedge: 1, k: 'spec', cx: 1100, y: 640, w: 150, h: 76, who: 'Commander Ravza Dorn, the Closing Wings, right wing (960): the encirclement from Velkan\'s old battle record', name: 'Closing Wings, right', sub: '960 · Ravza Dorn' },
+    { k: 'cmd', icon: 'banner', x: 600, y: 780, w: 180, h: 30, n: 6, rows: 1, cap: 'FM', who: 'Field Marshal Veyra Tal (also Minister of Diplomacy) with her Elite Cavalry Guard (80 + 16 in reserve)', name: 'Veyra Tal + Guard 96', sub: 'Undying Colors' },
+    { k: 'merc', icon: 'sword', x: 830, y: 772, w: 200, h: 44, n: 8, rows: 2, cap: 'Gen.', who: 'Captain-General Aldric Morne, the Broken Crown Company (mercenary, permanent Starhaven retainer, 12,000): a contingent for the counter-punch once the wings have closed', name: 'Broken Crown Company', sub: '2,400 of 12,000 · mercenary' },
+    { raw: solo(380, 800, 'Yami Holloway', 'Yami Holloway, mercenary rogue attached to the Dawnsteel Order on contracts nobody expects to survive') },
+    // ---- the anvil (centre)
+    IW(1, 1215, 262), IW(2, 1345, 262), { raw: guardSquare(1540, 289) }, IW(3, 1620, 262), IW(4, 1750, 262),
+    { raw: solo(1540, 196, 'Garek Tyrant', 'Garek Tyrant, Solo Legend: frontline immovable, attrition specialist · stands in the Ironwall\'s front line') },
+    { k: 'mage', icon: 'star', x: 1230, y: 372, w: 120, h: 24, n: 3, rows: 1, who: 'Runebreakers 450: captain not named · Runebreakers: Cassia Vayne · Rune-Shield Guard: Shield-Captain Wiebke Brandl', cap: 'Capt.', name: 'Runebreakers 450', sub: '+ Rune-Shield Guard, Null-Hunters' },
+    IW(5, 1290, 520), IW(6, 1680, 520),
+    { k: 'mage', icon: 'gun', x: 1480, y: 452, w: 70, h: 24, n: 2, rows: 1, cap: 'Capt.', who: 'Arcane Cannon section A, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)', name: 'Arcane ×2', sub: 'lent' },
+    { k: 'mage', icon: 'gun', x: 1580, y: 452, w: 70, h: 24, n: 2, rows: 1, cap: 'Capt.', who: 'Arcane Cannon section B, lent from Vaelmark: section captain not named · Arcane Cannon Corps (Vaelmark Athenaeum)', name: 'Arcane ×2', sub: 'lent' },
+    { raw: solo(1700, 160, 'Torak', 'Torak, Solo Legend: Void-adjacent monster killer, contracted to Zareth Kull\'s Void Breakers') },
+    // ---- the hammer (right): the 1st
+    { raw: tanks(2250, 140, 10, 3, 'Iron Tide spearhead: 30 tanks lent from Ironpass · Detachment Captain Matej Velek · Iron Legion: Cain Drakhar, Iron-Marshal Bane Crux', 'Iron Tide spearhead, 30 tanks', 'goes first: the line opens, the tanks go through') },
+    { k: 'spec', icon: 'wing', x: 1960, y: 186, w: 90, h: 20, n: 3, rows: 1, who: 'Aerie-Captain Sola Dren · Dawnwatch Aerie, Skywarden Corps', cap: false, name: 'Skywarden aerie', sub: 'eyes overhead' },
+    SP(1, 1915, 262), HI(1, 2057, 262), HI(2, 2239, 262), HI(3, 2421, 262), HI(4, 2603, 262), SP(2, 2785, 262),
+    AR(1, 1930), AR(2, 2110), AR(3, 2290), AR(4, 2470), AR(5, 2650),
+    { k: 'mage', icon: 'star', x: 2800, y: 372, w: 120, h: 24, n: 4, rows: 1, who: 'The 1st Army\'s own battlemage company (every field army has one since the Winter Council of 1059): captain not named · passed Commander Dael Ashe\'s exams', cap: 'Capt.', name: 'Battlemage company', sub: 'the 1st\'s own, since 1060' },
+    { k: 'sup', icon: 'gun', x: 1990, y: 452, w: 100, h: 24, n: 6, rows: 1, cap: 'Col.', who: 'Forgepact Battery, cannon section A (6 cannon, lent from Rhegar\'s reserve): Colonel Dessa Marrow commands the whole battery from here · with Brokk Graniteborn of Stonemark', name: 'Forgepact 6 cannon', sub: '' },
+    { k: 'sup', icon: 'gun', x: 2100, y: 452, w: 80, h: 24, n: 4, rows: 1, cap: 'Capt.', who: 'Forgepact mortar section 1 (4 mortars): section chief not named · Forgepact Battery: Colonel Dessa Marrow', name: 'Mortars ×4', sub: '' },
+    { k: 'sup', icon: 'gun', x: 2560, y: 452, w: 100, h: 24, n: 6, rows: 1, cap: 'Capt.', who: 'Forgepact Battery, cannon section B (6 cannon): section chief not named · Forgepact Battery: Colonel Dessa Marrow', name: 'Forgepact 6 cannon', sub: '' },
+    { k: 'sup', icon: 'gun', x: 2680, y: 452, w: 80, h: 24, n: 4, rows: 1, cap: 'Capt.', who: 'Forgepact mortar section 2 (4 mortars): section chief not named · Forgepact Battery: Colonel Dessa Marrow', name: 'Mortars ×4', sub: '' },
+    SP(3, 2000, 540), HI(5, 2180, 540), HI(6, 2520, 540), SP(4, 2740, 540),
+    { wedge: 1, k: 'own', cx: 1990, y: 650, w: 170, h: 90, who: 'Left wing leader not named · Assault Cavalry: Colonel Bayram Aksoy', name: 'Assault Cavalry, left wing', sub: '1,500 · Dreadmaw mounts' },
+    WB('1st', 2110, 680), WB('2nd', 2275, 680), WB('3rd', 2440, 680), WB('4th', 2605, 680),
+    { raw: captain(2105, 760, '#0F6E56', '', 'Sever Aldric, the Warbreakers') + text(2100, 780, 'Sever Aldric', { size: 10, fill: '#085041', bold: true, anchor: 'end' }) },
+    { wedge: 1, k: 'own', cx: 2860, y: 650, w: 170, h: 90, who: 'Right wing leader not named · Assault Cavalry: Colonel Bayram Aksoy', name: 'Assault Cavalry, right wing', sub: '1,500 · Dreadmaw mounts' },
+    { raw: solo(2380, 612, 'Barek Kade', 'Barek Kade, Solo Legend: elemental fighter for open ground, contracted to the shock infantry · goes in at the breach') },
+    { k: 'cmd', icon: 'banner', x: 2250, y: 800, w: 160, h: 30, n: 6, rows: 1, who: 'Field Marshal Doran Ashe · guard captain and deputy: Dagny Strand', cap: 'Capt.', name: 'Doran Ashe + Elite Cavalry Guard 96', sub: 'guard: Capt. Dagny Strand · Undying Colors' },
+    { k: 'merc', icon: 'sword', x: 2480, y: 805, w: 150, h: 30, n: 4, rows: 1, cap: 'Cmdr.', who: 'Commander Grena Vashk, Iron Reavers (mercenary, Rhegar\'s HQ reserve): a shock and pursuit company, never a garrison', name: 'Iron Reavers (mercenary)', sub: '1,000' },
+    { k: 'sup', icon: 'eye', x: 2680, y: 805, w: 110, h: 20, n: 3, rows: 1, cap: false, who: 'Thread-Runners and Projection Crystal relay (Resonance Corps) · Bob Vale', name: 'Thread-Runners + relay', sub: 'messages' },
+    // ---- Vanari (far right)
+    { k: 'ally', icon: 'sword', x: 2965, y: 238, w: 200, h: 54, n: 12, dash: 1, cap: 'Capt.', who: 'Vanari Warriors (4,000): war captain not named · High Chieftain Rudra Vanar', name: 'Vanari Warriors', sub: '4,000 · ally' },
+    { raw: solo(3190, 150, 'Shrinkhal', 'Shrinkhal, the Chained Warrior (Vanari): holds a Titan with hands and chains so the Titanbreaker crews can work · answers to Rudra Vanar') },
+    { k: 'ally', icon: 'bow', x: 2990, y: 372, w: 150, h: 26, n: 5, rows: 1, dash: 1, cap: 'Capt.', who: 'The Kodandin, Vanari archers: captain not named · High Chieftain Rudra Vanar', name: 'The Kodandin', sub: '1,500 · ally' },
+    { k: 'ally', icon: 'sword', x: 2990, y: 500, w: 150, h: 40, n: 4, rows: 1, dash: 1, cap: 'Capt.', who: 'Vanari Shock Infantry (gorilla-blooded, iron gada): captain not named · High Chieftain Rudra Vanar', name: 'Vanari Shock Infantry', sub: '1,000 · ally' },
+    { wedge: 1, k: 'ally', cx: 3080, y: 640, w: 140, h: 75, who: 'Vanari Thunder Riders on Thunderfang great cats: leader not named · High Chieftain Rudra Vanar', name: 'Vanari Thunder Riders', sub: '600 · sabretooth cats' },
+    { raw: solo(2990, 790, 'Aranyak', 'Aranyak, Solo Legend, Titan Keeper (Vanari): walks with Shrinkhal when a Titan has to be held') + solo(3120, 790, 'Sarang', 'Sarang, Solo Legend, Vanari TreeRunner: scouts the crossings and builds routes a whole column can follow') },
+    // ---- camp
+    { ...IW(7, 470, 1000), sub: '≈3,570 · camp guard', who: 'Ironwall phalanx 7, detached to guard the camp and the aid posts: captain not named in the wiki · Ironwall: Kael Varric' },
+    { k: 'heal', icon: 'cross', x: 760, y: 1000, w: 150, h: 26, n: 4, rows: 1, who: 'Ashen Guard detachment (Seraphine Mire) · Healer-Captain Fatou Diallo', cap: false, name: 'Combat Healers (Ashen Guard)', sub: '' },
+    { k: 'heal', icon: 'cross', x: 950, y: 1000, w: 150, h: 26, n: 4, rows: 1, who: 'Apothecary Corps: Isolde Cren', cap: false, name: 'Apothecary Corps', sub: 'both armies' },
+    { k: 'heal', icon: 'cross', x: 1140, y: 1000, w: 150, h: 26, n: 3, rows: 1, cap: 'Capt.', who: 'Healer-Captain Losana Tuilagi, Hearthveil Field Healers (Vaelmark, with the batteries)', name: 'Hearthveil Healers', sub: '240 · the 4th' },
+    { k: 'heal', icon: 'horse', x: 1330, y: 1000, w: 150, h: 26, n: 4, rows: 1, who: 'Mercy Riders: captain not named · Ashen Guard, Seraphine Mire', cap: false, name: 'Mercy Riders', sub: 'carry wounded back' },
+    { k: 'sup', icon: 'hammer', x: 1520, y: 1000, w: 170, h: 26, n: 5, rows: 1, cap: false, who: 'Iron Road Corps supply column: Senn Aldric', name: 'Iron Road supply columns', sub: 'one per army' },
+    { k: 'sup', icon: 'hammer', x: 1730, y: 1000, w: 150, h: 26, n: 4, rows: 1, who: 'Shield Wall Engineers: Commander Calla Brennick', cap: 'Capt.', name: 'Shield Wall Engineers', sub: 'dug the camp' },
+    { k: 'ally', icon: 'banner', x: 1920, y: 1000, w: 150, h: 26, n: 3, rows: 1, dash: 1, cap: false, who: 'Stonemark and Vanari wagons and their own healers, beside ours', name: 'Allied wagons', sub: 'Stonemark · Vanari' },
+  ],
+  legend: [['own', '1st and 4th Field Armies'], ['wall', 'Ironwall (Kael)'], ['spec', 'special units'], ['ally', 'ally (dashed)'], ['merc', 'mercenary'], ['solo', 'Solo Legend'], ['mage', 'mages, arcane guns'], ['heal', 'healers'], ['sup', 'support, guns'], ['cmd', 'command']],
+  foot: [
+    'Hover a gold marker for the officer\'s name; Starhaven officers are the same as on Formations 1 and 4. Card numbers: the 1st ~43,400 · the 4th ~30,400 · Ironwall 25,000 · Highcairn Oathguard 1,500 · Kuku Gunriders 3,000 · Vanari Warriors 4,000 · Kodandin 1,500 · Shock Infantry 1,000 · Thunder Riders 600.',
+    'Rule: the Pillar present (here Kael) or else the senior marshal commands; each army keeps its own wing and its own healers; allies take the wing next to their own border, and mixed units never share one block. Every gun section fires on the breach point in front of the 1st.',
+    'This shows the 1st and the 4th; any two neighbouring armies fight the same way. Not here: the Black Charge (only if Rayden releases it, see Formation 7), Lyria\'s Moonveil wing and Thorin\'s forest wing (with the 4th on its own ground, Formation 4).',
+  ],
+};
+
 if (require.main === module) {
   const dir = process.argv[2] || '.';
   const assignments = require('./formation-officers.json');
-  const maps = [f1, f2n, f2, f3, f4, f5, f5b];
+  const maps = [f1, f2n, f2, f3, f4, f5, f5b, f6, f7, f8];
   const todo = ['# Unnamed officers on the battle maps', '', 'Generated by `node tools/battlemap.js "unit formation/formations"`. Entries with a named officer or group lead are removed.', ''];
   let openCount = 0;
   for (const m of maps) {

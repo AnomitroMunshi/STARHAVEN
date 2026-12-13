@@ -111,6 +111,18 @@ Rule: do not mirror every Nullborn giant. Starhaven wins by coordination (Soul L
 - **[Suggested] their secrets** (pick when the arc is planned): (a) the leviathans' old names and songs — the Reefborn once shared the deep with them, and a chained leviathan may still answer its name; (b) living coral grown onto a hull that seals its own holes, so Bone Dreadnought rib-cannons do not sink it; (c) **Deepwardens** — Reefborn fighters who go into the water with coral-tipped harpoons and lights in their skin that leviathans read as their own kind. Keep one secret back for later.
 - Fixed by: a Reefborn alliance story (the king who sent a hundred shells is asked for help in return), then a joint unit — card only when a story uses it.
 
+**Gap 3 — the navy is strong on paper but thin where it matters (found 2026-12-13 drawing Formation 6; user: save in vault).**
+- **Few battle-line ships.** Of the Dawnfleet's 240 hulls only ~110 fight in a line (60 Ramships + 50 Stormcaller Bombards). The 60 Tideborn are unarmed, the 40 Swiftwake don't fight, the 30 Cinderwake burn once, and a Ramship strikes once and takes its own damage. No ship class can trade broadsides through a long sea fight.
+- **No western battle fleet.** The Dawnfleet is based at Dawncliff in the **east** (265,181); Saltmere, the naval capital, is in the **west** (-308,21), ~590 apart. The west has only the 8 Lanthorn frigates (Skerrow). The vault keeps saying "the Saltmere fleet" (§1, the 1061 table) but there is no card for it — and **the Silver Isle War sails west** across the Ashen Sea.
+- **Home waters thin when the fleet sails:** only the Tideguard cutters and the cliff batteries stay.
+- **The attack depends on allies:** by the cards the Dawnfleet holds and the Thalassian First Fleet attacks. Without Crest Vane, Starhaven defends well but attacks poorly.
+- **Nothing below the waterline** of its own: see Gap 2.
+- **[Suggested] fixes (fill the gaps, don't just add hulls):**
+  1. **A western squadron of the Dawnfleet based at Saltmere** (~60 hulls taken from the 240, plus some new ones), under a named captain. This gives "the Saltmere fleet" a card before the Silver Isle War. Valtor Crane already sits at Saltmere.
+  2. **A battle-line class:** ~24–30 heavy gun ships (Vaelmark-mounted guns, Arcanum Tidewatch aboard) that can stand and trade fire with an enemy line. Name to be checked in NAMES_USED.md.
+  3. **An underwater answer of our own:** Tidebreakers trained with the Coral Archipelago's swimmers (links to Gap 2's Reefborn alliance).
+- Card only when a story uses it (rule §5). Best moment: the **Silver Isle War build-up (1061)**, or a short chronicle showing Saltmere's yards building the new hulls (fits Valtor's 1052 Naval Expansion Doctrine, which already ordered Saltmere's deep-water yards expanded).
+
 ### §0l. Brek Tane's death and the revenge arc (agreed 2026-11-28)
 
 **At Ironpass (The Night Ironpass Lost Its Walls):** Brek and Varn Ashclaw both die. Brek must not go quietly: a long, ferocious last stand on the outer ring — Sixth Hour and Bedrock against more than he can hold, holding the sixth hour so the garrison can fall back to the second ring, Ashveil all over again with him on the wrong side of the gate. He dies on the outer wall **looking east at Ashveil's towers, his hand stretched out toward it**, the key in that hand. Whoever finds him takes the key — **written 2026-11-28: Watch Officer Emeka Fenhallow** (19, Bargemouth), the young officer from the Ashveil coda, found him and keeps it.
