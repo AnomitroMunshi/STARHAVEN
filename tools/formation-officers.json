@@ -1080,5 +1080,31 @@
       "**Dawnplate cell priest-leaders** — Warband of the Dawnplate": "Tesfay Kidane",
       "**Iron Tide tank captains** (front 24, second 16) — Iron Legion, Cain Drakhar": "Magda Kalusz"
     }
+  },
+  "10": {
+    "markers": {
+      "Ironwall phalanx 1: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Vigdis Nørholm"
+      ],
+      "Ironwall phalanx 2: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Merek Tallowfen"
+      ],
+      "Ironwall phalanx 3: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Leontina Botez"
+      ],
+      "Ironwall phalanx 4: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Mpho Mahlangu"
+      ],
+      "Ironwall phalanx 5: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Sigrun Vatne"
+      ],
+      "Ironwall phalanx 6: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Pavel Nester"
+      ],
+      "Ironwall phalanx 7: captain not named in the wiki · Ironwall: Kael Varric": [
+        "Laleh Mehrabi"
+      ]
+    },
+    "groups": {}
   }
 }

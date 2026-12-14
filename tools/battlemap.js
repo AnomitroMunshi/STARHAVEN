@@ -69,6 +69,29 @@ const piece = (x, y, k, g, who) => tip(who, `<rect x="${x}" y="${y}" width="18" 
 const battery = (x, y, k, label) => `<rect x="${x}" y="${y}" width="22" height="16" rx="2" fill="${C[k][0]}" stroke="${C[k][1]}" stroke-width="1.3"/>${glyph('gun', x + 11, y + 8, C[k][1], 0.8)}` + (label ? text(x + 11, y + 28, label, { size: 9, fill: '#555' }) : '');
 
 const draw = b => b.wedge ? wedge(b) : b.battery ? battery(b.x, b.y, b.k, b.name) : b.raw || block(b);
+// Battle steps player (arc maps): Back/Next buttons and a caption; each step lights its tagged items and dims the rest.
+function player(steps, y) {
+  const btn = (x, id, label) => `<g id="${id}" style="cursor:pointer" role="button" aria-label="${label}"><rect x="${x}" y="${y}" width="90" height="34" rx="6" fill="#3F5A73"/>${text(x + 45, y + 22, label, { size: 14, bold: true, fill: '#fff' })}</g>`;
+  const ui = btn(30, 'stBack', '◀ Back') + btn(130, 'stNext', 'Next ▶')
+    + `<text id="stN" x="236" y="${y + 14}" font-family="Arial" font-size="11" fill="#555"></text>`
+    + `<text id="stT" x="236" y="${y + 31}" font-family="Arial" font-size="16" font-weight="bold" fill="#222"></text>`
+    + [0, 1, 2, 3, 4].map(n => `<text id="stC${n}" x="236" y="${y + 52 + n * 17}" font-family="Arial" font-size="13" fill="#333"></text>`).join('');
+  const js = `(function(){var S=${JSON.stringify(steps)},i=0,els=[].slice.call(document.querySelectorAll('.st'));
+function $(id){return document.getElementById(id)}
+function show(){var s=S[i];$('stN').textContent='Step '+i+' of '+(S.length-1)+(i?'':' (the whole day at once)');$('stT').textContent=s.t;for(var n=0;n<5;n++){var l=s.c[n]||'',e=$('stC'+n);e.textContent=l;e.setAttribute('font-weight',/^Look at/.test(l)?'bold':'normal');e.setAttribute('fill',/^Look at/.test(l)?'#3F5A73':'#333')}
+els.forEach(function(e){e.style.opacity=(!s.id||e.getAttribute('data-s').indexOf(' '+s.id+' ')>=0)?1:0.1});
+$('stBack').style.opacity=i?1:0.4;$('stNext').style.opacity=i<S.length-1?1:0.4}
+function go(d){i=Math.max(0,Math.min(S.length-1,i+d));show()}
+$('stBack').addEventListener('click',function(){go(-1)});$('stNext').addEventListener('click',function(){go(1)});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});var h=/step=(\\d+)/.exec(location.hash);if(h)i=Math.min(S.length-1,+h[1]);show()})();`;
+  return `<style>.st{transition:opacity .35s}</style>${ui}<script><![CDATA[${js}]]></script>`;
+}
+// Tag a map's items (and pre strings) with step ids: every key found in an item's text adds its steps.
+function tagSteps(m, keys) {
+  const stepsOf = t => [...new Set(keys.filter(([k]) => t.includes(k)).flatMap(([, s]) => s.split(' ')))].join(' ');
+  for (const it of m.items) { const s = stepsOf(it.raw || JSON.stringify(it)); if (s) it.s = s; }
+  m.pre = m.pre.map(p => { const s = stepsOf(p); return s ? { raw: p, s } : p; });
+}
 function map(m) {
   const W = m.W || 1600, H = m.H || 1060;
   const out = [`<rect width="${W}" height="${H}" fill="${m.bg || '#F4F0E4'}"/>`];
@@ -79,8 +102,9 @@ function map(m) {
   out.push(`<line x1="20" y1="78" x2="${W - 20}" y2="78" stroke="#8C2F2F" stroke-width="1.4" stroke-dasharray="10 6"/>`);
   out.push(text(W / 2, 72, m.enemy, { size: 12, bold: true, fill: '#8C2F2F' }));
   for (const [y, t] of m.lines || []) out.push(text(W - 24, y, t, { size: 10, fill: '#999', anchor: 'end', bold: true }));
-  out.push(...(m.pre || []));
-  out.push(`<g transform="translate(${m.dx || 0} 0)">`, ...m.items.map(draw), '</g>');
+  const tag = (it, html) => it.s ? `<g class="st" data-s=" ${it.s} ">${html}</g>` : html;
+  out.push(...(m.pre || []).map(p => typeof p === 'string' ? p : tag(p, p.raw)));
+  out.push(`<g transform="translate(${m.dx || 0} 0)">`, ...m.items.map(it => tag(it, draw(it))), '</g>');
   out.push(...(m.wing || []).map(draw));
   out.push(...(m.post || []));
   // legend + foot
@@ -91,6 +115,7 @@ function map(m) {
   out.push(captain(lx + 10, ly + 2, '#6B5208') + text(lx + 22, ly, 'captain / colonel', { size: 11, anchor: 'start' }));
   out.push(`<ellipse cx="${lx + 150}" cy="${ly - 3}" rx="7" ry="4" fill="none" stroke="#555"/>` + text(lx + 162, ly, m.oval, { size: 11, anchor: 'start' }));
   m.foot.forEach((t, i) => out.push(text(24, ly + 22 + i * 15, t, { size: 10.5, anchor: 'start', fill: '#555' })));
+  if (m.steps) out.push(player(m.steps, m.stepsY));
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${out.join('')}</svg>`;
 }
 
@@ -1591,10 +1616,354 @@ function remix(S) {
 }
 const f9 = grandLine(false), f9b = grandLine(true);
 
+// ---- Formation 10: Take Back the Outer Ring (arc map), Ironpass, early spring 1061, about noon ----
+// Top-down plan of the outer ring: the first wall at the top (Void Front beyond), the second-ring wall and gate at the bottom.
+G.shield = '<path d="M8 1.5 L14 4 V8 Q14 13 8 15 Q2 13 2 8 V4 Z" stroke-width="1.5"/>';
+C.foe = ['#C7C7CB', '#17171B', '#0E0E10']; // Nullborn: charcoal, so it can't be mistaken for the mages' violet
+C.gar = ['#E3E9EF', '#3F5A73', '#2A3F52']; // Ironpass garrison (dashed)
+const R = (x, y, w, h, fill, stroke, extra = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${stroke}" ${extra}/>`;
+// A stone wall band with round towers and a gate gap.
+function ringWall(y, label, gateX, towers) {
+  const out = [R(20, y, 2380, 22, '#C9C0AA', '#6B6252', 'stroke-width="2"'), R(gateX - 22, y - 2, 44, 26, '#EFE8D6', 'none')];
+  for (const tx of towers) out.push(`<circle cx="${tx}" cy="${y + 11}" r="15" fill="#D6CCB0" stroke="#6B6252" stroke-width="2"/>`);
+  out.push(text(30, y - 6, label, { size: 11, bold: true, anchor: 'start', fill: '#4A4335' }));
+  return out.join('');
+}
+// One person: a disc with a label. k = colour key, g = glyph, up = label above.
+const mark = (cx, cy, name, who, k, g, up) => tip(who, `<circle cx="${cx}" cy="${cy}" r="10" fill="${C[k][0]}" stroke="${C[k][1]}" stroke-width="1.6"/>${glyph(g, cx, cy, C[k][1], 0.75)}`) + text(cx, up ? cy - 15 : cy + 22, name, { size: 10.5, bold: true, fill: C[k][2] });
+const foe = (b) => ({ k: 'foe', cap: false, rows: 1, ...b });
+const titan = (cx, cy) => tip('The third Void Titan: forty feet of black bone and Void-flesh with a grown collar of black bone round its neck. It held the first wall all winter and came off it into the drill yard at noon. Seydou\'s first bolt cracked the collar on the left; Cain put two Oblivion shots through the crack; Gulnaz cut the cord on Cain\'s count; Kael\'s Gravetide Counter and Thabo Molefe\'s shot took the head.',
+  `<circle cx="${cx}" cy="${cy}" r="44" fill="${C.foe[0]}" stroke="${C.foe[1]}" stroke-width="3"/><circle cx="${cx}" cy="${cy - 30}" r="15" fill="#A4A4AA" stroke="${C.foe[1]}" stroke-width="2"/><path d="M${cx - 14} ${cy - 22} h28" stroke="#2E1A3A" stroke-width="4"/>`)
+  + text(cx, cy + 60, 'THE THIRD VOID TITAN', { size: 11, bold: true, fill: C.foe[2] }) + text(cx, cy + 73, 'off the first wall at noon · killed', { size: 10, fill: '#555' });
+// The Titanbreaker crews: one Wrought each (square), drawn round the Titan.
+const crew = (x, y, n) => piece(x, y, 'spec', 'shield', `Titanbreaker crew ${n} round its Wrought (6–10 soldiers: lances, anchors, line, cut, guns) · the Wrought move on Cain Drakhar's word or Rhegar Thorne's through the proxy anchor · Rosa Huaman, the crews' medic, dragged a crewman out from under a Wrought's feet`);
+
+// The Wall Guard on the whole second-ring wall: dashed sections between the towers, one oval ≈ a section of guards.
+const wallGuard = (segs, y = 795, who = 'Ironpass Wall Guard under Brunna Coldiron, on every section of the second-ring wall and its towers all day (Ruslan Brightmoor is one of their sergeants)') => tip(who, segs.map(([a, b]) => `<rect x="${a}" y="${y}" width="${b - a}" height="12" rx="2" fill="${C.gar[0]}" stroke="${C.gar[1]}" stroke-width="1.2" stroke-dasharray="4 2"/>` + Array.from({ length: Math.floor((b - a - 6) / 22) }, (_, k) => `<ellipse cx="${a + 14 + k * 22}" cy="${y + 6}" rx="7" ry="3" fill="none" stroke="${C.gar[1]}" stroke-width="0.9"/>`).join('')).join(''));
+// Nullborn on the first wall: the same dashed sections, in Nullborn colours.
+const foeWall = (segs, y, who) => tip(who, segs.map(([a, b]) => `<rect x="${a}" y="${y}" width="${b - a}" height="12" rx="2" fill="${C.foe[0]}" stroke="${C.foe[1]}" stroke-width="1.2" stroke-dasharray="4 2"/>` + Array.from({ length: Math.floor((b - a - 6) / 22) }, (_, k) => `<ellipse cx="${a + 14 + k * 22}" cy="${y + 6}" rx="7" ry="3" fill="none" stroke="${C.foe[1]}" stroke-width="0.9"/>`).join('')).join(''));
+// A Titan that came later in the day: dashed outline where it died.
+const lateTitan = (cx, cy, r, who, l1, l2, lx, anchor = 'middle') => tip(who, `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${C.foe[0]}" fill-opacity="0.6" stroke="${C.foe[1]}" stroke-width="2.4" stroke-dasharray="7 4"/><path d="M${cx - r * 0.5} ${cy - r * 0.5} L${cx + r * 0.5} ${cy + r * 0.5} M${cx + r * 0.5} ${cy - r * 0.5} L${cx - r * 0.5} ${cy + r * 0.5}" stroke="${C.foe[1]}" stroke-width="2"/>`) + text(lx[0], lx[1], l1, { size: 10.5, bold: true, fill: C.foe[2], anchor }) + text(lx[0], lx[1] + 13, l2, { size: 9.5, fill: '#555', anchor });
+// Turn a block or wedge to face its enemy (deg clockwise; a block's front is its top edge, a wedge points up), keeping the name upright under it.
+function face(b, deg, lab) {
+  const r = deg * Math.PI / 180, wedgeish = !!b.wedge;
+  const cx = wedgeish ? b.cx : b.x + b.w / 2, cy = b.y + b.h / 2;
+  // a block's icon sits over its front edge; when the front turns down, push the name below it
+  const iconDown = b.icon ? -Math.cos(r) * (b.h / 2 + 18) + 10 : 0;
+  const ext = Math.max(Math.abs(b.w / 2 * Math.sin(r)) + Math.abs(b.h / 2 * Math.cos(r)) + 8, iconDown);
+  const [lx, ly] = lab || [cx, cy + ext + 14];
+  const ink = C[b.k][2];
+  return { raw: `<g transform="rotate(${deg} ${cx} ${cy})">${draw({ ...b, name: '', sub: '' })}</g>` + (b.name ? text(lx, ly, b.name, { fill: ink, bold: true }) : '') + (b.sub ? text(lx, ly + 13, b.sub, { size: 10, fill: '#555' }) : '') };
+}
+const f10 = {
+  file: 'starhaven-battlemap-10-take-back-the-outer-ring.svg',
+  bg: '#F2EDE0',
+  title: 'Formation 10 — Take Back the Outer Ring (arc map): Ironpass, early spring 1061, about noon',
+  W: 2420, H: 1610,
+  sub: 'Grand Marshal Rhegar Thorne commands from the gate tower · the Third Field Army (Haldor Rock, Gerd) through the breach · the First (Doran Ashe) up the barracks road · Kael, Cain and six Titanbreaker crews against the third Titan · the Ironpass garrison on the walls · Shrinkhal (Vanari) · the King watches and does not fight',
+  enemy: '▲  THE VOID FRONT road: the Forward Post (still Nullborn, gate core broken two nights before) and Ashveil Hold beyond  ▲',
+  pre: [
+    '<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555" fill-opacity="0.5"/></marker></defs>',
+    R(20, 84, 2380, 66, '#DDDCE0', 'none', 'opacity="0.8"'),
+    text(30, 102, 'THE VOID FRONT', { size: 12, bold: true, anchor: 'start', fill: '#17171B' }),
+    hill(2210, 118, 120, 26, ''),
+    // the outer ring
+    R(20, 182, 2380, 608, '#EFE8D6', 'none'),
+    ringWall(160, 'FIRST WALL (the outer wall)', 1210, [220, 620, 1020, 1400, 1800, 2200]),
+    // the drill yard
+    R(1290, 200, 850, 440, '#E7DDC2', '#B8A57A', 'stroke-dasharray="6 4" rx="6"'),
+    text(2130, 628, 'THE DRILL YARD · the only open ground in the ring', { size: 11, bold: true, anchor: 'end', fill: '#7A6A40' }),
+    // the barracks road and the long barracks round it
+    '<path d="M1185 790 L1010 650 L520 385 L240 225" fill="none" stroke="#DCCFB0" stroke-width="44" stroke-linecap="round"/>',
+    text(515, 258, 'THE BARRACKS ROAD', { size: 11, bold: true, anchor: 'start', fill: '#7A6A40' }),
+    ...[[460, 290, 120, 30], [610, 360, 120, 30], [380, 400, 110, 30]].map(([x, y, w, h]) => R(x, y, w, h, '#D9D1BE', '#8C8270', 'rx="2" transform="rotate(28 ' + (x + w / 2) + ' ' + (y + h / 2) + ')"')),
+    text(416, 246, 'by the old stables', { size: 10, anchor: 'start', fill: '#7A6A40', bold: true }),
+    // the flooded hole where the south barracks fell on the Night
+    '<ellipse cx="660" cy="610" rx="150" ry="58" fill="#9DB4C4" stroke="#5F7F96" stroke-width="2"/>',
+    text(575, 545, 'THE FLOODED HOLE: the south barracks fell here on the Night · waist-deep', { size: 10, bold: true, fill: '#3F6178' }),
+    // the black wall the Nullborn grew across the gate-road, with Grigor's breach
+    '<path d="M1040 750 L1175 750 M1250 750 L1400 750" stroke="#0E0E10" stroke-width="9" stroke-linecap="round"/>',
+    ...[1080, 1320, 1370].map(x => tip('Void Siege Battery hit: the black wall folded in on itself here (three shots from the third ring)', `<path d="M${x - 8} 742 l16 16 M${x + 8} 742 l-16 16" stroke="#7A3E9D" stroke-width="2.4"/>`)),
+    text(1420, 746, 'THE BLACK WALL (grown, not built), 100 yards out · Grigor\'s breach', { size: 10, bold: true, anchor: 'start', fill: '#17171B' }),
+    // the second ring
+    ringWall(790, 'SECOND-RING WALL', 1210, [220, 620, 1210, 1420, 1800, 2200]),
+    R(20, 812, 2380, 366, '#EAE4D4', 'none'),
+    R(1180, 812, 60, 200, '#DCCFB0', 'none'),
+    text(1250, 975, 'the gate-road', { size: 10, bold: true, anchor: 'start', fill: '#7A6A40' }),
+    text(30, 1148, 'THE SECOND RING · the courtyard where the speeches were given', { size: 11, bold: true, anchor: 'start', fill: '#4A4335' }),
+    ringWall(1180, 'THIRD-RING WALL', 1210, [620, 1210, 1800]),
+    R(20, 1202, 2380, 140, '#E4DDCB', 'none'),
+    text(30, 1334, 'THE THIRD RING', { size: 11, bold: true, anchor: 'start', fill: '#4A4335' }),
+    // the Fort Titan Battery: one long barrel laid along the second-ring wall
+    tip('Siege-Captain Seydou Touré, the Fort Titan Battery (first battery, Cain Drakhar\'s design, finished from Cyrus Vexley\'s notes): a barrel the length of a barge on an iron cradle, pointed at the first wall where the third Titan stood. First shot ever: cracked the collar on the left, not through.', '<rect x="1650" y="820" width="190" height="14" rx="7" fill="#C9C0AA" stroke="#3F5A73" stroke-width="2"/><circle cx="1650" cy="827" r="11" fill="#E3E9EF" stroke="#3F5A73" stroke-width="2"/>') + text(1745, 852, 'Fort Titan Battery, right barrel (Seydou)', { size: 10.5, bold: true, fill: '#2A3F52' }),
+    tip('The Fort Titan Battery\'s left barrel, at the other end of the second-ring wall, aimed at the barracks-road half of the first wall: waited all morning (the third Titan stood on the right), then cracked the fourth Titan\'s collar when it came over the wall by the old stables · Siege Crew, Seydou Touré', '<rect x="250" y="820" width="190" height="14" rx="7" fill="#C9C0AA" stroke="#3F5A73" stroke-width="2"/><circle cx="440" cy="827" r="11" fill="#E3E9EF" stroke="#3F5A73" stroke-width="2"/>') + text(330, 852, 'Fort Titan, left barrel (4th Titan)', { size: 10.5, bold: true, fill: '#2A3F52' }),
+    // plan arrows: morning moves and the day's shots
+    arrow('M1210 1000 L1210 760 L1260 650', '#A32D2D'),
+    arrow('M1150 770 L950 610 L560 400', '#A32D2D'),
+    arrow('M1700 822 L1650 330', '#3F5A73'),
+    arrow('M1340 640 L1990 190', '#A32D2D'),
+    '<path d="M1520 452 L1640 312 L1760 172" stroke="#7A3E9D" stroke-width="5" stroke-opacity="0.75"/>',
+    tip('Gravetide Counter: one beam of violet light as wide as a man, out of Gravetide\'s lens, through the hole Cain shot in the collar, through the neck, and into the first wall, where it cut a notch a yard deep that is still there', `<path d="M1750 162 h20 v18 h-20 Z" fill="#7A3E9D" fill-opacity="0.5"/>`),
+    text(1780, 196, 'the notch', { size: 9.5, anchor: 'start', fill: '#55246F', bold: true }),
+    '<path d="M1900 840 Q1800 520 1660 300" fill="none" stroke="#B08A1E" stroke-width="1.6" stroke-dasharray="3 4"/>',
+    '<ellipse cx="2060" cy="500" rx="120" ry="70" fill="none" stroke="#A32D2D" stroke-width="2" stroke-dasharray="8 6" stroke-opacity="0.5"/>',
+  ],
+  oval: '1 oval ≈ 300–1,000 men (a company or more; arc map, not to scale)',
+  unnamed: [
+    '**Wall Sweeper first gun, gun-captain** — Ironpass (Anouk Verbeek has the second gun)',
+    '**Titanbreaker crew leads** (6) — Cain Drakhar\'s drill book; Brynja Hollowmere and Selim Aydın lead the anchor and line teams',
+  ],
+  items: [
+    // ---- the enemy
+    face(foe({ icon: 'banner', x: 2080, y: 94, w: 150, h: 22, n: 4, name: '', who: 'The Branded Host under Nodar Kordathi, the Unchained: grey banners with the red eagle brand of the Golden Coast pits, on a ridge two miles east of the first wall (not to scale). When the third Titan fell, Nodar sent the two Titans that had knelt behind the ridge all day; when the second of them fell, the Host walked away.' }), 180),
+    { raw: mark(2290, 104, 'Nodar Kordathi', 'Nodar Kordathi, the Unchained, commander of the Branded Host: stood alone at the front all day, a slab greatsword on his back, his pit chains on his belt; raised one hand when the third Titan fell, and two more came', 'foe', 'sword') },
+    { raw: mark(2010, 172, 'Hrafnkel the Bolted', 'Hrafnkel the Bolted, castellan of the outer ring: bolted to the first wall by both boots, calling his count all day ("Answer when I call!"). Gerd went up the stair to him alone in the afternoon and killed him (Longer Than a Wedding; Four to the Left); he fell off the wall into the Void Front.', 'foe', 'banner', true) },
+    face(foe({ icon: 'spear', x: 120, y: 250, w: 190, h: 52, n: 12, rows: 3, name: 'Tuskhorn Banner-Hosts', sub: 'hundreds · clan groups of four · burnt banners', who: 'Tuskhorn Banner-Hosts: a boar-kin highland clan the Void took whole, only half corrupted. They charge on their chief\'s horn. Bramm Calder shot the horn out of the chief\'s hands at over a thousand yards, so the charge came ragged, late and in pieces.' }), 120),
+    { raw: mark(110, 222, 'Tuskhorn chief', 'The Tuskhorn chief: a great grey boar-kin on a broken wall with a horn of black bone at his lips · Bramm Calder\'s shot from the King\'s tower', 'foe', 'banner', true) },
+    face(foe({ icon: 'sword', x: 330, y: 610, w: 110, h: 20, n: 3, name: 'Void Infantry', sub: 'in the rubble round the water', who: 'Void Infantry posted round the flooded hole, where heavy soldiers would sink · cleared by the Reedwalkers in an hour' }), 90),
+    face(foe({ icon: 'shield', x: 1182, y: 728, w: 66, h: 18, n: 2, name: '', who: 'Graveplate Orcs in the breach: violet seams pin them to their shadows; a Coordinator should call their releases by rank, but the Coordinator died in the pit under the First\'s hall two nights before, so the ranks released at the wrong times' }), 180),
+    { raw: text(1172, 742, 'Graveplate', { size: 9.5, bold: true, fill: '#0E0E10', anchor: 'end' }) },
+    face(foe({ icon: 'bow', x: 1980, y: 458, w: 130, h: 20, n: 3, name: 'Nullborn archers on the rubble', sub: '', who: 'Nullborn archers on the rubble at the edge of the drill yard, circled and shot from every side by the Recurve Company' }), 180, [2045, 448]),
+    face(foe({ icon: 'spear', x: 1550, y: 600, w: 80, h: 18, n: 1, name: '', who: 'A Tuskhorn clan group of four that came round the end of the drill yard and hit Haldor\'s door: thrown back by Doorstone\'s Unseen, with ghostly Ashveil shields in the air for one breath' }), -90),
+    { raw: foeWall([[40, 200], [240, 600], [640, 1000], [1040, 1185], [1235, 1380], [1420, 1780], [1820, 2180], [2220, 2380]], 165, 'Nullborn on the first wall all day: husks, Void Infantry and Graveplate answering Hrafnkel\'s count; each time the Third took a street, fewer answered. The day assault cut them off the wall section by section.') },
+    face(foe({ icon: 'sword', x: 2150, y: 290, w: 230, h: 70, n: 15, rows: 3, name: 'Nullborn in the streets', sub: 'half the ring is still theirs at noon', who: 'Nullborn holding the streets and barracks of the half of the outer ring not yet taken at noon: Void Infantry, husks and archers on the rooftops' }), 180),
+    face(foe({ icon: 'sword', x: 40, y: 510, w: 190, h: 60, n: 12, rows: 3, name: 'Nullborn in the far barracks', sub: 'behind the Tuskhorn', who: 'Nullborn holding the far barracks and the old stables behind the Tuskhorn host, until the Ashstride and Bayram\'s waves broke the road' }), 120),
+    face(foe({ icon: 'bow', x: 230, y: 360, w: 110, h: 20, n: 3, name: '', who: 'Nullborn archers on the barracks roofs over the road · shot down by Henrik Sjöberg\'s Black Sky and the Bolt Corps' }), 120),
+    face(foe({ icon: 'skull', x: 930, y: 270, w: 110, h: 20, n: 3, name: 'Husks', sub: 'the Night\'s dead, raised', who: 'Husks: the dead of the Night that the Nullborn raised and left standing in doorways · the Relic Wardens broke them after the fighting' }), 150),
+    face(foe({ icon: 'skull', x: 1300, y: 600, w: 100, h: 18, n: 3, name: '', who: 'Husks in the drill-yard doorways' }), 180),
+    face(foe({ icon: 'shield', x: 1660, y: 470, w: 80, h: 18, n: 2, name: '', who: 'Graveplate and the last of the Tuskhorn, coming at Ylva\'s company from the sides to reach Kael\'s back' }), -90),
+    face(foe({ icon: 'sword', x: 2190, y: 410, w: 190, h: 40, n: 8, rows: 2, name: 'Void Infantry', sub: 'east barracks', who: 'Void Infantry holding the east barracks round the drill yard at noon; cut off street by street in the afternoon' }), 180),
+    face(foe({ icon: 'sword', x: 650, y: 200, w: 210, h: 26, n: 6, rows: 1, name: 'Nullborn at the west stair', sub: '', who: 'Nullborn holding the west stair and towers of the first wall over the barracks road, answering Hrafnkel\'s count' }), 150),
+    face(foe({ icon: 'shield', x: 1080, y: 296, w: 160, h: 24, n: 4, rows: 1, name: 'Graveplate reserve', sub: '', who: 'Graveplate ranks held back in the inner barracks for a second breach line; with no Coordinator to call their releases, they were never sent' }), 180),
+    face(foe({ icon: 'skull', x: 1800, y: 560, w: 110, h: 20, n: 3, name: '', who: 'Husks standing in the doorways of the east barracks' }), 180),
+    { raw: titan(1640, 342) },
+    { raw: lateTitan(380, 210, 26, 'The fourth Titan (no rider), sent by Nodar off the ridge about 1:30 pm: came over the first wall by the old stables. The left Fort Titan barrel cracked its collar; three Titanbreaker crews anchored it on the barracks road; Gulnaz cut its cord; Lyria marked it; Bramm Calder\'s penetrator on Cain\'s three went through the crack. It fell across the road onto the old stables.', '4th Titan · ~1:30 pm', 'killed by the crews + Bramm', [416, 214], 'start') },
+    { raw: lateTitan(1480, 800, 20, 'The fifth Titan (no rider), sent by Nodar: walked through the Iron Tide screen and past the Third straight for the King\'s tower. The Void Siege Battery folded its legs; it dragged itself to the wall and put its hand on the tower parapet. Daven Holt stepped in front of the King, who never drew. Elyndra Valeheart bound its hand to the tower with roots from the thaw-wet ditch and drove thorns into its collar joins; Lyria Valen marked it and put her second Voidbane arrow into the gap; Lastgate dragged Caedran Morveil up its arm and he took the head. It fell into the ditch under the tower.', '5th Titan · at the King\'s tower', 'Elyndra, Lyria, Caedran', [1532, 768], 'start') },
+    { raw: '<path d="M2080 128 L700 136 L410 196" fill="none" stroke="#17171B" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.5" marker-end="url(#ah)"/><path d="M2200 140 L1900 190 L1700 470 L1500 780" fill="none" stroke="#17171B" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.45" marker-end="url(#ah)"/>' },
+    { raw: mark(1640, 296, 'Ankush the Goad', 'Ankush the Goad (Vanari renegade, Titan rider) on the Titan\'s neck with his hooked staff sunk in it · fought Shrinkhal on the neck; Lyria\'s marked Voidbane arrow took him low on the left; taken alive, home to Rudra in Shrinkhal\'s chains', 'foe', 'sword', true) },
+
+    // ---- the Titan fight
+    ...[1440, 1760, 1940].map((x, n) => ({ raw: tanks(x, 212, 8, 2, `Iron Tide troop ${n + 1} of 4 (15 tanks), guns on the first wall: came through the breach in Cain Drakhar's wedge, then spread across the drill yard on his signal flares as a screen between the Titan and the first wall, so nothing else came down off the wall into the fight · the 60 tanks kept at Ironpass for good · the fifth Titan walked through the screen and lost them two tanks`, '', '', 1, 15) })),
+    // troop 4 turned east at the yard's edge: open rubble in front, guns on the street mouths (tanks stay out of streets, where infantry can climb onto them)
+    { raw: `<g transform="rotate(90 2105 330)">${tanks(2049, 320, 8, 2, 'Iron Tide troop 4 of 4 (15 tanks): at the east edge of the drill yard, turned to face the mouths of the streets the Nullborn still held, with open rubble in front of it · Cain kept every tank on the open yard: in a narrow street a tank cannot turn its gun and men on foot can climb onto it', '', '', 1, 15)}</g>` },
+    { raw: text(2070, 248, 'Iron Tide: 60 tanks in four troops of 15', { size: 11, bold: true, fill: '#085041' }) + text(2070, 261, 'the garrison\'s own, in the open yard only', { size: 10, fill: '#555' }) },
+    { raw: pillar(1380, 230, 'Cain Drakhar', 'Cain Drakhar, Pillar of the Forge: rode the lead tank in; two shots from the Oblivion Cannon on his right arm through the crack in the collar, then counted the cut out loud ("One. Two. Three.")') },
+    { raw: pillar(1520, 470, 'Kael Varric', 'Kael Varric, Pillar of the Wall: stepped out in front of the Third\'s shield wall and held the Titan\'s blows on Gravetide Bulwark for fifty-one minutes, then fired the first live Gravetide Counter through the hole in the collar. His left arm went grey to the elbow.') },
+    { k: 'wall', icon: 'shield', x: 1440, y: 520, w: 150, h: 22, n: 4, rows: 1, cap: 'Capt.', who: 'Captain Ylva Granholm, the Ironwall guard company round Kael: kept everything that was not the Titan off his back for the hour; lost eleven doing it', name: 'Ironwall guard company', sub: 'Ylva Granholm · lost 11' },
+    { raw: crew(1545, 372, 1) + crew(1718, 372, 2) + crew(1560, 248, 3) + crew(1700, 248, 4) + crew(1525, 328, 5) + crew(1740, 328, 6) },
+    { raw: text(1880, 300, 'Titanbreaker Crews ×6', { size: 11, bold: true, fill: '#085041', anchor: 'start' }) + text(1880, 313, 'one Wrought each · the Stoneward stays asleep', { size: 10, fill: '#555', anchor: 'start' }) },
+    { raw: mark(1610, 432, 'Brynja', 'Brynja Hollowmere, anchor-team dwarf: drove the Stonemark rune-anchors round the Titan\'s left leg', 'known', 'hammer') },
+    { raw: mark(1780, 410, 'Selim Aydın', 'Selim Aydın, bridge-war engineer: threw a line across the Titan\'s path and held the near end; Gulnaz went up it', 'known', 'sword') },
+    { raw: mark(1760, 300, 'Gulnaz', 'Gulnaz Tursunova, Void Breaker of the Fang Order: went up Selim\'s line and cut the cord between Titan and rider on "One"', 'known', 'dagger') },
+    { raw: mark(1500, 300, 'Thabo Molefe', 'Thabo Molefe, Arcane Cannon battlemage: the killing shot into the wound on "Three", in the same breath as Gravetide Counter', 'known', 'star', true) },
+    { raw: solo(1800, 360, 'Shrinkhal', 'Shrinkhal, the Chained Warrior (Vanari, Rudra Vanar\'s answer to the King\'s letter): walked down out of the mountains alone that morning, chained the Titan\'s free right leg and held it, then climbed it and fought Ankush on its neck') },
+
+    // ---- the Third Field Army: the ring with doors, through the breach
+    { k: 'own', icon: 'shield', x: 1110, y: 450, w: 330, h: 40, n: 11, rows: 1, cap: 'Col.', who: 'Colonel Kwabena Owusu, the Third\'s heavy infantry: the ring, spears over locked shields, never forward, never back while it holds (Brek Tane\'s rule) · about half of the 26,000 were in the ring that morning', name: '', sub: '' },
+    { k: 'own', icon: 'shield', x: 1070, y: 490, w: 40, h: 140, n: 4, rows: 4, cap: false, name: '', sub: '' },
+    { k: 'own', icon: 'shield', x: 1440, y: 560, w: 40, h: 70, n: 2, rows: 2, cap: false, name: '', sub: '' },
+    { raw: text(1260, 392, 'Heavy Infantry ring (Owusu) · ≈13,000 of 26,000 · a wall with doors in it', { size: 11, bold: true, fill: '#6E1A1A' }) },
+    { k: 'own', icon: 'spear', x: 1120, y: 500, w: 300, h: 22, n: 8, rows: 1, cap: 'Col.', who: 'Colonel Ruairí Ó Dálaigh, the Third\'s heavy spearmen: strike through the gaps from the second rank, singing', name: '', sub: '' },
+    { raw: text(1270, 535, 'Heavy Spearmen (Ó Dálaigh) · second rank', { size: 10, bold: true, fill: '#6E1A1A' }) },
+    { k: 'own', icon: 'spear', x: 1120, y: 545, w: 300, h: 22, n: 8, rows: 1, cap: 'Col.', who: 'Colonel Dariusz Kowalczyk, the Third\'s pikemen: eighteen-foot pikes behind the spears, and an old barrel at the back nobody stands on', name: '', sub: '' },
+    { raw: text(1270, 580, 'Pikemen (Kowalczyk) · 18-ft pikes', { size: 10, bold: true, fill: '#6E1A1A' }) },
+    { k: 'mage', icon: 'star', x: 1140, y: 590, w: 120, h: 20, n: 3, rows: 1, cap: 'Capt.', who: 'Battle-Captain Mahsa Karimi, the Third\'s battlemage company: Wardlight raised a dome of force over the whole ring for a few long minutes · Zainab Okafor beside her, holding a thread of fire in front of the ring', name: 'Battlemages (Mahsa)', sub: 'dome over the ring' },
+    { raw: '<ellipse cx="1275" cy="540" rx="230" ry="118" fill="none" stroke="#7A3E9D" stroke-width="1.6" stroke-dasharray="4 5" stroke-opacity="0.6"/>' },
+    { raw: mark(1220, 430, 'Gerd', 'Senior Colonel Gerd, deputy of the Third: runs the day in the line beside Haldor and calls "Open!" and "Wall!"; in the afternoon went up the first-wall stair alone and killed Hrafnkel', 'cmd', 'banner', true) },
+    { raw: mark(1300, 430, 'Haldor Rock', 'Field Marshal Haldor Rock, the Third: in the line beside Gerd with Doorstone; his Unseen threw a Tuskhorn clan group out of the door and showed old Ashveil shields for one breath', 'cmd', 'shield', true) },
+    { raw: tip('The first door: Sergeant Iker Etxeberria (tower shield, six times Ironpass drill champion), pikewoman Gwenllian Pryce and the recruit Mirela Doroftei · "Open!": a door two shields wide opens, the enemy comes in and finds it shut behind it', `<rect x="1360" y="446" width="18" height="48" fill="#FFF1CC" stroke="#B08A1E" stroke-width="1.6"/>`) + text(1369, 441, 'the door', { size: 9.5, bold: true, fill: '#6B5208' }) },
+    { k: 'own', icon: 'xbow', x: 1080, y: 650, w: 150, h: 20, n: 4, rows: 1, cap: 'Col.', who: 'Colonel Stojan Radović, the Third\'s crossbowmen: the teeth, two bolts a minute through plate, from behind standing pavises', name: '', sub: '' },
+    { k: 'own', icon: 'bow', x: 1240, y: 650, w: 190, h: 20, n: 5, rows: 1, cap: 'Capt.', who: 'Captain Samira Haddad, the Ashbow Archers: the breath of the Third, ten arrows a minute from five thousand bows', name: '', sub: '' },
+    { raw: text(1255, 684, 'Crossbows (Radović) · Ashbows (Haddad), 5,000 bows', { size: 10, bold: true, fill: '#6E1A1A' }) },
+    { k: 'cmd', icon: 'banner', x: 1490, y: 650, w: 110, h: 20, n: 3, rows: 1, cap: 'Capt.', who: 'The Brek Tane Elite Infantry Guard (fifty-two) under Captain Wairimu Kagwe, with Emeka Fenhallow and Brek\'s key in the middle and Levan Beridze beside him: wherever the key goes, the guard goes', name: 'Brek Tane Guard 52', sub: 'Emeka and the key' },
+    { k: 'own', icon: 'bow', x: 1990, y: 535, w: 140, h: 22, n: 2, rows: 1, cap: 'Capt.', who: 'Captain Oyunchimeg, the Recurve Company of the Third: five hundred Velhold horse archers circling the Nullborn archers on the open ground and shooting as they pass', name: 'Recurve Company', sub: '500 · circling' },
+    { raw: solo(1300, 716, 'Ha-eun Seo', 'Ha-eun Seo of Rock\'s Five: cut the shadows of the anchored Graveplate on the right with Tidehunger, so the Third could push them') },
+    { raw: solo(1640, 660, 'Csilla', 'Csilla Baranyi of Rock\'s Five: ran the rooftops on the Third\'s right flank with two short swords, cutting down Nullborn archers from the side') },
+    { raw: solo(1480, 708, 'Kavin', 'Kavin Selvaraj of Rock\'s Five: walked behind the ring with his grenade gun, singing, choosing shells') },
+    { k: 'spec', icon: 'hammer', x: 920, y: 700, w: 110, h: 22, n: 3, rows: 1, cap: 'Capt.', who: 'Forge-Captain Hrefna Anvilsong\'s Grundhammer Forge Team, with Guard-Captain Urzog Blackmaul\'s Ironhold Guard round the swing · Ironbreaker Mace Corps: into the left of the breach, where two Graveplate ranks released at once', name: 'Mace Corps (left)', sub: '' },
+    { k: 'spec', icon: 'hammer', x: 1060, y: 762, w: 90, h: 18, n: 2, rows: 1, cap: 'Capt.', who: 'Engineer-Captain Grigor Sargsyan, Breach Engineers (the Warbreakers): iron mantlets to twenty yards, powder in the closing gaps; the black wall came down where he said', name: '', sub: '' },
+    { raw: text(1052, 776, 'Breach Engineers (Grigor)', { size: 9.5, bold: true, fill: '#085041', anchor: 'end' }) },
+    { k: 'spec', icon: 'tank', x: 1330, y: 762, w: 60, h: 18, n: 1, rows: 1, cap: 'Capt.', who: 'Crew-chief Duarte Seabra, the armoured carrier from Forgehaven\'s second workshop: took Adwoa Mensah\'s surge teams\' wounded back through the gate eleven times (stalled once; he kicked it)', name: '', sub: '' },
+    { raw: text(1398, 776, 'carrier (Duarte) ×11', { size: 9.5, bold: true, fill: '#085041', anchor: 'start' }) },
+
+    // ---- the First Field Army: up the barracks road
+    face({ wedge: 1, k: 'spec', cx: 470, y: 300, w: 130, h: 64, who: 'Chief Veth Sunreach, the Ashstride Warband: swore the axe-oath in the old Steppe tongue and went down the barracks road at a full gallop into the Tuskhorn; lowered his axe by the old stables with a boar-spear through his foreleg', name: 'Ashstride Warband', sub: '500 centaurs · axe-oath' }, -60),
+    face({ wedge: 1, k: 'own', cx: 640, y: 390, w: 120, h: 60, who: 'Colonel Bayram Aksoy, the First\'s Assault Cavalry: three waves behind the Ashstride without stopping', name: 'Assault Cavalry', sub: 'three waves (Bayram)' }, -60),
+    face({ k: 'cmd', icon: 'banner', x: 770, y: 400, w: 120, h: 20, n: 3, rows: 1, cap: 'FM', who: 'Field Marshal Doran Ashe in the front rank with Lionbreach in his bandaged hands · his guard on foot under Captain Dagny Strand', name: 'Doran Ashe + guard', sub: 'Dagny Strand' }, -60, [940, 378]),
+    face({ k: 'own', icon: 'sword', x: 760, y: 470, w: 170, h: 44, n: 10, cap: 'Col.', who: 'Colonel Ifor Bevan, the First\'s heavy infantry: the hammer line, all step in and strike once together, humming hymns up the road', name: 'Heavy Infantry (Ifor)', sub: 'the hammer line' }, -60),
+    face({ k: 'own', icon: 'spear', x: 950, y: 520, w: 120, h: 44, n: 8, cap: 'Col.', who: 'Colonel Thandiwe Ngcobo, the First\'s heavy spearmen: moving to a clapped rhythm as one body', name: 'Heavy Spearmen', sub: 'Thandiwe Ngcobo' }, -60),
+    face({ k: 'spec', icon: 'spear', x: 600, y: 590, w: 110, h: 22, n: 3, rows: 1, cap: 'Capt.', who: 'Reed-Captain Laleh Sadeghi, the Reedwalkers (Rhegar brought them for the water): light spears and hide shields, waist-deep; cleared the lake round its rim in an hour · something under the water that was not Nullborn', name: 'Reedwalkers', sub: 'Laleh Sadeghi · in the water' }, -90),
+    { k: 'spec', icon: 'tank', x: 860, y: 630, w: 60, h: 18, n: 1, rows: 1, cap: false, who: 'The engineer tank from Forgehaven\'s second workshop: pushed the rubble of the barracks road flat with a blade the width of a street', name: '', sub: '' },
+    { raw: text(855, 662, 'engineer tank', { size: 9.5, bold: true, fill: '#085041', anchor: 'end' }) },
+    { raw: tip('Aerie-Captain Sola Dren on her griffon Brightfeather (Skywarden Corps): aloft dawn to dusk, flashing sunlight codes to the First\'s command post', glyph('wing', 860, 300, '#0F6E56', 1.4)) + text(860, 330, 'Sola Dren (aloft)', { size: 10, bold: true, fill: '#085041' }) },
+
+    // ---- the second-ring wall: garrison and guns
+    { battery: 1, k: 'gar', x: 160, y: 822, name: 'Ironbolt (Rania)' },
+    { raw: wallGuard([[40, 200], [240, 600], [640, 1185], [1235, 1400], [1440, 1780], [1820, 2180], [2220, 2380]]) + captain(250, 794, C.gar[1], '', 'Brunna Coldiron, Ironpass Wall Guard') + text(262, 786, 'WALL GUARD on the whole wall (Brunna Coldiron)', { size: 10, bold: true, anchor: 'start', fill: C.gar[2] }) },
+    { raw: wallGuard([[40, 600], [640, 1185], [1235, 1780], [1820, 2380]], 1185, 'Ironpass Wall Guard on the third-ring wall: the last line, held all day while the second ring emptied into the outer ring (the third-ring garrison sent some, like Tamsin Fenn, down to the second ring)') + text(262, 1176, 'WALL GUARD on the third-ring wall', { size: 10, bold: true, anchor: 'start', fill: C.gar[2] }) },
+    { k: 'gar', icon: 'xbow', x: 450, y: 860, w: 110, h: 20, n: 3, rows: 1, dash: 1, cap: 'Capt.', who: 'Bolt-Captain Vytautas Kazlauskas, Ironpass Bolt Corps: loosed down into the rooftops of the outer ring from the towers', name: 'Bolt Corps', sub: 'Vytautas' },
+    { k: 'own', icon: 'bow', x: 590, y: 860, w: 160, h: 20, n: 4, rows: 1, cap: 'Capt.', who: 'Captain Henrik Sjöberg, the First\'s heavy archers on the second-ring wall: the Black Sky, three volleys in the air at once', name: 'Heavy Archers (First)', sub: 'the Black Sky' },
+    { k: 'spec', icon: 'cross', x: 780, y: 860, w: 100, h: 20, n: 2, rows: 1, cap: 'Capt.', who: 'Knight-Captain Rado Andriamanana, Relic Wardens of the Holy Knights (posted to the second ring since winter 1059), with Warden Kanya Srisuk: after the fight they walked the outer ring breaking husks', name: 'Relic Wardens', sub: 'Rado · after' },
+    { battery: 1, k: 'gar', x: 900, y: 822, name: '' },
+    { raw: tip('Wall Sweeper Battery, first gun: scatter shot over the near streets · gun-captain not named', text(911, 852, 'Sweeper 1', { size: 9, fill: '#555' })) },
+    { raw: mark(965, 880, 'Kunal Mehta', 'Reader-Captain Kunal Mehta, Reading Corps (the Ashrunners): read the Graveplate ranks from the wall ("Left two ranks just released")', 'known', 'eye') },
+    { raw: solo(1060, 880, 'Folarin', 'Folarin Adeyemi of Rock\'s Five: by a fire on the second-ring wall with a bowl of soup, healing anyone he could see a long bowshot away') },
+    { battery: 1, k: 'gar', x: 1120, y: 822, name: '' },
+    { raw: tip('Gun-captain Anouk Verbeek at the Wall Sweeper Battery\'s second gun: one shoulder hooked through in the autumn, she lifted the rammer at waist height all morning', text(1131, 852, 'Sweeper 2', { size: 9, fill: '#555' })) },
+    { raw: mark(1010, 935, 'Anouk', 'Anouk Verbeek, Wall Sweeper gun-captain (second gun)', 'known', 'gun') },
+    { raw: mark(1210, 836, 'Ruslan', 'Sergeant Ruslan Brightmoor: opened the second-ring gate with the key he had locked it with on the Night · in the afternoon stood alone outside the gate counting the wounded in by name, and died there', 'known', 'spear') },
+    { raw: mark(1210, 925, 'Brek Stonefall', 'Brek Stonefall, the Immovable, Warden of Ironpass: held the gate-road just inside with Ironvow planted on the cobbles while the army went past him', 'cmd', 'shield') },
+    { k: 'gar', icon: 'shield', x: 1110, y: 960, w: 60, h: 20, n: 2, rows: 1, dash: 1, cap: 'Capt.', who: 'Gate-Captain Branna Holloway, the Ironpass Gate Guard: opened the gate and kept it open under fire; dropped the portcullis when the Tuskhorn came at the gate in the afternoon', name: 'Gate Guard', sub: 'Branna' },
+    { k: 'cmd', icon: 'banner', x: 1260, y: 830, w: 130, h: 22, n: 4, rows: 1, cap: 'GM', who: 'Grand Marshal Rhegar Thorne on the gate tower with a map, a watch and a reserve he gave to nobody · the Oath-Axes round him under Oath-Captain Arkady Volkov (he keeps no bodyguard; they act as one anyway)', name: 'Rhegar + Oath-Axes', sub: '300 · Arkady Volkov' },
+    { raw: pillar(1440, 850, 'Rayden Cale', 'The King on the next tower along: old coat, Dawnpiercer on his back, never drawn. He watched and did not fight. When the Titan fell he lifted one hand to the Titanbreakers.') },
+    { raw: mark(1510, 860, 'Daven', 'Daven Holt, captain of the Dawnguard: six paces from the King, a new dent in Kingsward', 'known', 'shield') },
+    { raw: solo(1560, 880, 'Caedran', 'Caedran Morveil: on the tower steps, face stitched, shoulder strapped, Lastgate pulling at him all day toward the outer ring · when the fifth Titan put its hand on this tower, Lastgate dragged him up its arm along Elyndra\'s roots and None Shall Pass took the head, into the place Lyria had marked') },
+    { raw: solo(1605, 860, 'Elyndra', 'Elyndra Valeheart: against the parapet with her eyes closed, still grey from the night · when the fifth Titan reached the tower she drew roots out of the thaw-wet ditch, bound its hand to the parapet and drove thorns into its collar joins; the Heartseed lit again') },
+    { raw: solo(1440, 808, 'Bramm', 'Bramm Calder on the tower roof with Farline: shot the horn out of the Tuskhorn chief\'s hands at over a thousand yards, then killed the fourth Titan at the old stables with Beyond the Horizon, through the cracked collar on Cain\'s three') },
+    { raw: pillar(1440, 945, 'Bob Vale', 'Bob Vale in a room under the King\'s tower, holding the Soul Link: the Pillars on the field and, through them, the officers of every army · Rhoswen Halloway standing over him with tower shield and longsword') },
+    { raw: pillar(1900, 862, 'Lyria Valen', 'Lyria Valen on the second-ring wall with one of Prof. Sonku\'s twelve Voidbane arrows: marked Ankush only for the shot, low on the left, and loosed across the whole outer ring · later marked the fourth Titan for Bramm, and marked the fifth at the King\'s tower and put her second Voidbane arrow into its neck (ten left)') },
+    { raw: solo(1960, 862, 'Kiyu', 'Kiyu Otari, Lyria\'s bodyguard: a pace back and to the left, facing the other way') },
+
+    // ---- the second ring: reserve, the Ironwall, the wounded
+    { k: 'spec', icon: 'shield', x: 1000, y: 1010, w: 160, h: 40, n: 12, cap: 'Capt.', who: 'Bastion-Captain Magnus Ödegaard, the Black Bastions: Rhegar\'s anchor and last reserve, kept on the gate-road all day · sent in the afternoon to lock tower shields across the gate-road behind Ruslan', name: 'Black Bastions', sub: '3,600 · Rhegar\'s last reserve' },
+    { k: 'spec', icon: 'sword', x: 1260, y: 1010, w: 100, h: 24, n: 2, rows: 1, cap: 'Capt.', who: 'Ember-Captain Sadia Siddiqui, the Ember Company: three hundred veterans, sent after the Black Bastions to the gate', name: 'Ember Company', sub: '300' },
+    IW(1, 60, 1040), IW(2, 215, 1040), IW(3, 370, 1040), IW(4, 525, 1040), IW(5, 680, 1040), IW(6, 2060, 1040), IW(7, 2215, 1040),
+    { raw: text(60, 1000, 'THE IRONWALL, ≈25,000 in seven phalanxes: waits in the second ring all day, walks in last and takes the walls and towers of the outer ring', { size: 11, bold: true, anchor: 'start', fill: '#4A4335' }) },
+    { k: 'heal', icon: 'cross', x: 1420, y: 1010, w: 120, h: 22, n: 3, rows: 1, cap: 'Capt.', who: 'Captain Adwoa Mensah, Medical Surge Teams (the Warbreakers): emptied the breach of wounded into the carrier, counting in seconds', name: 'Surge Teams', sub: 'Adwoa Mensah' },
+    { k: 'heal', icon: 'cross', x: 1560, y: 1010, w: 120, h: 22, n: 3, rows: 1, cap: 'Capt.', who: 'Lucía Paredes, Medical Dash Teams (the Ashrunners): bandage at a run, splint at a walk; ran the last stretchers past Ruslan', name: 'Dash Teams', sub: 'Lucía Paredes' },
+    { raw: pillar(1760, 1030, 'Seraphine Mire', 'Seraphine Mire, Pillar of the Heart: with the wounded; afterwards in the cellars of the outer ring, singing and sending her Purgation Wave through the stone (she coughed grey)') },
+    { k: 'mage', icon: 'eye', x: 1860, y: 1010, w: 110, h: 20, n: 2, rows: 1, cap: false, who: 'A Grey Rite Vigil Cell: that night tested the Third and the First company by company; nineteen carried a Void trace and went to Sancthaven on the morning train', name: 'Grey Rite Vigil Cell', sub: 'that night: 19 found' },
+
+    // ---- the third ring
+    { k: 'mage', icon: 'gun', x: 300, y: 1230, w: 110, h: 24, n: 3, rows: 1, cap: false, who: 'The Void Siege Battery, Ironpass\'s three platforms in the third ring: fired three times at the black wall, on the written order of both Zareth Kull (by rail from Lumenfield) and Elysia Nocturne; then three more on Elysia\'s second order, folding the fifth Titan\'s legs before it reached the King\'s tower', name: 'Void Siege Battery', sub: '3 platforms · 6 shots' },
+    { raw: pillar(480, 1242, 'Elysia Nocturne', 'Elysia Nocturne, Pillar of the Veil: signed the Void Siege Battery\'s firing order that morning with a hand that still shook from the hall') },
+    { k: 'sup', icon: 'shield', x: 640, y: 1230, w: 150, h: 24, n: 1, rows: 1, cap: false, who: 'The Stoneward Guardian, asleep in its vault: it wakes once, against a single target, and Rhegar kept it for the worst day Ironpass ever has. Not this one.', name: 'Stoneward Guardian', sub: 'asleep in its vault' },
+    { k: 'sup', icon: 'banner', x: 880, y: 1230, w: 150, h: 24, n: 2, rows: 1, cap: false, who: 'The Last Ring tavern (Ruka Stonebrew went up on the wall when the Ashstride hit) and the Havenfire Stone · Oksana Ashanvil\'s forge, where she made a lamp bracket for the gate', name: 'Last Ring · Havenfire Stone', sub: '' },
+  ],
+  legend: [['own', 'Field armies (3rd, 1st)'], ['wall', 'Ironwall (Kael)'], ['spec', 'special units and loans'], ['gar', 'Ironpass garrison'], ['solo', 'Solo Legend'], ['known', 'Known Name'], ['mage', 'mages'], ['heal', 'healers'], ['cmd', 'command'], ['foe', 'Nullborn']],
+  foot: [
+    'Use Back / Next below the third ring (or the arrow keys) to step through the day. Hover any marker for the name. Snapshot at about noon, when the third Titan came off the first wall; red arrows are the morning\'s moves (the Third through the breach, the First up the barracks road) and Gerd\'s climb to Hrafnkel in the afternoon. The violet line is Gravetide Counter; the dotted gold line is Lyria\'s arrow.',
+    'Card numbers: Third heavy infantry 26,000 (about half in the ring) · Ashbows 5,200 · Recurve Company 500 · Ashstride 500 · Black Bastions 3,600 · Ember Company 600 (300 here) · Oath-Axes 600 (300 here) · Ironwall ≈25,000 (7 × ≈3,570) · Iron Tide 60 at Ironpass · Void Siege Battery 3 platforms at Ironpass. Losses at the count: Third 296, First 243, garrison 41, Iron Tide 2 tanks and 7 crew.',
+    'Dashed Titans with a cross came after noon: Nodar sent two more off the ridge (thin dark paths); the Stoneward stayed asleep. Nullborn numbers are not in the record: at noon they still held half the ring and the first wall; the Branded Host watched from the ridge two miles east (not to scale) and never came down.',
+    'Not on the field: Vespera and the Black Charge (the barracks road was the only road wide enough to ride, and it went to the Ashstride and Bayram; with Ilyana at Starhold), Velkan and the Ninth Sky Corps, Thorin (nothing living in the stone for his roots), Nyx and Aurelia. The Forward Post is not retaken: its rift-gate core was broken two nights before (part one).',
+  ],
+};
+f10.stepsY = 1352;
+f10.steps = [
+  { t: 'Take Back the Outer Ring: the whole day', c: [
+    'Ironpass has three rings of walls. On the Night the Nullborn took the outer ring (the top half of this map). This is the day Starhaven took it back.',
+    'The Third Field Army went straight through the middle, the First Field Army went up the barracks road on the left, and the guns and the King stayed on the second-ring wall.',
+    'Press Next (or the right arrow key) to go through the day in order. Each step lights the units in it and dims the rest.',
+    'Grey and black blocks are the Nullborn (the enemy); red blocks are our field armies. Hover any marker to see who it is.'] },
+  { id: 'gate', t: 'Morning: opening the gate', c: [
+    'To attack, the army first had to get out. Gate-Captain Branna Holloway\'s Gate Guard opened the second-ring gate, with the key Sergeant Ruslan Brightmoor had locked it with on the Night.',
+    'Brek Stonefall, the Warden of Ironpass, held the gate-road just inside. The Wall Guard stood along the whole wall.',
+    'Grand Marshal Rhegar Thorne gave the orders from the gate tower. King Rayden watched from the next tower and did not fight, with Daven, his bodyguard, six paces away.',
+    'Bob Vale, in a room under the King\'s tower, held the Soul Link that joined the Pillars and the officers mind to mind.',
+    'Look at: the middle of the second-ring wall, where the gate-road goes down through it.'] },
+  { id: 'guns', t: 'The guns', c: [
+    'The Nullborn had grown a black wall across the gate-road, 100 yards out (the thick black line). Before anyone could attack, the guns had to open it.',
+    'Elysia Nocturne signed the order to fire the Void Siege Battery (bottom left, in the third ring), and it folded the black wall in on itself in three places.',
+    'The Fort Titan Battery, a giant gun built to kill Titans, fired for the first time from the right of the second-ring wall and cracked the third Titan\'s collar.',
+    'The Ironbolt cannons, the two Wall Sweeper guns and the Bolt Corps fired over the near streets and rooftops.',
+    'Look at: our guns along the second-ring wall, and the black wall just above it.'] },
+  { id: 'breach', t: 'The breach', c: [
+    'The black wall is alive: it began to grow back into the holes. Grigor Sargsyan\'s Breach Engineers ran up behind iron shields, packed powder into the gaps and blew it open.',
+    'In the gap stood the Graveplate Orcs: Void-armoured gate guards pinned to their own shadows, so they stand like posts and cannot be pushed back.',
+    'From the wall, Kunal Mehta read which of their ranks were about to move, and Ha-eun Seo (one of Haldor Rock\'s five champions) cut the shadows that held them.',
+    'Look at: the gap in the black wall in the middle, just above the second-ring gate.'] },
+  { id: 'open', t: 'Open! The Third goes in', c: [
+    'The Third Field Army went through the breach in a moving ring of shields it had drilled for a year: "a wall with doors in it". When Gerd called "Open!", a gap opened, the enemy came in,',
+    'and it shut behind them. When she called "Wall!", the ring closed tight. Spears and 18-foot pikes struck from behind the shields, crossbows and Ashbow archers shot from inside,',
+    'and battlemages worked from inside the ring. Haldor Rock, the Third\'s Field Marshal, fought in the front line beside Gerd.',
+    'On the open drill yard to the right, the Recurve Company (horse archers) rode circles round the Nullborn archers, and Csilla ran along the rooftops cutting down their bowmen.',
+    'Look at: the big red ring in the middle, and the dashed red circle on the right.'] },
+  { id: 'road', t: 'The barracks road', c: [
+    'On the left, the First Field Army went up the barracks road, home to the barracks it had lived in for years and lost on the Night.',
+    'Field Marshal Doran Ashe walked in the front rank. Ifor Bevan\'s heavy infantry went in a "hammer line" (the whole front rank steps and strikes at once), with Thandiwe\'s spearmen behind.',
+    'The Reedwalkers, who fight in water, waded into the flooded hole and cleared the Void Infantry hiding round it.',
+    'Archers and bolt-throwers on the second-ring wall shot the Nullborn archers off the roofs over the road. Sola Dren, on her griffon, flashed signals from above.',
+    'Look at: the wide pale road running from the gate up to the top left, and the blue flooded hole.'] },
+  { id: 'horn', t: 'The horn and the axe', c: [
+    'At the far end of the road the Tuskhorn appeared: hundreds of boar-kin clansmen taken by the Void. They only charge when their chief blows his horn.',
+    'Bramm Calder, a young dwarf sharpshooter on the King\'s tower, shot the horn out of the chief\'s hands from over a thousand yards. The charge came late and in pieces.',
+    'Veth Sunreach swore the axe-oath (fight and never retreat), and his 500 centaurs, the Ashstride, galloped down the road into them, with Bayram\'s cavalry behind in three waves.',
+    'A few Tuskhorn got round to the Third\'s ring on the right. Haldor Rock opened a door for them, and his shield, Doorstone, threw them back out.',
+    'Look at: the top left, where the green and red wedges point up the road at the grey Tuskhorn.'] },
+  { id: 'titan', t: 'Noon: the third Titan', c: [
+    'A Void Titan, forty feet of black bone, came off the first wall into the drill yard. On its neck rode Ankush the Goad, a Vanari who had gone over to the Void.',
+    'Cain Drakhar\'s 60 tanks made a screen across the yard. Kael Varric stood in front of the Third and took the Titan\'s blows on his shield for fifty-one minutes.',
+    'Six Titanbreaker crews pinned one leg with rune-anchors, and Shrinkhal, a Vanari warrior who had walked down from the mountains alone, held the other with his chains.',
+    'Cain shot through the cracked collar, Gulnaz cut the cord between Titan and rider, and Lyria\'s arrow took Ankush. Kael\'s shield fired a violet beam through the neck, and with Thabo\'s shot the head came off.',
+    'Look at: the big grey circle in the drill yard (top right), the violet beam, and Lyria\'s dotted gold arrow line.'] },
+  { id: 'two', t: 'Two more Titans', c: [
+    'On the ridge two miles east, Nodar Kordathi, leader of the Branded Host, raised his hand, and two more Titans with no riders came down toward the walls.',
+    'The 4th came over the wall at the far left, by the old stables. The left Fort Titan barrel cracked its collar, three crews anchored it, Gulnaz cut it, Lyria marked the spot, and Bramm shot it dead.',
+    'The 5th walked through the tank screen (two tanks lost) straight for the King\'s tower. The Void Siege Battery folded its legs, and Elyndra grew roots out of the ditch to bind its hand to the wall.',
+    'Lyria shot it where she had marked it, and Caedran climbed its arm and cut off its head. Daven stood in front of the King, who never drew his sword. On the ridge, Nodar lowered his hand.',
+    'Look at: the two circles with a cross (top left, and at the second-ring wall) and the thin dashed paths from the ridge.'] },
+  { id: 'bolted', t: 'The Bolted Man', c: [
+    'Hrafnkel, once a hobgoblin drillmaster, had his boots bolted to the first wall so he could never step back. All day he shouted his count: "Answer when I call!"',
+    'The Third took the wall section by section until only his was left. In the afternoon Senior Colonel Gerd climbed up and fought him, shield against halberd.',
+    'When he tore his bolts loose and charged, she stepped aside, and he went off the wall. Every shield in the Third struck once, all together: the salute of Ashveil.',
+    'Look at: the top right of the first wall, and the red arrow from the drill yard up to him.'] },
+  { id: 'wounded', t: 'The last of the wounded', c: [
+    'When the 5th Titan fell and everyone was looking at it, the last 200 Tuskhorn came out of the ruins and ran for the gate-road, where the wounded were being carried in.',
+    'Adwoa Mensah\'s surge teams, Lucía Paredes\'s running medics and the armoured carrier were still bringing stretchers through.',
+    'Sergeant Ruslan held the road with his spear until the last stretcher was in, then Branna dropped the gate. Rhegar sent his last reserve, the Black Bastions, and the Tuskhorn broke on them.',
+    'Ruslan died at the gate. His name went on the Havenfire Stone.',
+    'Look at: the gate-road in the middle, and the reserve below it.'] },
+  { id: 'evening', t: 'Evening: the ring is ours', c: [
+    'The Ironwall, Kael\'s 25,000 heavy infantry who had waited in the second ring all day, walked in last and took every wall and tower of the outer ring.',
+    'Every Nullborn left was dead or had fled over the first wall. The Relic Wardens went through the streets breaking the husks, the dead of the Night that the Void had raised.',
+    'At dusk the Third called its count in the drill yard, round the dead Titan. The King came down from the wall and stood in its ranks.',
+    'Losses: the Third 296, the First 243, the garrison 41, the Iron Tide 2 tanks and 7 crew.',
+    'Look at: the seven grey Ironwall blocks in the second ring, now lit.'] },
+];
+tagSteps(f10, [
+  // pre: guns, arrows, lines
+  ['Siege-Captain Seydou', 'guns titan'], ['left barrel', 'two'], ['Void Siege Battery hit', 'guns'],
+  ['M1210 1000', 'gate breach open'], ['M1150 770', 'road'], ['M1700 822', 'guns'], ['M1340 640', 'bolted'],
+  ['M1520 452', 'titan'], ['Gravetide Counter: one beam', 'titan'], ["'the notch'", 'titan'], ['>the notch<', 'titan'], ['M1900 840', 'titan'], ['<ellipse cx="2060"', 'open'],
+  // the enemy
+  ['Branded Host under Nodar', 'two'], ['Nodar Kordathi, the Unchained', 'two'], ['Hrafnkel the Bolted, castellan', 'bolted'],
+  ['Tuskhorn Banner-Hosts: a boar-kin', 'horn'], ['The Tuskhorn chief', 'horn'], ['Void Infantry posted round the flood', 'road'],
+  ['Graveplate Orcs in the breach', 'breach open'], ['>Graveplate<', 'breach open'], ['Nullborn archers on the rubble at the edge', 'open'],
+  ['clan group of four that came round', 'horn'], ['Nullborn on the first wall all day', 'guns bolted'], ['Nullborn holding the streets', 'open evening'],
+  ['Nullborn holding the far barracks', 'horn'], ['barracks roofs over the road', 'road'], ['Husks', 'evening'],
+  ['coming at Ylva', 'titan'], ['Void Infantry holding the east barracks', 'open evening'], ['Nullborn holding the west stair', 'bolted'], ['Graveplate ranks held back', 'breach'],
+  ['THE THIRD VOID TITAN', 'titan'], ['The fourth Titan (no rider)', 'two'], ['The fifth Titan (no rider)', 'two'], ['M2080 128', 'two'], ['Ankush the Goad (Vanari', 'titan'],
+  // the Titan fight
+  ['Iron Tide troop', 'titan two'], ['Iron Tide: 60 tanks', 'titan two'], ['Cain Drakhar, Pillar of the Forge', 'titan'], ['Kael Varric, Pillar of the Wall', 'titan'],
+  ['Captain Ylva Granholm', 'titan'], ['Titanbreaker', 'titan two'], ['Brynja Hollowmere', 'titan two'], ['Selim Aydın', 'titan two'], ['Gulnaz Tursunova', 'titan two'],
+  ['Thabo Molefe', 'titan'], ['Shrinkhal, the Chained', 'titan'],
+  // the Third
+  ['Colonel Kwabena Owusu', 'open titan'], ['"x":1070,"y":490', 'open titan'], ['"x":1440,"y":560', 'open titan'], ['Heavy Infantry ring (Owusu)', 'open titan'],
+  ['Colonel Ruairí', 'open'], ['Heavy Spearmen (Ó Dálaigh)', 'open'], ['Colonel Dariusz Kowalczyk', 'open'], ['Pikemen (Kowalczyk)', 'open'], ['Battle-Captain Mahsa', 'open'], ['<ellipse cx="1275"', 'open'],
+  ['Senior Colonel Gerd', 'breach open bolted evening'], ['Field Marshal Haldor Rock', 'open horn evening'], ['The first door: Sergeant Iker', 'open'],
+  ['Colonel Stojan Radović', 'open'], ['Captain Samira Haddad', 'open'], ['Crossbows (Radović)', 'open'], ['Brek Tane Elite Infantry Guard', 'open'], ['Captain Oyunchimeg', 'open'],
+  ['Ha-eun Seo of', 'breach'], ['Csilla Baranyi', 'open'], ['Kavin Selvaraj', 'open'], ['Grundhammer Forge Team', 'breach'], ['Engineer-Captain Grigor', 'breach'], ['Breach Engineers (Grigor)', 'breach'],
+  ['Crew-chief Duarte', 'titan wounded'], ['carrier (Duarte)', 'titan wounded'],
+  // the First
+  ['Chief Veth Sunreach', 'horn'], ['Colonel Bayram Aksoy', 'horn'], ['Field Marshal Doran Ashe', 'road horn'], ['Colonel Ifor Bevan', 'road'], ['Colonel Thandiwe', 'road'],
+  ['Reed-Captain Laleh', 'road'], ['engineer tank', 'titan'], ['Aerie-Captain Sola Dren', 'road two'],
+  // the walls
+  ['"battery":1', 'guns'], ['Wall Sweeper Battery, first gun', 'guns'], ['Gun-captain Anouk', 'guns'], ['Anouk Verbeek, Wall Sweeper', 'guns'],
+  ['Brunna Coldiron', 'gate wounded'], ['Wall Guard on the third-ring wall', 'wounded'], ['Bolt-Captain Vytautas', 'guns road'], ['Captain Henrik Sjöberg', 'road'],
+  ['Knight-Captain Rado', 'evening'], ['Reader-Captain Kunal', 'breach two'], ['Folarin Adeyemi', 'open'], ['Sergeant Ruslan Brightmoor', 'gate wounded'],
+  ['Brek Stonefall, the Immovable', 'gate wounded'], ['Gate-Captain Branna', 'gate wounded'], ['Grand Marshal Rhegar', 'gate two wounded'],
+  ['The King on the next tower', 'gate titan two evening'], ['Daven Holt, captain', 'gate two'], ['Caedran Morveil:', 'two'], ['Elyndra Valeheart: against', 'two'],
+  ['Bramm Calder on the tower roof', 'horn two'], ['Bob Vale in a room', 'gate'], ['Lyria Valen on the second-ring wall', 'titan two'], ['Kiyu Otari', 'titan two'],
+  // the rings behind
+  ['Bastion-Captain Magnus', 'wounded'], ['Ember-Captain Sadia', 'wounded'], ['Ironwall phalanx', 'evening'], ['THE IRONWALL, ≈25,000', 'evening'],
+  ['Captain Adwoa Mensah', 'titan wounded'], ['Lucía Paredes', 'wounded'], ['Seraphine Mire, Pillar', 'evening'], ['Grey Rite Vigil Cell', 'evening'],
+  ['The Void Siege Battery, Ironpass', 'guns two'], ['Elysia Nocturne, Pillar', 'guns two'], ['The Stoneward Guardian', 'two'], ['The Last Ring tavern', 'horn evening'],
+]);
+
 if (require.main === module) {
   const dir = process.argv[2] || '.';
   const assignments = require('./formation-officers.json');
-  const maps = [f1, f2n, f2, f3, f4, f5, f5b, f6, f7, f8, f9, f9b];
+  const maps = [f1, f2n, f2, f3, f4, f5, f5b, f6, f7, f8, f9, f9b, f10];
   const todo = ['# Unnamed officers on the battle maps', '', 'Generated by `node tools/battlemap.js "unit formation/formations"`. Entries with a named officer or group lead are removed.', ''];
   let openCount = 0;
   for (const m of maps) {
