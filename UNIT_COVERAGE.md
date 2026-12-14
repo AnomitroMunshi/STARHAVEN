@@ -61,11 +61,11 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | The Branded Host | Nullborn heavy, Void-Sworn under Nodar | The Starhold attack (not planned) |
 | The Many-Mouthed | Nullborn monster, held in reserve | The Starhold attack (not planned); only rumours before it |
 | Ozrund Hollowanvil, the Hornwright | Nullborn special, corrupted dwarf, seeds Bloodwall plate | Take Back the Outer Ring (spring 1061) or Take Back the Walls (Ashveil Hold) |
-| Tuskhorn Banner-Hosts | Nullborn half-corrupted boar-kin | Take Back the Outer Ring (spring 1061) |
-| Hrafnkel the Bolted | Nullborn field commander, castellan of the outer ring | Take Back the Outer Ring (boss) |
-| Mother Chittra | Nullborn field commander, tunnels | Take Back the Outer Ring, underground phase |
-| Ankush the Goad | Nullborn field commander, Titan handler (Vanari) | ✅ Walk North (hinted: hooked keeper's marks, the empty seat, a hooked staff seen on the third Titan's neck); Take Back the Outer Ring vs Shrinkhal |
-| Asena the Kennel-Mother | Nullborn field commander, beast-master | Take Back the Outer Ring (night before the assault); later war arcs |
+| ✅ Tuskhorn Banner-Hosts | Nullborn half-corrupted boar-kin | Take Back the Outer Ring (spring 1061) — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Hrafnkel the Bolted | Nullborn field commander, castellan of the outer ring | ✅ Take Back the Outer Ring (killed by Gerd) |
+| ✅ Mother Chittra | Nullborn field commander, tunnels | ✅ Take Back the Outer Ring, underground phase (escaped) |
+| ✅ Ankush the Goad | Nullborn field commander, Titan handler (Vanari) | ✅ Walk North (hinted: hooked keeper's marks, the empty seat, a hooked staff seen on the third Titan's neck); Take Back the Outer Ring vs Shrinkhal — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Asena the Kennel-Mother | Nullborn field commander, beast-master | ✅ Take Back the Outer Ring (night before; escaped); later war arcs |
 | Farrokh the Reckoner | Nullborn field commander, siege master | The final battle (letters before it) |
 | Mabli Softvoice | Nullborn field commander, psy-war, keeps the Many-Mouthed | A voice only at the Starhold attack; the final battle |
 | Jabari Kestrane, the Name-Taker | Nullborn field commander, hero hunters | A ledger chronicle; the final battle |
@@ -75,8 +75,8 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | The Quiet Guest (rumour) | Unconfirmed, Jade Coast | ✅ First proof in The Long Night (the white bowl, the empty box; sealed). Next: a Jade Coast arc |
 | The Struck Name (rumour) | Unconfirmed, Tidewater waters | Not planned (a chart in any sea story) |
 | The Deep Caller (rumour) | Unconfirmed, seas off the Nullborn Empire | The Reefborn alliance story (not planned) |
-| Void Mutts | Nullborn beasts, released in waves at the start of a battle | Take Back the Outer Ring (first use); any later Void war arc (The Elderwood Arrives, the Starhold attack) |
-| Gloom Screechers | Nullborn beasts, scream breaks lanterns | With the Void Mutts; best at night (Take Back the Outer Ring, the Starhold attack) |
+| ✅ Void Mutts | Nullborn beasts, released in waves at the start of a battle | Take Back the Outer Ring (first use); any later Void war arc (The Elderwood Arrives, the Starhold attack) — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Gloom Screechers | Nullborn beasts, scream breaks lanterns | With the Void Mutts; best at night (Take Back the Outer Ring, the Starhold attack) — ✅ used in Take Back the Outer Ring (spring 1061) |
 | **Rival units** | | |
 | Dune Kite Riders | Zharak Emirates flying regiment | A Zharak-front arc with Bahadur's fight (not planned) |
 | **Allied units** | | |
@@ -125,9 +125,9 @@ Every other card made in those days has already appeared (APPEARANCES.md) or is 
 |---|---|---|
 | Aranyak | Vanari Solo Legend, Kneeling Titan, Thunder Steps | ✅ *Walk North* (1060) |
 | Sarang | Vanari Solo Legend, Storm Galleries guide | ✅ *Walk North* (1060) |
-| Shrinkhal | Vanari Solo Legend, the Chained Warrior | Rumour only in *Walk North* (the children's game, Aranyak, Rudra's message); Take Back the Outer Ring (spring 1061), where he holds the third Titan (vault §0f) |
-| Graveplate Orcs | Nullborn, breach defence (ex-orc gate guards) | Cameo in ✅ *Ready Enough* (1060–61) (throw ladders up at the Wall Sweeper trial); Take Back the Outer Ring: they hold the breach |
-| Sumpkin Lamplifters | Nullborn ratfolk, drain wards from culverts | Take Back the Outer Ring, underground phase (the tunnel bells) |
+| ✅ Shrinkhal | Vanari Solo Legend, the Chained Warrior | Rumour only in *Walk North* (the children's game, Aranyak, Rudra's message); Take Back the Outer Ring (spring 1061), where he holds the third Titan (vault §0f) — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Graveplate Orcs | Nullborn, breach defence (ex-orc gate guards) | Cameo in ✅ *Ready Enough* (1060–61) (throw ladders up at the Wall Sweeper trial); Take Back the Outer Ring: they hold the breach — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Sumpkin Lamplifters | Nullborn ratfolk, drain wards from culverts | Take Back the Outer Ring, underground phase (the tunnel bells) — ✅ used in Take Back the Outer Ring (spring 1061) |
 | Northern Slingers | 2nd Field Army, first-strike slingers | The Rout She Walked Out Of (2nd/4th Army) |
 | Southern Slingers | 5th Field Army, Saddlestone | ✅ *Ready Enough* (1060–61) (the Fifth's first drill); Khulan's Raid |
 | Jorgen Skarde · Selim Aydın · Stavros Kallis | Graduated to Known Names | ✅ *Ready Enough* (1060–61) |
@@ -155,7 +155,7 @@ Arcs are [Suggested] unless the vault says so.
 | Dobrava | ✅ The Long Night (the Hollowfang now run under her for ten years) | Black Charge vs Moonfang full-moon race (from the Wedding) |
 | Qalvior Dalverin | ✅ The Long Night (cameo; the lion was sick) | Any later Crimson Court war |
 | Taavi Saar | ✅ The Long Night (the lamp feint north); ✅ The Man in the Captain's Cabin (delving leave, Fogwake) | The Silver Isle War |
-| Dinara Nurlan | Known Names, Null-Hunter captain (Runebreakers) | Any arc with enemy casters: Take Back the Outer Ring (Nullborn casters), the Starhold attack |
+| ✅ Dinara Nurlan | Known Names, Null-Hunter captain (Runebreakers) | Any arc with enemy casters: Take Back the Outer Ring (Nullborn casters), the Starhold attack — ✅ used in Take Back the Outer Ring (spring 1061) |
 
 ## 1e. Sub-unit captains with portraits (added 2026-12-05): ✅ marks the nine used in The Long Night
 
@@ -164,18 +164,18 @@ Arcs are [Suggested] unless the vault says so.
 | Captains | Army (base) | Suggested arc |
 |---|---|---|
 | ✅ Zara Malik, Ailsa MacRae, Nikos Stavrou, Oluwaseun Bello, Tomasi Vainikolo | Tidebreaker Corps (Dawncliff Sea Fortress) | Used in The Long Night (2026-12-05); Zara and Ailsa also in The Man in the Captain's Cabin (delving leave, Zara's Keepsake). Next: the Silver Isle War |
-| ✅ Arkady Volkov, Laleh Sadeghi | Starhaven Command (Starhold) | Used in The Long Night. Next: Take Back the Outer Ring |
-| Magnus Ödegaard (Black Bastions), Sadia Siddiqui (Ember Company) | Starhaven Command (Starhold) | Take Back the Outer Ring |
+| ✅ Arkady Volkov, Laleh Sadeghi | Starhaven Command (Starhold) | Used in The Long Night and Take Back the Outer Ring (spring 1061) |
+| ✅ Magnus Ödegaard (Black Bastions), Sadia Siddiqui (Ember Company) | Starhaven Command (Starhold) | Take Back the Outer Ring — ✅ used in Take Back the Outer Ring (spring 1061) |
 | ✅ Fatou Diallo | Ashen Guard (Sancthaven) | Used in The Long Night. Next: The Elderwood Arrives |
 | ✅ Wen Jie Lau | The Runebreakers (Starhold) | Used in The Long Night. Next: the Velmora thread or a Jade Coast arc |
-| Wiebke Brandl (Rune-Shield Guard) | The Runebreakers (Starhold) | Take Back the Outer Ring |
-| Kwabena Owusu (Heavy Infantry), Ruairí Ó Dálaigh (Heavy Spearmen), Dariusz Kowalczyk (Pikemen), Stojan Radović (Crossbowmen), Samira Haddad (Ashbow Archers), Oyunchimeg (Recurve Company), Mahsa Karimi (Battlemage Company, being raised 1060) | 3rd Field Army (Eastlamp) | Get-ready Part 2 (the rehearsal under Haldor), then Take Back the Outer Ring, the Third's exam |
-| Ifor Bevan (Heavy Infantry), Thandiwe Ngcobo (Heavy Spearmen), Henrik Sjöberg (Heavy Archers), Bayram Aksoy (Assault Cavalry) | First Field Army (Ironpass Forward Post) | Take Back the Outer Ring |
-| Brunna Coldiron (Wall Guard), Seydou Touré (Siege Crew), Vytautas Kazlauskas (Bolt Corps) | Ironpass Citadel | Take Back the Outer Ring |
-| Hrefna Anvilsong (Grundhammer Forge Team), Urzog Blackmaul (Ironhold Guard) | Ironbreaker Mace Corps (Forgehaven) | Take Back the Outer Ring |
-| Grigor Sargsyan (Breach Engineers), Adwoa Mensah (Medical Surge Teams) | The Warbreakers (Starhold) | Take Back the Outer Ring (breaching the ring; surge medics) |
-| Kunal Mehta (Reading Corps), Lucía Paredes (Medical Dash Teams) | The Ashrunners (Starhold) | Take Back the Outer Ring |
-| Elif Demir (Signal Corps), Shaevra Nightsong (Dusk Scouts) | The Dusk Corps (Starhold) | Take Back the Outer Ring (the night work); later the Zharak frontier |
+| ✅ Wiebke Brandl (Rune-Shield Guard) | The Runebreakers (Starhold) | Take Back the Outer Ring — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Kwabena Owusu (Heavy Infantry), Ruairí Ó Dálaigh (Heavy Spearmen), Dariusz Kowalczyk (Pikemen), Stojan Radović (Crossbowmen), Samira Haddad (Ashbow Archers), Oyunchimeg (Recurve Company), Mahsa Karimi (Battlemage Company, being raised 1060) | 3rd Field Army (Eastlamp) | Get-ready Part 2 (the rehearsal under Haldor), then Take Back the Outer Ring, the Third's exam — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Ifor Bevan (Heavy Infantry), Thandiwe Ngcobo (Heavy Spearmen), Henrik Sjöberg (Heavy Archers), Bayram Aksoy (Assault Cavalry) | First Field Army (Ironpass Forward Post) | Take Back the Outer Ring — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Brunna Coldiron (Wall Guard), Seydou Touré (Siege Crew), Vytautas Kazlauskas (Bolt Corps) | Ironpass Citadel | Take Back the Outer Ring — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Hrefna Anvilsong (Grundhammer Forge Team), Urzog Blackmaul (Ironhold Guard) | Ironbreaker Mace Corps (Forgehaven) | Take Back the Outer Ring — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Grigor Sargsyan (Breach Engineers), Adwoa Mensah (Medical Surge Teams) | The Warbreakers (Starhold) | Take Back the Outer Ring (breaching the ring; surge medics) — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Kunal Mehta (Reading Corps), Lucía Paredes (Medical Dash Teams) | The Ashrunners (Starhold) | Take Back the Outer Ring — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Elif Demir (Signal Corps), Shaevra Nightsong (Dusk Scouts) | The Dusk Corps (Starhold) | Take Back the Outer Ring (the night work); later the Zharak frontier — ✅ used in Take Back the Outer Ring (spring 1061) |
 | Chiara Benedetti (Medium Infantry), Joon-ho Park (Halberdiers), Ludmila Horáková (Heavy Crossbowmen), Wahid Noorzai (Light Infantry) | Fourth Field Army (Starhold) | Get-ready Part 2 (companies marching south to the 5th); the Starhold attack |
 | Ulrik Lund (Coldmarch Ironline), Malia Kahale (Medium Infantry), Tiago Carvalho (Light Infantry), Aziz Rahimov (Light Cavalry), Meenakshi Raghunathan (Archers), Ezra Ben-Ami (Slingers) | Second Field Army (The Coldmarch) | Get-ready Part 2 (the winter rehearsal) |
 | Nilufar Saidova (Wings), Rasmus Kask (Depth) | The Dawnlancers (The Coldmarch) | Get-ready Part 2 (the cavalry work, vault §0c2) |
@@ -449,10 +449,12 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 
 **Before the Thaw (late winter 1060–61)** — ✅ written 2026-12-14 (`before-the-thaw`). A solo-training story for the Pillars, so units are few by design. Used: Ninth Sky Corps: Drake Riders (Sorin and his drake, burned in the Silver Arena), the Floor Watch (root-listeners, bells rung for Thorin's First Beast), Ironpass Wall Guard (kills the climber beside Kael), the Third Field Army (300 at the Yard), the Ashen Exorcists (Tomás Rael's cistern drill), the Dawnguard (Daven). Enemies: one Nullborn daily climber; the third Titan's rider (feels Lyria's mark). No new units.
 
+**Take Back the Outer Ring (early spring 1061)** — ✅ written 2026-12-14 (`ring-little-bell` + `answer-when-i-call`). Used: Third Field Army (every colonel; "Open!"/"Wall!"), First Field Army (Doran, Dagny, Ifor, Thandiwe, Henrik, Bayram), Ironpass Wall Guard, Gate Guard, Bolt Corps, Ironbolt Batteries, Fort Titan Battery (first fire), Wall Sweeper Battery, Void Siege Battery, Titanbreaker Crews (first live kill), Iron Tide (60 tanks + Duarte's engineer tank and carrier), Ironwall, Void Hounds, tunnel bells, Null Blades, Dusk Corps, Starshot Rangers, Runebreakers, Warbreakers, Ashrunners, Ironbreaker Mace Corps, Black Bastions, Ember Company, Oath-Axes, Reedwalkers, Ashstride Warband, Skywarden Corps (Sola Dren), Relic Wardens, Bastion Fang Division, Ashen Guard, a Grey Rite Vigil Cell. Enemies: Hrafnkel † (Gerd), Ankush captured (Shrinkhal), Mother Chittra and Asena escaped, Nodar Kordathi seen (graduated), Signal Keepers, a Coordinator grown downward (killed unwoken), Sumpkin Lamplifters, Void Burrowers, Hollow Crawlers, Void Mutts, Gloom Screechers, Graveplate Orcs, Tuskhorn Banner-Hosts, the Branded Host, the third Void Titan †. Rayden watches and does not fight. Not used on purpose: Biret Gaup, Ozrund Hollowanvil, Sootwake.
+
 | New card (Ready Enough) | Kind / where | Arc |
 |---|---|---|
 | Biret Gaup | Wildblood root-warden, Eastlamp Floor Watch | [Suggested] Take Back the Outer Ring, underground phase (the root-listeners hear the real digging); The Elderwood Arrives (Greenveil) |
-| Anouk Verbeek | Wall Sweeper gun-captain, Ironpass | [Suggested] Take Back the Outer Ring (the Wall Sweepers cover the day assault from the second ring) |
-| Dawa Tamang | Void Hound, Ironpass counter-tunnels | [Suggested] Take Back the Outer Ring, underground phase (back from his broken arm; hunts Mother Chittra's tunnels) |
+| ✅ Anouk Verbeek | Wall Sweeper gun-captain, Ironpass | [Suggested] Take Back the Outer Ring (the Wall Sweepers cover the day assault from the second ring) — ✅ used in Take Back the Outer Ring (spring 1061) |
+| ✅ Dawa Tamang | Void Hound, Ironpass counter-tunnels | ✅ Take Back the Outer Ring, underground phase (killed a Void Burrower with Cren Voss) |
 | Tafsut Ameziane | Mage-healer, Dunewatch | [Suggested] The cistern's secret / the Zharak war (1062) out of Dunewatch |
-| Duarte Seabra | Crew-chief, second tank workshop, Forgehaven | [Suggested] Take Back the Outer Ring (the carriers' and engineer tanks' debut in the field); after Cyrus's fall |
+| ✅ Duarte Seabra | Crew-chief, second tank workshop, Forgehaven | [Suggested] Take Back the Outer Ring (the carriers' and engineer tanks' debut in the field); after Cyrus's fall — ✅ used in Take Back the Outer Ring (spring 1061) |

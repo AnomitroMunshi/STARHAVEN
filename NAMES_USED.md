@@ -732,7 +732,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Nkem Saltvane | card: Guild & Citizens, Atlas keeper |
 | Nkiru Gearhart | card: Guild & Citizens, Atlas keeper |
 | Nnamdi Brightseam | card: Allied Nations |
-| Nodar Kordathi | card: Dummy Legends |
+| Nodar Kordathi | card: Known Enemies |
 | Noor Halvaren | card: Guild & Citizens |
 | Not Bodyguard | unit commander |
 | Nothessa Vessalon | card: Dummy Legends |
