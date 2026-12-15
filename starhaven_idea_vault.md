@@ -811,6 +811,34 @@ Severim: only in the Nullborn registry (3 mentions, no chronicles or chapters). 
 
 ---
 
+### §0z. The Elderwood Arrives — who goes and how (user 2026-12-15; checked against the Atlas, Kingdom plan and unit wiki)
+
+**Route (user):** everyone goes by sea on **Ironmere's ships**, except **SKYREACH** and **Zephyros**. Rift gate / rail to **Dawncliff** → Ironmere's **Western Squadron** (Brinholt, on the strait) carries the army across → north along Ironmere's coast to **Saltkeel**, where the **Northern Squadron** takes on water and pilots → across the northern sea by the mapped lane to **the Elderwood's southern shore** (the sealed quarantine forest). About 9 days (Dawncliff–Saltkeel is 5–6 days on Saltkeel's card; Saltkeel–shore ~370 mi). No land route: Velmora, the Void Front and the Unknown Lands lie between; the Elderwood has no gates or railway. Ironmere is a full ally.
+**Air (user):** **SKYREACH** (Cyrus's untested prototype) flies the ocean crossing it was built for, carrying guns and a few people: Cyrus, Cain, its Arsenal crew and **two Iron Talon batteries** with their ammunition. **Aurelia flies Zephyros.** Drakes, griffins and Skyhammer go by ship.
+
+**Going (detachments; home before harvest for the Silver Isle War):**
+- **Rayden** + royal bodyguards **Daven Holt, Caedran, Elyndra, Bramm Calder** (Elyndra's lit Heartseed; the grove might regrow it — later beat).
+- **Cyrus** + SKYREACH, **Cain** (Vrak notation; can turn the fortress).
+- **Aurelia** on Zephyros + **Stormriders** (Sefaya Windhollow's War Griffins) + **Skyhammer** (60, Aurelia's authority).
+- **Velkan** + Ninth Sky **Drake Riders** (Sorin Vael, arm healed), a **Battlemage/Countermage** detachment (Dael Ashe's corps), **Kai's Arcane Artillery Corps** detachment.
+- **Lyria** + **Starshot Rangers** (30) + **Silver Moon Elk Riders** (188, Ithrien Moonvale) — her home, her old quarantine lines; 10 Voidbane arrows left.
+- **Seraphine** + Ashen Guard healers under **Fatou Diallo** + a Mercy Riders troop (cost: 19 Void-trace soldiers at Sancthaven; she coughs grey).
+- **Elysia** (sees the Void; risk: the fortress targets corruption, not allegiance).
+- **Thorin** + Grond, **Rootcaller Shamans** (138), **Forest Golems** (28) — meets **Saoirse**, who joins his Primal Vanguard in 1061 (her card); stage for his First Beast fight.
+- **Eirathra** + **Glacierwalkers** (24) — ice walls; joins the fleet at Dawncliff.
+- **Frosthold Void Company** (300, Ansgar Ruud) — the Void unit; earns its name here.
+- **Spell-Enders** (120, Faelan Quillmoss) + a Silverleaf detachment lent from the Fourth — vs Sera and Saevran.
+- **Exorcist Knights** detachment (Brynhild Voss's) + **Radiant Cavaliers** (Gaspard Levesque) — exorcists vs corrupted elves; Cavaliers hold the landing beach.
+- **Orin Dale** + a Resonance Corps relay team — without relays the Soul Link's range drops 60% (Orin's card); Bob stays home.
+- **The Ironwhirl Squadron** (20 gyrocopters, Torka Ironwhirl) — **lent by Brokk Graniteborn** (decided 2026-12-15: dwarves send arms to allies they respect, and Torka wants to test the frames against a flying fortress); by ship.
+- **Two Iron Talon batteries** lent by the **Second Field Army** (decided 2026-12-15: the Coldmarch is the quietest front that spring; the other armies keep theirs for Ironpass, the Kessrin and the Silver Isle) — carried in SKYREACH.
+
+**Staying:** **Kael** (Ironpass, grey to the elbow, weekly sorties) · **Nyx** (the anti-Crown printer) · **Bob** (anchors the Link from home; Rhoswen) · **Rhegar** (Silver Isle planning; the Lances' trial) · all five field armies (Silver Isle at harvest; the Fifth at Saddlestone) · **Vespera** + Black Charge (no use in deep forest; holds the capital) · Frostspire Winter Guard (Frosthold's north wall) · Lynet and Cyrus's student (arrive after Cyrus falls).
+
+**Thorin's children (decided 2026-12-15):** Yrsa's and Dagny's babies are born in the first weeks of spring 1061, after the retake, a few weeks before the fleet sails. Thorin holds both, then goes. Open the arc's Greenveil scene with it; names still to choose.
+
+**Beasts:** Skullmantle and Gallhorn moved to a Greenveil story (they never leave Greenveil ground). For this arc (added 2026-12-15): **Rimeback** (new, C) leads the fleet through the fog from Saltkeel; the Nullborn **Breakwater Ray** hits the Ironmere fleet near the Void Front's narrow water; **Hollowhart** (new, A field boss) on the seal line at the landing; **Hush Moths** (silent woods); Nullborn **Cinderroot** against the Grove Wardens' wards; **Void Moth Swarms** as the Hush Moths' dark mirror. Added later (user's new beasts): **Coaleye Diver** colonies at Saltkeel (fog pilots listen for them); **Ivymaw** pairs at the landing in the flooded alder fringe; an **Alder Votary** at a ford inland (cross quietly or not at all); **Lichenwisp** only if the story goes north of Highbough.
+
 ## 1. Arc: The Silver Isle War (working title) — set after Year 1059
 
 **Premise [Ano]:** A land/island with a huge silver mine. Starhaven's spymaster finds it. Another (new) kingdom wants it too, got there first, and is killing the natives or enslaving them. Starhaven fights for the silver, makes a deal with the natives, frees them from slavery, and the island comes under Starhaven's protection.

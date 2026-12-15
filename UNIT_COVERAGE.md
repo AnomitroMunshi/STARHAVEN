@@ -108,7 +108,17 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Efua Redbrush | ✅ Debut in The Long Night (posted the Dome Gate watcher for the Crown Shadows); now Guild & Citizens | Her empty-rose favour is still uncalled; any Goldgate adventurer chronicle |
 | Shen Wuyan, the Grave-Wheel | ✅ Debut in The Long Night (Saltpans to Crnovrat); now Mercenaries & Legends | A Jade Coast arc (the Quiet Guest); Mircea's tag is on his wheel |
 | **Bestiary** | | |
-| Skullmantle (S) | Heart of the Greywood | The Elderwood Arrives (spring 1061) |
+| Skullmantle (S) | Heart of the Greywood | A Greenveil story in the deep Greywood: best as a follow-up to The Coiled Tower (two days west of Greenveil, past Moonfall Lake; it kills anyone who cuts living wood, never leaves the deep wood) |
+| Hollowhart (A, field boss) | The Elderwood's sealed southern forest (the old seal line) | The Elderwood Arrives — fight on the landing; the living half answers the Moonhorn horn call; the Elderwood mourns him |
+| Rimeback (C, harmless) | The northern sea, Saltkeel to the Elderwood shore | The Elderwood Arrives — the Northern Squadron's pilots follow it through the fog before the Breakwater Ray attack |
+| Coaleye Diver (E, harmless) | Skerries and tidal flats north of Saltkeel | The Elderwood Arrives — the fleet leaves Saltkeel in fog; pilots steer by the colony's noise and go quiet when the birds do (pairs with Rimeback) |
+| Ivymaw (C) | Flooded alder woods on the Elderwood's southern fringe | The Elderwood Arrives — the landing: pairs ambush the first scouts from fallen trunks above the flooded trails |
+| Alder Votary (B, not hostile) | Old fords beneath the Elderwood canopy | The Elderwood Arrives — the march inland: the army must lower its voices and wait at the ford; someone who doesn't nearly starts a fight |
+| Lichenwisp (D, harmless) | The northern fir hollows of the Elderwood | The Elderwood Arrives — B-roll only if the story goes north of Highbough (elf scouts' joke: look for the ears); otherwise a later Elderwood story |
+| Palespine (B) | Pine tarns above Ironpass | Take Back the Walls (row 14b) — a den on the march road above Ironpass; the Wall Guard clear it, or leave it a way out |
+| Winter Rook (A, field boss) | The old winter trail above the Frostrun | Eleven Weeks (Coldmarch) or a Wyld Frostmere story — his walk to the sealed Rimehold door; it knocks from the uphill side |
+| Mirebulk (C) | Reed fens inland from Saltmere | The Silver Isle War — the muster at Saltmere: one wades onto the supply causeway and sinks it into a ditch |
+| Crownfang (B) | The wooded foothills of the Verdant Crown | No arc planned there yet — a Verdant Crown story (Cassian Silverhorn's foresters, a livestock bounty) |
 | The Crescent Warden (SS) | Windward Reaches, unconfirmed | With Keoni on a Reaches trip (not planned) |
 | Fourfist (A) | Golden Coast pits | Rin's or Nodar's backstory (escaped the night Nodar was freed) |
 | Rimequill (A) | The Frostrun | *The Ice Carts* if the road goes north; else not planned |
@@ -154,7 +164,7 @@ Every other card made in those days has already appeared (APPEARANCES.md) or is 
 | Wulan Santoso | Sunwatch Aerie, Skywarden Corps (5th) | ✅ *Ready Enough* (1060–61) (lights the beacon from the air); Khulan's Raid |
 | Ofa Taufa | Captain, the Low Tide Company | The Silver Isle War (a Southern Continent landing) |
 | Bellthroat (A, bestiary) | Lumenfield frontier watchtowers | Bálint Orvecz's backstory (20 years hunting them) |
-| Gallhorn (C, bestiary) | Greenveil marshes | The Elderwood Arrives (Walk North starts at Frosthold, not Greenveil) |
+| Gallhorn (C, bestiary) | Greenveil marshes | A Greenveil story with flood or a river crossing (shoves travellers off high ground; gives up on dry stone) — e.g. the same Greywood follow-up on the way out, or a Greenveil delving-leave chronicle |
 | Kilnback (B, bestiary) | Old brick kilns outside Forgehaven | Not planned |
 
 ## 1d. Cards from The Short Night (2026-12-04): first used there, next arc

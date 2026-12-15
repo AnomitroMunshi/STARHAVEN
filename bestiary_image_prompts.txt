@@ -1,39 +1,19 @@
 STARHAVEN — BESTIARY IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 6
+Still to generate: 0 (Hollowhart and Rimeback done)
 
 HOW TO USE
 - Size: 1536 x 1024, landscape 3:2.
 - Save each image as JPG into  starhaven_bestiary/  with the exact file name after "Save as". Then run  python tools/optimize_images.py  (makes the small .webp the site uses and moves the original into _originals/).
   The wiki's Compendium > Bestiary tab already points at these files.
 
-=== The Drowned Warden ===
-Save as: starhaven_bestiary/thedrownedwarden.jpg
+=== Hollowhart ===
+Save as: starhaven_bestiary/hollowhart.jpg
 PROMPT:
-Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A faceless man-shape built of barnacles, kelp and rusted chain, wearing the rotten blue coat of an old warden-captain with green brass buttons, standing on the flooded seventh deck of a wrecked prison hulk; it holds a bright, spotless cutlass, the only clean thing in the scene. Cell doors along the deck, a ship's bell and an hourglass on a post, fog and green sea-light coming through the broken hull.
+Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A colossal wild elk stag as tall as a watchtower standing on an old overgrown elven seal line of mossy carved stones in a deep ancient forest. His left side is silver-grey and alive, with a pale shining coat and a great branching antler hung with moss; his right side is dull ash-grey, the right antler grown into twisted grey dead wood with dead twigs, the right eye milky white. Grey rot creeps a short way into the ferns from his right hooves; green life on his left. Magic: faint silver moonlight glows along the living antler, thin grey wisps drift from the dead one. Dawn mist between huge redwood trunks, a broken carved elven marker stone at his feet for scale, no riders, no portals.
 
-=== The Glass Echo ===
-Save as: starhaven_bestiary/theglassecho.jpg
+=== Rimeback ===
+Save as: starhaven_bestiary/rimeback.jpg
 PROMPT:
-Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A clear glass copy of a young human battlemage woman holding a staff, mid-cast, ringing and full of reflected lamplight, striking at nothing in a narrow stone gallery of a magic archive lined with shelves; a tall glass door behind it with a pale staff standing upright on the other side. Floating loose pages and soft blue rune light; thin cracks starting across the glass figure's chest.
-
-=== Dune Mother ===
-Save as: starhaven_bestiary/dunemother.jpg
-PROMPT:
-Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A huge gold-white sand ray as wide as a ship's mainsail gliding low over golden desert dunes inside a brown sandstorm, a row of small dark eyes along the front of her wings, a barbed tail longer than a lance, and a dozen smaller sand rays riding in her wake. Far below, a tiny line of camels for scale.
-
-=== Old Stalker ===
-Save as: starhaven_bestiary/oldstalker.jpg
-PROMPT:
-Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A giant grey heron-like marsh predator twice the height of a man, made of wet grey hide, standing perfectly still in a misty grey-green swamp; reeds grow from mud caked on its back, and its sword-long beak is split into four parts. Dead trees and still water around it, faint grey rot spreading from its feet.
-
-=== Bone Bull ===
-Save as: starhaven_bestiary/bonebull.jpg
-PROMPT:
-Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A massive shaggy blue-grey grazing beast as big as a hay barn, white-shouldered with age, with two enormous scythe-curved tusks dragging furrows in the snow, standing among the white ribcages of giant dead dragons in a frozen valley; a herd of smaller grazers behind him.
-
-=== The Bristle King ===
-Save as: starhaven_bestiary/thebristleking.jpg
-PROMPT:
-Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A huge shaggy hill boar as big as a plough horse with sickle tusks, its mane of bristles crackling with bright blue static light, charging down a rain-lashed green hillside in a thunderstorm at night, a pack of smaller glowing boars behind it, lightning over the hills.
+Painted dark-fantasy bestiary illustration, naturalist field-study feel, dramatic natural light, extremely detailed hide, fur, scale and horn textures, the creature shown whole and in scale with its habitat. Landscape 3:2, 1536x1024. No text, no labels, no watermark, no border. A long, slow, scarred grey whale surfacing in a cold grey-green northern sea, carrying a broad raft of old blue glacier ice on its back, with seabirds nesting in the ice. Thick fog over the water; far behind it, the dim shapes of three wooden sailing warships with grey sails following in a line, a pilot boat with a lantern at the front for scale. Magic: the ice on its back glows a soft pale blue from inside, lighting the fog around it. Calm, quiet, wondrous mood, no monsters attacking, no portals.
