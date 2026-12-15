@@ -77,6 +77,21 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | The Deep Caller (rumour) | Unconfirmed, seas off the Nullborn Empire | The Reefborn alliance story (not planned) |
 | ✅ Void Mutts | Nullborn beasts, released in waves at the start of a battle | Take Back the Outer Ring (first use); any later Void war arc (The Elderwood Arrives, the Starhold attack) — ✅ used in Take Back the Outer Ring (spring 1061) |
 | ✅ Gloom Screechers | Nullborn beasts, scream breaks lanterns | With the Void Mutts; best at night (Take Back the Outer Ring, the Starhold attack) — ✅ used in Take Back the Outer Ring (spring 1061) |
+| Redwake Rangers (480, Orvena Riptally) | Nullborn war longbows, ward-breaking lantern volleys | A field battle against warded lines: The Elderwood Arrives (vs Grove Wardens' wards) or Take Back the Walls |
+| Gloamlock Rangers (240, Delcor Crookfeather) | Nullborn armoured crossbows, hunt officers | Take Back the Walls (the Ashveil road) |
+| Blackcrest Rangers (360, Orvena Riptally) | Nullborn coastal rangers, seen before a Drowned Host landing | A coastal or harbour arc (Silver Isle War sea approaches, Dawncliff) |
+| Barkveil Rangers (300, Lyeska Rootmask; Thezriv Splitgrin's patrol) | Nullborn woodland rangers, root-listening | The Elderwood Arrives (forest scouts); a rematch with Biret Gaup's Floor Watch |
+| Ravine Fang Riders (160, Sarla Cliffscar on Cinderjaw) | Nullborn saber-cat cavalry, climb ravines | Take Back the Walls (the mountain road to Ashveil) or the Elderwood's broken ground |
+| Riftstake Guard (90, under Saevran) | Nullborn engineers who pin short Void passages | The Elderwood Arrives (rangers appear behind the line); images must not show a portal |
+| Durnvek the Gate-Maul; Mirvek Ramshield (Crooked Ram Company) | Nullborn assault-reserve commander (dwarf); mercenaries who hold his breaches | Take Back the Walls (the breach at Ashveil) |
+| Saevran the Red Oracle | Nullborn reserve Void mages under Sera Nullborn | The Elderwood Arrives (beside Sera) |
+| Pallax the Ivory Prefect; Grubnak Chainjaw; Hemmet Seamhood | Nullborn reserve infantry colonel; breach officer (ogre); execution detail | Take Back the Walls or the Starhold attack |
+| Urghast Ash-Rein | Nullborn colonel, reserve wing of the Void-Plate Heavy Cavalry | Answer to The Door Opens Once's hook ("somebody up there has started keeping horses"): Take Back the Walls, vs the Eastward Lances |
+| Delcor Crookfeather; Iolveth the Night Adjutant | Nullborn crossbow officer; dispatch-watch officer who hunts couriers | Take Back the Walls; Iolveth fits any courier or Resonance Corps story |
+| Hadrisk the Hollow Lector | Nullborn corruption-priest officer, reads the names of the missing | The Elderwood Arrives (the Elderwood's missing) |
+| Krazheth Cairneater; Ithvess Lantern-Eye | Nullborn named warriors: orc wight of the road cairns; cyclops stalker of the dead woods | Krazheth: the Ashveil road; Ithvess: The Elderwood Arrives |
+| Vezhira Palestripe | Nullborn Void-marked duelist (holds one blow, fails on a quick second) | A one-on-one duel: The Elderwood Arrives (vs a Thornblade Dancer) or any war arc |
+| Aderik Flintgilt (Gilt Ash Company); Neshad of the Shroud Road | Nullborn-hired mercenary captains: gate-openers; pay-cart escorts | Aderik: a town-gate betrayal (ties to the papers checks); Neshad: a border-ruins raid on a pay cart |
 | **Rival units** | | |
 | Dune Kite Riders | Zharak Emirates flying regiment | A Zharak-front arc with Bahadur's fight (not planned) |
 | **Allied units** | | |

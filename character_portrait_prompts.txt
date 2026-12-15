@@ -46,7 +46,7 @@ NULLBORN REPLACEMENTS
 Start each of the first eleven portraits with this shared direction, then append its character brief.
 Use case: stylized-concept. Create a NEW standalone full-length vertical character portrait for STARHAVEN's Nullborn replacement roster. Grounded cinematic dark fantasy horror, photoreal medieval materials, tactile weathered stone, slate ash haze, damaged blackened iron, distressed textiles, readable silhouette against a softly lit ruin, controlled shadows. The Void is explicitly deep crimson red, visible in a few fine cracks, veins or supernatural highlights, and nowhere purple, green or blue. Terrifying through anatomy, presence and corruption. No modern elements, logos, text, signatures, labels, borders, explicit gore, or split panels. Maintain a distinctive silhouette and practical layered costume.
 
-Vorram Chainjaw
+Grubnak Chainjaw
 Save as: nullborn-chain-jailer.png
 Character brief: A colossal bare-chested ogre breacher with a riveted leather blind hood, bent iron jaw cage, two heavy chains hanging from the muzzle to shoulder harness, industrial bracers and a thick leather siege apron. Bare torso appears like ash-cracked stone with buried crimson light. Thunderous step through a shattered gate, unobstructed body and boots.
 
@@ -54,11 +54,11 @@ Delcor Crookfeather
 Save as: nullborn-bolt-huntsman.png
 Character brief: A sinister, gaunt human huntsman officer in a weathered long coat and crooked wide-brimmed cavalier hat with one rust-red feather, holding an ornate heavy medieval crossbow upright; quiver at hip, shuttered lanterns in a wet alley. His face is hollow and eerily alert, a thin crimson seam lighting one hidden eye.
 
-Maevran the Hollow Lector
+Hadrisk the Hollow Lector
 Save as: nullborn-hollow-lector.png
 Character brief: A sunken-faced human liturgy officer in ash-white sewn hood and stained monastic robes, holding open a heavy prayer book with crimson Void threads lifting off its pages. Black calligraphy-like stitching on cloth, teeth concealed, unsettling calm, dead bell chapel, full-height robe visible.
 
-Orravel the Ivory Prefect
+Pallax the Ivory Prefect
 Save as: nullborn-ivory-prefect.png
 Character brief: A deathly pale bald colonel with a long ivory face, dark hollows and sealed scar-like lips, cloaked in close black cowl with restrained antique bronze embroidery and an armored mantle. Crimson light veins at the throat. A few distant ranks in a misty drill yard. Tall still posture.
 
@@ -78,7 +78,7 @@ Durnvek the Gate-Maul
 Save as: nullborn-gate-maul.png
 Character brief: A squat, massively built dwarven siege commander with a basalt bald head, heavy braided charcoal beard with iron rings, pitted black armor and a monumental square-headed spiked maul balanced over the shoulders across his back, framed in a ruined fortress gate. Dark crimson Void flickers in the maul and between armor plates.
 
-Torvash Seamhood
+Hemmet Seamhood
 Save as: nullborn-seam-axe.png
 Character brief: A tall muscular executioner sub-officer with a pointed stitched black hood, paired pinprick crimson eyes, single spiked shoulder guard, dark red tabard and a large crescent axe held low, blade fully in frame. Shallow corruption lines lace his exposed arms. Abandoned stone execution yard. Distinct lean upright shape.
 
@@ -86,7 +86,7 @@ Saevran the Red Oracle
 Save as: nullborn-red-oracle.png
 Character brief: An elderly white-haired human mage commander in long black robes with tarnished bronze eclipse embroidery, holding a twisted black staff with a caged dark crimson orb containing ambiguous ghostlike shapes. Restrained red gaze and cracked fingertips. Ruined observatory, full staff and hem within frame.
 
-Vaelreth the Night Adjutant
+Iolveth the Night Adjutant
 Save as: nullborn-night-adjutant.png
 Character brief: A tall obsidian-skinned pointed-eared elven officer with very long straight silver-white hair, facing mostly sideways, sleek black segmented cuirass like overlapping knives, restrained oxblood hanging cloth, minute blood-red iris, unsettling poise and no smile. Faint crimson vein at temple, cold ruined vault.
 
