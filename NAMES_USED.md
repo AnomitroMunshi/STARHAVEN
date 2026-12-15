@@ -1355,6 +1355,7 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Kjell Grue †, Hodan Elmi † | Ironpass Wall Guard dwarf (104) who died covering Anouk Verbeek at the first Wall Sweeper trial; Sandwake Rider killed by the Dune Mother's young at Dunewatch (Ready Enough, 1060) |
 | The second workshop, the false bell, the rope town | Forgehaven's second tank shed (Duarte Seabra); the tunnel bell rung from below to lure crews; Olla Marsh's full-size rope-and-lath model of the outer ring at Eastlamp (Ready Enough) |
 | Daniyar Zhakupov, Inti Choque, Phan Quoc Thanh; the Eastward Lances; the door charge | Colonel and the two Lance-Captains of the Third's new heavy cavalry (unit card, raised from 1061); its drill of riding out through the Third's "Open!" door |
+| Babajide Ogunleye, Mette Holmgaard, Radka Dvořák, Tahmina Akter, Oisín Breslin, Dawit Bekele, Nkechi Umeh, Olusegun Bamidele, Rimas Jankauskas, Mirza Hadžić, Pavla Novotná, Jónas Ragnarsson, Ezio Bianchi, Anahera Wihongi, Sigrún Hallsdóttir, Matías Quintana, Asel Dzhumabaeva, Defne Kaplan, Paavo Kinnunen, Thuy Nguyen, Chidera Ekwueme | Rank-and-file on the Compendium Honour Roll, winter 1060–61 (Wall Guard, Coldmarch Ironline, Breach Engineers, Skywardens, Third Ring stores clerk and tunnel bells, Third surgeons and Heavy Infantry, Ashen Guard healers, Doran's Cavalry Guard, First Heavy Spearmen, Titanbreaker line team, Forgehaven siege train, Mercy Riders, Recurve Company, Sandwake Riders) |
 
 ## Formation officers
 
