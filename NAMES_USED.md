@@ -1637,3 +1637,9 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Nahla Veyd | Requiem Wardens Commander · Grand Reserve |
 | Petr Ashforge | Iron Tide Senior Group Captain · Grand Reserve |
 | Tazira Windmere | Skyhammer Flight Leader · Grand Reserve |
+| Çınar Blackroot, Kōwhai Blackroot | The Seal Breaks — Thorin's children (Yrsa's son, Dagny's daughter), born early spring 1061 |
+| Mbali Mkhize | The Seal Breaks — Commodore, Ironmere Western Squadron |
+| Peadar Mulcahy | The Seal Breaks — oldest fog pilot of Saltkeel |
+| Aoife Mulcahy | The Seal Breaks — Peadar's granddaughter, 9, rang the fog bell twice |
+| Ewelina Wolska | The Seal Breaks — Mercy Rider, leg opened by the Breakwater Ray (lives) |
+| Tarnbeck Maid, Greymarch, Salt Rose, Redvein | The Seal Breaks — Ironmere ships (Tarnbeck Maid sunk) |
