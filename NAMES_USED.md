@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-1233 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+1234 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -448,6 +448,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Idris Calloway | card: Guild & Citizens, Atlas keeper |
 | Ifor Bevan | card: Commander |
 | Ihsan al-Qadiri | card: Officer |
+| Ikaika | card: Known Names |
 | Iker Etxeberria | card: Known Names |
 | Ilario Vantelle | card: Early Years |
 | Ildikó Sárközi | card: Officer |
@@ -1647,3 +1648,7 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Nayra † | The Silent Woods — old border warden of the southern Elderwood who taught Lyria to string a bow; taken by the Void as one of the Inverted, freed by Constance's rite and died (1061) |
 | The northern seal, the second line, the oak-leaf brooch | The Silent Woods — the inner seal line north of the sealed south; the elves' line on the ridge beyond it; the white-wood brooch the southern border patrols gave new wardens (Lyria now carries Nayra's) |
 | Ketevan Deepbark | Shield-Captain of the Woodborn Guardians (Thorin's Primal Vanguard; on the unit card); The Seal Breaks / The Silent Woods — holds the night-camp ring and the shield line on the slope (1061) |
+| Paora † | The Silent Woods / The Green Ring — Storm Elf Stormrider, Sefaya Windhollow's left-wing rider for forty years, killed by the Nullborn wyverns (1061); his old griffin hen later knelt to Sefaya |
+| Anwë Silverfern | The Green Ring — one of the Elderwood's missing, the first name Hadrisk read at dusk ("the beech hollows, below the third falls") |
+| The Green Ring, the grove, the root, the keepers | The Green Ring — the hidden grove in the Elderwood's sealed south (sealed by the Elder-Queen; no Atlas pin), the pale root at its heart, and the seven remnant keepers grown into the white trees |
+| The Shears | The Green Ring — the name the Frosthold Void Company chose for itself at the grove (1061) |
