@@ -707,8 +707,15 @@
     }
 
     .full-body-portrait .card-img img,
-    .full-body-portrait .modal-img-wrapper img {
+    .full-body-portrait .modal-img-wrapper img,
+    .landscape-image .card-img img,
+    .landscape-image .modal-img-wrapper img {
       object-fit: contain;
+    }
+
+    .unit-card:target {
+      scroll-margin-top: 120px;
+      outline: 1px solid var(--gold);
     }
 
     .card-img .placeholder {
@@ -978,7 +985,8 @@
       font-size: 9px;
     }
 
-    .video-link {
+    .video-link,
+    .chronicle-link {
       font-family: "JetBrains Mono", monospace;
       font-size: 10px;
       color: var(--gold);
@@ -989,7 +997,8 @@
       cursor: pointer;
     }
 
-    .video-link:hover {
+    .video-link:hover,
+    .chronicle-link:hover {
       text-decoration: underline;
     }
 
@@ -8619,7 +8628,7 @@
                 "name": "Elderwood Longbows",
                 "branch": "Ranged",
                 "className": "Sentinel Archers",
-                "subtitle": "· Story debut pending",
+                "subtitle": "",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Light",
                 "armorClass": "armor-badge a-l",
@@ -12145,7 +12154,7 @@
                 "name": "Moonhorn Riders",
                 "branch": "Beast Cavalry",
                 "className": "Elk Cavalry",
-                "subtitle": "· Story debut pending",
+                "subtitle": "",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Light",
                 "armorClass": "armor-badge a-l",
@@ -12215,7 +12224,7 @@
                 "name": "Moonhorn Bowriders",
                 "branch": "Beast Cavalry",
                 "className": "Silver Moon Elk Mounted Archers",
-                "subtitle": "· Moon Elf · Moonhorn Riders company · Story debut pending",
+                "subtitle": "· Moon Elf · Moonhorn Riders company",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Light",
                 "armorClass": "armor-badge a-l",
@@ -12779,7 +12788,7 @@
                 "name": "Highbough Watch",
                 "branch": "Flying",
                 "className": "Great-Eagle Reconnaissance",
-                "subtitle": "· Wood Elf · Story debut pending",
+                "subtitle": "· Wood Elf",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Light",
                 "armorClass": "armor-badge a-l",
@@ -13651,7 +13660,7 @@
                 "name": "Grove Wardens",
                 "branch": "Magic",
                 "className": "Druids",
-                "subtitle": "· Story debut pending",
+                "subtitle": "",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "None",
                 "armorClass": "armor-badge a-na",
@@ -13721,7 +13730,7 @@
                 "name": "Whitebough Circle",
                 "branch": "Magic",
                 "className": "High Elf Archmage Circle",
-                "subtitle": "· Five High Mages · Story debut pending",
+                "subtitle": "· Five High Mages",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Arcane",
                 "armorClass": "armor-badge a-arc",
@@ -17965,6 +17974,95 @@
             ]
           },
           {
+            "label": "Ironmere Kingdom (Allied) · Western Squadron",
+            "cards": [
+              {
+                "id": "ironmere-tarnbeck-maid",
+                "data-br": "Naval",
+                "data-src": "ally",
+                "name": "Tarnbeck Maid",
+                "branch": "Naval",
+                "className": "Troop and horse transport",
+                "subtitle": "· Sunk · Spring 1061",
+                "srcPill": "🤝 Allied",
+                "location": "Brinholt",
+                "army": "Ironmere Kingdom — Western Squadron",
+                "total": "1 ship",
+                "image": "unitImages/ironmere-tarnbeck-maid.webp",
+                "imageAlt": "The Tarnbeck Maid at sea",
+                "landscapeImage": true,
+                "chronicle": {
+                  "id": "the-seal-breaks",
+                  "title": "The Seal Breaks"
+                },
+                "notes": "The Tarnbeck Maid carried Mercy Riders and their horses from Dawncliff. In the narrow water, the Breakwater Ray struck under her bow and broke her amidships. Longboats brought survivors back to the fleet. The illustration shows her before the attack."
+              },
+              {
+                "id": "ironmere-greymarch",
+                "data-br": "Naval",
+                "data-src": "ally",
+                "name": "Greymarch",
+                "branch": "Naval",
+                "className": "Expedition transport",
+                "subtitle": "· Reached Saltkeel",
+                "srcPill": "🤝 Allied",
+                "location": "Brinholt",
+                "army": "Ironmere Kingdom — Western Squadron",
+                "total": "1 ship",
+                "image": "unitImages/ironmere-greymarch.webp",
+                "imageAlt": "The Greymarch at sea",
+                "landscapeImage": true,
+                "chronicle": {
+                  "id": "the-seal-breaks",
+                  "title": "The Seal Breaks"
+                },
+                "notes": "Velkan Drake, Mercy Riders and the dire bear Grond sailed aboard the Greymarch. Velkan cast a ring of fire from her quarterdeck to shield the boats rescuing the Tarnbeck Maid’s crew. The Greymarch lost her steersman and reached Saltkeel under a jury rudder."
+              },
+              {
+                "id": "ironmere-salt-rose",
+                "data-br": "Naval",
+                "data-src": "ally",
+                "name": "Salt Rose",
+                "branch": "Naval",
+                "className": "Expedition ship",
+                "subtitle": "",
+                "srcPill": "🤝 Allied",
+                "location": "Brinholt",
+                "army": "Ironmere Kingdom — Western Squadron",
+                "total": "1 ship",
+                "image": "unitImages/ironmere-salt-rose.webp",
+                "imageAlt": "The Salt Rose at sea",
+                "landscapeImage": true,
+                "chronicle": {
+                  "id": "the-seal-breaks",
+                  "title": "The Seal Breaks"
+                },
+                "notes": "Torak sailed aboard the Salt Rose, the only ship in the fleet without horses or elk. The Breakwater Ray surfaced between the Salt Rose and the Greymarch and later fell into the sea between the Salt Rose and the Redvein."
+              },
+              {
+                "id": "ironmere-redvein",
+                "data-br": "Naval",
+                "data-src": "ally",
+                "name": "Redvein",
+                "branch": "Naval",
+                "className": "Squadron command ship",
+                "subtitle": "· Commodore Mbali Mkhize",
+                "srcPill": "🤝 Allied",
+                "location": "Brinholt",
+                "army": "Ironmere Kingdom — Western Squadron",
+                "total": "1 ship",
+                "image": "unitImages/ironmere-redvein.webp",
+                "imageAlt": "The Redvein at sea",
+                "landscapeImage": true,
+                "chronicle": {
+                  "id": "the-seal-breaks",
+                  "title": "The Seal Breaks"
+                },
+                "notes": "Commodore Mbali Mkhize commanded the Western Squadron from the Redvein’s quarterdeck. Dael Ashe’s battlemages raised wards from her deck, and Lyria Valen watched for the Breakwater Ray from her mainmast. Rayden Cale and Ansgar Ruud were also aboard."
+              }
+            ]
+          },
+          {
             "label": "Golden Coast Federation (Allied)",
             "cards": [
               {
@@ -19685,7 +19783,8 @@
       const searchText = [card.name, card.className, card.subtitle, card.army, card.location, card['data-br'], card.branch, card.notes || '', (card.armor || []).map(a => a.name).join(' ')].join(' ').toLowerCase();
       const isSoloTier = /^(Solo Legend|Known Name)\b/.test(card.className || '');
       const kingdoms = cardKingdoms(card).join("|");
-      return `      <div class="unit-card${card.fullBodyPortrait ? ' full-body-portrait' : ''}" data-br="${escapeHtml(card['data-br'])}" data-src="${escapeHtml(card['data-src'])}" data-kingdoms="${escapeHtml(kingdoms)}" data-tier="${isSoloTier ? 'solo' : 'unit'}" data-search="${escapeHtml(searchText)}" id="${escapeHtml(card.id)}" style="border-left:3px solid ${borderColor}">
+      const imageClass = card.landscapeImage ? ' landscape-image' : card.fullBodyPortrait ? ' full-body-portrait' : '';
+      return `      <div class="unit-card${imageClass}" data-br="${escapeHtml(card['data-br'])}" data-src="${escapeHtml(card['data-src'])}" data-kingdoms="${escapeHtml(kingdoms)}" data-tier="${isSoloTier ? 'solo' : 'unit'}" data-search="${escapeHtml(searchText)}" id="${escapeHtml(card.id)}" style="border-left:3px solid ${borderColor}">
        <div class="card-img">
         ${image}${placeholder}
        </div>
@@ -19708,6 +19807,7 @@
          <a class="loc-tag" href="starhaven-unit-map.html#u=${encodeURIComponent(card.id)}" onclick="event.stopPropagation()" title="Show on the unit map" style="text-decoration:none">${escapeHtml(card.location || '')}</a>
          <span class="army-tag">${escapeHtml(card.army || '')}</span>
          ${card.total && card.total !== 'unknown' ? `<span class="total-tag">${escapeHtml(card.total)}</span>` : ''}
+         ${card.chronicle ? `<a class="chronicle-link" href="starhaven_wiki.html#chronicle=${encodeURIComponent(card.chronicle.id)}" onclick="event.stopPropagation()">${escapeHtml(card.chronicle.title)}</a>` : ''}
          ${VIDEO_UNITS.has(card.id) ? `<a class="video-link" href="unitVideos/${escapeHtml(card.id)}.mp4" onclick="event.preventDefault();event.stopPropagation();window.handleVideoLinkClick(this)">Watch Video</a>` : ''}
         </div>
        </div>
@@ -20189,6 +20289,15 @@
     }, { threshold: 0.3, rootMargin: "-120px 0px -50% 0px" });
     sections.forEach(s => obs.observe(s));
   </script>
+<script>
+// links from the main wiki's search land on one card: scroll to it and flash it
+function goHashUnit() {
+  const h = decodeURIComponent(location.hash.slice(1)); if (!h) return;
+  const el = document.getElementById(h); if (!el) return;
+  el.scrollIntoView({ block: 'center', behavior: 'instant' }); el.style.outline = '2px solid #d4a832'; setTimeout(() => el.style.outline = '', 2500);
+}
+window.addEventListener('load', goHashUnit); window.addEventListener('hashchange', goHashUnit);
+</script>
 </body>
 
 </html>

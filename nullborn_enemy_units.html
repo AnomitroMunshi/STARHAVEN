@@ -1459,5 +1459,14 @@ document.getElementById('mcls').addEventListener('click',function(e){e.stopPropa
 document.getElementById('overlay').addEventListener('click',function(e){if(e.target===this)this.classList.remove('open');});
 document.getElementById('mbox').addEventListener('click',function(e){e.stopPropagation();});
 </script>
+<script>
+// links from the main wiki's search land on one card: scroll to it and flash it
+function goHashUnit() {
+  const h = decodeURIComponent(location.hash.slice(1)); if (!h) return;
+  const el = h.startsWith('u=') && [...document.querySelectorAll('.card-name')].find(n => n.textContent.trim() === h.slice(2))?.closest('.card'); if (!el) return;
+  el.scrollIntoView({ block: 'center', behavior: 'instant' }); el.style.outline = '2px solid #d4a832'; setTimeout(() => el.style.outline = '', 2500);
+}
+window.addEventListener('load', goHashUnit); window.addEventListener('hashchange', goHashUnit);
+</script>
 </body>
 </html>

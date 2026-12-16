@@ -225,6 +225,7 @@ a.lore-card:hover{transform:translateY(-2px)}
 .atlas-pick{outline:2px solid var(--gold,#C8961A);box-shadow:0 0 0 6px rgba(200,150,26,.18);transition:box-shadow .3s}
 .chron-archive{margin-top:1.6em!important;padding-top:10px;border-top:1px solid var(--border2,#333);font-family:'Courier New',monospace;font-size:11px!important;letter-spacing:.06em;color:var(--text3,#888)!important;text-indent:0!important;line-height:1.7!important;text-transform:uppercase}
 .lore-link:hover{color:var(--text)}
+a.lore-link{text-decoration:none}
 #lore-peek{position:fixed;z-index:9999;width:260px;height:164px;object-fit:cover;border-radius:8px;border:1px solid var(--gold2,#C8961A);box-shadow:0 6px 24px rgba(0,0,0,.5);pointer-events:none;display:none}
 #lore-peek.tall{width:150px;height:225px;object-position:top}
 .lore-char-tag{font-family:'JetBrains Mono',monospace;font-size:8px;padding:2px 7px;border-radius:10px;background:var(--bg3);border:1px solid var(--border3);color:var(--text3);cursor:pointer;transition:all .12s;text-transform:uppercase}
@@ -995,6 +996,7 @@ a.ht-name:hover{text-decoration:underline}
 <button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
 <script src="starhaven-animal-units.js"></script>
+<script src="search-index-data.js"></script>
 <script>
 // ════════════════════════════════════════════════════════
 //  ███████╗████████╗ █████╗ ██████╗ ██╗  ██╗ █████╗ ██╗   ██╗███████╗███╗   ██╗
@@ -38086,7 +38088,7 @@ Filed Year 1061.
     subtitle: "Spring 1061 · Greenveil, Starhold, Dawncliff, the narrow water and Saltkeel, to the Elderwood's southern shore · The Elderwood Arrives, part one",
     type: 'war',
     year: "Year 1061", tlOrder: 1.4,
-    tags: ["Thorin Blackroot","Yrsa Blackroot","Dagny Blackroot","Vaela Brightleaf","Elderwood Sovereignty","Highbough Watch","Whitebough Circle","Rayden Cale","Daven Holt","Caedran Morveil","Elyndra Valeheart","Bramm Calder","Rhegar Thorne","Elysia Nocturne","Velkan Drake","Cain Drakhar","Cyrus Vexley","Lyria Valen","Seraphine Mire","Aurelia Vex","Zephyros","Bob Vale","Kael Varric","Nyx Ravel","Vespera Drakewynn","Senna Ash","Prof. Sonku","Torak","Frosthold Void Company","Brand Order","Zareth Kull","Ansgar Ruud","Fatou Diallo","Combat Healers","Mercy Riders","Silver Moon Elk Riders","Ithrien Moonvale","Starshot Rangers","Ninth Sky Corps: Drake Riders","Sorin Vael","Ninth Sky Battlemages / Countermages","Dael Ashe","Arcane Artillery Corps","The Spell-Enders","Faelan Quillmoss","Holy Knights — Exorcist Knights","Constance Whitlock","Radiant Cavaliers","Gaspard Levesque","Stormriders","Sefaya Windhollow","Skyhammer","Rootcaller Shamans","Forest Golems","Grond","Orin Dael","Iron Talon Batteries","The Ironwhirl Squadron","Torka Ironwhirl","Brokk Graniteborn","Project SKYREACH","King Aldric Vorn","Mira Vorn","Roland Ashguard","Caspian Wavecrest","Breakwater Ray","Rimeback","Coaleye Diver","Hollowhart","Saltkeel","Dawncliff Sea Fortress","The Void Front","Keth'Maur the Flayed"],
+    tags: ["Thorin Blackroot","Yrsa Blackroot","Dagny Blackroot","Vaela Brightleaf","Elderwood Sovereignty","Highbough Watch","Whitebough Circle","Rayden Cale","Daven Holt","Caedran Morveil","Elyndra Valeheart","Bramm Calder","Rhegar Thorne","Elysia Nocturne","Velkan Drake","Cain Drakhar","Cyrus Vexley","Lyria Valen","Seraphine Mire","Aurelia Vex","Zephyros","Bob Vale","Kael Varric","Nyx Ravel","Vespera Drakewynn","Senna Ash","Prof. Sonku","Torak","Frosthold Void Company","Brand Order","Zareth Kull","Ansgar Ruud","Fatou Diallo","Combat Healers","Mercy Riders","Silver Moon Elk Riders","Ithrien Moonvale","Starshot Rangers","Ninth Sky Corps: Drake Riders","Sorin Vael","Ninth Sky Battlemages / Countermages","Dael Ashe","Arcane Artillery Corps","The Spell-Enders","Faelan Quillmoss","Holy Knights — Exorcist Knights","Constance Whitlock","Radiant Cavaliers","Gaspard Levesque","Stormriders","Sefaya Windhollow","Skyhammer","Rootcaller Shamans","Forest Golems","Grond","Orin Dael","Iron Talon Batteries","The Ironwhirl Squadron","Torka Ironwhirl","Brokk Graniteborn","Project SKYREACH","King Aldric Vorn","Mira Vorn","Roland Ashguard","Caspian Wavecrest","Breakwater Ray","Rimeback","Coaleye Diver","Hollowhart","Saltkeel","Dawncliff Sea Fortress","The Void Front","Keth'Maur the Flayed","Iskar Valanthe","Pyrewing","Kiyu Otari","Sylvaine Duskroot","Orsik"],
     excerpt: "A year after the Elderwood joined the alliance, its sealed southern forest breaks open and the Elder-Queen sends two words: Come now. Starhaven sends 2,400 of what the elves do not have, by Ironmere ships and on the first SKYREACH ever flown in public. A Nullborn sea beast in the narrow water, a feast and a shield-match at Saltkeel, a little girl at the fog bell, and, waiting on the seal line, the herd-father of every elk in the fleet, half of him gone grey.",
     body: `I. TWO IN THE CRADLE, ONE IN THE GROUND
 
@@ -38192,7 +38194,7 @@ They took this:
 
 The King, with his bodyguards: Daven Holt and twelve of the Dawnguard, Caedran Morveil, Elyndra Valeheart and the marksman Bramm Calder.
 
-Seraphine Mire, because nothing in the world makes the Void let go the way she does, with a hundred and twenty Combat Healers of the Ashen Guard under Healer-Captain Fatou Diallo and a hundred Mercy Riders. Every war takes healers. This one would take the best.
+Seraphine Mire, with Orsik one stride behind her, because nothing in the world makes the Void let go the way she does, with a hundred and twenty Combat Healers of the Ashen Guard under Healer-Captain Fatou Diallo and a hundred Mercy Riders. Every war takes healers. This one would take the best.
 
 The Frosthold Void Company, three hundred strong, under Void-Captain Ansgar Ruud. It was the youngest of the Kingdom's Void-fighters. The oldest were Zareth Kull's Void Breakers, the four Orders of the Fang, the Hollow, the Brand and the Seal, and every one of them was needed where it already stood: on the Lumenfield fracture zones, and at Ironpass, where the outer ring had only just been taken back. The Frosthold company had been formed after the Long Winter so that Frosthold would never again have to borrow Void-fighters from anyone. It had never served anywhere but Frosthold's north wall. It still did not have a name. Elysia, who had trained it, had said it could name itself when it had earned one.
 
@@ -38206,21 +38208,21 @@ Zareth Kull could not spare an Order. He could spare forty trackers of the Brand
 
 Elysia herself, because she can see the Void when nobody else can, and nobody yet knew how big this was.
 
-Lyria, because it was her home.
+Lyria, because it was her home, with her bodyguard Kiyu Otari a step behind her left shoulder, where she always is.
 
 "I'll take the Starshot Rangers," she said. "All thirty. And the Elk Riders." She did not look up from the map. "Their mothers came from that forest. The elk will know the ground."
 
 The Silver Moon Elk Riders were a hundred and eighty-eight riders under Elk-Captain Ithrien Moonvale, a Moon Elf so old and so quiet that some recruits thought she was a statue for their first week.
 
-Velkan Drake, Grand Arcanist, with Sorin Vael and forty of the Ninth Sky Drake Riders, two hundred battlemages and countermages under Dael Ashe, and a hundred and fifty of the Arcane Artillery Corps. Every army that goes out takes mages. The Elderwood had its own, and the Whitebough Circle besides, but elven magic builds wards and grows walls. Nobody in the Elderwood had been trained to break a Void mage's spell in the air.
+Velkan Drake, Grand Arcanist, and Pyrewing, his great black drake, with Sorin Vael and forty of the Ninth Sky Drake Riders, two hundred battlemages and countermages under Dael Ashe, and a hundred and fifty of the Arcane Artillery Corps. Every army that goes out takes mages. The Elderwood had its own, and the Whitebough Circle besides, but elven magic builds wards and grows walls. Nobody in the Elderwood had been trained to break a Void mage's spell in the air.
 
 For the same reason, the Spell-Enders: a hundred and twenty archers under Captain Faelan Quillmoss, whose rune arrows break a spell before it is finished. With them went two hundred Silverleaf archers lent from the Fourth Field Army.
 
 From the Holy Knights of Sancthaven, a hundred and eighty Exorcist Knights under Knight-Captain Constance Whitlock, because the Void had been inside the Elderwood's south for a long time, and some of what lived there now might once have been elves. And three hundred and sixty Radiant Cavaliers under Knight-Captain Gaspard Levesque, to hold a landing beach.
 
-Aurelia Vex, with Zephyros, forty-eight of her Stormriders' war griffins under Wing-Captain Sefaya Windhollow, and the Skyhammer, sixty riders on griffins and heavy drakes, carrying fire.
+Aurelia Vex, with Zephyros; forty-eight of her Stormriders' war griffins under Wing-Captain Sefaya Windhollow; the Skyhammer, sixty riders on griffins and heavy drakes, carrying fire; and her fiancé, Iskar Valanthe, on his griffin Sennet, because wherever the Stormriders fly, he flies.
 
-Thorin, with Grond, a hundred and thirty-eight Rootcaller Shamans and twenty-eight Forest Golems.
+Thorin, with Grond, and his bodyguard Sylvaine Duskroot on Duskfang, her grey dire wolf; a hundred and thirty-eight Rootcaller Shamans and twenty-eight Forest Golems.
 
 "You've got two babies three weeks old," said Velkan.
 
@@ -38884,7 +38886,7 @@ The other side was grey.
 
 The grey went from his nose to his tail, as if somebody had drawn a line down the middle of him. On that side the antler was not antler any more but dead grey wood, cracked and twisted, and the eye was white. The grey had a sheen to it that Elysia could see from half a mile out, and so could the three hundred men and women of the Frosthold Void Company, standing along the rails of three ships with their spears in their hands.
 
-"His name is Hollowhart," said Lyria. "He walked me home from patrol, when I was fifteen. Every evening, for a year. He walked on the outside of the path so nothing could come at me out of the dark."
+"His name is Hollowhart," said Lyria. "He walked me home from patrol, the year I joined the Wardens. Every evening. He walked on the outside of the path so nothing could come at me out of the dark."
 
 The stag stopped.
 
@@ -38893,6 +38895,1038 @@ He turned his head, the silver side and the grey side, and looked at the ships. 
 Then he lowered his great grey antler, and stood across the seal line, and waited for someone to cross it.
 
 Classification: Military Record — The Elderwood Arrives, part one (compiled from the Elderwood envoy's account to the Crown, Commodore Mbali Mkhize's log of the Western Squadron, Pilot Peadar Mulcahy's fog book, Healer-Captain Fatou Diallo's casualty slate, Void-Captain Ansgar Ruud's report to Frosthold and Queen Mira Vorn's letter to the King)
+Filed Year 1061.
+— Archivist Senna Ash, Starhaven Royal Athenaeum`,
+  },
+  {
+    id: 'the-silent-woods',
+    title: "The Silent Woods",
+    subtitle: "Spring 1061 · the Elderwood's southern shore, the sealed forest and the northern seal · The Elderwood Arrives, part two",
+    type: 'war',
+    year: "Year 1061", tlOrder: 1.5,
+    tags: ["Rayden Cale","Lyria Valen","Hollowhart","Ithrien Moonvale","Silver Moon Elk Riders","Radiant Cavaliers","Gaspard Levesque","Ivymaw","Hush Moth","Void Moth Swarms","Void Goblins — The Crawl","Velkan Drake","Dael Ashe","Arcane Artillery Corps","Alder Votary","Thorin Blackroot","Grond","Forest Golems","Rootcaller Shamans","Cyrus Vexley","Cain Drakhar","Project SKYREACH","Orin Dael","Torak","Brand Order","Shadow Elves — The Inverted","Daven Holt","Caedran Morveil","Elyndra Valeheart","Bramm Calder","Constance Whitlock","Holy Knights — Exorcist Knights","Nayra","Seraphine Mire","Fatou Diallo","Combat Healers","Barkveil Rangers","Lyeska Rootmask","Thezriv Splitgrin","Starshot Rangers","Silverleaf Corps","Corrupted Wyvern Riders","Highbough Watch","Aurelia Vex","Zephyros","Stormriders","Sefaya Windhollow","Skyhammer","Ninth Sky Corps: Drake Riders","Sorin Vael","The Ironwhirl Squadron","Torka Ironwhirl","Iron Talon Batteries","Coordinator Entities","Null Hounds","Cinderroot","Whitebough Circle","Grove Wardens","Elderwood Longbows","Moonhorn Riders","Moonhorn Bowriders","Vessari Veydrith","Othlira Thalovar","Vaela Brightleaf","Elysia Nocturne","The Spell-Enders","Faelan Quillmoss","Frosthold Void Company","Ansgar Ruud","Doom Drummers","Elderwood Sovereignty","Prof. Sonku","Iskar Valanthe","Pyrewing","Kiyu Otari","Sylvaine Duskroot","Orsik","Void Infantry — Core Legions","Cult Infantry — Void Sworn","Corrupted Beastmen — The Gaunt","Void Brutes — The Unmade","Void Mage Battalions"],
+    excerpt: "Starhaven lands behind the Void, on a shore where no ship has come in living memory, and marches three days through the sealed south of the Elderwood, where nothing makes a sound. Lyria walks up to the herd-father who kills anything that crosses the seal, and he walks her home one last time. At sunset on the third day, the King comes down a hill into the back of a Nullborn host that has not looked behind it in three weeks.",
+    body: `I. THE HERD-FATHER
+
+On the nineteenth day after the letter, Starhaven landed on a shore where no ship had come in for longer than the elves had kept records. A stag as tall as a watchtower stood across the only way in, and he killed anything that crossed it.
+
+Behind him lay the sealed south of the Elderwood. Somewhere past that, two days' walk short of the Elder-Queen's city, the elven wardens were holding a second line against the Void with nothing behind them. If the line broke, the Void would be in Highbough before the King's army had found a path.
+
+—
+
+The Radiant Cavaliers went ashore first, because they always charge first.
+
+Knight-Captain Gaspard Levesque had brought three hundred and sixty of them, and their Sunfire Chargers, in consecrated barding, and the Ironmere longboats had been rowing horses to the shingle since before dawn. The horses hated it. The Cavaliers hated it more. By full light they were formed up on the beach in a long gold line with their backs to the sea, and they looked like what they were: the wall that would hold this beach, and the ships behind it, for as long as the King was inland.
+
+To their left, where the river came out, the grey alders stood in their flood with mist between the trunks.
+
+Something in the alders was watching them.
+
+It was a wolf, or it had been. It was long-legged and lean, and roots ran through it like veins, and glossy ivy grew out of its shoulders and trailed from its jaw. It was lying on a fallen trunk above the flooded game trail, very still. Then a second one stood up on the trunk beside it.
+
+"Ivymaw," said Lyria, from the bow of the last longboat. "A pair. They den on high ground in spring. Don't follow them into the water."
+
+A young Cavalier from Sancthaven did not hear her. He saw a wolf, and he was a Radiant Cavalier, and he spurred his horse at it.
+
+The first Ivymaw came off the trunk to meet him, and the second one went round behind. They were very fast in the flood, where the water hid their legs. The horse went down screaming in the shallows with its hamstrings opened, and the young knight went down with it.
+
+Gaspard was already moving. He took twelve riders out of the line and held a shield of gold light over them, and they rode into the edge of the alders at a gallop and drove both wolves out onto the open shingle. Out of the trees, the Ivymaws had nowhere to hide. Their trailing vines caught in the dry bramble at the top of the beach. The Cavaliers rode them down with lances.
+
+The young knight came out of the water on his own feet, holding his arm, and his face was white. He had run thirty yards up the shingle to get clear of the flood.
+
+He had run across a line of old white stones.
+
+"Stop!" Lyria was out of the boat and running. "Back! Get back over the stones!"
+
+The young knight turned round to see what she meant.
+
+Hollowhart came out of the mist along the seal line at a walk. Then he lowered his head and came at a run, and the ground shook under him.
+
+He was the size of a house. One side of him was silver and alive. The other side was grey, from his nose to his tail, and on the grey side his antler was dead wood, and his eye was white. The young knight saw him coming and did the bravest, most useless thing a man can do. He drew his sword.
+
+The grey antler took him under the ribs and threw him twenty yards through the air, over the stones, into the alders on the far side. He landed in the mud and did not get up. He was still moving. Nobody could go to him. He was on the wrong side of the line.
+
+Hollowhart stopped on the seal line, exactly where he had been, and turned, and walked on along it as if nothing had happened.
+
+On the beach, three hundred and sixty Radiant Cavaliers had their lances down. Gaspard Levesque sat his horse at the front of them, with his own lance raised, and looked back at the King.
+
+"No," said Rayden.
+
+"Majesty, my knight—"
+
+"I saw. No."
+
+—
+
+The Elder-Queen forbids anyone to hunt Hollowhart. No elf in the Elderwood would raise a bow to him. And Lyria Valen, who had come home after a very long time and found him waiting for her on the seal line, walked up the shingle toward him alone.
+
+"Lyria," said Rayden.
+
+"He walked me home from patrol," she said, without turning round. "The year I joined the Wardens. Every evening. On the outside of the path, so that nothing could come at me out of the dark." She held out her hand behind her. "Ithrien. Your whistle."
+
+Ithrien Moonvale looked at her for a moment. Then she took the elk-horn whistle from round her neck and put it in Lyria's palm.
+
+Every patrol on the old southern border had known the Moonhorn call. The elk riders of the Elderwood blow it on a horn to bring their elk home. There are three long notes in it and a short one, rising, like somebody calling a name across a valley in the evening.
+
+Lyria put the whistle to her lips and blew it.
+
+Hollowhart stopped.
+
+He stood still on the seal line, with his head up, and his ears turned toward the sound. The silver side of him was listening. The grey side was not. The white eye was looking straight at her.
+
+Lyria walked toward him across the stones.
+
+Kiyu Otari, her bodyguard, took one step after her: a small woman in grey leathers whom nobody ever looked at twice. Without turning round, Lyria made a sign behind her back with two fingers. Kiyu stopped. Nobody in the Silent Wardens had ever seen her stop before.
+
+Behind her, nobody on the beach breathed.
+
+Bramm Calder had Farline up on its brace, with the stag's white eye in the glass. Daven Holt had stepped in front of the King without being told. Lastgate was pulling at Caedran Morveil's hands, trying to drag him at the stag, and Caedran had dug his heels into the shingle and was holding it back like a dog on a lead. Velkan Drake had Cinderwake lit and pointed at the ground. Aurelia had two fingers at her lips, ready to whistle. Thorin had one hand on Grond's neck, and the great bear was shaking. Elysia Nocturne had both hands open at her sides.
+
+"There's no cord," said Ansgar Ruud quietly. He had been looking for one since the boats. "Nothing is holding him. The grey is just in him."
+
+Constance Whitlock heard him. She said nothing, and her hand closed round her mace.
+
+Rayden had Kingsbane half out of its sheath. Nobody moved. On the decks of the ships, all the elk had come to the rails again. They were standing in a long silver row, looking at their herd-father.
+
+Lyria blew the call again, and again, and kept walking.
+
+She stopped in front of him, close enough to touch. She was not tall, and her head did not come up to his chest. She put out her hand and laid it flat on the silver side of his neck.
+
+For a long moment the stag did nothing.
+
+Then he lowered his great head, the silver side toward her, and breathed out, long and slow, the way an old horse does when somebody it knows comes into the stable.
+
+On the beach, somebody started crying. It was one of the Elk Riders. Then it was several of them.
+
+"Hello," said Lyria. "It's me. I've brought your children home."
+
+Hollowhart turned. He did not go back along the seal line. He walked through it, slowly, into the trees, and stopped twenty yards in, and looked back at her, and waited.
+
+Elysia let her hands drop.
+
+"The grey moved," she said quietly to Rayden. "While she was standing there. A finger's width, along his neck. It doesn't like it when he remembers."
+
+—
+
+The Mercy Riders had been sitting their horses at the edge of the stones the whole time, watching the boy breathe. Three minutes is their promise, and the stag had already cost them more than that. The moment Hollowhart walked into the trees, they went over the white stones at a gallop.
+
+Two of them were off their horses before the horses had stopped. They cut his armour away and packed purification salve into the wound, because the Ashen Guard assumes Void until it is proven otherwise.
+
+It was Void. The antler had been the grey one. It showed in the wound as a thin wet shine, and every time his heart beat, it crept a little further.
+
+Fatou Diallo came next, with a dozen of her Combat Healers. They knelt round him and began the purification the way they are taught, and the grey went back a finger's width. Then it came on again. It had come off Hollowhart, and Hollowhart had been carrying it for a hundred years. It was older and deeper than anything they had been trained for.
+
+"Seraphine," said Fatou.
+
+Seraphine Mire was already there, with Orsik one stride behind her: the great grey Stoneborn who has guarded her every day since she drew the Void out of his own stone. He planted his shield of living granite between them and the trees and did not take his eyes off the stag. Seraphine knelt down and put both hands on the boy.
+
+It took a long time. When it was done, the grey was gone, and the boy was crying. Seraphine stayed sitting in the mud, very pale, until Fatou helped her up.
+
+He was nineteen. He had been a Radiant Cavalier for eleven days. Gaspard Levesque made him walk back over the stones on his own feet. Then he put him in a boat to the ships for a week, and told him that if he ever charged anything again without an order, he would be mucking out horses until he was forty.
+
+—
+
+They went in under the trees that afternoon, nearly two thousand people and every elk and golem they had, on the oldest path in the south, with Lyria at the front.
+
+Hollowhart walked beside them. He walked on the outside of the path, the way he always had, a little ahead of the column and to the right of it. He kept his silver side toward them. He kept the grey side toward the dark.
+
+The Radiant Cavaliers stayed on the beach. So did the Mercy Riders, who were no use under trees with horses and would be needed to carry the wounded down the path to Queen Mira's twelve ships.
+
+Gaspard Levesque went back to his line and sat his horse facing the forest, and did not take his eyes off it.
+
+—
+
+SKYREACH came down on the beach late that afternoon, after the column had gone, on its four iron legs.
+
+Every horse on the shingle tried to bolt. It took the Cavaliers a quarter of an hour to catch them. Then Gaspard Levesque rode over to the airship, still breathing hard. Cyrus Vexley sat in the open hatch with his goggles pushed up, eating an apple.
+
+"Is it going to do that every day?" said Gaspard.
+
+"Twice," said Cyrus. "Out in the morning. Back at night."
+
+Gaspard looked at his horses. "Land it further down the beach."
+
+So SKYREACH sat at the far end of the shingle, by the boats, like a great brass beetle. Cain would not leave it. Each day it flew north, found the column, and told the King through Orin Dael's crystal what it saw. Mostly it saw trees.
+
+The forest was no place for wings. The elves knew that, and they had made a place for them.
+
+Out on the headland at the west end of the beach, on the sea side of the white stones, stood an old eyrie of the Highbough Watch. It was a flat crown of rock above the sea, with stone perches worn smooth by talons and a spring that ran cold. For a hundred years the elves' eagles had rested there between their long flights over the sealed south. Now the Elder-Queen's eagles had swept it clean and left it empty, waiting.
+
+The drakes went up there with their riders. So did the griffins, and Iskar Valanthe with Sennet, and Pyrewing, who looked at the forest once and turned his back on it. The sailors carried sheep up after them. When the King needed them, Orin would call, and they would come.
+
+Zephyros needed no perch. He rose into the clouds above the forest and vanished. Somewhere up there, out of sight, he followed the column north. Aurelia said he would come when she whistled.
+
+—
+
+II. HUSH
+
+The sealed south of the Elderwood was the quietest place any of them had ever been.
+
+It was not dead. The trees were alive, tall and black, with moss on them as thick as a fleece. The ferns were green. The river ran. But almost nothing in it made a sound. There were no birds. There were no insects. The wind moved in the tops of the trees, and the trees did not rustle. The soldiers' boots came down on the path and made almost no noise.
+
+It took the army an hour to notice the grey clouds hanging between the trees. They were small grey moths, thousands of them, sitting on the bark in patches like lichen, and lifting off in soft clouds when the column passed.
+
+"Hush Moths," said Ithrien Moonvale. Her voice came out very small and flat, as if she was talking through a wall. "They drink sound. They're harmless. In Highbough the elves let them into the council court when they have a long decision to make, so that nobody can shout."
+
+"That explains the letters," said Rayden.
+
+"What letters?"
+
+"The twelve years it took the Elder-Queen to answer mine."
+
+Ithrien gave him a look that said he was not the first person to make that joke.
+
+The Hush Moths did not frighten anyone for long. After an hour, the Dawnguard had worked out that if they walked close together and spoke straight into each other's ears, they could have a conversation, and Daven Holt had to tell them twice to stop. After two hours, Bramm Calder had discovered that he could not hear his own rifle being loaded and had gone very quiet in a different way.
+
+Lyria walked at the front with Hollowhart, and said nothing at all.
+
+That night, by a fire that made no crackle, she took the first of Sonku's sixty jars out of its straw. She had not found one thing all day that she could put in it. Everything green she had passed was something she already knew. Everything she did not know had been grey.
+
+In the end she scraped a little of the grey from a dead fern into the jar, and stoppered it, and wrote on the label in her own language, in her neat hand: *South path, first day. I don't know.*
+
+—
+
+Aurelia Vex had never walked so far in her life.
+
+She had walked all day under the trees and had not seen the sky once. Zephyros was somewhere up in the clouds with nobody on his back. Her griffins were on the headland. So was Iskar. But a Pillar goes where the King goes, and the King was walking.
+
+By evening, everyone in the column knew how she felt about it. She had told them, one at a time, straight into their ears.
+
+At the fire she sat down next to Velkan Drake, who was reading. She leaned over and put her mouth to his ear, because of the moths.
+
+"Your drake," she said, "is asleep on a warm rock by the sea with a sheep inside him."
+
+Velkan leaned over to hers. "Pyrewing is a sensible creature."
+
+"Zephyros is a sensible creature. This forest is the wrong size."
+
+"Don't say that to the elves."
+
+"I'm not saying it to the elves. I'm saying it to you."
+
+"You're saying it into my ear. It's wet."
+
+Aurelia sat back and looked at him. Velkan turned a page. She leaned in again.
+
+"When something comes," she said, "I'm going up first."
+
+"When something comes," said Velkan, into her ear, "you'll do what you like, as always, and I'll put out whatever you set on fire."
+
+"Lightning doesn't set things on fire."
+
+"Lightning is the main thing that sets forests on fire."
+
+"Only the tall bits."
+
+The King's guard sat where they always sat, between the King and the dark. Caedran Morveil was already asleep against a tree with Lastgate across his knees and one boot off. Elyndra Valeheart sat with her palm flat on a root, listening to the forest the way other people listen to rain. Out where the firelight ended, Kiyu Otari sat a little behind Lyria, and Sylvaine Duskroot sat a little behind Thorin with the head of Duskfang, her great grey dire wolf, in her lap. Neither of them had said a word all day. Nobody had expected them to.
+
+Bramm Calder watched Aurelia and Velkan whispering into each other's ears for a while. Then he leaned over to Daven Holt and said into his, "Should somebody tell Iskar?"
+
+Daven did not open his eyes.
+
+"He's telling her not to set fire to things," he said. "She's telling him she won't. They've been having that conversation since before you joined."
+
+Elyndra leaned over to Bramm's other ear without lifting her hand from the root.
+
+"The trees think they're married," she said.
+
+—
+
+Torak walked ahead of the army.
+
+He went alone, a mile ahead of the column, on the first two days. The forty trackers of the Brand Order spread out through the trees behind him. The trackers had two of Order Master Sorn's trailhounds with them, long grey dogs with ugly faces that could smell the Void on a trail three days old. The hounds would not go near Torak. They worked the ground behind him, well back, and growled whenever the wind turned and brought his smell to them.
+
+"It's not personal," said Torak to the tracker-sergeant, who had apologised for the dogs. "Nothing with four legs likes me."
+
+On the morning of the second day the dogs stopped dead in the path, both at once, with their hackles up. The trackers stopped with them. The team had learned long ago to stop when the dogs did. There was always a reason.
+
+Torak did not stop. He walked on round the bend.
+
+There was a village there.
+
+It was an elven village of the old southern border, grown, not built: a ring of houses shaped out of living trees, with doors in their trunks and windows in their branches. Every door was open. In one house a table was laid for four, with bowls and cups on it, and the food in the bowls had gone grey and dry and hard as stone. A child's wooden elk lay on its step. Grey was growing over everything, slowly, the way frost grows on a window. It was on the walls and the steps and the bowls and the toy.
+
+There was nobody there at all.
+
+Torak walked through the middle of it and out the other side, and nothing came out to meet him. When he came back to the trackers he stood for a while in the path, rubbing the bare red skin of his forearms, which he did sometimes without noticing.
+
+"Empty," he said. "For a long time. They didn't fight. They didn't pack. They just went." He looked back at the bend. "Don't let Lyria see it."
+
+Lyria saw it. The path went through the middle of the village, and there was no other way round.
+
+She knew it before she reached the bend. She knew the shape of the first tree-house, and the low branch over the path that every young warden hit their head on once. She had slept in this village every night of her first year on the border. Hollowhart had walked her home to it.
+
+She walked into the ring of houses at the front of the army, and Hollowhart walked on the outside of her, between her and the open doors. Her lips were moving. The soldiers behind her could not hear what she said, because the moths took it, but they saw her look at each house as she passed it, and they understood that she was saying names.
+
+At the house with the table laid for four, she stopped.
+
+A family had lived there who fed the young wardens every evening when they came in off patrol, because the wardens' own hall had no cook worth the name. There had been a mother and a father and two small children. Lyria had eaten at that table more times than she could count. The cups were still where they had put them down.
+
+She went up the step and picked up the wooden elk.
+
+It was rough work, a beginner's carving, with one leg shorter than the others. She had made it herself, one winter, out of a broken bow stave, for the youngest child, who had wanted an elk of her own and was too small to ride one. She rubbed the grey off its back with her thumb. It did not come off.
+
+Rayden had come up beside her without anyone seeing him move. He did not say anything. He only stood there, with his shield between her and the trees, the way Hollowhart did. Kiyu Otari stood on her other side, in the one place Lyria was not looking. She always did.
+
+Lyria's hands were shaking. She looked at them as if they belonged to somebody else. Then she bent down and set the little elk back on the step, upright, on its four uneven legs, with its head turned north, toward Highbough.
+
+"So it can see the way," she said. Nobody heard it but Rayden.
+
+If she cried, the moths took that too. When she turned round her face was dry and very still, and she went back to the front of the column and walked on, and did not look back at the village again.
+
+Nobody asked her about it. That evening, Bramm Calder carved a small elk out of a piece of firewood, badly, and left it by her bedroll without a word. It was gone from there by morning, and it was not in the fire.
+
+—
+
+The cloud came down the valley at noon.
+
+It was bigger than any cloud of Hush Moths they had seen, and it moved against the wind. It came between the black trees toward the front of the column, low, grey and soft, like smoke.
+
+"More moths," said one of the Arcane Artillery gunners, and somebody laughed, because they had been seeing moths all day.
+
+Lyria turned round.
+
+"Clap," she said.
+
+"What?"
+
+"Everyone. Clap your hands. Now."
+
+The front of the column clapped. It made almost no sound. The Hush Moths on the trees beside the path lifted off in a soft grey storm and scattered in every direction, the way they always do when someone claps near them.
+
+The cloud coming down the valley did not scatter.
+
+"Those aren't Hush Moths," said Elysia.
+
+They were Void Moths: ten thousand to a swarm, and every one of them dusted with null-stone powder, so that a swarm is a field of null-stone that flies. Inside it, no mage can cast. Every gunner of the Arcane Artillery Corps is taught about them. There is only one counter. You burn them before they reach you.
+
+The front of the swarm was already over the Arcane Artillery.
+
+Thirty gunners of the Corps were inside it in a breath, in the grey, with their staffs up and nothing coming out of them. A gunner fell over in the path and the grey closed over him. The moths did not bite. They did not need to. They settled on the mages' faces and hands and staffs, and the mages could not cast, and behind the swarm, down the valley, something was coming up the path to meet them.
+
+Velkan Drake did not burn the forest. He would not set fire to the Elderwood with its own people waiting at the end of it. He looked up instead, at the space above the swarm where there was nothing but air, and lifted Cinderwake.
+
+His first wave went up, not out: a sheet of fire laid flat in the air over the path, high above the gunners' heads, where nothing could burn but moths. The heat came down on the swarm like the lid of an oven. The top of the cloud went up in a long crackle of sparks. The rest of it broke and fled upward toward the light, into the fire, the way moths do.
+
+His second wave took them there.
+
+The grey cleared off the Arcane Artillery like fog off a field. Thirty gunners stood blinking in the path with soot on their faces. For fifteen breaths more not one of them could cast anything. Then, all at once, their staffs lit.
+
+What had been coming up the path behind the swarm was close enough to see now. It was a patrol of Void Goblins of the Crawl, a hundred of them, small and grey and bent, with the soft-boned bodies that let them squeeze through places nothing else can. They had come to collect the mages the swarm had blinded.
+
+They met thirty Arcane Artillery gunners who had just got their magic back and were very angry about having lost it.
+
+It was not a long fight.
+
+"Fire above," said Velkan afterwards, to Dael Ashe, who was writing it in his book. "Never into the trees. Write that down for the next ones."
+
+"I've written it," said Dael. "I wrote it twice."
+
+—
+
+III. THE FORD
+
+On the afternoon of the second day, the old path came down to a river, and to a ford of flat stepping stones across it, and to a centaur standing in the middle of the ford.
+
+He was clad in layers of grey alder bark, with amber resin in the joins. He had a crown of living twigs, still in leaf, and a long wooden spear, and he was standing on the middle stone with the river running round his legs, looking at them.
+
+"Alder Votary," said Lyria, very quietly. "He keeps the stones. He'll let us cross."
+
+"How?" said Rayden.
+
+"Lower your voice. Wait for him to move aside. Then go over slowly, and quietly, and don't look back at him."
+
+Rayden looked back along the path at nearly two thousand soldiers, twenty-eight Forest Golems, a hundred and eighty-eight elk, and a dire bear the size of a small house.
+
+"Quietly," he said.
+
+"Quietly," said Lyria.
+
+The word went back down the column in whispers, man to man, company to company. Then the whole army stood still on the bank and waited.
+
+The Alder Votary looked at them for a long time. Then he stepped off the middle stone, onto the far bank, and stood aside, with his spear upright.
+
+They crossed.
+
+The Dawnguard crossed with their shields on their backs and their boots in their hands, so the nails would not ring on the stones. The Exorcist Knights crossed in their heavy plate, one at a time, each knight holding his breath. The Rootcaller Shamans crossed barefoot. The elk crossed without a sound, the way elk do. The Forest Golems went into the river beside the stones, up to their waists, because the stones would not have held them, and walked across the bottom very slowly, and came out the other side streaming water and covered in weed, and nobody laughed out loud.
+
+Grond came to the edge, and looked at the river, and sat down.
+
+Thorin knelt beside him and breathed with him for a while, the way he had at Dawncliff.
+
+Then Grond got up and walked across the stepping stones, one paw at a time, perfectly carefully, like a cat on a wall, with his whole enormous body balanced on stones made for elves. He did it in complete silence. On the far bank he sat down again and looked very pleased with himself.
+
+Thorin had tears running into his beard, and he could not even laugh.
+
+Behind him, Sylvaine Duskroot crossed on Duskfang. The great wolf went over the stones without a sound. Nobody was surprised. Duskfang never made a sound anywhere.
+
+Halfway through the crossing, a low, steady hum came down out of the sky.
+
+SKYREACH was coming over the trees from the beach on its daily run, with its fans turning and its brass catching the sun through the leaves.
+
+On the far bank, the Alder Votary lowered his spear.
+
+Every soldier at the ford froze. Lyria had told them what that meant: step back from the ford if he lowers his spear. Rayden pulled Orin Dael by the collar to the edge of the water, and Orin held up his relay crystal with both hands, and the King put his mouth very close to it.
+
+"Cyrus," he whispered. "Go round."
+
+"What?" said Cyrus's voice, cheerfully, very loudly, out of the crystal.
+
+The Votary turned his head and looked at the crystal.
+
+"*Round*," whispered Rayden. "Go *round*. Go a long way round. Go round now."
+
+Far up over the canopy, SKYREACH tilted, and turned, and went away to the east in a long, slow, humming curve, and the hum faded.
+
+The Votary looked at Rayden for a while longer. Then he raised his spear again.
+
+The last of the army went over in a silence so deep you could hear the river. When they were all across, the Votary walked back out onto the middle stone, and stood there as he had been when they came, and did not look at them again. They found a pair of wet hoofprints on the far bank, facing inland. Lyria said that meant the stones had been checked for the day.
+
+Torak crossed last. The Votary moved aside for him too, the same as for anyone, and watched him all the way across.
+
+"Something round here likes me," said Torak, on the far bank. He sounded surprised.
+
+—
+
+IV. THE NIGHT THEY CAME OUT OF THE TREES
+
+They camped beyond the ford, in a clearing under three enormous black oaks, with the river behind them. The Hush Moths settled on everything. The fires made no sound. Nobody slept well.
+
+The trailhounds woke first, an hour after midnight, both at once, with their hackles up and their lips back. They made no sound, because the moths took it. The Brand tracker on watch saw them and did what the Brand always does. He stopped, and he waited, and he watched where the dogs were looking.
+
+They were looking up.
+
+There was somebody in the oak above the King's fire.
+
+He was an elf, or he had been. He was lying flat along a high branch, perfectly still, in a long grey-green cloak, and his face and his hands were grey. His eyes were shut. He was so still that the moths had settled on him.
+
+There was another in the next tree. Another on the far side of the clearing. Another, lying in the ferns ten yards from the Exorcist Knights' fire, grey as the ferns.
+
+The tracker reached for the bell on his belt, and remembered that it would make no sound, and drew his knife instead and threw it at the elf above the King.
+
+Everything happened at once.
+
+—
+
+They are called the Inverted. They were elves once, and the Void took them, and it kept the grace and threw away the rest. They do not fight in companies. Each one works alone, and each one is better alone than most soldiers are in a troop. The Silent Wardens have met them four times before. Lyria had lost people to them every time.
+
+There were forty of them in the trees. They came down without a sound.
+
+Three of them dropped toward the King's fire.
+
+Daven Holt was already up, because Daven sleeps in his armour when he is in a strange place, which is every place. Kingsward came up over the King as the first Inverted landed, and the elf's long grey knife struck the shield and slid off it. Daven drove him back into the dark with the rim.
+
+Caedran Morveil was not up. He was asleep against a tree with Lastgate across his knees. Lastgate woke him by dragging him across the clearing at the second Inverted, the one coming at the King's back, and Caedran arrived the way he always arrives, already swinging, half asleep, with one boot off. The golden edge took the Inverted across the body and threw him back into the fire.
+
+The third Inverted was behind them both. He had come down the trunk of the oak head first, like a lizard, and he went for Rayden's throat.
+
+Rayden had Dawnpiercer in his hand before he was fully awake. He turned the knife with his shield and drove the sword through the elf's chest, and the elf did not stop. He took the sword through his body and kept coming down the blade toward the King with his knife, slowly, his grey face blank, his eyes still shut.
+
+Rayden let go of the sword, drew Onslaught, and blew him off it.
+
+Then he pulled Dawnpiercer out of the body and went up the oak.
+
+Wall-Climber is one of the King's gifts. He climbs a sheer wall the way other men climb stairs. He went up the black trunk of the oak in the dark, with Dawnpiercer in his hand and the Inverted in the branches above him, and the Inverted had not expected anybody to come up after them. He met the first one on a branch forty feet up and knocked him out of the tree with his shield. He met the second one in the fork of the trunk and killed him there.
+
+Below him, on the ground, the clearing had turned into a hundred fights in the dark, all silent.
+
+Lyria Valen stood back to back with Kiyu Otari by the river and shot at the places in the branches where nothing seemed to be. Four of the Inverted came down out of the oaks that way. Kiyu took the one that came at them along the ground, and neither of them said a word.
+
+—
+
+Elyndra Valeheart had been waiting for this since Dawncliff.
+
+On the ship she had stood at the rail and been able to do nothing while the King fought a sea beast on the deck. Her magic draws on the life that is already round her. On dead wood and open sea there is almost nothing for it to use. In a forest there is everything.
+
+She stood up in the middle of the clearing and put both hands on the ground.
+
+The roots of the three oaks came up out of the earth.
+
+They came up all round the clearing at once, as thick as a man, black and wet, and they caught the Inverted wherever they stood. They wrapped round their legs and their arms and their bodies, and lifted them off the ground, and held them in the air like flies in a web. Ferns grew up round their knives and pulled them out of their hands. One of them was halfway down a trunk toward the Combat Healers when the tree he was climbing simply closed on him. The bark grew over him in a breath, and he was gone.
+
+The soldiers stood in the clearing with their weapons up and stared at her.
+
+On the Heartseed at her neck, the green light was shining like a lamp.
+
+"Forests," said Bramm Calder, to nobody, with great feeling. "Forests make her terrifying. It's in her file."
+
+—
+
+The Inverted who were still loose went for the Exorcist Knights, because the Void knows who can hurt it.
+
+Knight-Captain Constance Whitlock had a hundred and eighty knights of Sancthaven round her, and a ward of white light over them already. She had put it up the moment the hounds stood up. The first Inverted to touch it burned. The second came over the top of it from a branch and landed among the knights, and broke a young knight's arm with a single kick, and then Constance was in front of him with her holy mace.
+
+She did not hit him with it. She put the head of it on his chest, and said the rite.
+
+Only a few orders in Starhaven are allowed to do what came next. The Exorcist Knights of Sancthaven are one. It is not pretty. It is not quick. The elf screamed with no sound, and the grey went out of his face in a long black smoke that the moths would not go near, and he fell down at her feet.
+
+His eyes were open now. They were green.
+
+He was dead before anybody reached him. But he had been an elf when he died, and not the other thing, and the knights knelt down round him in the dark and said the prayer for him that they say for their own.
+
+—
+
+They found the last of the Inverted at dawn, by the river. One of the Starshot Rangers had put an arrow through her leg in the night, and she had crawled into the reeds.
+
+Constance Whitlock knelt by her with the mace. Lyria came and knelt on the other side.
+
+The Inverted woman was very old for an elf. Her grey face was lined. Round her neck, on a leather cord, she wore a small brooch of carved white wood in the shape of an oak leaf, the kind the border patrols of the old southern Elderwood gave to new wardens on their first night.
+
+Lyria wore one exactly like it. She had worn it every day of her life since.
+
+"Nayra," said Lyria.
+
+The grey eyes opened. They did not know her.
+
+"She taught me to string a bow," Lyria said to Constance. Her voice was perfectly steady. "My first one. She made me do it fifty times, until I could do it in the dark. Can you bring her back?"
+
+"No," said Constance. "Nobody can bring her back. I can take the Void out of her, and she will die of it. Or I can leave it in, and she will live, like this."
+
+Lyria looked at the woman for a long time.
+
+"Take it out," she said.
+
+Constance said the rite. The black smoke went up out of the reeds and the moths fled from it. And when it was done, the old elf lay in the water with her eyes green and clear, and she looked up at Lyria Valen and saw her.
+
+"Little one," she said. "You came back."
+
+"I came back."
+
+"We held as long as we could," said Nayra. "Tell them we held."
+
+She died with Lyria's hand in hers.
+
+Lyria took the oak-leaf brooch off the cord very gently and put it in her pocket. Then she stood up, and picked up her bow, and went to the front of the column.
+
+They had lost three that night: a Dawnguard, a Brand tracker and a Silverleaf archer. Twenty-two were wounded, among them Caedran Morveil, who had a knife wound through his left shoulder that he had not noticed until it was over, and a young Exorcist Knight with a broken arm. Fatou Diallo's healers closed most of it by breakfast. Seraphine closed the rest, and nobody but Fatou saw her cough afterwards.
+
+—
+
+V. TWO RANGERS
+
+The Barkveil Rangers found them on the third morning.
+
+They are the Nullborn's forest scouts: three hundred archers in bark mantles, with masks of old bone over their faces and short bows in their hands. They do not charge. They do not stand. They wait in the tree line so still that you walk past them, and then they shoot you in the back. Their captain is called Lyeska Rootmask, and she listens to the forest through the trees themselves. Before a patrol she walks along its route and touches every trunk her people will use, while the bark is still damp with dew. After that, those trees tell her who walks past them.
+
+They had been following the army since the ford. In the silence of the Hush Moths, nobody had heard them.
+
+The first arrows came out of the trees at the side of the path, from no one, from nowhere, and three Silverleaf archers went down. The column went flat. The next volley came from the other side.
+
+"I can't see them," said Bramm Calder. He had Farline up and his eye to the glass. "I can't see a single one of them. I can see the arrows."
+
+"You won't see them," said Lyria. "They don't move."
+
+She went up a tree.
+
+—
+
+The Starshot Rangers went up after her, all thirty, and Ithrien's Elk Riders went into the forest on both sides of the path at a gallop without a sound, the way they are trained to, and for twenty minutes the war on the third morning was fought in the canopy, between rangers, in a silence like the bottom of the sea.
+
+Lyria did not look for the Barkveil archers. She looked for the places where nothing was.
+
+That is her gift. Other hunters see what is there. After a lifetime of it, Lyria sees what is missing: the gap in a pattern of leaves, the patch of moss with no dew on it, the branch that should be swaying in the wind and is not. She went from tree to tree across the canopy, high up, fast, and every time she stopped she put an arrow into a place where there seemed to be nothing, and something in a bark mantle fell out of the tree.
+
+Then she stopped on a long branch high over the path, and so did somebody else, forty yards away, on a branch of the next tree.
+
+The woman in the other tree wore a mask of old bone, the long skull of some forest animal, with the eye-holes stained red. She had a short black bow and an arrow on the string. She had her free hand flat on the trunk of her tree.
+
+The two of them looked at each other across the forty yards of air.
+
+"You're the Starhaven one," said Lyeska Rootmask. The Hush Moths took most of it. "The one who came home."
+
+"Yes."
+
+"The trees told me you'd come," said Lyeska. "They told me the moment you stepped on the path. They remember your feet. Isn't that sweet?"
+
+She shot.
+
+Lyria was not there. She had dropped off her branch the moment Lyeska's fingers moved, and caught the branch below, and come up on the far side of the trunk. Lyeska's arrow went through the place where her head had been. Lyria put an arrow back, and it went through the place where Lyeska's head had been, because Lyeska had heard her move through the tree.
+
+They went round each other through the canopy like that for a long time.
+
+Lyria never once looked behind her. She did not need to. Kiyu Otari was in the branches at her back with her twin daggers, Hush, covering the one quarter Lyria was not watching.
+
+Lyeska knew it too. Twice she sent rangers along the branches toward Lyria's back while she held Lyria's eye from the front.
+
+The first one never reached the trunk. Kiyu came out of the leaves beside him and put both daggers into him before he knew she was there, and he dropped away into the ferns without a sound.
+
+The second was faster. He saw her coming and got his knife up, and it went into Kiyu's thigh to the hilt. She did not make a sound either. She opened his throat with her other hand. Then, with blood running down her leg, she made a sign to Lyria: two fingers, then a flat palm turned down.
+
+Lyria did not look round. She stepped three feet to the left. Lyeska's next arrow went into the bark where her back had been. Kiyu had seen the bow turn. Lyria had not.
+
+Lyeska had the trees. Every tree she had touched that morning told her where Lyria was. Lyria had a lifetime of reading fights, and Lyeska's habits were the habits of somebody who had been listening to trees for so long that she had forgotten how to look. Every time Lyeska shot, she shot at where Lyria's feet had been. And every time Lyria shot, she shot at the trees Lyeska had touched, because those were the only trees in that part of the forest Lyeska would trust.
+
+Lyria's fifth arrow went through Lyeska's bow hand and pinned it to her own bow.
+
+Her sixth went through the bone mask, just under the eye.
+
+Lyeska Rootmask fell out of her tree. She hit a branch, and another, and the ground. A thin elf in a bark mantle came out of nowhere, a forward scout with his feet bare, and dragged her into the ferns before anybody could reach her. When the Starshot Rangers got there, there was a long smear of dark blood across the moss, and nothing else.
+
+"Thezriv," said Lyria, looking at the bare footprints. "Her scout. He walks barefoot, and she can still tell his step from the other end of a grove."
+
+"Is she dead?" said Ithrien.
+
+"I don't know." Lyria pulled her arrow out of the trunk. "I hope so. I don't think so."
+
+—
+
+Torak, meanwhile, had found the rest of the Barkveil Rangers.
+
+He found them by walking up to them. He did not hide. He walked through the forest at the side of the path, upright, with his two short iron rods in his hands, and the Barkveil archers waited in their tree line and watched him come and did not shoot.
+
+Nobody knows why. Since the Void kept him and let him go, the things that belong to it do not attack Torak when he walks up to them. They watch him. They let him come. Some of them seem almost to wait for him.
+
+He walked up to the first archer, who was standing against a tree in a bark mantle, perfectly still, with his bow drawn and pointed at the path. Torak took the bow out of his hands, broke it over his knee, and hit him with one of the rods.
+
+Then he walked on to the next one.
+
+He had done eleven before the twelfth seemed to understand that something was wrong. That one turned and loosed at him from two yards. The arrow went into Torak's arm, through the bare red skin where the Void had left him no skin, and Torak looked at it, and pulled it out, and hit the archer with the rod.
+
+"That's the trouble," he told the Brand tracker-sergeant afterwards, while a Combat Healer bound the arm. "They don't attack me when I walk up to them. Nobody ever said anything about when I'm standing next to them."
+
+The Barkveil Rangers broke and went back into the forest the way they had come. They left thirty-four dead in the trees. The army had lost six, all Silverleaf archers and Starshot Rangers, and the wounded walked. Kiyu Otari walked too, with her belt pulled tight round her thigh, one step behind Lyria's left shoulder. She would not be carried.
+
+Before they moved on, Lyria filled her second jar. In it she put a sprig of a small fern with leaves that curled the wrong way, which she had found growing on the trunk of the tree Lyeska had fallen from. It was green, and it was alive. She had known it once.
+
+On the label she wrote: *I know this one. I don't know its name.*
+
+—
+
+VI. NULLBORN WYVERNS
+
+They came up out of the south at noon on the third day.
+
+The Highbough Watch eagle saw them first. It had come down the night before to guide the army, and it sat on a branch above the path, and it screamed. In the silence of the Hush Moths, nobody heard it. They only saw it scream.
+
+Then they saw what it had seen.
+
+Thirty shapes, low over the canopy behind the column, flying north. They were wyverns, or they had been once: long tails, two legs, great leathery wings. But the Void had grown on those wings like grey coral, and their edges were crusted with stone and spines. Three riders sat on each back, strapped in a row, and none of them moved. The wyverns made no sound. They turned together, all thirty at once, the way a flock of starlings turns, as if one mind was flying every one of them.
+
+Velkan Drake looked up through a gap in the trees, and the colour went out of his face.
+
+He had fought the Void's flyers over Starhold in forty-two. There had been hundreds of them, twisted screaming things that nobody ever found names for. These were not those. These had been real animals once. The Void had kept them, and made them better.
+
+"Wyverns," he said. "Nullborn wyverns."
+
+Nobody in the army had seen one before. A soldier on the path said it after him. Then the man beside him said it. By the end of the day the whole column was saying it, and nobody ever called them anything else.
+
+Elysia was looking north, after them. "They're not hunting us," she said. "They're going over us. They're going to the line."
+
+A few hours' march ahead, the elves were holding that line with nothing behind it.
+
+—
+
+Aurelia Vex had been waiting three days for something to fly at.
+
+She put two fingers in her mouth and whistled at the sky.
+
+For a moment nothing happened. Then the clouds above the forest split open, and Zephyros came down through them like a falling storm. He dropped into the river gap beside the path. Aurelia was on his back before he had folded his wings, and then they were gone, straight up through the canopy in a burst of torn leaves, with the Storm Spear in her hand.
+
+Orin Dael already had his crystal up. "Beach," he said. "Everything that flies. Now."
+
+On the headland, the eyrie emptied. Sefaya Windhollow went up first with forty-eight Stormriders. Iskar flew beside her on Sennet, the only griffin alive that can keep up with Zephyros in a dive. Then the Skyhammer's sixty. Then Sorin Vael and his forty drakes, and Pyrewing with an empty saddle, who knew where Velkan was. Off the beach came the Ironwhirl Squadron, twenty gyrocopters as loud as a foundry, with Torka Ironwhirl in front. He had stopped being seasick on his first day ashore. He had been waiting for this ever since.
+
+Rayden had given one order about the sky: no fire bombs over the Elderwood, nothing that falls burning. The Skyhammer flew with its fire bombs locked away and its disruption charges loaded instead. Its riders grumbled all the way north.
+
+Until they came, Aurelia and Zephyros were alone.
+
+One dragon and one woman against thirty. They did not attack. They flew in front of the wyverns and stayed there, between them and the line, turning when they turned. The wyverns slowed. They circled in silence, round and round over the black trees, as if something somewhere was deciding what to do about a dragon.
+
+It took the flight from the beach nearly half an hour to come. Aurelia said afterwards that it was the longest half hour of her life, and that she had enjoyed every minute of it.
+
+Then Pyrewing came down into the river gap for Velkan. SKYREACH came humming over the treetops from the east, with fifty Iron Talon gunners at its eight ballistae and Cyrus Vexley flying with his tongue between his teeth.
+
+The two flights met over the black forest at a thousand feet.
+
+—
+
+The Nullborn wyverns did not scatter. They turned together, all thirty, and came at Zephyros in a wedge.
+
+Zephyros broke the wedge in two with one beat of his wings. The wind of it threw six wyverns tumbling out of the formation, and the Stormriders fell on those six like hawks on pigeons. Sefaya Windhollow took the first one herself. She came down on it in a dive from above with her storm lance, straight through the gap between the front rider and the wing, and the lance took the rider and went on into the wyvern's neck. It folded in the air and went down into the trees.
+
+The next wyvern turned its head as Sefaya pulled out of her dive, opened its jaws and spat a stream of something grey and glistening.
+
+It hit her griffin's wing, and the griffin screamed, and the wing began to smoke.
+
+The grey venom of the Nullborn wyverns does not burn. It dissolves. Sefaya's griffin went into the canopy with half a wing, and Sefaya went with it, and the last anyone saw of either of them was the tops of the trees closing.
+
+Iskar Valanthe saw her fall. He sent Sennet diving after the wyvern that had spat. The silver griffin caught it before it could turn, and Iskar swung Moonreaver in one full silver arc and cut its wing off at the root. It spun down into the trees and did not come up.
+
+—
+
+The Iron Talon gunners on SKYREACH had trained for this all winter.
+
+They opened on the wyvern formation at a hundred and fifty yards with chain bolts: two bolts joined by three feet of chain, made to wrap round a wing and tear it. The first volley went in clean. Four wyverns took chain through their wings and lurched in the air.
+
+Then the grey on their wings closed over the tears. It simply grew over them, the way the grey had grown over the bowls in the dead village, and the wyverns straightened and flew on.
+
+"They're healing the holes," shouted a gunner.
+
+"Again!" shouted the battery sergeant.
+
+The second volley went in. And this time, as the chain bolts came at them, the wyverns turned. All thirty at once, a quarter turn edge-on, so that the bolts went past their wings instead of into them.
+
+Cain Drakhar, standing behind the gunners with a hand on the frame, counted it.
+
+"Four seconds," he said. "From the first volley to the turn. They learned in four seconds."
+
+"How?" said Cyrus.
+
+"Something is watching them fly," said Cain. "Something on the ground. They are not deciding. Something is deciding for them."
+
+—
+
+The wyverns came at SKYREACH.
+
+Nine of them. They came in a line, very fast, from below and behind, where the ballistae could not reach. The first one opened its jaws as it came up under the tail.
+
+Cyrus put the nose down.
+
+He had never done it with anybody watching. SKYREACH dropped out of the air like a stone, and the wyvern line went over the top of it. Then he pulled the nose straight back up, and as the last wyvern went over, the bronze cannons came out of their hatches under the nose and fired twice into its belly at forty yards.
+
+It came apart in the air.
+
+The other eight turned to come round again. And Torka Ironwhirl, who had been coming up from the beach at full speed with twenty gyrocopters since noon and was very tired of missing things, came over the treetops and flew straight through them.
+
+The Ironwhirl Squadron does not fly in a formation. Every gyrocopter is hand-built, no two the same, and each is flown by the dwarf who built it, and none of them has ever agreed with the others about anything. They went through the wyvern line in twenty different directions at once, low and loud, dropping iron-cased charges, and the wyverns, which had been flying like one animal, suddenly had twenty things to think about. They broke apart in confusion. Three of them went into the trees.
+
+The Skyhammer came down through the middle of what was left and dropped their disruption charges. The charges burst in blue-white flashes. Wherever one went off, the wyverns near it lurched and fell out of the air for a moment, as if they could no longer hear what they were being told.
+
+One gyrocopter went in with them. It was flown by a young dwarf engineer from Stonemark who had built it herself over two winters. Torka saw it go and said a word in dwarvish that the Highbough eagle-rider later asked him to repeat so she could learn it.
+
+Three more tried to escape low over the canopy, where the leaves would hide them. Sorin Vael put a Skyfire Marker on each one. The flare stuck to its back and left a bright trail in the air. His drake riders followed the trails down and lanced all three before they reached the trees.
+
+High above it all, Velkan Drake waited on Pyrewing. When five wyverns dived at SKYREACH from above, he laid his first wave flat across the sky, a roof of blue fire over the airship. Four wyverns flew into it. None came out.
+
+"That's fire!" shouted Aurelia, going past on Zephyros.
+
+"It's above!" shouted Velkan.
+
+"We're in the sky! Everything's above!"
+
+"Then mind the trees," said Velkan. His second wave caught the fifth wyvern and burned it out of the air long before it reached the canopy. Only ash fell on the Elderwood.
+
+—
+
+On the ground, Elysia had found the thing that was doing the deciding.
+
+"There," she said. She pointed north-east into the forest. "Half a mile. It's sitting in a hollow under an oak. It's looking up. Every wyvern in the sky is tied to it."
+
+It was a Coordinator: one of the Void's thinking things, the ones that sit behind a Nullborn army and move its soldiers like pieces on a board. Elysia had seen one at Ashfield, sitting behind the Nullborn lines, thinking. The Kingdom had learned since that you win against the Nullborn by killing those, and not the soldiers.
+
+"Trackers," said Rayden. "Torak."
+
+The Brand tracker-sergeant went into the forest at a run with his hounds and twenty of his trackers, and Torak walked behind them with his arm still bandaged.
+
+The Coordinator was guarded. There were Void Goblins in the hollow round it, forty of them, and a pair of Null Hounds the size of ponies. The hounds of the Brand found them, and stopped, and the trackers stopped with them, and Torak walked past them all, down into the hollow, upright, with his rods in his hands.
+
+Nothing attacked him.
+
+The goblins watched him come. The Null Hounds lifted their heads and watched him, and one of them whined. The Coordinator sat in the hollow under the oak, a great soft grey shape with no face, and looked up at the sky, and Torak walked right up to it.
+
+He put his rods away. He took hold of it with his bare hands.
+
+What he did then is not in the Brand's report, because the tracker-sergeant who wrote the report would not write it down. He wrote only that it took Torak a little under a minute, and that when he came up out of the hollow afterwards there was grey on his hands up to the wrists, and he wiped it off on the moss, and it came off.
+
+Above the forest, all at once, the Nullborn wyverns stopped flying together.
+
+They were still dangerous. But now each one was alone, and confused, and the Stormriders and the drake riders and the Skyhammer were not. Aurelia took the biggest of them over the canopy with the Storm Spear, in a long dive that ended with Zephyros's teeth.
+
+Twenty-six wyverns did not go home. Four did.
+
+—
+
+Sefaya Windhollow was alive.
+
+The Elk Riders found her at the bottom of a beech, with her griffin dead beside her and both her legs broken, and Ithrien Moonvale carried her back to the path across the saddle of her own old white-muzzled elk. The venom had got onto Sefaya's left hand and forearm. It was eating them, slowly, grey and shining.
+
+Fatou's healers could set the legs. They could not touch the venom.
+
+Seraphine knelt by her on the path and took the hand in both of hers. Orsik stood over them both.
+
+It took a long time. When it was over, Sefaya's arm was whole and clean and pink, and Seraphine sat back on her heels and could not get up for a while. Fatou Diallo stood behind her and did not say anything. She only put a hand on Seraphine's shoulder, and left it there, and looked at the back of Seraphine's sleeve.
+
+Thirty-one of Starhaven's had died in the air: eleven Stormriders and their griffins, four drake riders, nine of the Skyhammer, six Iron Talon gunners and the young dwarf. Two of the gunners had been taken off SKYREACH's back by a wyvern's claws.
+
+Cyrus Vexley flew SKYREACH back to the beach that evening without saying a word, and Cain sat beside him the whole way with his hand on the engine casing. The griffins and the drakes flew back to the headland with their wounded.
+
+Pyrewing did not go back. He stayed up in the clouds with Zephyros, above the column, ready for Velkan.
+
+—
+
+VII. THE SECOND LINE
+
+They heard the battle before they saw it, at sunset on the third day, because the Hush Moths ended there.
+
+One step they were in the silence, as they had been for three days. The next step the noise came in all at once like a door opening on a storm: horns, and screams, and the deep drumming crack of something enormous hitting stone, again and again.
+
+Lyria held up her hand. The army stopped at the edge of the trees.
+
+In front of them the forest opened onto a long, low ridge, and along the top of the ridge ran a second line of old white stones, the same as the seal line on the shore. That was the northern seal. Most of the stones were broken now. Beyond it, on the next ridge north, the elves of the Elderwood were holding their second line.
+
+It was a beautiful thing, and it was nearly over.
+
+There were pale walls of living wood along the far ridge, grown that week, with elven archers on them in their thousands. There were great eagles over them. There were druids in the trees behind the walls, and wherever they stood the forest moved. Paths in front of the walls ran round in circles. Hillsides that should have been solid ground were not. That was the Elder-Queen's Grove Ward: the old magic that turns a forest's paths back on an army that comes into it, so that it marches all day and finds itself where it started. It had held the Void off the second line for three weeks.
+
+The Void was down in the valley between the two ridges, with its back to Starhaven, and there were thousands of it.
+
+Most of it was the Core Legions: Void Infantry of every race, men and elves and orcs, with eyes that were slightly wrong. They moved in ranks that turned together without an order being shouted, and they did not flinch when the elves shot them. Among them stood the Void Sworn, the willing ones, who had chosen the grey and kept their own minds. Up against the wall, the Gaunt were climbing: beastmen the Void had stripped down to bone and claw, nine feet tall, going up the living wood on all fours. Behind the ranks the Unmade waited for the wall to open: twelve feet high, with arms too long for their bodies. And under all of it the Doom Drummers beat the time.
+
+The elves had killed them for three weeks. Every morning the ranks were full again. The Grove Ward sent every company that tried the hills round in circles. It could do nothing about the ones that came straight at the wall.
+
+And in front of them all, at the foot of the elves' wall, a giant was pulling the ward apart with its hands.
+
+—
+
+It was thirty-eight feet tall and the colour of old blood. Its body was a knot of red roots, bound together, with amber runes glowing down its arms and its back and in the hollow of its chest. The Nullborn call it a Cinderroot. Its runes wake when it comes near warded stone, and its roots go into the joins between the stones and push, slowly, the way a tree's roots break a wall over a hundred years.
+
+The Cinderroot did it in an evening.
+
+It had its hands in the foundations of the ward, the old warded footings under the elves' wall, and its roots were spreading through them in long red cracks. Every time it pulled, a section of wall split, and the elves on top of it fell.
+
+On the wall above it, in the middle of the section that was breaking, a single High Elf woman in white stood with both hands raised, and the ward light round the wall was coming out of her. Where she stood, the wall held. To the left and the right of her, it was coming down.
+
+"That's one of the Circle," said Lyria. "That's her. That's the one who held the gate when I was young."
+
+"How long can she hold it?" said Rayden.
+
+Lyria looked at the woman in white. "Not much longer."
+
+—
+
+Rayden looked at the valley for perhaps ten seconds. He had looked at enough battles to need no more than that. The Nullborn host was facing north, at the wall. It had no idea there was anything behind it. It had been sitting in the elves' Grove Ward for three weeks, marching in circles, and all its eyes were on the one place where the ward was breaking.
+
+"Thorin," he said. "The giant's yours. Lyria, archers on the ridge. Velkan, mages behind them, and the first cast is a shield over our own people, same as always. Aurelia, the sky. Constance, keep the healers. Ansgar, with me. Everybody else, follow the King."
+
+"Where's the King going?" said Daven.
+
+"Down there," said Rayden, and drew Dawnpiercer.
+
+—
+
+Starhaven came down out of the trees into the back of the Nullborn host at a run, with the last of the sun on their left, and in three weeks the Void had never once looked behind it.
+
+The first the valley knew of it was the arrows. The Silverleaf archers lined the ridge with the Starshot Rangers and Lyria among them, and they loosed into the back of the host at a hundred and fifty yards, again and again, as fast as they could draw. The back ranks went down before they had turned round.
+
+Then Pyrewing swept low over the ridge with Velkan on his back. Velkan's first wave came down over the archers' heads, a shield of fire between them and the valley. His second wave went over it into the host.
+
+Above them, Zephyros came down out of the clouds with Aurelia on his back. For the rest of the evening, nothing on the Nullborn side flew.
+
+Behind the fire, Dael Ashe's two hundred battlemages put up their own wards over the archers, blue-white and humming. Then they turned their staffs on the valley, and behind them the Arcane Artillery opened up over everyone's heads.
+
+Down in the host, three mages of the Void Mage Battalions climbed onto a rock and began to work something against those wards, slow and grey. Elysia Nocturne saw it before anyone. She put a Reality Anchor round all three: a stillness in the air that no spell can be built inside. Whatever they were making came apart in their hands. They stood there on the rock, empty, not understanding, and Bramm Calder shot all three.
+
+After that, Bramm lay on the ridge among the archers with Farline on its brace, and he did not shoot at the Nullborn soldiers. He shot the Doom Drummers. Their beat makes a Nullborn host faster and harder, and it does not let it stop. Bramm found them one after another down the valley, six of them, in the dusk, at ranges nobody else on the ridge could see. With every drum that stopped, a part of the host lost its step.
+
+Then the King was in among them.
+
+He did not go in alone. He never does.
+
+Daven Holt went in on his right with Kingsward up and the Dawnguard behind him in a wedge, and every blade that came at the King's open side met the shield first. Caedran Morveil went in on his left. The knife wound in his shoulder had opened again on the slope, and blood was running down inside his armour, and he did not seem to know. Every time the host closed round the King, Lastgate dragged Caedran at the biggest thing in it. He arrived mid-swing, every time, and the biggest thing came apart.
+
+Behind them walked Elyndra Valeheart with her hands open. This was a forest valley, full of old roots, and here she was everything Bramm had said. Wherever the Nullborn pressed in on the King's back, the ground came up in thorned roots and threw them aside.
+
+Halfway across the valley, one of the Unmade came out of the press behind Rayden. It was twelve feet of grey flesh and void-iron, with arms that went on past where arms should end, and a blade grown into one hand. It swung while the King was turned the other way. Daven was a step too far. Caedran was a step too far. Elyndra was not. A shell of root and bark burst up round the King so fast that the blade hit it before anyone saw it grow, and stuck there. Rayden turned round inside the Green Aegis and put Dawnpiercer through a gap in the bark into its throat.
+
+"Thank you," he said, without looking back.
+
+"Keep walking," said Elyndra.
+
+—
+
+On the far ridge, on the elves' broken wall, an elven commander in plum-coloured robes with a staff in her hand saw the Void host start to turn round, and could not understand why.
+
+Her name was Vessari Veydrith, and she commanded the Elderwood's armies in the field. She had held the second line for three weeks with the Grove Wardens, the Elderwood Longbows and the Moonhorn Riders, and she had been fairly sure, an hour before, that she was going to die on it that evening.
+
+She saw the arrows coming down out of the south. She saw the fire. She saw a line of soldiers in steel and silver coming over the southern ridge behind the Void, where there was nothing but the sealed forest and had been nothing for as long as she had been alive. And at the front of it, in the middle of the Nullborn host, cutting his way north toward her wall, she saw a man with a sword and a shield who did not stop for anything.
+
+"Who is that?" she said.
+
+The eagle-rider beside her had flown to Starhold and back, and knew.
+
+"That's the King of Starhaven," she said. "He came."
+
+The word went along the elven wall faster than an arrow. The elves on it had not cheered in three weeks. They did now.
+
+—
+
+Thorin Blackroot walked down into the valley toward the Cinderroot with twenty-eight Forest Golems behind him, and Grond beside him, and a hundred and thirty-eight Rootcaller Shamans singing.
+
+The Cinderroot was made of roots. So was half of what Thorin had brought.
+
+He knelt in the middle of the valley, with the battle going on all round him, and put a gauntlet flat on the ground, and asked the forest to hold something for him. The Rootcaller Shamans knelt round him in a ring and sang with him, and every root asleep under the valley woke and gripped. They came up round the Cinderroot's legs, the roots of the Elderwood itself, the old black oaks, and they wound round the giant's red roots and pulled.
+
+The Cinderroot turned round for the first time. It looked down at him.
+
+The Forest Golems hit it at the knees. Twenty-eight walking trees climbed it the way men climb a siege tower. The Cinderroot tore them off and broke them and threw them. They got up and climbed again. Grond went in under its arm and took hold of a root as thick as a ship's mast in his jaws and would not let go.
+
+While Thorin knelt, he could not move. The Nullborn saw it. A knot of Core Legion infantry broke away from the host and came at him through the smoke, twenty or more, with axes.
+
+Sylvaine Duskroot was standing over him. Nobody had seen her get there.
+
+Duskfang went over Thorin's head in one silent leap and took the first of them by the throat. Sylvaine planted Stillroot, her living spear, in the ground beside Thorin's knee. For twenty yards round him the earth broke open into roots and vines, and the Nullborn running at him went down in it, tangled to the waist. The ones who got through, she met with the spear.
+
+The last one got close. His axe came down on her left shoulder, on the bark plate that had cracked in Greenveil the autumn before and had not yet grown closed. The plate split, and the axe went through it into her. Sylvaine put Stillroot through his chest and held him on it until he stopped moving.
+
+Thorin never looked up. When it was over and somebody asked her how she was, she said, "Fine." Duskfang lay down across Thorin's feet and licked the blood off her hand.
+
+"The runes," said Velkan, who had put Pyrewing down on the slope behind Thorin. "The runes are what's breaking the ward. Kill the runes."
+
+"Spell-Enders," said Faelan Quillmoss, very calmly, to the hundred and twenty archers beside him. "Runes. Every one you can see."
+
+The Spell-Enders' arrows are made to break spells before they finish. They had never tried them on a giant. That evening they found out that they worked. Their first volley went into the amber runes down the Cinderroot's left arm, and every rune it hit went dark. The giant's fingers in the ward stones went slack. On the wall above, the woman in white felt the pressure go off her ward and swayed, and somebody caught her.
+
+The Cinderroot pulled its hands out of the stones and swung at the archers.
+
+And Ansgar Ruud, who had come down the slope with the Frosthold Void Company at the King's back, saw the cord.
+
+It came out of the hollow of the giant's chest, where the brightest rune was, and went down into the ground, and away south, toward the sealed forest. It was as thick as a man's arm.
+
+"Spear ring!" Ansgar shouted. "On me!"
+
+The Void Company locked shields in a ring round the giant's right foot, rank behind rank, three hundred Frostborn soldiers who had never fought anywhere but a wall, and thrust together on Ansgar's count, and stepped back into the ring, and thrust again. It held the foot. And while it held, Ansgar went in under the shields and drove his rune spear into the cord where it went into the ground, and cut it.
+
+The Cinderroot staggered. It did not fall. But its last runes went dim, all at once, except the one in the hollow of its chest.
+
+"That one," said Lyria, on the ridge, with Kiyu limping at her shoulder, and put her mark on it.
+
+—
+
+Rayden saw the mark go up on the giant's chest from the middle of the battle, a cold bright point of light, and turned toward it.
+
+He put Dawnpiercer away and threw the Vossfang chain at the Cinderroot's shoulder. It wrapped round a root and bit. He went up the chain hand over hand, and then up the giant itself without it, Wall-Climber, the way he goes up a cliff. The Cinderroot felt him climbing and reached for him with its free hand. It was very fast for something so big.
+
+He called Temporal Frenzy.
+
+The world slowed. The giant's hand came round toward him as slowly as a door swinging in a breeze. Rayden ran up its arm while the hand was still coming, across its shoulder, over the red roots of its neck, and down onto its chest, and put the edge of his shield into the root beside Lyria's mark to stop himself. Then he drew Kingsbane off his back, the greatsword of the dead kingdom of Veyr Kharos, and drove it into the last rune with both hands, through the place where Lyria's mark burned, down to the hilt.
+
+The Frenzy ran out. The rune went dark.
+
+The Cinderroot stood very still. Then the red roots of its body began to come apart from each other, slowly, like a rope unwinding, and the whole thirty-eight feet of it fell backward into the valley with the King riding down on its chest. It hit the ground with a sound they heard in Highbough.
+
+Rayden stood up on it, and pulled Kingsbane out, and raised it.
+
+Both ridges were cheering now, the Starhaven side and the Elderwood side, and the noise met over the valley. Between them the Void host stood with its giant dead and arrows coming down on it from both sides at once.
+
+—
+
+The Void Sworn broke first. They still had their own minds, and their own minds told them to run. Then the rest turned with them, all at once, as if something had told them to.
+
+The host ran south. It ran toward the gap in the northern seal, back into the sealed forest, the way it had come. And the gap was where Lyria's archers were, and the Elk Riders, and Hollowhart.
+
+The herd-father had stood at the edge of the trees through the whole battle, on the outside of the army, the way he always did. When the Nullborn came up the slope toward Lyria's archers, running, he lowered his head.
+
+He went into them like a falling tower.
+
+The Gaunt came first, on all fours, faster than anything else in the rout. Hollowhart took them on his antlers, the silver one and the grey one, and threw them back down the slope, and trampled them, and turned, and went in again. The Elk Riders went in with him, Ithrien Moonvale in front, and on the far ridge somebody blew the Moonhorn call, the real one, on a real horn: three long notes and a short one, rising. Sixteen hundred Moonhorn Riders of the Elderwood came down off the far ridge on their Silver Moon Elks and into the side of the rout. Their Bowriders loosed from the saddle at a gallop. Behind them came a wood elf woman with a long glaive in her hands, alone, turning as she ran, and wherever she went the Nullborn fell down in pieces. That was Othlira Thalovar, the glaive-dancer, and the elves say she has never been touched in a fight.
+
+Not all of them went into Hollowhart. A hundred or more of the Core Legions broke off and came up the slope behind the archers, where the Combat Healers were working on the wounded in the dusk.
+
+Constance Whitlock's knights met them at the top of the slope, in a line, under a ward of white light, and held it. The ones who got over the line came at the healers.
+
+Seraphine was kneeling over a Silverleaf archer whose arm was torn open to the bone, and she did not look up.
+
+Orsik was standing over her. He planted the Greywood Slab, his shield of living granite. The first of the Nullborn stopped short of him, the way Void things do, as if they had walked into cold water. The ones behind pushed them on. A grey spear went into Orsik's side between two plates of his stone and stuck there. He took the stone maul off his back, for the third time in six years, and swung it once, and that was the end of that part of the fight.
+
+Seraphine finished with the archer. Then she pulled the spear out of Orsik and put her hand on the crack it had left. He did not say anything. In six years nobody had heard him complain.
+
+Down in the gap, Torak stood in the middle of the path with his rods while the rout poured past him on both sides like a river round a rock. Not one of them touched him. He hit every one that came within reach.
+
+The Void host broke apart between them all, and fled into the sealed forest in the dark, and the battle at the second line was over.
+
+—
+
+Lyria found Hollowhart at the edge of the trees, lying down.
+
+There were four Nullborn spears in his silver side. The grey side had no wounds at all. It was spreading. While she watched, it went over his shoulder and across his back, a hand's width, then another, the way a stain spreads through cloth. On the silver side, his dark eye was still clear.
+
+She knelt down by his head. She did not say anything for a while.
+
+Elysia came and stood behind her, and so did Seraphine, with Orsik one stride behind, and Seraphine knelt down on the other side and put her hands on the grey. Then she took them away again.
+
+"It's too deep," she said. "It's been in him too long. If I pull it out, it'll pull everything with it. I'm sorry."
+
+"I know," said Lyria. "I knew on the beach."
+
+The grey went past the middle of his back. His silver ear twitched toward her. His white eye looked at nothing.
+
+Lyria took one of Sonku's Voidbane arrows out of her quiver. She took the wax off it, the way she had every night since Dawncliff. She fitted it to the Eclipsing Whisper.
+
+"You walked me home," she said. "Every evening. I'm sorry it took me so long to come back."
+
+She put the arrow through the white eye, where the grey was.
+
+The Voidbane burned the grey out of him the way fire burns straw. It went out of the antler and out of his side and out of his body in a long pale smoke, all at once. For a breath, the herd-father of the Elderwood lay on the ground with both sides of him silver. Then he breathed out, long and slow, the way an old horse does in a stable, and did not breathe in.
+
+Down the slope, the Silver Moon Elk stood in a long row in the dark and did not make a sound.
+
+—
+
+That night, by a fire that crackled, because the Hush Moths ended at the northern seal, Lyria Valen sat on a stone with Sonku's third jar in her lap.
+
+She had cut a single long hair from Hollowhart's silver mane before the elves came to take him, and she put it in the jar, and stoppered it, and wrote on the label in her own language.
+
+*Hollowhart. Herd-father of the Moon Elk. He walked me home.*
+
+She did not write what it was for. She knew Sonku would not mind.
+
+—
+
+VIII. WHAT THE SOUTH IS KEEPING
+
+The Elder-Queen of the Elderwood came down off her wall in the morning.
+
+Nobody in Starhaven had seen her before except Lyria. Vaela Brightleaf was a Moon Elf three hundred and forty years old, tall and silver and very straight, and she walked down the ridge between the dead toward the King of Starhaven as slowly as if she was walking the Brightleaf Way. Her people had held their second line for three weeks. The Grove Ward that had kept the Void marching in circles all that time was her own magic, and it had cost her. Her hands shook. She did not let them.
+
+The woman in white from the Whitebough Circle walked behind her, leaning on a Grove Warden's arm. She looked as if she would sleep for a month.
+
+Vessari Veydrith walked on the Queen's other side, with her staff, and looked at the Starhaven soldiers as if she was counting them. She was. She said afterwards that she had never seen so few people do so much in one evening, and that she would like the King's battle plan in writing. Rayden said he would write it down for her if she could tell him what it was, because he had come down a hill and hit something.
+
+Vaela stopped in front of Rayden. She looked at him for a long time.
+
+"You came through the south," she said.
+
+"It was the only shore with a sea lane to it," said Rayden. "And the Void was looking the other way."
+
+"Nobody has walked that path since we closed it."
+
+"Lyria remembered it," said Rayden. "She showed us."
+
+The Elder-Queen turned and looked at Lyria Valen, who was standing a little way off with her bow on her back and her face very still. The two of them looked at each other across the trampled grass for a long time. Lyria had not answered the Queen's last three letters. She did not say anything now. Neither did the Queen.
+
+Then Vaela Brightleaf inclined her head to her. Just once. It was a very small movement, and every elf on the ridge saw it, and some of them could not believe it.
+
+—
+
+Elysia had been looking south all morning, into the sealed forest, where the Void host had gone.
+
+"They weren't trying to get to Highbough," she said.
+
+Everyone turned to look at her.
+
+"They had three weeks," said Elysia. "They had a Cinderroot, and it broke your ward in one evening. They could have done that on the first night, anywhere along the line, in the dark, and been in the hills by morning. They didn't. For three weeks they pulled at it right here, where every warden you have could see them and come to hold it. And every warden you have is standing on this ridge." She looked at the Elder-Queen. "They didn't want your city. They wanted all of you up here. And as far away as possible from whatever it is in the south."
+
+The Elder-Queen did not answer at once.
+
+"There's something down there," said Elysia. "At Saltkeel I felt the Void looking at something it wanted very much and couldn't have. I've felt the Void all my life. I have never felt the other thing. Until this morning." She looked south again. "It's down there. It's very old. And it's still alive."
+
+Rayden looked at Vaela.
+
+"You told your envoy you'd tell me what's behind the seal yourself," he said. "When I was standing in it."
+
+"I did," said the Elder-Queen.
+
+She looked south for a while, over the broken white stones of the northern seal, into the black trees. Behind her, the elves on the ridge had gone very quiet.
+
+"The Void has not gone home," she said. "It has gone back to the place it has been trying to reach for longer than we have kept records. It will try again, with everything it has, and soon. We kept the way to that place closed with every warden we had. Now there is a hole in the seal, and nobody on the other side of it but your army."
+
+"What's in there?" said Rayden.
+
+Vaela Brightleaf turned back to him.
+
+"Tomorrow," she said, "I will take you south and show you. And then you will understand why the Elderwood never asked anyone for anything." She looked at Seraphine Mire, who was standing beside Fatou with her sleeve folded over, and her old grey eyes stayed on Seraphine for a moment longer than on anyone else. "And why, this time, we did."
+
+Classification: Military Record — The Elderwood Arrives, part two (compiled from Elk-Captain Ithrien Moonvale's march notes, the Brand Order tracker-sergeant's trail report, Knight-Captain Constance Whitlock's rite register, Healer-Captain Fatou Diallo's casualty slate, Engineer Cain Drakhar's flight notes from SKYREACH, Void-Captain Ansgar Ruud's report to Frosthold, Commander Vessari Veydrith's dispatch to Highbough and Lyria Valen's jar labels, copied with her permission)
 Filed Year 1061.
 — Archivist Senna Ash, Starhaven Royal Athenaeum`,
   },
@@ -46085,7 +47119,7 @@ const CHARACTERS = [
     bio:'A towering Stoneborn — granite skin seamed with moss, slow-spoken, patient as a hillside. Where Seraphine walks into a ward or a battlefield, the grey shape one step behind her is Orsik. He does not command, does not advise, and has never once been more than a stride away.',
     relationships:[{name:'Odran Vell',type:'ally',note:'Two shields in Sancthaven; they stand at the same doors on Lantern Night and nod once.'},{name:'Seraphine Mire',type:'Liege',note:'Sworn to her — she purified the Void corruption out of his stone. He walks one step behind her and always will.'},{name:'Lena Crest',type:'ally',note:'Lena runs the field; Orsik keeps the one person the field cannot lose.'},{name:'Brynhild Voss',type:'ally',note:'Both owe Seraphine their lives. They do not discuss it.'}],
     tags:['Bodyguard','Mercenaries & Legends','Seraphine\'s Guard','Ashen Guard','Stoneborn','Cannot Command'],
-    background:'Void corruption crept into Orsik\'s stone at the edge of the Greywood, cracking him from within — a slow death for a Stoneborn. Seraphine found him on a purification circuit and spent three days drawing it out of the granite. When she stood up to leave, he stood up too, and walked one step behind her. He has done so every day since.',
+    background:'Void corruption crept into Orsik\'s stone at the edge of the Greywood, cracking him from within — a slow death for a Stoneborn. Seraphine found him on a purification circuit and spent three days drawing it out of the granite. When she stood up to leave, he stood up too, and walked one step behind her. He has done so every day since. Spring 1061 (The Silent Woods): stood over her while she drew Hollowhart\'s grey out of a young Cavalier on the Elderwood shore; at the second line a Nullborn spear went into his side between two plates of stone, and he used the maul for the third time in six years.',
     mount:null,
     partner:null,
     achievements:['Purified of Void corruption by Seraphine — the first Stoneborn ever healed of it',
@@ -50354,7 +51388,7 @@ const CHARACTERS = [
     bio:'As quiet and as dangerous as Thorin himself. Their working relationship runs almost entirely on gesture.',
     relationships:[{name:'Thorin Blackroot',type:'ally',note:'Her charge — chosen for the same root-deep stillness he values in himself'},{name:'Duskfang',type:'ally',note:'Her bonded dire wolf'}],
     tags:['Bodyguard','Mercenaries & Legends','Solo Legend','Primal Vanguard','Greenveil','The Eye Below the Roots (chronicle)'],
-    background:'Assigned to Thorin\'s protection out of Greenveil\'s deep forest, chosen less for rank than for stillness. Recognized informally as a Solo Legend. Early autumn 1060: stood between Thorin and the Mire-Eye\'s free arm while he held the market tree\'s root, snared it with Stillroot and took the blow. Broken collarbone; her Barkweave Guard cracked across and will take a year to grow closed. Asked how she was, she said "Fine."',
+    background:'Assigned to Thorin\'s protection out of Greenveil\'s deep forest, chosen less for rank than for stillness. Recognized informally as a Solo Legend. Early autumn 1060: stood between Thorin and the Mire-Eye\'s free arm while he held the market tree\'s root, snared it with Stillroot and took the blow. Broken collarbone; her Barkweave Guard cracked across and will take a year to grow closed. Asked how she was, she said "Fine." Spring 1061 (The Silent Woods): at the second line she held twenty yards of ground round Thorin with Stillroot\'s roots while he knelt to bind the Cinderroot; an axe went through the still-cracked Barkweave plate into her left shoulder. Asked how she was, she said "Fine."',
     achievements:['Personal bodyguard to the Pillar of the Land'],
   },
   {
@@ -50972,8 +52006,8 @@ const CHARACTERS = [
     quote:'"I came to win a race. I am still here. Draw your own conclusions."',
     bio:'Lean, quick and unhurried, with the stillness of someone who has been fighting for a hundred years and does not need to prove it.',
     background:'A wandering duelist who has fought on three continents for longer than most human kingdoms have existed. He flew to Highspire on his griffon Sennet to race the Stormriders\' best rider — and lost to Aurelia Vex by a wing-length. He has been finding reasons to stay ever since: escorting dragon patrols, clearing wyvern nests in the high passes, training the younger riders to fight from the saddle. He answers to no commander, but when the Stormriders fly, he flies with them.',
-    partner:{name:'Aurelia Vex',relation:'Dating',desc:'Beat him in a sky race at Highspire by a wing-length. He has not left since.'},
-    relationships:[{name:'Aurelia Vex',type:'partner',note:'Dating'},{name:'Rayden Cale',type:'ally',note:'Fights for Starhaven by choice, not contract'}],
+    partner:{name:'Aurelia Vex',relation:'Engaged (Year 1058)',desc:'Beat him in a sky race at Highspire by a wing-length. He has not left since.'},
+    relationships:[{name:'Aurelia Vex',type:'partner',note:'Engaged (1058)'},{name:'Rayden Cale',type:'ally',note:'Fights for Starhaven by choice, not contract'}],
     tags:['Mercenaries & Legends','Solo Legend','Moon Elf','Highspire','Griffon Rider'],
     achievements:['Undefeated in duels under a full moon','Cleared the high-pass wyvern nests above Highspire','Lost exactly one race — to Aurelia Vex'],
   },
@@ -56406,7 +57440,7 @@ const CHARACTERS = [
   {"id":"teemu-rautio","name":"Teemu Rautio","title":"Household Champion of House Sythalen","category":"Known Enemies","status":"alive","age":"38 (Year 1054)","race":"Frostborn Human","role":"Champion · Captain of the Sythalen Rimecloaks","image":"starhaven_chars_image/teemu-rautio.webp","imagePrompt":"A 38-year-old Frostborn human champion, tall and rangy, pale with ice-blue eyes, a close-cropped pale beard and an old frostbite scar on one ear. He wears grey quilted scale under a white wolf-pelt cloak with a silver snowflake clasp, and holds a great glacier halberd with a blade like a cleaver and a spiked butt. Magic: frost-runes along the halberd blade glow pale blue. Setting: the top of a great carved stair inside a dwarven hold, a line of grey-cloaked halberdiers behind him, torchlight and cold breath.","color":"#B8C4CC","kingdom":"Frostspire Dominion","tags":["Known Enemies","Frostspire Dominion","House Sythalen","Sythalen Rimecloaks","The Tied Moot (chronicle)"],"weapons":["A great glacier halberd with a cleaver blade and spiked butt","White wolf-pelt cloak over quilted scale"],"abilities":[{"name":"Glacier Cleaver","type":"active","desc":"Attack — a two-handed halberd sweep at head height that clears a stair landing."},{"name":"Spike and Hold","type":"active","desc":"Defense — drives the halberd's spiked butt into ice or stone and turns the shaft into a barrier no charge can push through."},{"name":"Unbeaten","type":"passive","desc":"Never lost a duel in twenty years of Frostspire household service — until the Great Stair of Highcairn."},{"name":"Wrong Side of Your War","type":"ultimate","desc":"A battlefield shout that makes an enemy army hesitate and doubt its cause. It worked on the Rimecloaks. It did not work on the dwarves."}],"quote":"\"Dwarves! You are fighting on the wrong side of your own war!\"","bio":"Hurnevik Sythalen's household champion. Formed the Rimecloaks across Highcairn's Great Stair on the last night of the Tied Moot, and when the battle was lost went for the King of Starhaven himself. Rayden cut his halberd in two inside a Temporal Frenzy and landed behind him. He dropped the half-halberd.","background":"Captain of the Sythalen Rimecloaks in 1054. Surrendered on the Great Stair of Highcairn and was given the choice to walk home round the glacier. He took it.","relationships":[{"name":"Hurnevik Sythalen","type":"liege","note":"His lord"},{"name":"Rayden Cale","type":"enemy","note":"Lost his only duel to him"}]},
   {"id":"rhoswenhalloway","base":"Vaelmark","name":"Rhoswen Halloway","title":"Anchor of the Bond · Bob Vale's Bodyguard","category":"Mercenaries & Legends","status":"alive","age":"Unknown","race":"Human","role":"Solo Legend · Personal Bodyguard to Bob Vale · Soul-Link Protection","image":"unitImages/mira-halloway.webp","color":"#B04A3A","weapons":["Longsword and tower shield — standard heavy kit, chosen for standing still over a linked body","Vigil Plate — heavy standing-guard armour built to take hits for hours"],"abilities":[{"name":"Vigil Blade","type":"active","desc":"Attack — a heavy longsword cut from behind the tower shield, delivered without taking a step away from Bob."},{"name":"Anchor's Ward","type":"active","desc":"Defense — whatever is aimed at Bob while he is soul-linked comes to her instead: she turns his wounds onto her own plate and body."},{"name":"Not Listening","type":"passive","desc":"Voices that sound like Bob, Sara or the king, telling her to stand down, do not move her. She trusts what she sees over what she hears."},{"name":"Pull Back","type":"ultimate","desc":"If a soul-link starts to go wrong, she physically hauls Bob back into himself rather than waiting for it to resolve. She has never lost him during a link, even when the link itself failed."}],"quote":"\"A few things came in. They went out again.\"","bio":"A red-haired, green-eyed shield-warrior who treats one job as her whole life: keeping Bob Vale alive while his Soul Link leaves his body empty and defenceless. She stands. She does not sit down.","background":"Trained as a conventional shield-warrior before being assigned to guard the window a soul-link opens, and has never asked for another post. Bob trusts her with his body the way he trusts Nalani Duskwalk with everything else, and the three of them find this entirely normal. In the Greypeak blackout of 1059 she held the relay room at Stonemarsh Halt for nine hours against the Hollow Choir, alone, while Bob followed the drain through the network. Scars: four claw wounds under her plate from that night, one deep enough that the surgeons could not understand how she kept standing. She says she did not notice.","relationships":[{"name":"Bob Vale","type":"liege","note":"The person she guards"},{"name":"Sara Venn","type":"ally","note":"Holds his hands; Rhoswen holds the door"},{"name":"Nalani Duskwalk","type":"ally","note":"Bob's partner"}],"tags":["Mercenaries & Legends","Solo Legend","Bodyguard","Resonance Corps","Cannot Command","When the Thread Breaks (chronicle)"]},
   {"id":"varnashclaw","base":"Ironpass Citadel","name":"Varn Ashclaw","title":"The Wall's Edge · Kael Varric's Bodyguard","category":"Mercenaries & Legends","status":"deceased","age":"Unknown","race":"Human","role":"Solo Legend · Personal Bodyguard to Kael Varric · Close-Quarters Striker","image":"unitImages/varn-ashclaw.webp","color":"#5A4A4A","weapons":["Ruin & Reckoning — twin curved blades","Ashclaw Half-Plate — banded plate at chest and forearms only, everything else left open for speed"],"abilities":[{"name":"Ruin & Reckoning","type":"active","desc":"Attack — darts through the gaps in Kael's GraveTide shield-wall with the twin curved blades and finishes whoever breached it, so Kael never has to break stance."},{"name":"Half a Second","type":"active","desc":"Defense — light half-plate and nothing else: he is simply not where the blow lands. He traded armour for the half-second Kael's doesn't need."},{"name":"Wall's Edge","type":"passive","desc":"Gains speed the longer he fights beside Kael. Kael buys the time; Varn spends every second of it."},{"name":"Second Minute","type":"ultimate","desc":"Kael freezes the fight; Varn ends it. No engagement beside Kael has ever been allowed to run past its second minute."}],"quote":"\"You hold it. I'll finish it. Try not to fall asleep.\"","bio":"Restless even at rest, scarred across the face and both forearms, with twin curved blades and armour that covers almost nothing. Kael is stillness, the wall that has never moved; Varn is what a wall does to anyone who tries to climb it.","background":"The offensive half of Kael Varric's protection: Kael's doctrine is holding ground, not hunting threats, so Varn exists to do the hunting. Kael chose him after watching him clear a collapsed breach corridor alone in under a minute — an audition Kael never told him was one. He finds Kael's patience almost maddening and trusts it completely. (How he joined is a story still to be told.) On the night the outer ring of Ironpass fell (winter 1059) he killed the first wave of Rift Blades without getting out of his chair, then went out of the window into a King's End cell sent for Kael: eight of the nine, with three blades in him, and his own body in front of the ninth. Kael broke stance for the first time in his life to kneel beside him. His last words: \"Hold it. I'll finish it.\" Kael answered his name on the Havenfire Roll himself: Held. He had a family nobody knew about except Kael: Halima Osei and their son Bastien, in Shepherd's Rest, where the village knew him as Ash, the man who came home on the wool wagon and mended fences. Kael and Petra brought him home in winter 1059; he is buried on the hill above the high lambing fold. Ruin is locked away for his son; Kael keeps Reckoning until the boy is grown. His three sheepdogs, Half, Second and Minute (named for a joke only Kael got), rode the wool wagon to Ironpass with him for eleven years and slept under Kael's map table; in autumn 1059 he left them at home across his son's door.","relationships":[{"name":"Kael Varric","type":"liege","note":"The wall; Varn is its edge"},{"name":"Halima Osei","type":"partner","note":"Eleven years, in secret"},{"name":"Bastien Osei","type":"family","note":"His son"}],"tags":["Mercenaries & Legends","Solo Legend","Bodyguard","Ironwall","Cannot Command","The Night Ironpass Lost Its Walls (chronicle)","The Man Who Mended Fences (chronicle)"]},
-  {"id":"kiyuotari","base":"Greenveil","name":"Kiyu Otari","title":"The Unread Page · Lyria Valen's Bodyguard","category":"Mercenaries & Legends","status":"alive","age":"Unknown","race":"Human","role":"Solo Legend · Personal Bodyguard to Lyria Valen · Silent Wardens","image":"unitImages/kiyu-otari.webp","color":"#4A5A5A","weapons":["Hush — twin daggers for close range","A hunting recurve bow, switched for the daggers without breaking Lyria's sightline","Warden Grey Leathers — unmarked, cut close for silence"],"abilities":[{"name":"Twin Daggers","type":"active","desc":"Attack — close and quick, from the one angle Lyria isn't watching."},{"name":"Blind Quarter","type":"active","desc":"Defense — covers the one direction a spymaster forgets to check: behind her. Nothing has come through it in any recorded engagement."},{"name":"Unmapped","type":"passive","desc":"Deliberately unpredictable, even to Lyria's own environment-reading instincts — the one variable Lyria trusts precisely because she cannot map it."},{"name":"The Hand-Sign","type":"ultimate","desc":"A private cipher Lyria taught her and nobody else. In a fight, the two of them move as one without a word — the bow and the daggers covering every angle between them."}],"quote":"(A hand-sign nobody else can read.)","bio":"Short black hair, grey leathers with no insignia, built to be forgotten by anyone who glances at her twice. Nobody has heard her speak in Lyria's presence in years.","background":"Recruited into the Silent Wardens and trained personally by Lyria Valen in a hand-sign cipher used for nothing else. Where Lyria reads every angle of a room, Kiyu is the one angle Lyria doesn't have to read, because Kiyu is already standing in it. Has covered Lyria's blind quarter through every recorded engagement without incident.","relationships":[{"name":"Lyria Valen","type":"liege","note":"Taught her the hand-sign; trusts her because she cannot predict her"}],"tags":["Mercenaries & Legends","Solo Legend","Bodyguard","Silent Wardens","Cannot Command"]},
+  {"id":"kiyuotari","base":"Greenveil","name":"Kiyu Otari","title":"The Unread Page · Lyria Valen's Bodyguard","category":"Mercenaries & Legends","status":"alive","age":"Unknown","race":"Human","role":"Solo Legend · Personal Bodyguard to Lyria Valen · Silent Wardens","image":"unitImages/kiyu-otari.webp","color":"#4A5A5A","weapons":["Hush — twin daggers for close range","A hunting recurve bow, switched for the daggers without breaking Lyria's sightline","Warden Grey Leathers — unmarked, cut close for silence"],"abilities":[{"name":"Twin Daggers","type":"active","desc":"Attack — close and quick, from the one angle Lyria isn't watching."},{"name":"Blind Quarter","type":"active","desc":"Defense — covers the one direction a spymaster forgets to check: behind her. Nothing has come through it in any recorded engagement."},{"name":"Unmapped","type":"passive","desc":"Deliberately unpredictable, even to Lyria's own environment-reading instincts — the one variable Lyria trusts precisely because she cannot map it."},{"name":"The Hand-Sign","type":"ultimate","desc":"A private cipher Lyria taught her and nobody else. In a fight, the two of them move as one without a word — the bow and the daggers covering every angle between them."}],"quote":"(A hand-sign nobody else can read.)","bio":"Short black hair, grey leathers with no insignia, built to be forgotten by anyone who glances at her twice. Nobody has heard her speak in Lyria's presence in years.","background":"Recruited into the Silent Wardens and trained personally by Lyria Valen in a hand-sign cipher used for nothing else. Spring 1061 (The Silent Woods): in the canopy duel with Lyeska Rootmask she killed two Barkveil rangers sent at Lyria's back, took a knife through the thigh from the second, and signed Lyria clear of Lyeska's next arrow; she walked the rest of the march and would not be carried. Where Lyria reads every angle of a room, Kiyu is the one angle Lyria doesn't have to read, because Kiyu is already standing in it. Has covered Lyria's blind quarter through every recorded engagement without incident.","relationships":[{"name":"Lyria Valen","type":"liege","note":"Taught her the hand-sign; trusts her because she cannot predict her"}],"tags":["Mercenaries & Legends","Solo Legend","Bodyguard","Silent Wardens","Cannot Command"]},
   {"id":"paskomarangoni","base":"Vaelmark","name":"Pasko Marangoni","title":"The First Light That Came Back","category":"Known Names","status":"deceased","age":"19 (died 1059)","race":"Human","role":"Thread-Runner · Resonance Corps (Sara Venn's field repair)","image":"starhaven_chars_image/paskomarangoni.webp","color":"#4FA3D9","imagePrompt":"A 19-year-old human Thread-Runner of the Resonance Corps, thin and earnest, with short brown hair and a smear of soot on one cheek, kneeling in the snow on a dark mountain slope to close a fist-sized relay crystal set on an iron stake, a toolkit open beside him and a small lantern at his belt. Magic: the crystal under his hands glows soft blue as it reconnects. Behind him, out of focus, a huge single-eyed shape looms against the fog. Setting: the Greypeak foothills at night, pine forest and dead grey slopes above.","weapons":["A Thread-Runner's toolkit","A small lantern"],"abilities":[{"name":"Close the Node","type":"active","desc":"Kneels in the middle of a battle and re-closes a dark relay crystal by hand, under fire."},{"name":"Finish It First","type":"passive","desc":"Will not leave a half-closed node, whatever is coming up behind him."},{"name":"The Necklace of Lights","type":"ultimate","desc":"The node he closed was the first of a chain that lit all the way down the Greypeak when the Resonance Eaters died."}],"quote":"(He finished the node.)","bio":"Five months a Thread-Runner. He knelt by a relay node on the slope above the Highland Trading Post at Greypeak, heard the Bonecage Cyclops coming, and finished closing it anyway.","background":"Killed in the Greypeak blackout of 1059. Orin Dael, from three hundred miles away, told the Thread-Runners at his grave: \"That was the first light that came back. That one was his.\" The node still stands on its iron stake beside his grave and has never gone out. The Resonance Corps calls it Pasko's Light.","relationships":[{"name":"Sara Venn","type":"liege","note":"His commander; read his name at the grave"},{"name":"Orin Dael","type":"ally","note":"Spoke to his grave through the Link"}],"tags":["Known Names","Resonance Corps","Thread-Runners","When the Thread Breaks (chronicle)"]},
   {"id":"wim","base":"Vaelmark","name":"Wim","title":"Selka Rennet's Drummer","category":"Known Names","status":"alive","age":"16 (Year 1059)","race":"Human","role":"Signal Drummer · Resonance Corps field signals · First holder of the Rennet Drum","image":"starhaven_chars_image/wim.webp","color":"#5A9A5A","imagePrompt":"A 16-year-old human signal drummer, wiry and determined, with a mop of dark hair under a fur-lined field cap and cold-reddened ears, beating a battered field drum slung at his hip with both sticks, mouth open mid-count, on a wooden signal cart at night. A small brass drum-badge on a green-over-white ribbon is pinned to his coat. Behind him, shuttered signal lanterns glow green over white on poles down a snowy valley. Setting: the Greypeak foothills at night.","weapons":["A field drum and two sticks","Forty-one drum-calls, by heart"],"abilities":[{"name":"Forty-One Calls","type":"active","desc":"Plays every one of Selka Rennet's forty-one signal calls from memory, at any speed, all night."},{"name":"Heard Again","type":"passive","desc":"When the Void's Doom Drums fell out of time, his drum was the first thing the army could hear again."},{"name":"Three Long, Three Long","type":"ultimate","desc":"Don't Trust Your Ears: the call that turned every lantern on the field red over red and broke the Hollow Choir's grip on the Link."}],"quote":"\"Selka, they can't hear me.\"","bio":"Sixteen, all elbows and cold ears, and he can play every drum-call in the Drum Girl's Book without looking. Kragh Skullsplitter asked him for the lunch call first.","background":"Played through the whole night of the Greypeak blackout in 1059 — through the Doom Drums drowning him out, and on after Rhyvessa Luraveth's stones broke them. First person ever awarded the Rennet Drum, a brass drum-badge on a green-over-white ribbon. The War College now asks him to teach.","relationships":[{"name":"Selka Rennet","type":"liege","note":"His officer"},{"name":"Kragh Skullsplitter","type":"ally","note":"Wanted the lunch call"}],"tags":["Known Names","Resonance Corps","Signals","When the Thread Breaks (chronicle)"]},
   {"id":"tildembatha","base":"Ashfield","name":"Tilde Mbatha","title":"The Archer Carried Out of the Crater","category":"Known Names","status":"alive","age":"30s (Year 1059)","race":"Human","role":"A-rank Adventurer · Archer of Oskan Redmane's party · Crater Guild Hall","image":"starhaven_chars_image/tildembatha.webp","color":"#C8A050","imagePrompt":"A human woman archer in her thirties, sharp-eyed and weathered, with close-cropped black hair and a long pale scar from collarbone to ribs, in worn adventurer's leathers with a quiver of black-fletched arrows, holding a longbow. Around her neck on a cord hangs a small piece of glowing ember-gold crater-glass. Magic: the crater-glass pendant glows faintly in the dusk. Setting: the rim of a vast glass crater at dusk, its floor glowing amber below.","weapons":["A longbow","A pendant of ember-gold crater-glass"],"abilities":[{"name":"First to See","type":"passive","desc":"Noticed the hole under the Ashfield hill was breathing before anyone else."},{"name":"Hold the North Tunnel","type":"active","desc":"Held the north entrance of Ashfield's war-tunnels with Oskan's party for five days, seven hundred families behind them."},{"name":"Rearguard Shot","type":"active","desc":"Shoots from the second rank of a rearguard over the shoulders of the people holding it."},{"name":"One of the Forty-One","type":"ultimate","desc":"Went down holding the mouth of the Ashen Passage in the ninth minute — and lived, because Oskan Redmane would not leave her."}],"quote":"\"It's breathing.\"","bio":"Oskan Redmane's archer. Young enough in 1048 to be the first to say out loud what the hole under the Ashfield hill was doing.","background":"One of the hundred and six who held the mouth of the Ashen Passage for nine minutes in 1048, and one of the forty-one who lived. She fell in the seventh minute; Oskan stood over her, then carried her up the glass wall of the new crater all night. She still works the Crater Guild's hardest contracts, and wears a chip of crater-glass round her neck.","relationships":[{"name":"Oskan Redmane","type":"ally","note":"Carried her out of the crater"}],"tags":["Known Names","Ashfield","Crater Guild","Adventurer","The First Ashen Passage War (chronicle)"]},
@@ -56541,6 +57575,8 @@ const CHARACTERS = [
   {"id":"esmat-deepwake","base":"The Reef Thrones","name":"Esmat Deepwake","title":"Tidal Storm Mage","category":"Allied Nations","status":"alive","age":"Elder","race":"Reefborn","role":"Solo Legend · Tidal Storm Mage","image":"starhaven_chars_image/esmat-deepwake.webp","color":"#3CA89C","tags":["Allied Nations","Coral Archipelago","Solo Legend","The King Under the Reef"],"weapons":["Deepwake Trident — A dark coral focus that carries his working into the current beneath it.","Kelp-Woven Robes — Layered grey cloth and sea-leather that move freely in surf."],"abilities":[{"name":"Undertow Spiral","type":"active","desc":"Attack — draws water already moving past him into a tight spiral that sweeps across the shallows."},{"name":"Sheltered Reach","type":"active","desc":"Defense — bends a wash of loose debris and spray around the people beside him."},{"name":"Ebbmark","type":"passive","desc":"Reads the current’s direction and the shape of submerged ledges from the pull on his trident."},{"name":"Deepwater Turn","type":"ultimate","desc":"Redirects a strong incoming surge around a short stretch of reef. The working needs an existing current and lasts only while he can hold the trident steady."}],"quote":"“A tide always has somewhere to go. Give it a way through.”","bio":"An older Reefborn mage with blue-grey skin, a weathered face and a long silver-white beard. He carries a dark coral trident over layered kelp-grey robes.","background":"Esmat learned his craft reading the reefs between the outer atolls. The Tidecallers call him to channels where a storm has turned the current against crews trying to make harbour.","achievements":["Dropped the tide under three Nullborn ships with the Tidecallers on the king tide (1056)","Turned the ebb in the deep channel and threw the fleeing Nullborn fleet onto its own wrecks; could not close his hands for a month"]},
   {"id":"ithrava-seamorrow","base":"The Reef Thrones","name":"Ithrava Seamorrow","title":"Commander of the Reef Lancers · Coral Archipelago","category":"Allied Nations","status":"alive","age":"36","race":"Reefborn","role":"Military Commander · Underwater Cavalry","image":"starhaven_chars_image/dummy-legend-ithrava-seamorrow.webp","color":"#376F72","tags":["Allied Nations","Coral Archipelago","Commander","Underwater Cavalry","The King Under the Reef"],"commands":["Reef Lancers (shark-mounted underwater cavalry)"],"weapons":["Blackwake, a long black-coral lance with bronze fittings"],"mount":{"name":"Undertow","desc":"A slate-grey war shark with a pale scar across its snout, from the jaws of a Breakwater Ray in the lagoon of the Reef Thrones (1056)."},"abilities":[{"name":"Blackwake Charge","type":"active","desc":"Attack — drives Undertow up out of the deep, lance first, into a swimmer or a small hull from below, and is gone before anyone on the surface sees what hit it."},{"name":"Undertow Roll","type":"active","desc":"Defense — flattens to the saddle as her shark rolls and dives under a bite or a bone lance; the water takes the blow meant for her."},{"name":"Skin-Light Orders","type":"passive","desc":"Commands her shark and all four hundred lancers with the lights in her skin, under water, where no voice carries."},{"name":"Walk It to the Shallows","type":"ultimate","desc":"Sends the lancers at a sea beast in waves from the deep side, never to kill it, only to herd it, until it reaches water where it cannot turn. Riders and sharks are hurt in every wave."}],"quote":"“We don’t kill the big ones in deep water. We walk them to the shallows.”","bio":"Ithrava leads the shark-mounted Reef Lancers through the submerged channels of the Great Reef. During the exile to the outer atolls, she escorted supply swimmers through passages too deep for outrigger crews to watch.","relationships":[{"name":"Taneo Reefcrown","type":"liege","note":"King of the Reef Thrones"},{"name":"Wanjira Saltglass","type":"ally","note":"Herded the Breakwater Ray to Wanjira's step on the king tide; Wanjira finished it"},{"name":"Zenveth Kharvess","type":"ally","note":"Rides to the war commander's drum"}],"background":"Reefborn, of the Coral Archipelago. Raised Undertow from a pup. Through the two years of exile she escorted supply swimmers between the outer atolls. On the king tide of 1056, when the Nullborn loosed a Breakwater Ray from a Bone Dreadnought in the lagoon of the Reef Thrones, she and her lancers herded it into the shallows by the sea gates; Undertow's snout was torn open to the bone, and the shark kept swimming.","achievements":["Escorted supply swimmers through the exile on the outer atolls","Herded the Breakwater Ray into the shallows at the Reef Thrones (1056)"]},
   {"id":"zenveth-kharvess","base":"The Reef Thrones","name":"Zenveth Kharvess","title":"Military Commander · Coral Archipelago","category":"Allied Nations","status":"alive","age":"39","race":"Reefborn","role":"Military Commander · Crown Reef Guard and Undertide Spears","image":"starhaven_chars_image/dummy-legend-zenveth-kharvess.webp","color":"#317F78","tags":["Allied Nations","Coral Archipelago","Commander","The King Under the Reef"],"commands":["Crown Reef Guard","Undertide Spears"],"weapons":["A sharkskin signal drum, carried on a strap across the chest","Teal scale armour"],"abilities":[{"name":"One Beat","type":"active","desc":"Attack — under the water, sound carries far and fast; one beat of the drum turns five hundred swimmers onto the same hull at once."},{"name":"Hold the Rhythm","type":"active","desc":"Defense — a slow, steady beat that keeps a line of swimmers together in the dark, so nobody breaks off to answer a voice from the water."},{"name":"Below the Waterline","type":"passive","desc":"Plans every fight from underneath. Nobody guards a place they think is empty."},{"name":"Heart-Keel","type":"ultimate","desc":"Sends the Undertide Spears in a single line under a Bone Dreadnought to cut along its keel to the heart. It sank one in 1056; the hull's bone spikes killed two of the Spears who did it."}],"quote":"“We don’t sing near the water at night. Not since the grey ships came.”","bio":"The Reefborn war commander, never far from the signal drum. Has led the Crown Reef Guard and the Undertide Spears since the grey ships came.","relationships":[{"name":"Taneo Reefcrown","type":"liege","note":"King of the Reef Thrones"},{"name":"Valtor Crane","type":"ally","note":"Planned the king-tide attack with him; learned of the heart-keel from him, and sent swimmers where Valtor had no Ramships"},{"name":"Seraphine Mire","type":"ally","note":"Healed the reef's heart while the drum ran the lagoon"}],"background":"Reefborn, thirty-nine, of the Coral Archipelago. Through the two years of exile on the outer atolls, the Reefborn under Zenveth sank every Nullborn boat that came near them, and took two Nullborn ships on the first king tide. On the second, in 1056, Zenveth's drum ran the fight below the waterline: the Undertide Spears cut the anchor ropes of the Nullborn front line and sank a Bone Dreadnought through its keel, and the Crown Reef Guard retook the sea gates of the Reef Thrones.","achievements":["Sank every Nullborn boat sent against the outer atolls (1054–1056)","Sank a Bone Dreadnought through its heart-keel on the king tide (1056)","Retook the sea gates of the Reef Thrones (1056)"]},
+  {"id":"vessari-veydrith","base":"Highbough","name":"Vessari Veydrith","title":"Military Commander · Elderwood Sovereignty","category":"Allied Nations","status":"alive","age":"91","race":"Wood Elf","role":"Military Commander · Mage","image":"starhaven_chars_image/dummy-legend-vessari-veydrith.webp","imagePrompt":"A 91-year-old wood elf mage commander with long loose silver hair, pointed ears, angular features and amber eyes. Full-length commander portrait in a ruined forest archway. Fitted dark leaf-pattern steel pauldrons and bracers frame layered deep plum and charcoal robes with muted green trim. Holds a twisted blackwood staff with two branches cradling a pale luminous crescent, subtle violet sparks and atmospheric forest mist.","color":"#68864F","tags":["Allied Nations","Elderwood Sovereignty","Commander","The Silent Woods"],"commands":["Moonblade Guard","Elderwood Longbows","Moonhorn Riders","Moonhorn Bowriders","Elderwood Leafwalkers"],"weapons":["A twisted blackwood staff whose two branches cradle a pale crescent of light","Leaf-pattern steel pauldrons and bracers over plum and charcoal robes"],"abilities":[{"name":"Crescent Light","type":"active","desc":"Attack — the crescent in her staff throws a cold violet light down a wall's length; anything grey that it touches slows, and the Longbows shoot what slows."},{"name":"Hold the Second Line","type":"active","desc":"Defense — moves archers, riders and wall-growers along a failing line so that no single gap stays open long enough to be used. Held the Elderwood's second line for three weeks in 1061."},{"name":"Counting","type":"passive","desc":"Counts everything: soldiers, arrows, days of food, how long a ward will last. She is rarely wrong by more than a handful."},{"name":"Moonhorn Call","type":"ultimate","desc":"Sends sixteen hundred Moonhorn Riders and their Bowriders off the wall at once into the flank of whatever has broken in front of it."}],"quote":"“I would like the battle plan in writing.”","bio":"The Elderwood's field commander, a Wood Elf mage of ninety-one, young for the post and very exact. She commands the Elder-Queen's armies on the walls and in the field, and writes everything down.","relationships":[{"name":"Vaela Brightleaf","type":"liege","note":"Elder-Queen of the Elderwood"},{"name":"Othlira Thalovar","type":"ally","note":"The glaive-dancer who fights beside her riders"},{"name":"Rayden Cale","type":"ally","note":"Came over the southern ridge behind the Void at the second line; she asked for his battle plan in writing"}],"kingdom":"Elderwood Sovereignty","background":"When the seal of the Elderwood's south broke in spring 1061, Vessari held the second line north of it for three weeks with the Grove Wardens, the Elderwood Longbows and the Moonhorn Riders, under the Elder-Queen's Grove Ward, while a Cinderroot pulled the ward stones apart. On the evening the line was about to fall, the army of Starhaven came out of the sealed forest into the back of the Nullborn host. She sent the Moonhorn Riders off the wall into the rout, and wrote the dispatch to Highbough that night.","achievements":["Held the Elderwood's second line for three weeks (1061)","Sent the Moonhorn Riders into the Nullborn rout at the second line (1061)"]},
+  {"id":"othlira-thalovar","base":"Highbough","name":"Othlira Thalovar","title":"Solo Legend · Elderwood Sovereignty","category":"Allied Nations","status":"alive","age":"134","race":"Wood Elf","role":"Solo Legend · Glaive-Dancer","image":"starhaven_chars_image/dummy-legend-othlira-thalovar.webp","imagePrompt":"A beautiful adult wood elf woman, age 134, with swept-back pale gold hair, clear grey-green eyes and defined pointed ears. Athletic full-body glaive-dancer in a poised turning stance on old forest roots. Fitted bark-dark armor over muted indigo-blue cloth with bronze dragonfly and leaf embroidery and a narrow burgundy sash. She grips Reedwake in both hands, a crescent-bladed glaive with a dark wooden haft and copper binding, diagonal across the frame with the full blade and haft visible. Graceful focused expression, moving cloth, no spell effects.","color":"#456B47","tags":["Allied Nations","Elderwood Sovereignty","Solo Legend","The Silent Woods"],"weapons":["Reedwake — a crescent-bladed glaive with a dark wooden haft and copper binding","Bark-dark armour over indigo cloth with bronze dragonfly embroidery"],"abilities":[{"name":"Reedwake","type":"active","desc":"Attack — the crescent glaive in a turning arc; one full turn clears everything within its reach."},{"name":"Untouched","type":"passive","desc":"The elves say she has never been touched in a fight. She never stops turning long enough to be hit."},{"name":"Root-Step","type":"active","desc":"Defense — moves over roots, branches and broken ground as if it were a dance floor, and is never where the blow lands."},{"name":"The Long Dance","type":"ultimate","desc":"Goes alone into the middle of a broken enemy and does not stop turning until there is nothing left standing near her."}],"quote":"“Keep up, or keep out of the way.”","bio":"The Elderwood's glaive-dancer, a Wood Elf of one hundred and thirty-four. She fights alone, turning as she runs, and the elves say no blade has ever touched her.","relationships":[{"name":"Vessari Veydrith","type":"ally","note":"Fights beside the Moonhorn Riders under her command"},{"name":"Vaela Brightleaf","type":"liege","note":"Elder-Queen of the Elderwood"}],"kingdom":"Elderwood Sovereignty","background":"At the battle of the second line in spring 1061, when the Nullborn host broke and ran south, Othlira came down off the elves' wall behind the Moonhorn Riders, alone, with Reedwake in her hands, and went through the rout turning as she ran.","achievements":["Fought through the Nullborn rout at the second line (1061)"]},
 ];
 
 // Placeholder portraits only; these characters have no story canon yet.
@@ -56566,8 +57602,6 @@ const DUMMY_LEGENDS = [
   {"id":"dummy-tavrika-huurveld","name":"Tavrika Huurveld","category":"Dummy Legends","status":"unknown","race":"Frostborn","image":"starhaven_chars_image/dummy-legend-tavrika-huurveld.webp","imagePrompt":"Photorealistic dark-fantasy portrait of Tavrika Huurveld, a red-haired 24-year-old Frostborn archer and Snowwing Riders commander, wearing hooded winter plate and leather and carrying a winter recurve bow and quiver. She rides a giant snowy owl with engraved silver brow armor through a snowy mountain pass. Vertical 2:3.","color":"#A46A62","mount":{"name":"Great white owl","desc":"A giant snowy owl of the Snowwing Riders. On ground sorties, Tavrika shares Rauht, a three-tailed white wolf, with Sivren."},"title":"Snowwing Riders Commander · Frostspire Dominion","age":"24","role":"Flying Unit Commander · Mounted Archer","tags":["Dummy Legends","Frostspire Dominion","Frostspire Command","Archer"],"weapons":["Winter recurve bow"],"bio":"Tavrika commands Frostspire's Snowwing Riders under Lord-Marshal Oskari Talvela. Her owl riders scout high passes and carry messages over routes no horse can cross. She coordinates signals with the Aurora Lancers under her brother Sivren and shares Rauht's saddle with him on ground sorties.","relationships":[{"name":"Sivren Huurveld","type":"brother","note":"Shares Rauht's saddle on ground sorties."}],"commands":["Snowwing Riders (60)"]},
   {id:'dummy-elarune-qalmaris',name:'Elarune Qalmaris',title:'Political Lord · Elderwood Sovereignty',category:'Dummy Legends',status:'unknown',age:'226',race:'Moon Elf',role:"Political Lord",image:'starhaven_chars_image/dummy-legend-elarune-qalmaris.webp',imagePrompt:"A 226-year-old moon elf noblewoman with pale freckled skin, silver hair pinned in a low braided knot, and a reserved, attentive expression. She wears deep-green layered robes, a silverwood leaf brooch and a dark mantle embroidered in fine silver branches. Three-quarter portrait beside a root-framed opening in an ancient forest council hall, soft overcast daylight and one amber lantern. Regional noble with no crown.",color:'#487357',tags:['Dummy Legends','Elderwood Sovereignty','Lord']},
   {"id": "dummy-caelthir-fernward", "name": "Caelthir Fernward", "title": "Political Lord · Elderwood Sovereignty", "category": "Dummy Legends", "status": "unknown", "age": "Unknown", "race": "Wood Elf", "role": "Political Lord", "image": "starhaven_chars_image/dummy-legend-caelthir-fernward.webp", "imagePrompt": "An older male wood elf lord with a warm umber complexion, salt-streaked auburn locs tied at the nape, and deeply lined eyes. Three-quarter portrait in a rain-dark woodland court, one hand on a carved alder balustrade. Layered bark-brown linen under a moss-green mantle, bronze oak-leaf clasps and a narrow amber seal ring, rendered as tactile court clothing. No crown.", "color": "#64704B", "tags": ["Dummy Legends", "Elderwood Sovereignty", "Lord"]},
-  {id:'dummy-vessari-veydrith',name:'Vessari Veydrith',title:'Military Commander · Elderwood Sovereignty',category:'Dummy Legends',status:'unknown',age:'91',race:'Wood Elf',role:"Military Commander · Mage",image:'starhaven_chars_image/dummy-legend-vessari-veydrith.webp',imagePrompt:"A 91-year-old wood elf mage commander with long loose silver hair, pointed ears, angular features and amber eyes. Full-length commander portrait in a ruined forest archway. Fitted dark leaf-pattern steel pauldrons and bracers frame layered deep plum and charcoal robes with muted green trim. Holds a twisted blackwood staff with two branches cradling a pale luminous crescent, subtle violet sparks and atmospheric forest mist.",color:'#68864F',tags:['Dummy Legends','Elderwood Sovereignty','Commander']},
-  {id:'dummy-othlira-thalovar',name:'Othlira Thalovar',title:'Solo Legend · Elderwood Sovereignty',category:'Dummy Legends',status:'unknown',age:'134',race:'Wood Elf',role:"Solo Legend · Glaive-Dancer",image:'starhaven_chars_image/dummy-legend-othlira-thalovar.webp',imagePrompt:"A beautiful adult wood elf woman, age 134, with swept-back pale gold hair, clear grey-green eyes and defined pointed ears. Athletic full-body glaive-dancer in a poised turning stance on old forest roots. Fitted bark-dark armor over muted indigo-blue cloth with bronze dragonfly and leaf embroidery and a narrow burgundy sash. She grips Reedwake in both hands, a crescent-bladed glaive with a dark wooden haft and copper binding, diagonal across the frame with the full blade and haft visible. Graceful focused expression, moving cloth, no spell effects.",weapons:['Reedwake'],color:'#456B47',tags:['Dummy Legends','Elderwood Sovereignty','Solo Legend']},
   {id:'dummy-maezira-dalmecor',name:'Maezira Dalmecor',title:"Rival Lord · Velmora",category:'Dummy Legends',status:'unknown',age:'48',race:'Human',role:"Rival Lord · Mortuary Wizard",image:'starhaven_chars_image/dummy-legend-maezira-dalmecor.webp',imagePrompt:"A 48-year-old human woman and Velmoran rival lord, a court wizard of funerary magic. Severe dark bob with silver temples, high-collared aubergine velvet and restrained bronze embroidery. She holds a black yew staff with a violet stone framed by a broken silver ring, and faint amethyst mist hangs above a stone reliquary in her candlelit court.",color:'#79558C',tags:['Dummy Legends','Velmora','Lord']},
   {"id": "dummy-iorven-cindervale", "name": "Iorven Cindervale", "title": "Rival Lord · Velmora", "category": "Dummy Legends", "status": "unknown", "age": "Unknown", "race": "Human", "role": "Rival Lord", "image": "starhaven_chars_image/dummy-legend-iorven-cindervale.webp", "imagePrompt": "A mature human rival lord with dark brown skin and close grey curls, wearing a midnight-blue brocade coat with an antique brass grid of tiny ward motifs. At a tall blackwood council desk with an unlettered brass astrolabe and smoked-glass windows overlooking the spires. Three-quarter portrait, dignified and austere.", "color": "#526078", "tags": ["Dummy Legends", "Velmora", "Lord"]},
   {"id": "dummy-roven-greymantle", "name": "Roven Greymantle", "title": "Military Commander · Velmora", "category": "Dummy Legends", "status": "unknown", "age": "Unknown", "race": "Human", "role": "Military Commander · War Priest", "image": "starhaven_chars_image/dummy-legend-roven-greymantle.webp", "imagePrompt": "A mature broad human war priest and field commander with cropped grey hair and a weathered face, wearing charcoal plate, slate-blue cloth, a rough grey wolf-fur mantle and original brass knotwork. His long two-handed war hammer has a squat square head and a small stylized wolf-head pommel. Beside a brazier at a wind-scoured stone shrine above Velmora, with drifting sleet and subtle warm light on the armor.", "color": "#626578", "tags": ["Dummy Legends", "Velmora", "Commander"]},
@@ -58478,6 +59512,10 @@ const ARMIES = [
       'Royal Archers',
       'Royal Engineers & Siege Corps',
       'Command & Logistics',
+      'Tarnbeck Maid (Western Squadron · transport)',
+      'Greymarch (Western Squadron · transport)',
+      'Salt Rose (Western Squadron)',
+      'Redvein (Western Squadron · command ship)',
     ],
     note:'Attended the Starhold Naming Ceremony in Year 1049. Queen Mira drafted the terms. Aldric signed.',
   },
@@ -61584,7 +62622,18 @@ function loreLinkHtml(name, t) {
   }
   return `<span class="lore-link" onmouseenter="lorePeek(this,'${placeImg(t.place)}')" onmouseleave="lorePeek()" onclick="event.stopPropagation();lorePeek();loreGoPlace(${JSON.stringify(t.place).replace(/"/g, '&quot;')})">${name}</span>`;
 }
-// Hover a name -> small picture (place scene or character portrait), so readers needn't leave the story
+const IRONMERE_SHIPS = new Map([
+  ['Tarnbeck Maid', 'ironmere-tarnbeck-maid'],
+  ['Greymarch', 'ironmere-greymarch'],
+  ['Salt Rose', 'ironmere-salt-rose'],
+  ['Redvein', 'ironmere-redvein'],
+]);
+function ironmereShipLink(name) {
+  const id = IRONMERE_SHIPS.get(name);
+  const src = 'unitImages/' + id + '.webp';
+  return `<a class="lore-link" href="starhaven-unit-wiki.html#${id}" onmouseenter="lorePeek(this,'${src}')" onmouseleave="lorePeek()" onfocus="lorePeek(this,'${src}')" onblur="lorePeek()" onclick="event.stopPropagation();lorePeek()">${name}</a>`;
+}
+// Hover a linked name to preview its image in place.
 function lorePeek(el, src, tall) {
   let box = document.getElementById('lore-peek');
   if (!box) { box = document.createElement('img'); box.id = 'lore-peek'; box.alt = ''; box.onerror = () => { if (!tryPlaceJpg(box)) box.style.display = 'none'; }; document.body.appendChild(box); }
@@ -61608,6 +62657,9 @@ function loreLinkBody(entry) {
     if (pl) return '';
     let s = p.trim().replace(re, (m, pre, name) => { const t = map.get(name), key = t.char || t.place; if (used.has(key)) return m; used.add(key); return pre + loreLinkHtml(name, t); });
     if (fre) s = s.replace(/(<span[^>]*>.*?<\/span>)|([^<]+)/g, (m, tag, txt) => tag ? tag : txt.replace(fre, (mm, pre, first) => { const id = firsts.get(first); if (used.has(id)) return mm; used.add(id); return pre + loreLinkHtml(first, { char: id }); }));
+    if (entry.id === 'the-seal-breaks') {
+      s = s.replace(/\*([^*\n]+)\*/g, (m, name) => IRONMERE_SHIPS.has(name) ? `<em>${ironmereShipLink(name)}</em>` : m);
+    }
     // the Athenaeum's filing footer (Classification / Filed / signature) reads as an archive stamp
     if (/^(Classification:|— Archivist)/.test(p.trim())) return `<p class="chron-archive">${s.replace(/\n/g, '<br>')}</p>`;
     return `<p>${s}</p>`;
@@ -62387,13 +63439,19 @@ function openArmyModal(id) {
   const unitClassHtml = unitClassLabel
     ? `<div class="unit-class-field"><span class="unit-class-label">Unit Class</span><span class="unit-class-value">${unitClassLabel}</span></div>`
     : '';
+  const unitLabel = u => {
+    const name = u.split(' (')[0];
+    return id === 'ironmere-alliance' && IRONMERE_SHIPS.has(name)
+      ? ironmereShipLink(name) + u.slice(name.length)
+      : u;
+  };
 
   const unitsHtml = a.units && a.units.length
     ? `<div style="margin-top:14px;border-top:1px solid var(--border2);padding-top:10px">
         <p class="dl" style="margin-bottom:6px">Unit Composition</p>
         <table style="width:100%;border-collapse:collapse">
           <thead><tr><th style="font-size:9px;color:var(--text4);font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em;text-align:left;padding:3px 6px;border-bottom:1px solid var(--border2)">Unit</th></tr></thead>
-          <tbody>${a.units.map((u,i)=>`<tr style="background:${i%2===0?'transparent':'var(--bg3)'}"><td style="font-size:11px;color:var(--text2);padding:4px 6px;border-bottom:1px solid var(--border2)22">${u}</td></tr>`).join('')}</tbody>
+          <tbody>${a.units.map((u,i)=>`<tr style="background:${i%2===0?'transparent':'var(--bg3)'}"><td style="font-size:11px;color:var(--text2);padding:4px 6px;border-bottom:1px solid var(--border2)22">${unitLabel(u)}</td></tr>`).join('')}</tbody>
         </table>
       </div>` : '';
 
@@ -63501,11 +64559,11 @@ const BESTIARY = [
   "boss": "Field boss",
   "where": "The sealed southern forest of the Elderwood Sovereignty, along the old seal line",
   "look": "A wild Silver Moon Elk stag as tall as a watchtower, the herd-father of the elk the Elderwood breeds for its riders. One side of him is still silver and alive. On the other, the antler has grown into grey dead wood and the eye has gone white.",
-  "habits": "The Void reached half of him during the long quarantine. He still walks the old seal line every day out of habit, the way he guarded the herd, and he kills anything that crosses it, elf or beast. The grey side grows a little further each year.",
+  "habits": "The Void reached half of him during the long quarantine. He walked the old seal line every day out of habit, the way he guarded the herd, and he killed anything that crossed it, elf or beast. The grey side grew a little further each year.",
   "weak": "The living half still answers the Moonhorn horn call. When it is blown, he stands still and listens for a few breaths. The elves will not say how many times that has been tried.",
   "bounty": "None. The Elder-Queen forbids one",
   "drops": "None known. Nobody in the Elderwood would take anything from him.",
-  "note": "The Moonhorn Riders still call him by name. The Silver Moon Elks bred in the north will not charge him.",
+  "note": "The Moonhorn Riders still call him by name. In spring 1061 he let Lyria Valen through the seal and walked the army of Starhaven north through the sealed south. He died at the second line after the battle, when the grey had gone too deep to heal; Lyria burned it out of him with a Voidbane arrow, and he died all silver.",
   "img": "starhaven_bestiary/hollowhart.webp"
  },
  {
@@ -65982,11 +67040,12 @@ function htFilter(q) {
 // Sidebar search across the whole wiki
 let _gsHits = [];
 function onGlobalSearch(val) {
-  const box = gsBox(), q = val.trim().toLowerCase();
+  const box = gsBox(), norm = x => String(x || '').toLowerCase().replace(/[^a-z0-9]+/g, ''), q = norm(val);
   if (q.length < 2) { box.style.display = 'none'; return; }
   const hits = [];
-  const add = (icon, label, sub, go, extra) => { const l = String(label).toLowerCase();
-    const rank = l.startsWith(q) ? 0 : l.includes(q) ? 1 : String(extra || '').toLowerCase().includes(q) ? 2 : -1;
+  // punctuation and spaces ignored, so "kethmaur" finds Keth'Maur
+  const add = (icon, label, sub, go, extra) => { const l = norm(label);
+    const rank = l.startsWith(q) ? 0 : l.includes(q) ? 1 : norm(extra).includes(q) ? 2 : -1;
     if (rank >= 0) hits.push({ icon, label, sub, go, rank }); };
   const sec = id => showSection(id, document.querySelector(`.sb-link[data-section="${id}"]`));
   CHARACTERS.forEach(c => add('👤', c.name, c.role || c.title || '', () => openCharModal(c.id), [c.title, c.role, c.race].join(' ')));
@@ -65995,8 +67054,9 @@ function onGlobalSearch(val) {
   CHRONICLES.forEach(c => add('📜', c.title, c.year || '', () => openChronicle(c.id), (c.tags || []).join(' ')));
   ARMIES.forEach(a => add('⚔️', a.name, a.subtitle || '', () => openArmyModal(a.id)));
   BALLADS.forEach(b => add('🎵', b.title, 'Ballad', () => sec('ballads')));
+  (typeof SEARCH_UNITS !== 'undefined' ? SEARCH_UNITS : []).forEach(u => add(u[3] ? '💀' : '🛡️', u[0], u[1], () => { location.href = u[2]; }, u[4]));
   BESTIARY.forEach(b => add('🐾', b.name, `Bestiary · ${b.rank}-rank`, () => { sec('compendium'); compRender('beasts', document.querySelector('#comp-tabs .tab-btn[onclick*="beasts"]')); }));
-  _gsHits = hits.sort((a, b) => a.rank - b.rank).slice(0, 40);
+  _gsHits = hits.sort((a, b) => a.rank - b.rank).slice(0, 80);
   box.innerHTML = _gsHits.length ? _gsHits.map((h, i) => `<div class="gs-hit" onclick="gsGo(${i})"><span>${h.icon}</span><span><b>${compEsc(h.label)}</b><small>${compEsc(h.sub)}</small></span></div>`).join('')
     : '<div class="gs-none">Nothing found.</div>';
   box.style.display = 'block';
@@ -66793,6 +67853,8 @@ window.addEventListener('scroll',()=>{
     if (saved[inp.id]) { inp.value = saved[inp.id]; inp.dispatchEvent(new Event('input')); }
     inp.addEventListener('input', () => { saved[inp.id] = inp.value; try { sessionStorage.setItem('sh-searches', JSON.stringify(saved)); } catch (e) {} });
   });
+  const chronicleId = new URLSearchParams(location.hash.slice(1)).get('chronicle');
+  if (CHRONICLES.some(entry => entry.id === chronicleId)) openChronicle(chronicleId);
 })();
 
 </script>

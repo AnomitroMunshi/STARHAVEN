@@ -807,7 +807,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Osveth Edravane | card: Allied Nations |
 | Oswin Thale | card: Officer |
 | Otharil Jhalorin | card: Dummy Legends |
-| Othlira Thalovar | card: Dummy Legends |
+| Othlira Thalovar | card: Allied Nations |
 | Othmarin Thamvyr | card: Dummy Legends |
 | Ottar Deepbar | card: Commander, Atlas keeper |
 | Ottavio Brusca | card: Guild & Citizens |
@@ -1156,7 +1156,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Vesna Ristić | card: Officer |
 | Vespera Drakewynn | card: Commander, unit commander |
 | Vessa Glimmerforge | card: Guild & Citizens, Atlas keeper |
-| Vessari Veydrith | card: Dummy Legends |
+| Vessari Veydrith | card: Allied Nations |
 | Vestren Rowanshield | card: Dummy Legends |
 | Veth Sunreach | card: Mercenaries & Legends, Atlas keeper, unit commander |
 | Vey | card: Tribes & Clans |
@@ -1643,3 +1643,5 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Aoife Mulcahy | The Seal Breaks — Peadar's granddaughter, 9, rang the fog bell twice |
 | Ewelina Wolska | The Seal Breaks — Mercy Rider, leg opened by the Breakwater Ray (lives) |
 | Tarnbeck Maid, Greymarch, Salt Rose, Redvein | The Seal Breaks — Ironmere ships (Tarnbeck Maid sunk) |
+| Nayra † | The Silent Woods — old border warden of the southern Elderwood who taught Lyria to string a bow; taken by the Void as one of the Inverted, freed by Constance's rite and died (1061) |
+| The northern seal, the second line, the oak-leaf brooch | The Silent Woods — the inner seal line north of the sealed south; the elves' line on the ridge beyond it; the white-wood brooch the southern border patrols gave new wardens (Lyria now carries Nayra's) |

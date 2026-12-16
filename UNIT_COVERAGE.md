@@ -21,7 +21,8 @@ Glaive Formation Corps, Longblade Strike Corps, Dawnbow Archers, The Point — F
 Ashen Exorcists, Seal Order, Holy Knights — Relic Wardens, Holy Knights — Pyrelight Archers, Mercy Charger, Auriel, Void Hounds, The Web, War Tiger, War Lion, War Gorilla
 
 **The Elderwood Arrives (the southern forests; the flying fortress)**  
-Part one ✅ written 2026-12-15 (`the-seal-breaks`, the voyage): first appearances of the Frosthold Void Company (Ansgar cuts the Breakwater Ray's cord), Brand Order (40 trackers + 2 of Sorn's trailhounds lent; Sorn stays at Lumenfield), The Ironwhirl Squadron (aboard; no fight yet), Iron Talon Batteries (8 bolts into the thrown Ray from SKYREACH), Ninth Sky Battlemages / Countermages (Dael Ashe's deck wards), Ninth Sky Drake Riders (Sorin), Silver Moon Elk Riders, Combat Healers + Mercy Riders; beasts Breakwater Ray, Rimeback, Coaleye Diver, Hollowhart (sighted, not fought). Still to come in parts two to four: everything else below, the Skyhammer, Spell-Enders, Exorcist Knights, Radiant Cavaliers, Rootcallers, Forest Golems, Starshot Rangers. Eirathra and the Glacierwalkers were cut from the expedition (user, 2026-12-15); Frostspire only sends 12,000 Winter Guard to hold Frosthold.  
+Part one ✅ written 2026-12-15 (`the-seal-breaks`, the voyage): first appearances of the Frosthold Void Company (Ansgar cuts the Breakwater Ray's cord), Brand Order (40 trackers + 2 of Sorn's trailhounds lent; Sorn stays at Lumenfield), The Ironwhirl Squadron (aboard; no fight yet), Iron Talon Batteries (8 bolts into the thrown Ray from SKYREACH), Ninth Sky Battlemages / Countermages (Dael Ashe's deck wards), Ninth Sky Drake Riders (Sorin), Silver Moon Elk Riders, Combat Healers + Mercy Riders; beasts Breakwater Ray, Rimeback, Coaleye Diver, Hollowhart (sighted, not fought). Still to come in parts three and four: everything else below, the Skyhammer, Spell-Enders, Exorcist Knights, Radiant Cavaliers, Rootcallers, Forest Golems, Starshot Rangers. Eirathra and the Glacierwalkers were cut from the expedition (user, 2026-12-15); Frostspire only sends 12,000 Winter Guard to hold Frosthold.  
+Part two ✅ written 2026-12-16 (`the-silent-woods`, the landing and the march): first appearances of the Radiant Cavaliers (hold the beach), Exorcist Knights (Constance's rite on the Inverted), Spell-Enders (darken the Cinderroot's runes), Rootcaller Shamans + Forest Golems + Grond (vs the Cinderroot), Starshot Rangers, Silverleaf archers, Arcane Artillery Corps (blinded by Void Moths, then beat the Crawl patrol), Skyhammer (disruption charges, no fire over the forest), Stormriders in battle, The Ironwhirl Squadron (first fight: breaks the wyvern formation; one young dwarf lost), Iron Talon chain bolts from SKYREACH; Elderwood side: Highbough Watch, Grove Wardens (Grove Ward), Whitebough Circle (one archmage holds the wall), Elderwood Longbows, Moonhorn Riders + Bowriders, Vessari Veydrith and Othlira Thalovar (graduated from Dummy Legends); Nullborn: Void Moth Swarms, Void Goblins (the Crawl), Shadow Elves — the Inverted (40), Barkveil Rangers (Lyeska Rootmask, fate unknown; Thezriv), Corrupted Wyvern Riders ("Nullborn wyverns", 30; 26 killed), a Coordinator (Torak), Null Hounds, Doom Drummers (Bramm), Void Infantry — Core Legions (the host's mass; go for Thorin and the healers), Cult Infantry — Void Sworn (break first), Corrupted Beastmen — The Gaunt (climb the elves' wall; first into Hollowhart), Void Brutes — The Unmade (one stopped by Elyndra's Green Aegis), Void Mage Battalions (3 mages, Reality Anchor), a Cinderroot (Rayden, Kingsbane); beasts Ivymaw, Hush Moths, Alder Votary, Hollowhart (dies, all silver).  
 Sentinel Guards, Warden Infantry, Warden Archers, Woodborn Guardians, Stoneclaw Brutes, Feral Hunters, The RootFang, Dire Wolf Handler Corps, Great Elk — Forest Elk Cavalry, Silver Moon Elk Riders, Silver Moon Elk, War Bear Corps, Mosshorn Rhino Corps, Mosshorn Rhino, Thornfang Cat Corps, Thornfang Cat, Dire Wolves, Rootcaller Shamans, Root-Watcher Sylen, Starshot Rangers, Frosthold Void Company, Ninth Sky Corps: Drake Riders, Ninth Sky Battlemages / Countermages, Sky Drake, War Griffin, Ashwing Eagle, Skymark Wyvern-Hybrid, Silverchain Mages, Iron Talon Batteries, Arcane Artillery Corps, Frostspire Winter Guard, Frostspire Ice-Mages, The Frostborn Wardens, The Glacierwalkers, Rimeguard Axe-Bows, Frostlock Gunners, Aurora Lancers, Rime-Mortar War-Sleds, Whitecoat Stalkers, Marshal Oskari Talvela, Archmage Saga Rimvald, Old Hoarfrost, The Icecrown Guard, The Hoarbacks, Snowwing Riders, Vesna Kallio, the Frostcaller
 
 **Zharak Crossing + the night siege of Ironpass** — Zharak Crossing ✅ written 2026-11-28 (`zharak-crossing`): the Karath units, Varathos Giant Warriors and Stone-Throwers, Windlance Cavalry, Skyspear Valkyries and Marika Goldspear now appear. The Night Ironpass Lost Its Walls ✅ written 2026-11-28 (`the-night-ironpass-lost-its-walls`): Sir Obinna Greyne, the Ironpass Wall Guard, Bolt Corps, Gate Guard and Siege Crew, Ironbolt Batteries, Varn Ashclaw (†), the Ironhold Guard, Grundhammer Forge Team, Ironframe Corps, Mournfang, the Ashveil Reapers, Petra's Ashen Vanguard, Skeleton Infantry, Sable Bone Chariots and Undead War Horse now appear. Not used here: Preserved Dead Legions and Arch-Necromancer's Undead Guard (they stay with Sorvane), Red Bone Cavalry (were at the Seven Wells), Sunfire Charger (a Holy Knights horse).  
@@ -81,7 +82,7 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Redwake Rangers (480, Orvena Riptally) | Nullborn war longbows, ward-breaking lantern volleys | A field battle against warded lines: The Elderwood Arrives (vs Grove Wardens' wards) or Take Back the Walls |
 | Gloamlock Rangers (240, Delcor Crookfeather) | Nullborn armoured crossbows, hunt officers | Take Back the Walls (the Ashveil road) |
 | Blackcrest Rangers (360, Orvena Riptally) | Nullborn coastal rangers, seen before a Drowned Host landing | A coastal or harbour arc (Silver Isle War sea approaches, Dawncliff) |
-| Barkveil Rangers (300, Lyeska Rootmask; Thezriv Splitgrin's patrol) | Nullborn woodland rangers, root-listening | The Elderwood Arrives (forest scouts); a rematch with Biret Gaup's Floor Watch |
+| ✅ Barkveil Rangers (300, Lyeska Rootmask; Thezriv Splitgrin's patrol) | Nullborn woodland rangers, root-listening | The Elderwood Arrives (forest scouts); a rematch with Biret Gaup's Floor Watch |
 | Ravine Fang Riders (160, Sarla Cliffscar on Cinderjaw) | Nullborn saber-cat cavalry, climb ravines | Take Back the Walls (the mountain road to Ashveil) or the Elderwood's broken ground |
 | Riftstake Guard (90, under Saevran) | Nullborn engineers who pin short Void passages | The Elderwood Arrives (rangers appear behind the line); images must not show a portal |
 | Durnvek the Gate-Maul; Mirvek Ramshield (Crooked Ram Company) | Nullborn assault-reserve commander (dwarf); mercenaries who hold his breaches | Take Back the Walls (the breach at Ashveil) |
@@ -110,11 +111,11 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Shen Wuyan, the Grave-Wheel | ✅ Debut in The Long Night (Saltpans to Crnovrat); now Mercenaries & Legends | A Jade Coast arc (the Quiet Guest); Mircea's tag is on his wheel |
 | **Bestiary** | | |
 | Skullmantle (S) | Heart of the Greywood | A Greenveil story in the deep Greywood: best as a follow-up to The Coiled Tower (two days west of Greenveil, past Moonfall Lake; it kills anyone who cuts living wood, never leaves the deep wood) |
-| Hollowhart (A, field boss) | The Elderwood's sealed southern forest (the old seal line) | The Elderwood Arrives — fight on the landing; the living half answers the Moonhorn horn call; the Elderwood mourns him |
+| ✅ Hollowhart (A, field boss) | The Elderwood's sealed southern forest (the old seal line) | The Elderwood Arrives — fight on the landing; the living half answers the Moonhorn horn call; the Elderwood mourns him |
 | Rimeback (C, harmless) | The northern sea, Saltkeel to the Elderwood shore | ✅ The Seal Breaks (Elderwood part one) — the pilots follow it out of Saltkeel through the fog; the Breakwater Ray attack comes earlier, in the narrow water before Saltkeel (map order) |
 | Coaleye Diver (E, harmless) | Skerries and tidal flats north of Saltkeel | The Elderwood Arrives — the fleet leaves Saltkeel in fog; pilots steer by the colony's noise and go quiet when the birds do (pairs with Rimeback) |
-| Ivymaw (C) | Flooded alder woods on the Elderwood's southern fringe | The Elderwood Arrives — the landing: pairs ambush the first scouts from fallen trunks above the flooded trails |
-| Alder Votary (B, not hostile) | Old fords beneath the Elderwood canopy | The Elderwood Arrives — the march inland: the army must lower its voices and wait at the ford; someone who doesn't nearly starts a fight |
+| ✅ Ivymaw (C) | Flooded alder woods on the Elderwood's southern fringe | The Elderwood Arrives — the landing: pairs ambush the first scouts from fallen trunks above the flooded trails |
+| ✅ Alder Votary (B, not hostile) | Old fords beneath the Elderwood canopy | The Elderwood Arrives — the march inland: the army must lower its voices and wait at the ford; someone who doesn't nearly starts a fight |
 | Lichenwisp (D, harmless) | The northern fir hollows of the Elderwood | The Elderwood Arrives — B-roll only if the story goes north of Highbough (elf scouts' joke: look for the ears); otherwise a later Elderwood story |
 | Palespine (B) | Pine tarns above Ironpass | Take Back the Walls (row 14b) — a den on the march road above Ironpass; the Wall Guard clear it, or leave it a way out |
 | Winter Rook (A, field boss) | The old winter trail above the Frostrun | Eleven Weeks (Coldmarch) or a Wyld Frostmere story — his walk to the sealed Rimehold door; it knocks from the uphill side |
@@ -242,21 +243,21 @@ The seventeen Elderwood formations are awaiting their story debut in *The Elderw
 | Eldridge Kingdom | Eldridge Cavalry | Cavalry |
 | Eldridge Kingdom | The Harvest Corps | Support |
 | Elderwood Sovereignty | Moonblade Guard | Infantry |
-| Elderwood Sovereignty | Elderwood Longbows | Ranged |
-| Elderwood Sovereignty | Moonhorn Riders | Beast Cavalry |
-| Elderwood Sovereignty | Grove Wardens | Magic |
+| Elderwood Sovereignty | ✅ Elderwood Longbows | Ranged |
+| Elderwood Sovereignty | ✅ Moonhorn Riders | Beast Cavalry |
+| Elderwood Sovereignty | ✅ Grove Wardens | Magic |
 | Elderwood Sovereignty | The Starreaders | Magic |
 | Elderwood Sovereignty | Elderwood Leafwalkers | Intelligence |
 | Elderwood Sovereignty | Thornblade Dancers | Infantry |
 | Elderwood Sovereignty | Silverbough Pikes | Polearm |
 | Elderwood Sovereignty | Branchline Engines | Artillery |
-| Elderwood Sovereignty | Highbough Watch | Flying |
+| Elderwood Sovereignty | ✅ Highbough Watch | Flying |
 | Elderwood Sovereignty | Greybough Bearers | Support |
 | Elderwood Sovereignty | Grove-Titans | Infantry |
 | Elderwood Sovereignty | Moon Saber Riders | Beast Cavalry |
 | Elderwood Sovereignty | Glasswing Blades | Flying |
-| Elderwood Sovereignty | Whitebough Circle | Magic |
-| Elderwood Sovereignty | Moonhorn Bowriders (Moonhorn Riders company) | Beast Cavalry |
+| Elderwood Sovereignty | ✅ Whitebough Circle | Magic |
+| Elderwood Sovereignty | ✅ Moonhorn Bowriders (Moonhorn Riders company) | Beast Cavalry |
 | Elderwood Sovereignty | Coppice Shields | Infantry |
 | Isle-States of Mirren | The Island Muster | Infantry |
 | Isle-States of Mirren | Mirren Harpooners | Ranged |
