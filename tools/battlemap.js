@@ -2,7 +2,7 @@
 // Numbers come from the unit wiki cards; regiment splits that the wiki doesn't give are a chart convention (see each map's foot).
 const fs = require('fs'), path = require('path');
 const { G: G0 } = require('./formations.js');
-const G = { ...G0, tank: '<path d="M1 10 h14 v3 q0 2 -2 2 h-10 q-2 0 -2 -2 Z" fill="C"/><path d="M3 10 V7 h8 V10" fill="C"/><path d="M11 8 H16" stroke-width="1.6"/>', sling: '<path d="M2 14 Q8 1 14 14" stroke-width="1.5"/><circle cx="8" cy="6.5" r="2.4" fill="C"/>', wheel: '<circle cx="8" cy="8" r="6.5" stroke-width="1.5"/><circle cx="8" cy="8" r="1.6" fill="C"/><path d="M8 1.5 V14.5 M1.5 8 H14.5 M3.4 3.4 L12.6 12.6 M12.6 3.4 L3.4 12.6" stroke-width="1"/>' };
+const G = { ...G0, shield: '<path d="M8 1.5 L14 4 V8 Q14 13 8 15 Q2 13 2 8 V4 Z" stroke-width="1.5"/>', tank: '<path d="M1 10 h14 v3 q0 2 -2 2 h-10 q-2 0 -2 -2 Z" fill="C"/><path d="M3 10 V7 h8 V10" fill="C"/><path d="M11 8 H16" stroke-width="1.6"/>', sling: '<path d="M2 14 Q8 1 14 14" stroke-width="1.5"/><circle cx="8" cy="6.5" r="2.4" fill="C"/>', wheel: '<circle cx="8" cy="8" r="6.5" stroke-width="1.5"/><circle cx="8" cy="8" r="1.6" fill="C"/><path d="M8 1.5 V14.5 M1.5 8 H14.5 M3.4 3.4 L12.6 12.6 M12.6 3.4 L3.4 12.6" stroke-width="1"/>' };
 const C = { // fill, stroke, text
   own: ['#F6DADA', '#A32D2D', '#6E1A1A'], spec: ['#DDF0E8', '#0F6E56', '#085041'],
   ally: ['#F8E2D8', '#993C1D', '#712B13'], mage: ['#EEE2F7', '#7A3E9D', '#55246F'],
@@ -1960,10 +1960,197 @@ tagSteps(f10, [
   ['The Void Siege Battery, Ironpass', 'guns two'], ['Elysia Nocturne, Pillar', 'guns two'], ['The Stoneward Guardian', 'two'], ['The Last Ring tavern', 'horn evening'],
 ]);
 
+// ---- Formation 11 (arc map): The Green Ring, the grove in the Elderwood's sealed south, spring 1061 ----
+// South is at the TOP (the Void came out of the southern trees), so west is on the right and north at the bottom.
+const GX = 1000, GY = 860, GR = 300, RR = 520; // grove centre, green radius, outer edge of the grey ring
+const ringArc = (r, a1, a2, attrs) => { const p = a => [GX + r * Math.cos(a * Math.PI / 180), GY + r * Math.sin(a * Math.PI / 180)]; const [x1, y1] = p(a1), [x2, y2] = p(a2); return `<path d="M${x1} ${y1} A${r} ${r} 0 ${Math.abs(a2 - a1) > 180 ? 1 : 0} 1 ${x2} ${y2}" fill="none" ${attrs}/>`; };
+const titanTree = (cx, cy, n) => tip(`Grove-Titan ${n} of 3: living treefolk. Walked out onto the grey on the south-west side in the night, where the green was narrowest and the healers nearest, and pushed their roots down through the ash. With Thorin's hands on their roots they took the whole charge of Keth'Maur's Hammer and were still standing at noon. One had an axe buried in it to the haft.`, `<circle cx="${cx}" cy="${cy}" r="17" fill="${C.a_elder[0]}" stroke="${C.a_elder[1]}" stroke-width="2.2" stroke-dasharray="5 3"/>${[0, 1, 2, 3, 4].map(i => `<path d="M${cx} ${cy + 14} l${(i - 2) * 6} 12" stroke="${C.a_elder[1]}" stroke-width="1.4"/>`).join('')}${glyph('tower', cx, cy, C.a_elder[1], 0.75)}`);
+// the eyrie flight: griffins, Skyhammer, drakes, gyrocopters, eagles
+const flightMark = (cx, cy) => tip('The flight Orin Dael called from the headland before dawn, through the relays: the drakes and their riders under Sorin Vael, the Stormriders\' war griffins, the Skyhammer with their fire, the twenty gyrocopters of the Ironwhirl Squadron, and the Highbough Watch eagles going up from the white trees. Fire over the grey only.', Array.from({ length: 7 }, (_, i) => { const s = i % 2 ? 1 : -1, k = Math.ceil(i / 2); return glyph('wing', cx + s * k * 22, cy + k * 7, '#2E6A9A', 0.8); }).join('')) + text(cx, cy + 40, 'the eyrie flight', { bold: true, fill: '#1F4E73' }) + text(cx, cy + 53, 'griffins, Skyhammer, drakes, gyrocopters, eagles', { size: 10, fill: '#555' });
+const f11 = {
+  file: 'starhaven-battlemap-11-the-green-ring.svg',
+  bg: '#EDEAE2',
+  title: 'Formation 11 — The Green Ring (arc map): the grove in the Elderwood\'s sealed south, spring 1061, dawn',
+  W: 2000, H: 1700,
+  sub: 'King Rayden commands at the edge of the green · Elder-Queen Vaela Brightleaf and Commander Vessari Veydrith with the Elderwood · about 1,900 of Starhaven and 6,000 from Highbough hold the green against about 11,000 Nullborn under Keth\'Maur the Flayed · south is at the top',
+  enemy: '▲  SOUTH: the dead forest. The Void host came out of these trees at sunset and across the grey at first light  ▲',
+  pre: [
+    '<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555" fill-opacity="0.5"/></marker><pattern id="dw" width="26" height="22" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="5.5" fill="#CFCBC2" stroke="#A9A49A" stroke-width="0.7"/><circle cx="20" cy="17" r="5" fill="#D4D0C8" stroke="#A9A49A" stroke-width="0.7"/></pattern></defs>',
+    R(20, 84, 1960, 1306, 'url(#dw)', 'none'),
+    text(30, 104, 'THE DEAD FOREST: ash that kept the shape of trees', { size: 11, bold: true, anchor: 'start', fill: '#6E6A60' }),
+    `<circle cx="${GX}" cy="${GY}" r="${RR}" fill="#D7D4CE" stroke="#9A958A" stroke-width="2"/>`,
+    ...[[1300, 520, 70, 8, 20], [720, 560, 90, 8, -15], [760, 1180, 80, 8, 30], [1330, 1130, 60, 7, -25], [1420, 860, 70, 7, 80], [580, 880, 70, 7, 95]].map(([x, y, rx, ry, rot]) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#BDB8AE" transform="rotate(${rot} ${x} ${y})"/>`),
+    text(GX - RR + 30, GY - 40, 'THE GREY RING', { size: 12, bold: true, anchor: 'start', fill: '#6E6A60' }),
+    text(GX - RR + 30, GY - 25, 'half a mile of Void-dead ground', { size: 10, anchor: 'start', fill: '#6E6A60' }),
+    text(GX - RR + 30, GY - 12, 'fire allowed here, and only here', { size: 10, anchor: 'start', fill: '#8C2F2F', bold: true }),
+    ...[0, 40, 80, 120, 160, 200, 240, 280, 320].map(a => { const r = a * Math.PI / 180, x = GX + (GR + 8) * Math.cos(r), y = GY + (GR + 8) * Math.sin(r); return `<ellipse cx="${x}" cy="${y}" rx="26" ry="11" fill="#B8D59A" transform="rotate(${a + 90} ${x} ${y})"/>`; }),
+    `<circle cx="${GX}" cy="${GY}" r="${GR}" fill="#BFDDA2" stroke="#6F9A4F" stroke-width="2"/>`,
+    ...[250, 190, 130].map(r => `<circle cx="${GX}" cy="${GY}" r="${r}" fill="none" stroke="#F4F2EA" stroke-width="7" stroke-dasharray="3 9" stroke-linecap="round"/>`),
+    text(GX - 160, GY + 245, 'THE WHITE TREES, ring inside ring', { size: 10, bold: true, fill: '#4F6E36' }),
+    tip('The root: a pale arch in the inner ring, the one thing here that turns Void-ground back into soil. Seraphine knelt under it with both hands on it, and the whole green stepped out a stride into the grey. It cost her. In the battle, Saevran\'s mages turned on it.', `<path d="M${GX - 45} ${GY + 6} Q${GX} ${GY - 40} ${GX + 45} ${GY + 6}" fill="none" stroke="#F7F3E3" stroke-width="12" stroke-linecap="round"/><path d="M${GX - 45} ${GY + 6} Q${GX} ${GY - 40} ${GX + 45} ${GY + 6}" fill="none" stroke="#8FB86E" stroke-width="2"/><circle cx="${GX - 45}" cy="${GY + 6}" r="5" fill="#9A958A"/><circle cx="${GX + 45}" cy="${GY + 6}" r="5" fill="#9A958A"/>`),
+    text(GX, GY + 26, 'THE ROOT', { size: 11, bold: true, fill: '#3F5A2A' }),
+    tip('The seven keepers, grown into the inner trees, some almost to the shoulders. There were forty when Saoirse came. They opened their eyes, one after another, and called Seraphine "Mother".', [0, 1, 2, 3, 4, 5, 6].map(i => { const a = (i / 7) * 2 * Math.PI - Math.PI / 2, x = GX + 72 * Math.cos(a), y = GY + 72 * Math.sin(a); return `<ellipse cx="${x}" cy="${y}" rx="4" ry="9" fill="#EEF1E6" stroke="#8FA88A" stroke-width="1.2"/><circle cx="${x}" cy="${y - 4}" r="1.4" fill="#E2B33C"/>`; }).join('')),
+    text(GX, GY + 98, 'the seven keepers', { size: 9.5, fill: '#4F6E36', bold: true }),
+    text(GX, 1376, '▼ NORTH: the Grove Ward\'s hidden path back to the broken seal, and Highbough beyond', { size: 11, bold: true, fill: '#55703F' }),
+    { raw: tip('The Grove Wardens\' ward over the southern edge of the grove: a long pale shimmer that turns arrows. The Redwake lantern volleys broke a hole in it; Dael Ashe\'s mages shut the hole with a dome of blue light.', ringArc(GR + 26, 230, 310, 'stroke="#9AC8E0" stroke-width="5" stroke-dasharray="2 6" stroke-linecap="round"')) + text(690, 548, 'Grove Wardens\' ward', { size: 10, bold: true, fill: '#2F6E8E' }), s: 'redwake' },
+    { raw: '<ellipse cx="930" cy="545" rx="55" ry="12" fill="none" stroke="#7A3E9D" stroke-width="2.4" stroke-dasharray="5 4"/>' + text(868, 549, 'Dael\'s dome', { size: 9.5, bold: true, fill: '#55246F', anchor: 'end' }), s: 'redwake' },
+    { raw: arrow('M935 455 L935 560', '#17171B'), s: 'orcs' },
+    { raw: arrow('M1560 440 Q1460 560 1300 640', '#17171B'), s: 'hammer' },
+    { raw: arrow('M1000 1125 Q1100 950 1145 790', '#7A3E9D'), s: 'passage' },
+    { raw: arrow('M775 650 L775 565 L830 525', '#4E5DA8'), s: 'orcs end' },
+    { raw: arrow('M1450 800 L1490 560', '#4E5DA8'), s: 'hammer' },
+    { raw: '<path d="M1320 770 L1660 330" stroke="#E2B33C" stroke-width="2" stroke-dasharray="3 4"/>' + text(1530, 560, 'Lyria: 800 yards, a Voidbane arrow', { size: 10, bold: true, fill: '#8A5A00', anchor: 'start' }), s: 'hammer' },
+    { raw: '<path d="M860 600 L660 475" stroke="#E2B33C" stroke-width="2" stroke-dasharray="3 4"/>', s: 'names' },
+    { raw: '<path d="M1360 585 L520 480" stroke="#8A5A00" stroke-width="1.6" stroke-dasharray="2 4"/>', s: 'night' },
+    { raw: tip('Elyndra Valeheart\'s ring of thorns, raised out of the dead ground round the King and Keth\'Maur with nothing alive to draw on, so from her own strength. Inside it the King fought him alone.', `<circle cx="1225" cy="505" r="52" fill="none" stroke="#2F6B2F" stroke-width="6" stroke-dasharray="2 5" stroke-linecap="round"/><circle cx="1225" cy="505" r="52" fill="none" stroke="#5FB86A" stroke-width="1.4"/>`) + text(1290, 508, 'the ring of thorns', { size: 10, bold: true, fill: '#2F6B2F', anchor: 'start' }), s: 'duel' },
+  ],
+  oval: '1 oval ≈ 50–150 (arc map, not to scale)',
+  items: [
+    // ---- the Void host
+    { ...face(foe({ icon: 'sword', x: 700, y: 240, w: 600, h: 50, n: 16, rows: 2, name: 'Core Legions and Void Sworn', sub: 'the host\'s mass · about 11,000 in all (the Leafwalkers\' count)', who: 'The grey mass of the Void host, behind the archers and the Blood Orcs. It broke when Keth\'Maur died and went back into the dead forest.' }), 180), s: 'names end' },
+    { ...face(foe({ icon: 'banner', x: 1330, y: 300, w: 120, h: 18, n: 3, name: 'Doom Drummers', sub: 'on the Void\'s left', who: 'Doom Drummers on the Void\'s left, beating out the Void\'s rhythm · the Glasswing Blades dropped on them out of the white trees' }), 180), s: 'air' },
+    { ...face(foe({ icon: 'bow', x: 720, y: 400, w: 520, h: 22, n: 6, name: 'Redwake Rangers', sub: '480 in six companies', who: 'Redwake Rangers, the Nullborn\'s own archers, with a lantern at every captain\'s belt: the light ran along their arrows and broke a hole in the Grove Wardens\' ward. Broken in two places by the Arcane Artillery and the Branchline Engines, then burned by Velkan, Pyrewing and the Skyhammer.' }), 180), s: 'redwake' },
+    { ...face(foe({ icon: 'sword', x: 760, y: 495, w: 350, h: 34, n: 12, rows: 2, name: 'Blood Orcs', sub: '1,200 red orcs', who: 'Blood Orcs: twelve hundred red orcs, held back by a Coordinator like dogs on a chain, then let go at Ketevan Deepbark\'s Woodborn line at a dead run. The Frosthold company cut their cords over the shields; the Moonblade Guard cut the charge in half.' }), 180, [700, 505]), s: 'orcs' },
+    { raw: mark(1000, 365, 'Coordinator', 'The Coordinator behind the Blood Orcs: every cord ran back to it · Lyria (an ordinary arrow) and Bramm each killed one more Coordinator later that morning', 'foe', 'eye'), s: 'orcs end' },
+    { ...face(foe({ icon: 'horse', x: 1490, y: 380, w: 150, h: 50, n: 9, rows: 2, name: 'Keth\'Maur\'s Hammer', sub: '900 Blood Orc War Riders', who: 'Blood Orc War Riders, Keth\'Maur\'s Hammer: nine hundred red orcs on armoured horses. Sat on the Void\'s left all morning, then came across the grey in a wedge with Keth\'Maur at the point. SKYREACH and Pyrewing took a third of their weight; when their Coordinator died, six hundred ran blind at the healers and broke on the Grove-Titans.' }), 225, [1660, 500]), s: 'hammer' },
+    { raw: mark(1660, 330, 'Coordinator', 'The Coordinator pulling the Hammer, a great soft shape with no face at the foot of a dead tree · Lyria Valen, 800 yards through the smoke, one of her Voidbane arrows', 'foe', 'eye'), s: 'hammer' },
+    { raw: mark(1440, 470, 'Keth\'Maur', 'Keth\'Maur the Flayed, forty-seven fights: led the Hammer on a grey horse, came off it before the charge hit when he felt his Coordinator die, and walked through the wreck to the King', 'foe', 'sword', true), s: 'hammer duel' },
+    { raw: mark(1250, 490, '✝ Keth\'Maur', 'Where Keth\'Maur died inside the ring of thorns. Dawnpiercer burned him and Lastgate opened him, and both cuts closed; Onslaught threw him; the Vossfang chain held his blades. Under Temporal Frenzy the King broke his collarbone and chest with the shield edge, as Roland Ashguard had on the Strait Gate steps, then brought Kingsbane down. "Forty-seven." "This was forty-eight."', 'foe', 'skull', true), s: 'duel' },
+    { raw: mark(660, 465, 'Hadrisk', 'Hadrisk the Hollow Lector, at dusk, alone in the middle of the grey with twelve priests behind him, reading the names of the missing. At "Nayra" Lyria shouted "Freed!" and shot the book out of his hands. He walked back with empty hands and did not pick up a single page. Escaped.', 'foe', 'skull', true), s: 'names' },
+    { raw: mark(520, 470, 'Ithvess', 'Ithvess Lantern-Eye, the night before: killed a Brand tracker at the edge of the grey. Its red eye goes dark when you stop to listen. Bramm Calder did not stop to listen, and shot it at four hundred yards.', 'foe', 'eye', true), s: 'night' },
+    { raw: mark(605, 590, 'Vezhira', 'Vezhira Palestripe, Void-marked duelist, at the east gap of the pike line · killed by Ikaika', 'foe', 'sword', true), s: 'orcs' },
+    { raw: mark(1000, 200, 'someone at the back', 'Someone at the very back of the host who never came out, watching the root the whole time and not the battle (Elysia felt her; Ansgar asked "Sera Nullborn?"; Elysia did not know her name)', 'foe', 'eye', true), s: 'end' },
+    { raw: tip('The fold: the air bent between two white trees in the outer ring, a hundred yards from Mosswall. The Riftstake Guard (ninety Void engineers) held it open with shields and black iron stakes; Barkveil rangers and beast riders came through into the healers. Torak pulled the stakes like tent pegs, and at the sixth the passage began to close.', `<ellipse cx="1150" cy="770" rx="26" ry="15" fill="#9D99A8" stroke="#17171B" stroke-width="2" stroke-dasharray="3 3"/>${[0, 1, 2, 3, 4, 5].map(i => { const a = i / 6 * 2 * Math.PI; return `<path d="M${1150 + 32 * Math.cos(a)} ${770 + 20 * Math.sin(a)} v8" stroke="#17171B" stroke-width="2"/>`; }).join('')}`) + text(1150, 800, 'the fold', { size: 9.5, bold: true, fill: '#0E0E10' }), s: 'passage' },
+    { raw: mark(1212, 775, 'Saevran', 'Saevran the Red Oracle in the fold, with a dozen mages: turned them on the root. The Spell-Enders silenced the mages; his staff killed seven Spell-Enders; Velkan bent his bolts up into the sky and cracked the faces on his staff with Cinderwake. He ran back through the fold.', 'foe', 'star', true), s: 'passage' },
+    { ...foe({ icon: 'bow', x: 1130, y: 730, w: 40, h: 10, n: 2, name: '', who: 'Barkveil rangers and beast riders out of the fold: loosed into the healers (Fatou\'s Ward of Mercy took the arrows); a rider went straight at Mosswall' }), s: 'passage' },
+
+    // ---- the south edge of the green
+    { k: 'spec', icon: 'shield', x: 880, y: 566, w: 240, h: 18, n: 8, rows: 1, cap: 'Capt.', who: 'Shield-Captain Ketevan Deepbark, the Woodborn Guardians (400), Thorin\'s living-bark shield line: "Plant." The whole line went back a pace when the Blood Orcs hit.', name: 'Woodborn Guardians 400 · Ketevan: "Plant."', sub: '', s: 'orcs end' },
+    { k: 'spec', icon: 'spear', x: 900, y: 618, w: 200, h: 14, n: 6, rows: 1, cap: 'Capt.', who: 'Void-Captain Ansgar Ruud, the Frosthold Void Company (300 rune spears): saw the Blood Orcs\' cords and cut them over the Woodborn shoulders; that night they named themselves the Shears', name: 'Frosthold Void Company 300 (Ansgar)', sub: '', s: 'orcs end' },
+    { k: 'a_elder', icon: 'spear', x: 690, y: 600, w: 170, h: 16, n: 5, rows: 1, cap: 'Capt.', who: 'Silverbough Pikes, from Highbough: the pike line with marked gaps left on purpose for the Moonblade Guard · captain not named', name: 'Silverbough Pikes', sub: '', s: 'orcs' },
+    { k: 'a_elder', icon: 'spear', x: 1140, y: 600, w: 70, h: 16, n: 2, rows: 1, cap: false, who: 'Silverbough Pikes (west end of the line), from Highbough', name: '', sub: '', s: 'orcs' },
+    { k: 'a_elder', icon: 'shield', x: 600, y: 630, w: 80, h: 14, n: 3, rows: 1, cap: 'Capt.', who: 'Coppice Shields, short spears, at the east gap of the pike line · captain not named · "They only do it once. If you need it twice, you\'ve lost."', name: 'Coppice Shields', sub: 'east gap', s: 'orcs' },
+    { raw: mark(652, 590, 'Ikaika', 'Ikaika, a Thornblade Dancer of the deep clans: Thornblade Dancers never block, and the dance has two beats, not one. Killed Vezhira at the east gap.', 'known', 'dagger', true), s: 'orcs' },
+    { k: 'a_elder', icon: 'sword', x: 690, y: 650, w: 170, h: 16, n: 6, rows: 1, cap: 'Capt.', who: 'The Moonblade Guard, the oldest regiment in the Elderwood (Moon Elf swordsmen in long mail): through the pike gaps once to cut the Blood Orc charge in half, back in three minutes · and a second time at the end, unordered, when the old Grove Warden asked · commander not named', name: 'Moonblade Guard', sub: 'through the gaps, once (then twice)', s: 'orcs end' },
+    { k: 'spec', icon: 'bow', x: 880, y: 690, w: 110, h: 14, n: 3, rows: 1, cap: false, who: 'Starshot Rangers (Lyria Valen\'s) and the Silverleaf archers, shooting into the gaps the guns made', name: 'Starshot · Silverleaf', sub: '', s: 'redwake' },
+    { k: 'a_elder', icon: 'bow', x: 1000, y: 690, w: 110, h: 14, n: 3, rows: 1, cap: false, who: 'Elderwood Longbows, along the inside of the trees with the Starshot Rangers', name: 'Elderwood Longbows', sub: '', s: 'redwake' },
+    { k: 'mage', icon: 'star', x: 830, y: 745, w: 110, h: 14, n: 3, rows: 1, cap: 'Cmdr', who: 'Commander Dael Ashe\'s battlemages behind the archers, placed by Velkan: the first cast, as always, a shield over their own people (the dome over the hole in the ward)', name: 'Battlemages (Dael)', sub: '', s: 'redwake' },
+    { k: 'spec', icon: 'gun', x: 540, y: 690, w: 80, h: 14, n: 2, rows: 1, cap: false, who: 'Arcane Artillery Corps (Kai\'s): runic cannon on the south side of the grove, shells bursting blue over the Redwake companies; spent the hours before dawn arguing about range with the elves beside them, in two languages', name: 'Arcane Artillery', sub: '', s: 'redwake' },
+    { k: 'a_elder', icon: 'xbow', x: 540, y: 740, w: 80, h: 14, n: 2, rows: 1, cap: false, who: 'Branchline Engines: Wood Elf crews carried them in on their backs in sections and put them together on the south side before dawn; iron-tipped bolts as thick as a man\'s arm', name: 'Branchline Engines', sub: '', s: 'redwake' },
+    { raw: mark(755, 770, 'Vessari', 'Commander Vessari Veydrith of the Elderwood, with the Elderwood line', 'a_elder', 'banner', true), s: 'orcs' },
+    { raw: pillar(1203, 510, 'Rayden', 'Rayden Cale, King of Starhaven: gave the orders from Mosswall\'s shell; in the battle on the edge of the green behind the Woodborn line. Killed Keth\'Maur inside the ring of thorns, his arm bleeding, then carried Elyndra off the grey.'), s: 'duel' },
+    { raw: solo(1150, 455, 'Daven', 'Daven Holt, Captain of the Dawnguard: met Keth\'Maur first and put Kingsward into the line of every blow, until Keth\'Maur hooked the shield'), s: 'duel' },
+    { raw: solo(1300, 445, 'Caedran', 'Caedran Morveil: Lastgate opened Keth\'Maur from collarbone to hip and the cut closed; a hook through the back of his thigh'), s: 'duel' },
+    { raw: solo(1295, 560, 'Elyndra', 'Elyndra Valeheart: Everbloom in the ash, the Heartseed dimming as she raised the ring of thorns; she could not walk afterwards and the King carried her'), s: 'duel' },
+    { raw: solo(1365, 585, 'Bramm', 'Bramm Calder with his rifle Farline: shot Ithvess the night before; killed a Coordinator in the battle'), s: 'night end' },
+
+    // ---- the air (fire over the grey only)
+    { raw: pillar(640, 300, 'Aurelia', 'Aurelia Vex on Zephyros: ran three steps up a white tree and went up the last of the way as lightning. Lightning on the grey only.'), s: 'air' },
+    { raw: pillar(780, 455, 'Velkan', 'Velkan Drake on Pyrewing: Cinderwake\'s fire in a long, low wave across the grey, then Pyrewing down the Redwake line from end to end, turning away from the white trees at the end of every pass'), s: 'redwake' },
+    { raw: mark(1500, 260, 'SKYREACH', 'The first SKYREACH: Cyrus Vexley at the wheel and the two Iron Talon batteries of the Second Field Army at the rails; chain bolts through the War Riders three and four at a time', 'spec', 'ship'), s: 'air hammer' },
+    { raw: mark(1660, 420, 'Pyrewing', 'Pyrewing, with Velkan down in the grove: on the Hammer\'s flank with blue fire', 'spec', 'wing', true), s: 'hammer' },
+    { raw: flightMark(380, 190), s: 'air' },
+    { raw: mark(1390, 300, 'Glasswing', 'Glasswing Blades, winged elves with two-handed greatswords: dropped out of the white trees onto the Doom Drummers, cut four or five times each in a breath, and were gone back up before the drummers turned round', 'a_elder', 'wing', true), s: 'air' },
+
+    // ---- the south-west: the Hammer and the Grove-Titans
+    { raw: titanTree(1265, 620, 1) + titanTree(1305, 665, 2) + titanTree(1335, 715, 3) + text(1365, 632, 'three Grove-Titans', { size: 10.5, bold: true, fill: '#353F78', anchor: 'start' }) + text(1365, 645, 'rooted in the grey all night', { size: 9.5, fill: '#555', anchor: 'start' }), s: 'night hammer end' },
+    { raw: pillar(1255, 692, 'Thorin', 'Thorin Blackroot: knelt at the Grove-Titans\' feet with his hands on their roots while they took the charge; then walked into the pieces of it with Rootcleaver, Grond on one side and the Forest Golems on the other'), s: 'hammer' },
+    { raw: mark(1215, 690, 'Grond', 'Grond and the Forest Golems, with the Rootcaller Shamans singing', 'spec', 'paw', true), s: 'hammer' },
+    { k: 'spec', icon: 'horse', x: 1400, y: 820, w: 100, h: 18, n: 3, rows: 1, cap: 'Capt.', who: 'Elk-Captain Ithrien Moonvale, the Silver Moon Elk Riders of Greenveil: out from the trees to meet the Hammer', name: 'Elk Riders', sub: '', s: 'hammer' },
+    { k: 'a_elder', icon: 'horse', x: 1400, y: 880, w: 140, h: 22, n: 5, rows: 1, cap: false, who: 'The Moonhorn Riders of the Elderwood and the Moonhorn Bowriders, loosing from the saddle at a gallop', name: 'Moonhorn Riders', sub: '', s: 'hammer' },
+    { raw: mark(1560, 770, 'Othlira', 'Othlira Thalovar, the glaive-dancer: has never been touched in a fight', 'a_elder', 'dagger', true), s: 'hammer' },
+    { k: 'a_elder', icon: 'paw', x: 1540, y: 600, w: 90, h: 16, n: 3, rows: 1, cap: false, who: 'Moon Saber Riders on their great silver cats, out of the dead trees on the Hammer\'s flank in short fast bursts, the way they hunt in the understory', name: 'Moon Sabers', sub: '', s: 'hammer' },
+    { raw: pillar(1320, 770, 'Lyria', 'Lyria Valen: shot Hadrisk\'s book out of his hands at dusk; killed the Hammer\'s Coordinator at 800 yards with a Voidbane arrow, and another Coordinator later with an ordinary one'), s: 'names hammer' },
+
+    // ---- inside the grove
+    { raw: tip('Mosswall, Saoirse Yarrow\'s great tortoise, with a garden on his shell higher than a cottage roof: the King gave his orders from it, Sefaya slept on it and woke healed, and in the battle it turned its shell between the beast riders and the wounded.', `<ellipse cx="1170" cy="660" rx="30" ry="22" fill="#9DBB7E" stroke="#4F6E36" stroke-width="2"/><circle cx="1196" cy="646" r="7" fill="#B3A98A" stroke="#4F6E36" stroke-width="1.4"/>${[[-16, -6], [-4, -12], [8, -8], [-10, 6], [6, 6]].map(([dx, dy]) => `<circle cx="${1170 + dx}" cy="${660 + dy}" r="3.5" fill="#6F9A4F"/>`).join('')}`) + text(1170, 696, 'Mosswall', { size: 10, bold: true, fill: '#3F5A2A' }), s: 'path night passage' },
+    { raw: mark(1165, 645, 'Saoirse', 'Saoirse Yarrow, keeper of the grove, on Mosswall\'s shell with her rowan staff: called Seraphine "Mother". In the battle: "Mosswall. Turn."', 'heal', 'cross', true), s: 'path passage' },
+    { k: 'heal', icon: 'cross', x: 1060, y: 740, w: 60, h: 14, n: 2, rows: 1, cap: 'Capt.', who: 'Healer-Captain Fatou Diallo and the Combat Healers in the outer ring of white trees by Mosswall · Ward of Mercy over the healers when the fold opened', name: '', sub: '', s: 'passage' },
+    { raw: pillar(1070, 805, 'Seraphine', 'Seraphine Mire: called "Mother" by Saoirse and the seven keepers; knelt at the root and the green stepped out a stride, and her nose bled. In the battle, with the healers when Saevran\'s mages turned on the root.'), s: 'path passage end' },
+    { raw: mark(1030, 772, 'Orsik', 'Orsik: goes everywhere Seraphine goes', 'heal', 'shield'), s: 'passage' },
+    { raw: mark(1110, 890, 'Constance', 'Constance Whitlock\'s Exorcist Knights: on the beast riders before they got up', 'spec', 'cross'), s: 'passage' },
+    { raw: pillar(1185, 900, 'Elysia', 'Elysia Nocturne: named Saevran; pointed out the Coordinator; felt someone at the very back watching the root'), s: 'passage hammer end' },
+    { raw: solo(1100, 950, 'Torak', 'Torak: walked up to the fold between the Riftstake Guard, who did not stop him, and pulled their stakes out until it closed'), s: 'passage' },
+    { raw: mark(1150, 840, 'Velkan', 'Velkan Drake, off Pyrewing\'s back from twenty feet up: "Not here. Not on the green." No fire; he turned gravity round Saevran\'s bolts so they went straight up, then cracked the faces on Saevran\'s staff with Cinderwake', 'mage', 'star', true), s: 'passage' },
+    { k: 'spec', icon: 'bow', x: 940, y: 1125, w: 120, h: 14, n: 4, rows: 1, cap: 'Capt.', who: 'Captain Faelan Quillmoss, the Spell-Enders (120 Silverleaf archers who hunt mages): waited on the north side all morning; "Silence," and every one of Saevran\'s mages fell silent. Seven of them did not get up from Saevran\'s bolt.', name: 'Spell-Enders (Faelan)', sub: 'waiting on the north side', s: 'passage' },
+    { raw: pillar(915, 1030, 'Vaela', 'Elder-Queen Vaela Brightleaf: led the King here by the hidden Grove Ward path, and sent her eagles north so that Highbough emptied in a night ("And who\'s holding Highbough?")'), s: 'path night end' },
+    { raw: mark(790, 960, 'Starreaders', 'The Starreaders read the sky in the night: "The Glasswing Blades will fly."', 'a_elder', 'star'), s: 'night' },
+    { raw: mark(860, 1240, 'Highbough', 'Highbough came after midnight, all night, in silence: Moonblade Guard, Silverbough Pikes, Coppice Shields, Thornblade Dancers, Moon Saber Riders, Branchline Engines, Glasswing Blades, Grove-Titans and more. "Six thousand," said the Elder-Queen.', 'a_elder', 'banner'), s: 'night' },
+    { raw: mark(1200, 1085, 'Greybough Bearers', 'Greybough Bearers: Elderwood engineers who build bridges and lifts and carry the wounded at a pace that does not jolt anybody', 'a_elder', 'cross'), s: 'path end' },
+    { raw: mark(1300, 1220, 'SKYREACH, evening', 'SKYREACH on the grey outside the grove that night: Cain Drakhar on the roof heard the hum from the south-west, SKYREACH\'s note but older and very much bigger; Elysia looked at the same part of the sky', 'cmd', 'ship'), s: 'end' },
+    { raw: mark(1255, 1010, 'Sefaya', 'Sefaya Windhollow: woke on Mosswall\'s shell with her legs and her grey hand healed; at the end of the morning Paora\'s old griffin came down and chose her', 'spec', 'wing'), s: 'night end' },
+  ],
+  legend: [['spec', 'Starhaven expedition'], ['a_elder', 'Elderwood'], ['mage', 'mages'], ['heal', 'healers and the grove\'s keeper'], ['solo', 'bodyguard / Solo Legend'], ['known', 'Known Name'], ['cmd', 'command'], ['foe', 'Nullborn']],
+  foot: [
+    'Use Back / Next under the map (or the arrow keys) to walk through the battle. Hover any marker for the name. South is at the TOP (the Void came out of the southern trees), so west is on the right: the Hammer\'s swing to the south-west comes in at the top right.',
+    'Numbers from the record: Woodborn Guardians 400 · Frosthold Void Company 300 · Spell-Enders 120 · Redwake Rangers 480 · Blood Orcs 1,200 · War Riders 900 · Riftstake Guard 90 · Ironwhirl gyrocopters 20. Highbough sent 6,000. Losses: Starhaven 104, the Elderwood more than 600.',
+    'Not on the map: the Radiant Cavaliers holding the landing beach. Fire was used on the grey only, never on the green. The grey ring and the grove are not to scale.',
+  ],
+};
+f11.stepsY = 1412;
+f11.steps = [
+  { t: 'The Green Ring: the whole battle', c: [
+    'In the sealed south of the Elderwood, a ring of white trees (green) stands in a half-mile ring of Void-dead ground (grey). At its heart is the root that turns Void-ground back into soil.',
+    'The Void came for it with everything it had. South is at the top: the Void came out of the dead trees up there, and Starhaven and the Elderwood held the edge of the green.',
+    'Press Next (or the right arrow key) to go through it in order. Each step lights the units in it and dims the rest.',
+    'Charcoal blocks are the Nullborn; green are Starhaven; dashed blue are the Elderwood. Hover any marker to see who it is.'] },
+  { id: 'path', t: 'The day before: the grove', c: [
+    'Vaela led about 1,900 of Starhaven here by a hidden path from the broken seal.',
+    'Saoirse Yarrow sat on her tortoise Mosswall at the edge of the green and called Seraphine "Mother". In the inner ring, seven old keepers opened their eyes and said the same.',
+    'Seraphine knelt at the root, and the whole green stepped a stride out into the grey. It cost her.',
+    'Look at: the root in the middle, the seven keepers round it, and Mosswall near the top-right edge of the green.'] },
+  { id: 'names', t: 'Dusk: the names', c: [
+    'About 11,000 Nullborn came out of the dead trees and stood at the top of the map.',
+    'Hadrisk the Hollow Lector walked into the middle of the grey and read out the names of the Elderwood\'s missing.',
+    'When he read "Nayra", Lyria shouted "Freed!" from the edge of the green and shot the book out of his hands. He walked away with empty hands.',
+    'Look at: Hadrisk in the middle of the grey, and Lyria\'s gold line to him.'] },
+  { id: 'night', t: 'Night: the red eye and the six thousand', c: [
+    'Ithvess Lantern-Eye killed a Brand tracker at the edge of the grey. Its eye goes dark when you stop to listen. Bramm did not stop to listen, and shot it at 400 yards.',
+    'Highbough emptied: six thousand elves came in silence all night. Three Grove-Titans, living trees, rooted themselves on the grey to the south-west.',
+    'The Starreaders read the sky: the Glasswing Blades could fly. Sefaya slept on Mosswall\'s shell and woke healed.',
+    'Look at: Ithvess on the grey (top left), the three Grove-Titans (top right of the green), and the Highbough marker at the bottom.'] },
+  { id: 'redwake', t: 'First light: the archers and the fire', c: [
+    'The Redwake Rangers\' lantern-lit volleys broke a hole in the Grove Wardens\' ward. Dael Ashe\'s mages shut it with a dome: the first cast is always a shield.',
+    'Starhaven\'s Arcane Artillery and the elves\' Branchline Engines broke the Redwake line in two places; the archers shot into the gaps.',
+    'Then Velkan and Pyrewing set the grey on fire. Fire was allowed on the grey, never on the green.',
+    'Look at: the Redwake line on the grey, the hole in the ward with Dael\'s dome, and Velkan.'] },
+  { id: 'air', t: 'The sky', c: [
+    'Aurelia went up as lightning onto Zephyros. Orin Dael\'s flight came from the headland: griffins, drakes, the Skyhammer with fire, the dwarves\' gyrocopters, and the Highbough Watch eagles.',
+    'SKYREACH came round low over the grey with Cyrus at the wheel and two Iron Talon batteries at the rails.',
+    'The Glasswing Blades, winged elves with greatswords, dropped out of the white trees onto the Doom Drummers, cut, and were gone.',
+    'Look at: the top of the map, and the Doom Drummers on the right.'] },
+  { id: 'orcs', t: 'The Blood Orcs', c: [
+    'The Coordinator let 1,200 Blood Orcs go. They hit Ketevan Deepbark\'s Woodborn Guardians: "Plant." The line went back a pace, and held.',
+    'Behind the shields, the Frosthold Void Company cut the orcs\' cords, not the orcs.',
+    'The Moonblade Guard went through the marked gaps in the pikes once, cut the charge in half, and came back. At the east gap, the young dancer Ikaika killed the duelist Vezhira.',
+    'Look at: the Blood Orcs against the Woodborn line, and the east gap on the left.'] },
+  { id: 'passage', t: 'The door in the grove', c: [
+    'Behind the line, the air folded among the white trees: the Riftstake Guard held a passage open, and rangers and beast riders came out among the wounded.',
+    'Fatou\'s Ward of Mercy took the arrows; Mosswall turned his shell; Constance and Orsik finished the riders.',
+    'Saevran\'s mages turned on the root. Faelan\'s Spell-Enders silenced them, Velkan turned Saevran\'s bolts up into the sky and cracked his staff, and Torak pulled the stakes until the passage closed.',
+    'Look at: the fold by Mosswall (top right of the green), and the Spell-Enders\' purple arrow from the north side.'] },
+  { id: 'hammer', t: 'Keth\'Maur\'s Hammer', c: [
+    'The 900 Blood Orc War Riders came across the grey to the south-west (top right), where the green was narrowest and the healers nearest.',
+    'Elk Riders, Moonhorn Riders, Moon Sabers and Othlira met them; SKYREACH and Pyrewing took a third of their weight.',
+    'Lyria shot their Coordinator at 800 yards with a Voidbane arrow. Six hundred riders ran blind at the healers and broke on the Grove-Titans, with Thorin\'s hands on their roots; then he drew Rootcleaver.',
+    'Look at: the War Riders at the top right, Lyria\'s gold line, and the three Grove-Titans.'] },
+  { id: 'duel', t: 'Forty-eight', c: [
+    'Keth\'Maur came off his horse and walked through the wreck to the King. He hooked Daven\'s shield and put a hook through Caedran\'s thigh.',
+    'Elyndra raised a ring of thorns round the King and him, from her own strength. Dawnpiercer\'s and Lastgate\'s cuts closed; Onslaught threw him.',
+    'The King bound his blades with the Vossfang chain, called Temporal Frenzy, and broke him with the shield edge, as Roland Ashguard had. Then Kingsbane.',
+    'Look at: the ring of thorns, just above the top-right edge of the green.'] },
+  { id: 'end', t: 'Noon: the green holds', c: [
+    'The host broke and went back into the dead trees. The Moonblade Guard went through the gaps a second time, unordered, because the old Grove Warden asked.',
+    'Elysia felt someone at the very back who never came out, watching the root the whole time.',
+    'Starhaven lost 104, the Elderwood more than 600. Paora\'s old griffin came down to Sefaya; the Frosthold company named itself the Shears.',
+    'That night on SKYREACH, Cain heard the hum from the south-west: SKYREACH\'s note, but older and much bigger.',
+    'Look at: the green, still whole.'] },
+];
+
 if (require.main === module) {
   const dir = process.argv[2] || '.';
   const assignments = require('./formation-officers.json');
-  const maps = [f1, f2n, f2, f3, f4, f5, f5b, f6, f7, f8, f9, f9b, f10];
+  const maps = [f1, f2n, f2, f3, f4, f5, f5b, f6, f7, f8, f9, f9b, f10, f11];
   const todo = ['# Unnamed officers on the battle maps', '', 'Generated by `node tools/battlemap.js "unit formation/formations"`. Entries with a named officer or group lead are removed.', ''];
   let openCount = 0;
   for (const m of maps) {

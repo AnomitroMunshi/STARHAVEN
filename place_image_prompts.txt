@@ -1,30 +1,9 @@
 STARHAVEN — NOTABLE PLACES IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 49
+Still to generate: 0
 
 HOW TO USE
 - Size: 1536 x 1024 pixels, horizontal 3:2 (landscape). In Grok pick the landscape / 3:2 aspect.
 - Save each image as PNG into  starhaven_places_image/  with the exact file name shown after "Save as". Then run  python tools/optimize_images.py  (makes the small .webp the site uses and moves the original into _originals/).
 - Places whose image already exists are left out of this file automatically.
-
-
-########################################################################
-## The Elderwood Arrives — part three (1)
-########################################################################
-
-=== The Green Ring (the hidden grove of the Elderwood's sealed south) ===
-Save as: starhaven_places_image/thegreenring.png
-Size: 1536 x 1024 px (landscape 3:2)
-Group: Elderwood   Kind: Sacred grove · sealed by the Elder-Queen
-PROMPT:
-Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
-Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade, with the only rich colour being the green of the grove. Extremely detailed textures on bark, moss, ash, grass and stone; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
-Subject: The Green Ring — a hidden grove deep in a dead, sealed forest: a round island of living green in the middle of a wide ring of grey, Void-dead ground.
-Composition: foreground, flat bare ash-grey ground stretching half a mile, littered with long grey fallen trunks that never rotted; at the far edge of the frame, a wall of dead grey trees that look like ash keeping its shape. In the middle distance, the grove: concentric rings of huge pale white-barked trees, like giant birches, wider than gatehouses, with startlingly green grass beneath them. The edge of the green is ragged and soft, reaching out into the grey in fingers and tongues like spilled water across a table, with tiny new grass blades pushing up through the ash where it reaches. At the heart of the grove, glimpsed between the trunks, one long low pale root arches out of the ground and back down again, as thick as a ship's mast, the grass under it the greenest in the picture; its two ends fade to grey where they enter the earth.
-Camera angle: from a slight rise at the edge of the dead trees, looking across the grey ring to the grove, slightly elevated so the ring shape reads.
-Details to include: at the near edge of the green, a giant forest tortoise asleep with its head in the grass, its domed shell as high as a cottage roof and covered in a moss-and-fern garden with small white flowers, canvas cots lashed between the shell ridges, a brass water jug and a horn; where its feet stand the grey ground has turned dark and soft like soil after rain. Among the white trees of the inner ring, barely visible, a few very tall, thin, birch-pale figures half grown into the trunks up to the waist or chest, faces worn smooth like river stones, eyes closed — easy to mistake for part of the bark.
-Lighting and time of day: dawn under a low white overcast sky, thin mist lying on the grey ring, a faint warm light coming from inside the grove itself as if from a lived-in room.
-Mood: an ancient secret that has held out alone for a thousand years; fragile, holy, quiet, under siege.
-Magic: magic is real and everyday in this world — faint green motes rising from the moss on the tortoise's shell; a soft warm white glow under the bark of the arched root; where the green meets the grey, the ash visibly loosening into soil. Never portals or rift gates.
-People: none, apart from the half-hidden figures grown into the trees. No soldiers, no banners, no text.
