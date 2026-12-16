@@ -820,6 +820,7 @@ Severim: only in the Nullborn registry (3 mentions, no chronicles or chapters). 
 **Going (detachments; home before harvest for the Silver Isle War):**
 - **Rayden** + royal bodyguards **Daven Holt, Caedran, Elyndra, Bramm Calder** (Elyndra's lit Heartseed; the grove might regrow it — later beat).
 - **Cyrus** + SKYREACH, **Cain** (Vrak notation; can turn the fortress).
+- **Sefaya Windhollow** (Part 3): her left hand is grey and dead from wyvern venom (Seraphine stopped the spread at the wrist in Part 2); **Saoirse heals it fully** at the grove (user, 2026-12-16).
 - **Aurelia** on Zephyros + **Stormriders** (Sefaya Windhollow's War Griffins) + **Skyhammer** (60, Aurelia's authority).
 - **Velkan** + Ninth Sky **Drake Riders** (Sorin Vael, arm healed), a **Battlemage/Countermage** detachment (Dael Ashe's corps), **Kai's Arcane Artillery Corps** detachment.
 - **Lyria** + **Starshot Rangers** (30) + **Silver Moon Elk Riders** (188, Ithrien Moonvale) — her home, her old quarantine lines; 10 Voidbane arrows left.

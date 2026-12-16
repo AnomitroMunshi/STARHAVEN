@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-1232 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+1233 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -554,6 +554,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Kessi Gearfern | card: Officer |
 | Kessir the Unifier | card: Dummy Legends |
 | Kestrel Ashby | card: Guild & Citizens |
+| Ketevan Deepbark | card: Commander |
 | Keth | card: Known Enemies |
 | Kethra Blackfang | card: Tribes & Clans, unit commander |
 | Khadan the Howler | card: Dummy Legends |
@@ -1645,3 +1646,4 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Tarnbeck Maid, Greymarch, Salt Rose, Redvein | The Seal Breaks — Ironmere ships (Tarnbeck Maid sunk) |
 | Nayra † | The Silent Woods — old border warden of the southern Elderwood who taught Lyria to string a bow; taken by the Void as one of the Inverted, freed by Constance's rite and died (1061) |
 | The northern seal, the second line, the oak-leaf brooch | The Silent Woods — the inner seal line north of the sealed south; the elves' line on the ridge beyond it; the white-wood brooch the southern border patrols gave new wardens (Lyria now carries Nayra's) |
+| Ketevan Deepbark | Shield-Captain of the Woodborn Guardians (Thorin's Primal Vanguard; on the unit card); The Seal Breaks / The Silent Woods — holds the night-camp ring and the shield line on the slope (1061) |
