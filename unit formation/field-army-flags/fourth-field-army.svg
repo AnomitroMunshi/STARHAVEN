@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 94" role="img" aria-labelledby="title">
+  <title id="title">Fourth Field Army banner</title>
+  <path d="M8 7h56v58L36 88 8 65Z" fill="#222832" stroke="#c7b181" stroke-width="1.5"/>
+  <path d="M12 11h48v52L36 83 12 63Z" fill="none" stroke="#c7b181" stroke-opacity=".7" stroke-width=".7"/>
+  <g transform="translate(14 18) scale(2.2)"><circle cx="10" cy="10" r="6.1" fill="none" stroke="#aa9063" stroke-width=".9"/>
+      <path fill="#e3d0a5" d="m10 1 1.5 7.5L19 10l-7.5 1.5L10 19l-1.5-7.5L1 10l7.5-1.5Z"/>
+      <path fill="none" stroke="#8a7455" stroke-width=".55" d="M10 2v16M2 10h16"/></g>
+</svg>

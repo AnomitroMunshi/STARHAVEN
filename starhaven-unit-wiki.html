@@ -572,6 +572,11 @@
       font-size: 20px;
     }
 
+    .card-modal .modal-body .unit-sigil {
+      width: 28px;
+      height: 36px;
+    }
+
     .card-modal .modal-body .armor-row {
       font-size: 13px;
       gap: 10px;
@@ -754,17 +759,29 @@
     /* HEADER ROW */
     .card-head {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       justify-content: space-between;
       gap: 8px;
     }
 
     .unit-name {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+      overflow-wrap: anywhere;
       font-family: "Cinzel", serif;
       font-size: 15px;
       font-weight: 700;
       color: var(--parchment);
       line-height: 1.2;
+    }
+
+    .unit-sigil {
+      display: block;
+      flex: none;
+      width: 21px;
+      height: 27px;
     }
 
     .badge-row {
@@ -985,6 +1002,7 @@
       font-size: 9px;
     }
 
+    .banner-download,
     .video-link,
     .chronicle-link {
       font-family: "JetBrains Mono", monospace;
@@ -997,6 +1015,7 @@
       cursor: pointer;
     }
 
+    .banner-download:hover,
     .video-link:hover,
     .chronicle-link:hover {
       text-decoration: underline;
@@ -1616,6 +1635,7 @@
     <img id="imgFsImg" src="" alt="">
   </div>
   <script src="starhaven-animal-units.js"></script>
+  <script src="starhaven-unit-sigils.js"></script>
   <script>
     const UNIT_DATA = [
       {
@@ -6515,7 +6535,7 @@
                 "name": "Moonblade Guard",
                 "branch": "Infantry",
                 "className": "Elite Infantry",
-                "subtitle": "· Story debut pending",
+                "subtitle": "· Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Medium",
                 "armorClass": "armor-badge a-m",
@@ -6550,7 +6570,7 @@
                 "name": "Thornblade Dancers",
                 "branch": "Infantry",
                 "className": "Wild Elf Blade-Dancers",
-                "subtitle": "· Story debut pending",
+                "subtitle": "· Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "None",
                 "armorClass": "armor-badge a-na",
@@ -6580,7 +6600,7 @@
                 "name": "Grove-Titans",
                 "branch": "Infantry",
                 "className": "Treefolk Monstrous Infantry",
-                "subtitle": "· Elderwood treefolk · Story debut pending",
+                "subtitle": "· Elderwood treefolk · Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "V.Heavy",
                 "armorClass": "armor-badge a-vh",
@@ -6615,7 +6635,7 @@
                 "name": "Coppice Shields",
                 "branch": "Infantry",
                 "className": "Woodland Spear-and-Shield Infantry",
-                "subtitle": "· Wood Elf · Story debut pending",
+                "subtitle": "· Wood Elf · Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Medium",
                 "armorClass": "armor-badge a-m",
@@ -11102,7 +11122,7 @@
                 "name": "Silverbough Pikes",
                 "branch": "Polearm",
                 "className": "Defensive Pike Infantry",
-                "subtitle": "· Moon Elf · Story debut pending",
+                "subtitle": "· Moon Elf · Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Medium",
                 "armorClass": "armor-badge a-m",
@@ -12189,7 +12209,7 @@
                 "name": "Moon Saber Riders",
                 "branch": "Beast Cavalry",
                 "className": "Moon Saber Cavalry",
-                "subtitle": "· Moon Elves · Story debut pending",
+                "subtitle": "· Moon Elves · Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Light",
                 "armorClass": "armor-badge a-l",
@@ -12823,7 +12843,7 @@
                 "name": "Glasswing Blades",
                 "branch": "Flying",
                 "className": "Flying Greatsword Infantry",
-                "subtitle": "· Glasswing Elves · High damage · Low defence · Story debut pending",
+                "subtitle": "· Glasswing Elves · High damage · Low defence · Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Very Light",
                 "armorClass": "armor-badge a-vl",
@@ -13695,7 +13715,7 @@
                 "name": "The Starreaders",
                 "branch": "Magic",
                 "className": "Star-Lore Mages",
-                "subtitle": "· Story debut pending",
+                "subtitle": "· Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "None",
                 "armorClass": "armor-badge a-na",
@@ -17351,7 +17371,7 @@
                 "name": "Branchline Engines",
                 "branch": "Artillery",
                 "className": "Portable Bolt-Engine Crews",
-                "subtitle": "· Wood Elf · Story debut pending",
+                "subtitle": "· Wood Elf · Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Crew",
                 "armorClass": "armor-badge a-na",
@@ -19396,7 +19416,7 @@
                 "name": "Greybough Bearers",
                 "branch": "Support",
                 "className": "Forest Engineers and Evacuation Crews",
-                "subtitle": "· Moon and Wood Elf · Story debut pending",
+                "subtitle": "· Moon and Wood Elf · Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Light",
                 "armorClass": "armor-badge a-l",
@@ -19623,7 +19643,7 @@
                 "name": "Elderwood Leafwalkers",
                 "branch": "Intelligence",
                 "className": "Scouts",
-                "subtitle": "· Story debut pending",
+                "subtitle": "· Debut: The Green Ring, spring 1061",
                 "srcPill": "🤝 Allied",
                 "armorBadge": "Light",
                 "armorClass": "armor-badge a-l",
@@ -19790,7 +19810,7 @@
        </div>
        <div class="card-body">
         <div class="card-head">
-         <span class="unit-name">${escapeHtml(card.name)}</span>
+         <span class="unit-name"><span class="unit-name-text">${escapeHtml(card.name)}</span>${renderUnitSigil(card)}</span>
          <div class="badge-row">
           <span class="src-pill ${badgeClass}">${escapeHtml(card.srcPill || card['data-src'])}</span>
           <span class="${escapeHtml(card.armorClass)}">${escapeHtml(card.armorBadge || '')}</span>
@@ -20001,8 +20021,8 @@
       const next = cards[idx + 1];
       modalPrev.disabled = !prev;
       modalNext.disabled = !next;
-      modalPrevLabel.textContent = prev ? (prev.querySelector(".unit-name")?.textContent || "—") : "";
-      modalNextLabel.textContent = next ? (next.querySelector(".unit-name")?.textContent || "—") : "";
+      modalPrevLabel.textContent = prev ? (prev.querySelector(".unit-name-text")?.textContent || "—") : "";
+      modalNextLabel.textContent = next ? (next.querySelector(".unit-name-text")?.textContent || "—") : "";
       modalNavCount.textContent = `${idx + 1} / ${cards.length}`;
     }
 
@@ -20132,6 +20152,23 @@
       const clone = card.cloneNode(true);
       clone.classList.add("opened-card");
       clone.style.margin = "0";
+
+      const bannerSvg = clone.querySelector(".unit-sigil").cloneNode(true);
+      bannerSvg.removeAttribute("aria-hidden");
+      bannerSvg.removeAttribute("focusable");
+      bannerSvg.removeAttribute("class");
+      bannerSvg.setAttribute("width", "280");
+      bannerSvg.setAttribute("height", "360");
+      const bannerTitle = document.createElementNS(bannerSvg.namespaceURI, "title");
+      bannerTitle.textContent = `${clone.querySelector(".unit-name-text").textContent} banner`;
+      bannerSvg.prepend(bannerTitle);
+
+      const bannerDownload = document.createElement("a");
+      bannerDownload.className = "banner-download";
+      bannerDownload.textContent = "Download banner";
+      bannerDownload.download = `${card.id}-banner.svg`;
+      bannerDownload.href = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(new XMLSerializer().serializeToString(bannerSvg))}`;
+      clone.querySelector(".card-foot").append(bannerDownload);
 
       // Replace card-img with zoomable container
       const cardImg = clone.querySelector('.card-img');

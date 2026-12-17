@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-1234 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+1235 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -58,6 +58,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Aria al-Kavar | card: Allied Nations |
 | Arjun Ashby | card: Guild & Citizens, Atlas keeper |
 | Arkady Volkov | card: Commander, unit commander |
+| Arnav Thakkar | card: Court & Scholars |
 | Arslan the Night-Runner | card: Dummy Legends |
 | Aruksha | card: Mercenaries & Legends, Atlas keeper |
 | Arvela Thornnettle | card: Officer |
@@ -1652,3 +1653,10 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Anwë Silverfern | The Green Ring — one of the Elderwood's missing, the first name Hadrisk read at dusk ("the beech hollows, below the third falls") |
 | The Green Ring, the grove, the root, the keepers | The Green Ring — the hidden grove in the Elderwood's sealed south (sealed by the Elder-Queen; no Atlas pin), the pale root at its heart, and the seven remnant keepers grown into the white trees |
 | The Shears | The Green Ring — the name the Frosthold Void Company chose for itself at the grove (1061) |
+| Margit | While It Runs — old soldier at Forgehaven who lost a leg at Starhold (1042) and walked on Cyrus Vexley's first brass-and-rune-wire leg ("It pinches"); sends him plum jam every winter |
+| Matheus Albuquerque | Honour Roll, spring 1061 — Iron Talon battery sergeant aboard SKYREACH (the "battery sergeant" of While It Runs) |
+| Chiamaka Eze | Honour Roll, spring 1061 — Starshot Ranger at the grove |
+| Eskil Solberg † | Honour Roll, spring 1061 — Skyhammer rider killed by the fortress's battery tower (While It Runs) |
+| Aleksi Mäkinen † | Honour Roll, spring 1061 — Brand Order tracker killed by the fortress's beam (While It Runs) |
+| Zhu Wenhui | Honour Roll, spring 1061 — Combat Healer who healed Zephyros's burns |
+| Jurgita Vaitkutė | Honour Roll, spring 1061 — Mercy Rider on the night rescues in the dead forest |
