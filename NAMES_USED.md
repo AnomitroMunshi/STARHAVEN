@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-1235 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+1242 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -16,7 +16,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Adina Mielcu | card: Officer |
 | Adwoa Mensah | card: Commander |
 | Aelindra | card: Tribes & Clans |
-| Aera Coldwind | card: Commander, unit commander |
+| Aera Coldwind | card: Commander, Atlas keeper, unit commander |
 | Afonso Saltire | card: Guild & Citizens |
 | Agatha Thresh | card: Guild & Citizens, Atlas keeper |
 | Agnieszka Wójcik | card: Officer |
@@ -166,6 +166,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Cato Brightmantle | card: Guild & Citizens, Atlas keeper |
 | Celestine Valcourt | card: Guild & Citizens, Atlas keeper |
 | Cerys Harveston | card: Officer |
+| Chebet Kiprotich | card: Commander, Atlas keeper |
 | Chiara Benedetti | card: Commander |
 | Chinonso Ebere | card: Guild & Citizens |
 | Chiyo Takeda | card: Commander, unit commander |
@@ -548,6 +549,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Kavin Selvaraj | card: Mercenaries & Legends |
 | Kavish Udayan | card: Officer |
 | Kavita Deshpande | card: Officer |
+| Kawika Mahoe | card: Commander |
 | Kazra Tidewall | card: Commander, Atlas keeper |
 | Keldrissa Khorveth | card: Dummy Legends |
 | Keoni Slowstone | card: Dummy Legends |
@@ -732,6 +734,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Neshad of the Shroud Road | card: Known Enemies |
 | Neshareth Vossamir | card: Dummy Legends |
 | Nesvarin Edramar | card: Dummy Legends |
+| Neve Drakhar | card: Court & Scholars |
 | Ngozi Nwankpa | card: Officer ⚠ shared first name |
 | Ngozi Penhallow | card: Court & Scholars ⚠ shared first name |
 | Nib Quickshear | card: Guild & Citizens, Atlas keeper |
@@ -774,6 +777,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ofa Taufa | card: Commander |
 | Ögedei Kessir | card: Dummy Legends |
 | Ognjen Radin | card: Officer |
+| Oğuz Karaman | card: Allied Nations |
 | Ojas Vatsal | card: Officer |
 | Oksana Ashanvil | card: Guild & Citizens |
 | Old Ada Brine | Atlas keeper |
@@ -940,6 +944,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Samira Haddad | card: Commander, unit commander ⚠ shared first name |
 | Samira Kaarim | card: Officer ⚠ shared first name |
 | Sanaz Jahanbani | card: Officer |
+| Sanjar Qodirov | card: Commander |
 | Sanjeev Pillai | card: Commander, unit commander |
 | Saoirse Yarrow | card: Commander |
 | Sara Venn | card: Commander, unit commander |
@@ -1205,6 +1210,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Wynn Whitestone | card: Guild & Citizens, Atlas keeper |
 | Ximena Mael | card: Commander |
 | Xochitl Ibarra | card: Commander |
+| Yalda Daneshvar | card: Allied Nations |
 | Yami Holloway | card: Mercenaries & Legends |
 | Yara Mastwick | card: Officer ⚠ shared first name |
 | Yara Mossenwild | card: Guild & Citizens, Atlas keeper ⚠ shared first name |
@@ -1217,6 +1223,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Yetunde Balogun | card: Known Names |
 | Ylva Granholm | card: Officer |
 | Yorna Cinderhelm | card: Allied Nations, unit commander |
+| Youssef Benhaddou | card: Allied Nations |
 | Ysmay Kettlewing | card: Guild & Citizens, Atlas keeper |
 | Ysmerai Ashquorin | card: Dummy Legends |
 | Ysolde Stubblefield | card: Officer ⚠ shared first name |
@@ -1380,6 +1387,7 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Babajide Ogunleye, Mette Holmgaard, Radka Dvořák, Tahmina Akter, Oisín Breslin, Dawit Bekele, Nkechi Umeh, Olusegun Bamidele, Rimas Jankauskas, Mirza Hadžić, Pavla Novotná, Jónas Ragnarsson, Ezio Bianchi, Anahera Wihongi, Sigrún Hallsdóttir, Matías Quintana, Asel Dzhumabaeva, Defne Kaplan, Paavo Kinnunen, Thuy Nguyen, Chidera Ekwueme | Rank-and-file on the Compendium Honour Roll, winter 1060–61 (Wall Guard, Coldmarch Ironline, Breach Engineers, Skywardens, Third Ring stores clerk and tunnel bells, Third surgeons and Heavy Infantry, Ashen Guard healers, Doran's Cavalry Guard, First Heavy Spearmen, Titanbreaker line team, Forgehaven siege train, Mercy Riders, Recurve Company, Sandwake Riders) |
 | Kamau Njoroge †, Sione Latu | The Door Opens Once — First Lance pikeman who was afraid of horses, died at Ironpass; lancer Phan pulled from under his horse |
 | Malak Sabbagh, Nabil Sabbagh | The Door Opens Once — Eastlamp signwriter's daughter (9) who paints the Lances' shoulder lamps; her father |
+| Longride, Hoofwater, The Long Ride | Second Field Army home camp on the western frontier (-295,-60), its lake and gallop course (Atlas, 2026-12-18) |
 
 ## Formation officers
 

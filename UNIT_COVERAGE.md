@@ -278,6 +278,17 @@ The seventeen Elderwood formations are awaiting their story debut in *The Elderw
 | Varathos | The Hush-Keepers | Support |
 | Varathos | The Long Carry | Support |
 
+## 1h. Dunewatch garrison, 1061 (added 2026-12-18): none has appeared yet
+
+Raised through 1061 so the fort is held before the 4th Field Army arrives (vault §0aa). Arcs [Suggested].
+
+| Card | Kind / where | Arc |
+|---|---|---|
+| Dunewatch Wall Guard | Garrison infantry, 1,200, Wall-Captain Kawika Mahoe | A 1061 kingdom-in-motion beat (the walls go up, the shade rota); the Dunewatch population arc; the summer 1062 Zharak war |
+| Dunewatch Bolt Corps | Garrison crossbows, 600, Bolt-Captain Sanjar Qodirov | First volley at Zharak riders out of the dunes (1062) |
+| Dunewatch Healers' House | Fort healers, 80, Healer-Captain Chebet Kiprotich + Tafsut Ameziane | The Dunewatch population arc (refugees arrive sick and thirsty) |
+| Kawika Mahoe, Sanjar Qodirov, Chebet Kiprotich | Captains (character cards) | Same arcs as their units |
+
 ## 1g. Vaelmark ground, disc and support units (added 2026-12-10): none has appeared yet
 
 | Card | Kind / where | Arc |

@@ -1,9 +1,124 @@
 STARHAVEN — NOTABLE PLACES IMAGE PROMPTS (for Grok image generation)
 ========================================================================
 
-Still to generate: 0
+Still to generate: 5
 
 HOW TO USE
 - Size: 1536 x 1024 pixels, horizontal 3:2 (landscape). In Grok pick the landscape / 3:2 aspect.
 - Save each image as PNG into  starhaven_places_image/  with the exact file name shown after "Save as". Then run  python tools/optimize_images.py  (makes the small .webp the site uses and moves the original into _originals/).
 - Places whose image already exists are left out of this file automatically.
+
+
+########################################################################
+## Longride — the Second Field Army's camp (5)
+########################################################################
+
+=== Longride (the Second Field Army's camp on the western frontier) ===
+Save as: starhaven_places_image/longride.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Longride   Kind: Field army camp · Second Field Army HQ
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on timber, iron, leather, horsehair, canvas, grass and water; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Longride — a huge, orderly cavalry army camp spread across open grassland, seen whole.
+What it is: The home camp of the Second Field Army, Starhaven's fast army, about 45,000 strong on the rolls.
+Wider setting — Longride: the Second Field Army's home camp on open grassland on Starhaven's western frontier, between the frontier town of Westreach and the marble quarries of Marblecombe. Timber barracks, long horse lines and a parade ground on flat, firm grass that runs for miles; low blue hills far to the north; the small lake Hoofwater on the camp's south-east edge; the newest railway, the Frontier Line, runs straight through the camp. The Second is Starhaven's speed army: everything here is about horses and moving fast.
+Composition: a wide panorama: in the foreground, the edge of the grass and a rutted cart road leading in; in the midground, rows of long timber barracks and, between them, very long horse lines with hundreds of horses tethered in neat rows; a big trampled parade ground on one side with a squadron drilling at a canter; the straight railway line crossing the camp at a low timber platform with long horse-loading ramps and sidings; in the background, the small lake Hoofwater shining to the right and the flat grass running to the horizon.
+Camera angle: elevated, from a wooden watch platform at the camp's edge, looking across the whole camp. (Similar places use different angles — keep to this one.)
+Details to include: an arcane train halted at the Longride platform — the kingdom's arcane railway — carriages drawn by a crystal-powered engine glowing faintly blue (no smoke, no steam, no locomotive chimney) — with horses being led up the loading ramps into stall wagons; farriers' forges smoking at the end of a barrack row; hay ricks and fodder carts; cook-fires and cook tents; laundry drying on lines; small plain green pennants on poles at the end of each horse line.
+Environment: wide open temperate grassland, flat and firm, long green-gold grass moving in the wind, a few lone oaks and hawthorns, big skies; low blue hills on the far northern horizon; no forest, no mountains close by.
+Architecture: a permanent medieval army camp, never a castle: long single-storey timber barracks with shingle roofs, plank stables and tack sheds, a timber palisade only around the stores, earth drill grounds, hitching rails, water troughs, wooden watch platforms; practical, weathered and tidy. No towers, spires, domes or stone walls.
+Lighting and time of day: early morning, low golden sun from the east raking across the grass, long shadows, dew and a thin mist lifting off the lake.
+Mood: disciplined, busy, ready to ride; an army that lives on horseback.
+Magic: magic is real and everyday in this world — soft blue rune-light along the railway rails and the platform's loading ramps; a warm glow from rune-lamps in the barrack doorways; a farrier's anvil glowing faint orange with rune marks. Never portals or rift gates.
+People: a natural, varied crowd of soldiers and grooms seen small, in loose groups and gaps, leading horses, carrying saddles and buckets, drilling — never in rows except the drilling squadron. Clothing and kit true to the medieval era — wool, linen, leather, mail and plate; never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Forts & garrisons”): mostly humans; also dwarves (engineers), orcs and half-orcs, beastkin, elves, halflings (cooks and quartermasters). Soldiers of mixed races in the kingdom's armour, veterans and young recruits side by side. Beastkin of many animals (fox, hare, wolf, deer, horse, lion, goat — no bears) in three looks: some with only animal ears and tail on a human face, some with a furred animal face, some fully beast-shaped walking upright.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; heraldry or emblems on banners (pennants, if any, are plain green cloth with no device); logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small figures for scale only); identical or uniformly cloaked figures, figures all facing the camera; modern objects (cars, power lines, wire fences, plastic, guns, steam locomotives, smoke or steam from the engine); churches, crosses, altars, shrines or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== Hoofwater (the lake at Longride) ===
+Save as: starhaven_places_image/hoofwater.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Longride   Kind: Lake · where the Second's horses drink
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on timber, iron, leather, horsehair, canvas, grass and water; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: Hoofwater — a small, shallow lake on the edge of a cavalry camp, where hundreds of horses are watered and washed.
+What it is: A small, shallow lake on Longride's south-east edge. Every horse in the Second drinks here, and the riders wash their horses in it after drill.
+Wider setting — Longride: the Second Field Army's home camp on open grassland on Starhaven's western frontier, between the frontier town of Westreach and the marble quarries of Marblecombe. Timber barracks, long horse lines and a parade ground on flat, firm grass that runs for miles; low blue hills far to the north; the small lake Hoofwater on the camp's south-east edge; the newest railway, the Frontier Line, runs straight through the camp. The Second is Starhaven's speed army: everything here is about horses and moving fast.
+Composition: the lake fills the middle of the frame; in the foreground, a wide trampled shore of mud and hoof-prints with reeds; in the midground, riders bare-armed in the shallows washing and walking their horses, water up to the horses' knees; across the water, the long low roofs of the camp's barracks and horse lines; the open grass beyond.
+Camera angle: low, at the water's edge, almost at the height of the reeds, looking out across the lake. (Similar places use different angles — keep to this one.)
+Details to include: a few horses rolling on the grassy bank; buckets and brushes on the shore; a halfling quartermaster counting horses off with a tally stick; a young recruit being pulled into the water by an excited horse; reflections of horses and sky in the still water away from the shallows; dragonflies; wading birds watching from the far reeds.
+Environment: wide open temperate grassland, flat and firm, long green-gold grass moving in the wind, a few lone oaks and hawthorns, big skies; low blue hills on the far northern horizon; no forest, no mountains close by.
+Architecture: a permanent medieval army camp, never a castle: long single-storey timber barracks with shingle roofs, plank stables and tack sheds, a timber palisade only around the stores, earth drill grounds, hitching rails, water troughs, wooden watch platforms; practical, weathered and tidy. No towers, spires, domes or stone walls.
+Lighting and time of day: late afternoon into golden evening, warm light on the water, the camp's first lamps being lit across the lake.
+Mood: peaceful after hard drill; tired, happy, everyday army life.
+Magic: magic is real and everyday in this world — a faint silver shimmer where a water mage's rune-stone keeps the shallows clean; small rune-lamps on posts along the shore glowing softly. Never portals or rift gates.
+People: soldiers and grooms of the Second, mostly in shirtsleeves and breeches with boots off, seen small, scattered along the shallows with their horses. Clothing and kit true to the medieval era — wool, linen, leather, mail and plate; never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Forts & garrisons”): mostly humans; also dwarves (engineers), orcs and half-orcs, beastkin, elves, halflings (cooks and quartermasters). Soldiers of mixed races in the kingdom's armour, veterans and young recruits side by side. Beastkin of many animals (fox, hare, wolf, deer, horse, lion, goat — no bears) in three looks: some with only animal ears and tail on a human face, some with a furred animal face, some fully beast-shaped walking upright.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; heraldry or emblems on banners (pennants, if any, are plain green cloth with no device); logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small figures for scale only); identical or uniformly cloaked figures, figures all facing the camera; modern objects (cars, power lines, wire fences, plastic, guns, steam locomotives, smoke or steam from the engine); churches, crosses, altars, shrines or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Long Ride (gallop course at Longride) ===
+Save as: starhaven_places_image/thelongride.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Longride   Kind: Cavalry gallop course
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on timber, iron, leather, horsehair, canvas, grass and water; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Long Ride — a dead-straight gallop course several miles long across open grass, marked with white posts, with riders at full gallop.
+What it is: A straight gallop of several miles across the grass, marked with white posts. The camp is named for it.
+Wider setting — Longride: the Second Field Army's home camp on open grassland on Starhaven's western frontier, between the frontier town of Westreach and the marble quarries of Marblecombe. Timber barracks, long horse lines and a parade ground on flat, firm grass that runs for miles; low blue hills far to the north; the small lake Hoofwater on the camp's south-east edge; the newest railway, the Frontier Line, runs straight through the camp. The Second is Starhaven's speed army: everything here is about horses and moving fast.
+Composition: a line of white-painted wooden posts running dead straight from the foreground to the vanishing point across the flat grass; a wedge of heavy cavalry thundering along it at full gallop, turf flying; further along, a second group of light riders racing; the camp a low line of roofs far behind on one side.
+Camera angle: low and close to the course, from beside one of the white posts, with the galloping riders coming toward and past the camera at an angle — a strong sense of speed. (Similar places use different angles — keep to this one.)
+Details to include: the heavy riders in copper-gold plate with white trim, lances upright, all women, riding big deep-chested warhorses; a few of them with a single red cord at the shoulder; dust and torn grass in the air; an officer on a grey horse timing them at a post with a small brass sand-glass; a hare bolting across the grass.
+Environment: wide open temperate grassland, flat and firm, long green-gold grass moving in the wind, a few lone oaks and hawthorns, big skies; low blue hills on the far northern horizon; no forest, no mountains close by.
+Architecture: a permanent medieval army camp, never a castle: long single-storey timber barracks with shingle roofs, plank stables and tack sheds, a timber palisade only around the stores, earth drill grounds, hitching rails, water troughs, wooden watch platforms; practical, weathered and tidy. No towers, spires, domes or stone walls.
+Lighting and time of day: bright, windy morning under fast-moving clouds, patches of sunlight racing across the grass.
+Mood: speed, power and pride; the ground shaking.
+Magic: magic is real and everyday in this world — faint golden rune-light along the lance heads and on the white posts' iron caps, which flash as each rider passes; the sand-glass glowing softly. Never portals or rift gates.
+People: riders of mixed races seen at a distance, in motion, never posed; no crowd. Clothing and kit true to the medieval era — wool, linen, leather, mail and plate; never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Forts & garrisons”): mostly humans; also dwarves (engineers), orcs and half-orcs, beastkin, elves, halflings (cooks and quartermasters). Soldiers of mixed races in the kingdom's armour, veterans and young recruits side by side. Beastkin of many animals (fox, hare, wolf, deer, horse, lion, goat — no bears) in three looks: some with only animal ears and tail on a human face, some with a furred animal face, some fully beast-shaped walking upright.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; heraldry or emblems on banners (pennants, if any, are plain green cloth with no device); logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small figures for scale only); identical or uniformly cloaked figures, figures all facing the camera; modern objects (cars, power lines, wire fences, plastic, guns, steam locomotives, smoke or steam from the engine); churches, crosses, altars, shrines or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Dawnlancer Lines (stables of the Dawnlancers at Longride) ===
+Save as: starhaven_places_image/thedawnlancerlines.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Longride   Kind: Horse lines · the Dawnlancers' stables and tack sheds
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on timber, iron, leather, horsehair, canvas, grass and water; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Dawnlancer Lines — the tidiest stables in an army camp: long timber stables and tack sheds of an elite all-female heavy cavalry, at dusk.
+What it is: The Dawnlancers' stables and tack sheds, the tidiest lines in the camp. Kept by Lance-Commander Aera Coldwind.
+Wider setting — Longride: the Second Field Army's home camp on open grassland on Starhaven's western frontier, between the frontier town of Westreach and the marble quarries of Marblecombe. Timber barracks, long horse lines and a parade ground on flat, firm grass that runs for miles; low blue hills far to the north; the small lake Hoofwater on the camp's south-east edge; the newest railway, the Frontier Line, runs straight through the camp. The Second is Starhaven's speed army: everything here is about horses and moving fast.
+Composition: a long straight lane between two rows of timber stables, half-doors open with horses' heads looking out; in the midground, an open-fronted tack shed with racks of saddles, bridles and copper-gold armour on stands; lances racked upright in tall wooden racks; the lane receding into the dusk with lamps hanging down its length.
+Camera angle: eye level, standing in the middle of the stable lane, looking down its length. (Similar places use different angles — keep to this one.)
+Details to include: big, strong warhorses with glossy coats; women riders of mixed races in shirts and leather jerkins, oiling armour, checking hooves, carrying water; one rider braiding a single red cord onto a shoulder piece; hay nets, buckets, swept straw; a stable cat on a saddle rack; a small plain green pennant at the end of the lane.
+Environment: wide open temperate grassland, flat and firm, long green-gold grass moving in the wind, a few lone oaks and hawthorns, big skies; low blue hills on the far northern horizon; no forest, no mountains close by.
+Architecture: a permanent medieval army camp, never a castle: long single-storey timber barracks with shingle roofs, plank stables and tack sheds, a timber palisade only around the stores, earth drill grounds, hitching rails, water troughs, wooden watch platforms; practical, weathered and tidy. No towers, spires, domes or stone walls.
+Lighting and time of day: blue-hour dusk, warm lamplight from the stable lanterns against the cold blue sky.
+Mood: quiet discipline and pride; care for horses and kit.
+Magic: magic is real and everyday in this world — softly glowing rune-lamps hanging along the lane; a faint warm rune-glow on a polishing cloth as it brings up the shine on a breastplate. Never portals or rift gates.
+People: Dawnlancer riders and a few grooms, all women among the riders, seen small and working, in loose groups, never posed. Clothing and kit true to the medieval era — wool, linen, leather, mail and plate; never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Forts & garrisons”): mostly humans; also dwarves (engineers), orcs and half-orcs, beastkin, elves, halflings (cooks and quartermasters). Soldiers of mixed races in the kingdom's armour, veterans and young recruits side by side. Beastkin of many animals (fox, hare, wolf, deer, horse, lion, goat — no bears) in three looks: some with only animal ears and tail on a human face, some with a furred animal face, some fully beast-shaped walking upright.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; heraldry or emblems on banners (pennants, if any, are plain green cloth with no device); logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small figures for scale only); identical or uniformly cloaked figures, figures all facing the camera; modern objects (cars, power lines, wire fences, plastic, guns, steam locomotives, smoke or steam from the engine); churches, crosses, altars, shrines or religious symbols; cartoon or painterly look; oversaturated colour.
+
+=== The Remount Yard (fresh horses at Longride) ===
+Save as: starhaven_places_image/theremountyard.png
+Size: 1536 x 1024 px (landscape 3:2)
+Group: Longride   Kind: Remount stables · fresh horses broken to the Second's drills
+PROMPT:
+Image size: 1536 x 1024 pixels, landscape orientation, 3:2 aspect ratio.
+Style: photorealistic dark-fantasy environment art, like a cinematic film still from a high-budget fantasy epic. Desaturated, moody colour grade with warm practical light wherever the place is lived-in (lanterns, hearths, lit windows). Extremely detailed textures on timber, iron, leather, horsehair, canvas, grass and water; atmospheric depth with haze between foreground, midground and background; natural lens, no fisheye, no tilt-shift.
+Subject: The Remount Yard — a big fenced horse yard where fresh horses from the western mountain depot are broken to cavalry drill.
+What it is: Fresh horses from the Silver Swan West Depot are broken to the Second's drills here.
+Wider setting — Longride: the Second Field Army's home camp on open grassland on Starhaven's western frontier, between the frontier town of Westreach and the marble quarries of Marblecombe. Timber barracks, long horse lines and a parade ground on flat, firm grass that runs for miles; low blue hills far to the north; the small lake Hoofwater on the camp's south-east edge; the newest railway, the Frontier Line, runs straight through the camp. The Second is Starhaven's speed army: everything here is about horses and moving fast.
+Composition: a wide earth yard inside a high split-rail fence; in the foreground, a young horse bucking on a lunge line with a handler holding on; in the midground, a string of sure-footed mountain-bred horses just arrived, being led in through the gate by riders from the west; a round pen to one side where a calm horse is being saddled for the first time; plank stables and a hay barn behind.
+Camera angle: from just above the fence, as if standing on the bottom rail, looking into the yard. (Similar places use different angles — keep to this one.)
+Details to include: handlers of many races, including beastkin of different animals; a dwarf farrier shoeing a horse at a portable forge; a halfling with a ledger on a barrel; saddles and blankets over the fence; dust kicked up from the yard; a stocky goat-kin handler laughing as a horse knocks her hat off.
+Environment: wide open temperate grassland, flat and firm, long green-gold grass moving in the wind, a few lone oaks and hawthorns, big skies; low blue hills on the far northern horizon; no forest, no mountains close by.
+Architecture: a permanent medieval army camp, never a castle: long single-storey timber barracks with shingle roofs, plank stables and tack sheds, a timber palisade only around the stores, earth drill grounds, hitching rails, water troughs, wooden watch platforms; practical, weathered and tidy. No towers, spires, domes or stone walls.
+Lighting and time of day: midday under a bright, high, hazy sky, dust hanging in the sunlight.
+Mood: lively, a bit chaotic, hard work done well.
+Magic: magic is real and everyday in this world — a handler calming a frightened horse with a palm glowing faintly gold on its neck; rune-marked horseshoes glowing faint orange on the farrier's anvil. Never portals or rift gates.
+People: handlers, grooms and a few riders seen small, scattered across the yard, working with the horses. Clothing and kit true to the medieval era — wool, linen, leather, mail and plate; never modern dress.
+Who lives here (Compendium → Peoples → Who lives where, “Forts & garrisons”): mostly humans; also dwarves (engineers), orcs and half-orcs, beastkin, elves, halflings (cooks and quartermasters). Soldiers of mixed races in the kingdom's armour, veterans and young recruits side by side. Beastkin of many animals (fox, hare, wolf, deer, horse, lion, goat — no bears) in three looks: some with only animal ears and tail on a human face, some with a furred animal face, some fully beast-shaped walking upright.
+Avoid: a cast of only humans; people posing together like a group portrait; portals, rift gates or glowing gateways; any text, letters, numbers or readable signage; heraldry or emblems on banners (pennants, if any, are plain green cloth with no device); logos, watermarks, borders, frames, UI; close-up faces or posed characters (people are small figures for scale only); identical or uniformly cloaked figures, figures all facing the camera; modern objects (cars, power lines, wire fences, plastic, guns, steam locomotives, smoke or steam from the engine); churches, crosses, altars, shrines or religious symbols; cartoon or painterly look; oversaturated colour.

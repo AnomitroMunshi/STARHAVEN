@@ -1332,14 +1332,17 @@ function grandLine(mixed) {
       wing: [V('ally', 600, 'Thunder Riders', '600 · great cats', `Kavish Udayan, Vanari Thunder Riders on Thunderfang great cats · ${NE}`)],
       cmd: [B('ally', 'crown', 100, 'Rudra + Elites', '100', `High Chieftain Rudra Vanar with the Vanari Elites (100, Titan-forged gadas, no two alike)`, { n: 2 }), S('Shrinkhal', 'Shrinkhal, the Chained Warrior (Vanari): holds a Titan with hands and chains so the Titanbreaker crews can work'), S('Aranyak', 'Aranyak, Solo Legend, Titan Keeper (Vanari): walks with Shrinkhal'), S('Sarang', 'Sarang, Solo Legend, Vanari TreeRunner: scouts the crossings')],
     } },
+    // shortcut: the 8 Highbough units have no strength on their cards; 6,000 (STORY_TLDR, "Highbough empties") split by role, replace when the cards give numbers
     { title: 'ELDERWOOD (ally)', task: 'One decisive fight, then off the field.', fill: '#DDEBDA', rows: {
+      air: [B('ally', 'wing', 200, 'Highbough Watch', '200 · great eagles', `Highbough Watch (great-eagle reconnaissance) · ${EW}`, { n: 2 }), B('ally', 'wing', 500, 'Glasswing Blades', '500 · flying greatswords', `Glasswing Blades of Cloudroot (flying greatsword infantry): they silenced the Doom Drummers · ${EW}`)],
       screen: [B('ally', 'eye', 1400, 'Elderwood Leafwalkers', '1,400 · scouts', `Vessari Veydrith's Leafwalkers (Wood Elf scouts) · ${EW}`)],
-      front: [B('ally', 'sword', 5000, 'Moonblade Guard', '5,000', `Vessari Veydrith, Moonblade Guard (Moon Elf swordsmen) · ${EW}`)],
+      front: [B('ally', 'spear', 1500, 'Silverbough Pikes', '1,500', `Silverbough Pikes (defensive pike infantry) · ${EW}`), B('ally', 'sword', 5000, 'Moonblade Guard', '5,000', `Vessari Veydrith, Moonblade Guard (Moon Elf swordsmen) · ${EW}`), B('ally', 'spear', 1500, 'Coppice Shields', '1,500', `Coppice Shields (woodland spear-and-shield infantry) · ${EW}`)],
       ranged: [B('ally', 'bow', 6000, 'Elderwood Longbows', '6,000', `Vessari Veydrith, Elderwood Longbows (Moon Elf sentinels) · ${EW}`, { rows: 2 })],
-      guns: [B('mage', 'star', 5, 'Whitebough Circle', '5 archmages', 'The Whitebough Circle (five High Elf archmages): one can hold a ward at a failing gate · sent by Elder-Queen Vaela Brightleaf', { n: 1 }), B('mage', 'star', 200, 'Starreaders', '200', 'The Starreaders (High Elf star-lore mages): weather for the march, wards on the camp at night · Vaela Brightleaf', { n: 1 })],
-      second: [B('ally', 'sword', 1200, 'Thornblade Dancers', '1,200', `Othlira Thalovar, Thornblade Dancers (Wild Elf blade-dancers): in where the line has opened · ${EW}`)],
-      wing: [V('ally', 1600, 'Moonhorn Riders', '1,600 · elk, bowriders', `Vessari Veydrith, Moonhorn Riders on Silver Moon Elks, with the Moonhorn Bowriders · ${EW}`)],
+      guns: [B('ally', 'star', 5, 'Whitebough Circle', '5 archmages', 'The Whitebough Circle (five High Elf archmages): one can hold a ward at a failing gate · sent by Elder-Queen Vaela Brightleaf', { n: 1 }), B('ally', 'star', 200, 'Starreaders', '200', 'The Starreaders (High Elf star-lore mages): weather for the march, wards on the camp at night · Vaela Brightleaf', { n: 1 }), B('ally', 'xbow', 500, 'Branchline Engines', '500 · bolt-engines', `Branchline Engines (portable bolt-engine crews) · ${EW}`)],
+      second: [B('ally', 'sword', 1200, 'Thornblade Dancers', '1,200', `Othlira Thalovar, Thornblade Dancers (Wild Elf blade-dancers): in where the line has opened · ${EW}`), B('ally', 'tower', 3, 'Grove-Titans', '3 treefolk', `Grove-Titans (treefolk monstrous infantry): three walked out of Highbough and rooted on the grey · ${EW}`, { n: 3, men: 3 })],
+      wing: [V('ally', 1600, 'Moonhorn Riders', '1,600 · elk, bowriders', `Vessari Veydrith, Moonhorn Riders on Silver Moon Elks, with the Moonhorn Bowriders · ${EW}`), V('ally', 800, 'Moon Saber Riders', '800 · moon sabers', `Moon Saber Riders (moon saber cavalry) · ${EW}`)],
       cmd: [B('ally', 'crown', 0, 'Vessari Veydrith', 'Elderwood command', 'Military Commander Vessari Veydrith leads the Elderwood host; Elder-Queen Vaela Brightleaf stays in the Elderwood', { n: 1 })],
+      res2: [B('ally', 'hammer', 1000, 'Greybough Bearers', '1,000 · engineers, evacuation', `Greybough Bearers (forest engineers and evacuation crews): they carry the wounded out · ${EW}`)],
     } },
     { title: 'HIGHLAND COALITION (ally)', task: 'Every clan under its own chief; nobody commands them all.', fill: '#EDE1D4', rows: {
       screen: [B('ally', 'sling', 1000, 'Goblin Skirmishers', '1,000 of 2,600', `Grik, Goblin Skirmishers & Archers · ${HC}`)],
@@ -1353,7 +1356,7 @@ function grandLine(mixed) {
       air: [B('ally', 'wing', 60, 'Snowwing Riders', '60 · great owls', `Field commander Tavrika Huurveld, Snowwing Riders · ${FD}`, { n: 3 })],
       front: [B('ally', 'sword', 6000, 'Winter Guard', '6,000 of 12,000', `Marshal Oskari Talvela, the Frostspire Winter Guard (half the standing army) · ${FD}`), B('ally', 'tower', 1000, 'Icecrown Guard', '1,000', `Captain Ilmari Routasalo, the Icecrown Guard (Frostborn veterans in the heaviest rime-plate) · ${FD}`)],
       ranged: [B('ally', 'bow', 4000, 'Rimeguard Axe-Bows', '4,000', `Drazmera Mavroth, Rimeguard Axe-Bows · ${FD}`), B('ally', 'gun', 1500, 'Frostlock Gunners', '1,500', `Drazmera Mavroth, Frostlock Gunners (rune-spark long guns) · ${FD}`)],
-      guns: [B('mage', 'star', 300, 'Ice-Mages', '300', `Archmage Saga Rimvald, Frostspire Ice-Mages · ${FD}`, { n: 3 })],
+      guns: [B('ally', 'star', 300, 'Ice-Mages', '300', `Archmage Saga Rimvald, Frostspire Ice-Mages · ${FD}`, { n: 3 })],
       second: [B('ally', 'tower', 24, 'Glacierwalkers', '24 ice giants', `The Glacierwalkers (24 giants of living ice, walked out by Eirathra's binding) · ${FD}`, { n: 3 })],
       wing: [V('ally', 800, 'Aurora Lancers', '800', `Field commander Sivren Huurveld, Aurora Lancers · ${FD}`)],
       cmd: [B('ally', 'crown', 200, 'Eirathra + Wardens', '200', 'Sovereign Eirathra Veyl Frostborne with the Frostborn Wardens (200): "If Starhaven calls, winter itself will answer."', { n: 2 }), S('Osveth Edravane', 'Osveth Edravane, Solo Legend (Frostspire): snow archer and trapper'), S('Vesna Kallio', 'Vesna Kallio, the Frostcaller (Frostspire): snow creatures that live a few hours')],
@@ -1371,9 +1374,9 @@ function grandLine(mixed) {
     { title: 'IRONMERE (ally)', task: 'Landed at Dawncliff under Oswin Thale; the King stays home.', fill: '#E2E5EA', rows: {
       front: [B('ally', 'sword', 5200, 'Ironmere Veterans', '5,200 of 15,600', `Lord-General Oswin Thale, who commands the Ironmere contingent, at the head of the Ironmere Veterans (the tradition Rhegar built from) · ${IM}, sent by King Aldric Vorn`), B('ally', 'hammer', 5200, 'Shock Heavy Infantry', '5,200', `Wendeline Brandvold, Ironmere Shock Heavy Infantry · ${IM}`)],
       ranged: [B('ally', 'bow', 2600, 'Royal Archers', '2,600', `Edwyn Harrowgate, Royal Archers · ${IM}`)],
-      guns: [B('mage', 'star', 300, 'Academy Battlemages', '300', `Ironmere Academy Battlemages (ward the infantry, lay smoke, signal with light) · Lord-General Oswin Thale`, { n: 3 })],
+      guns: [B('ally', 'star', 300, 'Academy Battlemages', '300', `Ironmere Academy Battlemages (ward the infantry, lay smoke, signal with light) · Lord-General Oswin Thale`, { n: 3 })],
       wing: [V('ally', 1875, 'Royal Heavy Cavalry', '1,875', `Brannoc Varst, Royal Heavy Cavalry · ${IM}`)],
-      cmd: [S('Roland Ashguard', 'Roland Ashguard, Royal Champion of Ironmere: his shield has never been pierced')],
+      cmd: [B('ally', 'crown', 0, 'Oswin Thale', 'Ironmere command', 'Lord-General Oswin Thale commands the Ironmere contingent; King Aldric Vorn stays home', { n: 1 }), S('Roland Ashguard', 'Roland Ashguard, Royal Champion of Ironmere: his shield has never been pierced')],
     } },
     { title: 'THE SECOND · Clea Halvorsen', task: 'Speed: the screen first, then the Dawnlancers.', fill: '#EFE6D2', rows: {
       air: [B('spec', 'wing', 12, 'Veilwatch Aerie', '12', 'Aerie-Captain Ryn Vael, Veilwatch Aerie, Skywarden Corps', { n: 2 })],
@@ -1424,7 +1427,7 @@ function grandLine(mixed) {
       screen: [B('own', 'spear', 3000, 'Light Infantry', '3,000', 'Ysolde Stubblefield, Hessa Rookgrain and Wren Alderbar, 5th Army Light Infantry (Grass Skirmishers)'), B('ally', 'bow', 2500, 'Willowmere Rangers', '2,500', `Ranger-Captain Wrenna Willowmere, Willowmere Rangers · ${HS}`)],
       front: [B('own', 'spear', 4000, 'Spearmen', '4,000 · the hedge', 'Rosamund Gristmere, Dara Oatbridge, Adina Mielcu and Branik Beltstone, 5th Army Spearmen'), B('own', 'sword', 6000, 'Medium Infantry', '6,000', 'Kosei Aramaki, Jelka Furrowmere and Ngozi Nwankpa, 5th Army Medium Infantry'), B('own', 'sword', 2500, 'Heavy Infantry', '2,500', 'Hamid Rahmani, 5th Army Heavy Infantry'), B('ally', 'spear', 4000, 'Verdant Spearguard', '4,000', `Shieldmaiden Rosalind Thornfield, Verdant Spearguard · ${HS}`), B('ally', 'sword', 2500, 'Silverhorn Blades', '2,500', `Silverhorn Blades, with Gurn Bramblefist's Thornridge hammer-warband · ${HS}`)],
       ranged: [B('own', 'xbow', 3000, 'Pavise Crossbows', '3,000', 'Milosh Bregan, Bryn Shearvale and Emese Váradi, 5th Army Pavise Crossbowmen'), B('own', 'bow', 2000, 'Longbows', '2,000', 'Cerys Harveston and Tavren Larkswill, 5th Army Longbow Archers'), B('own', 'gun', 800, 'Thunderlock Gunners', '800', 'Captain Wojtek Kral, Thunderlock Gunners')],
-      guns: [B('sup', 'gun', 0, 'Bombards ×12', 'Tessara Flint', 'Engineer-Artillerist Tessara Flint (Solo Legend), Bombard Battery (12), with Ilya Rakitin', { n: 4 }), B('sup', 'xbow', 0, 'Bolt Carts ×36', '', 'Skara Flintstrap, Javed Ansari and Zofia Mirecka, Bolt Carts', { n: 4 }), B('own', 'wheel', 0, 'Snare ×24', 'bolas, nets', 'Battery-Master Eero Lahti, the Snare Battery, with Saara Kivistö', { n: 3 }), B('mage', 'star', 1240, 'Mages', '240 + Sunspire 1,000', `Captain Ugo Ferrante, 5th Army Mage Company (240), beside Court Mage Elowen Sunspire's Sunspire Battlemages (1,000) · ${HS}`, { n: 3 })],
+      guns: [B('sup', 'gun', 0, 'Bombards ×12', 'Tessara Flint', 'Engineer-Artillerist Tessara Flint (Solo Legend), Bombard Battery (12), with Ilya Rakitin', { n: 4 }), B('sup', 'xbow', 0, 'Bolt Carts ×36', '', 'Skara Flintstrap, Javed Ansari and Zofia Mirecka, Bolt Carts', { n: 4 }), B('own', 'wheel', 0, 'Snare ×24', 'bolas, nets', 'Battery-Master Eero Lahti, the Snare Battery, with Saara Kivistö', { n: 3 }), B('mage', 'star', 240, 'Mages', '240 · the 5th\'s own', 'Captain Ugo Ferrante, 5th Army Mage Company (240)', { n: 1 }), B('ally', 'star', 1000, 'Sunspire Battlemages', '1,000 · Elowen Sunspire', `Court Mage Elowen Sunspire's Sunspire Battlemages · ${HS}`, { n: 2 })],
       wing: [V('own', 1500, 'Light Cavalry', '1,500', 'Narin Besim and Burak Demirci, 5th Army Light Cavalry (Outriders)'), V('own', 600, 'Heavy Lancers', '600 · finish, never chase', 'Lance-Captain Hyun-woo Baek, Heavy Lancers'), V('spec', 1875, 'Silver Swan South', '1,875', 'Liv Fjalstad, Nikolai Stenmark and Eirik Svalheim, Silver Swan South · Reva Stallforth'), B('spec', 'paw', 56, 'War Elephants', '56', 'Mahout-Captain Sanjeev Pillai, Starhaven War Elephant Corps', { n: 3, men: 56 })],
       cmd: [B('cmd', 'banner', 96, 'Edda + Dawnplate 96', 'deputy Fyodor Lazarev', 'Field Marshal Edda Rensh with her Dawnplate Guard (96) · Deputy Fyodor Lazarev', { n: 3 }), B('ally', 'crown', 0, 'Cassian Silverhorn', 'Silverhorn command', 'Lord-Marshal Cassian Silverhorn, who signed the alliance with his own hand', { n: 1 }), S('Signe Krogh', 'Signe Krogh, Solo Legend of the Fifth: curse detonator'), S('Ser Corwin', 'Ser Corwin Leonhart, Champion of the Verdant Crown'), S('Gurn Bramblefist', 'Gurn Bramblefist, War-Chief of the Thornridge hill-tribes')],
       res: [B('spec', 'spear', 15000, 'Ironveil Spear Corps', '15,000', 'Drel Voss, the Ironveil Spear Corps (Halberdiers with it) · Sovan Rathana\'s battalion among them')],
@@ -1490,7 +1493,7 @@ function grandLine(mixed) {
   ];
   // Known Names who command their unit: print the name under it rather than a second marker
   const UNDER = { 'Stonemark Bulwark': 'Brak Graymaw', 'Revenant Knights': 'Sir Obinna Greyne', 'Woodborn Guardians': 'Root-Watcher Sylen', 'Willowmere Rangers': 'Wrenna Willowmere', 'Verdant Spearguard': 'Rosalind Thornfield' };
-  for (const it of sectors.flatMap(x => Object.values(x.rows).flat())) { if (UNDER[it.name]) it.sub = `${it.sub} · ${UNDER[it.name]}`; if (it.name === 'Mages' && /Elowen/.test(it.who)) it.sub = '240 + Elowen Sunspire 1,000'; }
+  for (const it of sectors.flatMap(x => Object.values(x.rows).flat())) { if (UNDER[it.name]) it.sub = `${it.sub} · ${UNDER[it.name]}`; }
   for (const [sec, row, after, it] of EXTRA) { const s = sectors.find(x => x.title.startsWith(sec)), list = (s.rows[row] ||= []), at = list.findIndex(x => x.name === after); list.splice(at < 0 ? list.length : at + 1, 0, it); }
   // each ally its own colour
   const KEY = { 'VANARI': 'a_vanari', 'ELDERWOOD': 'a_elder', 'HIGHLAND': 'a_highland', 'FROSTSPIRE': 'a_frost', 'STONEMARK': 'a_stone', 'IRONMERE': 'a_iron', 'KARATH': 'a_karath', 'SABLE': 'a_sable' };
@@ -1569,8 +1572,8 @@ function grandLine(mixed) {
     legend: [['own', 'field armies'], ['wall', 'Ironwall (Kael)'], ['spec', 'corps and special units'], ['merc', 'mercenary'], ['solo', 'Solo Legend'], ['known', 'Known Name'], ['mage', 'mages'], ['heal', 'healers'], ['sup', 'support, guns'], ['cmd', 'command, Pillars'], ['a_vanari', 'Vanari'], ['a_elder', 'Elderwood'], ['a_highland', 'Highland Coalition'], ['a_frost', 'Frostspire'], ['a_stone', 'Stonemark'], ['a_iron', 'Ironmere'], ['a_karath', 'Karath'], ['a_silver', 'Silverhorn'], ['a_sangui', 'House Sanguinar'], ['a_vara', 'Varathos'], ['a_bear', 'Bearkin'], ['a_sable', 'Sable Conclave'], ['ally', 'allies (dashed)']],
     foot: mixed ? [
       'Hover a gold marker for the officer; the units, numbers and officers are the same as on Formation 9. Here the blocks are dealt along the line by role, one nation after another, so Starhaven and allied blocks alternate: no ally holds a stretch alone, and if one breaks, its neighbours on both sides are someone else.',
-      'Every block is still one unit of one nation with its own officer. Infantry fill the two mixed centres beside the Ironwall, every army\'s horse rides on the two wings, the guns stand together in front of the centre, and each army\'s commander stands in the stretch that holds most of its troops. Rhegar commands the whole field; nobody else commands a stretch. The cost: more messengers, more signals, more languages, so the Undying Colors lanterns and the Crystal Relay carry his orders.',
-      'The hammer, the reserve rows, the camp and everything left off the field are as on Formation 9.',
+      'Every block is still one unit of one nation with its own officer. Infantry fill the two mixed centres beside the Ironwall, every army\'s horse rides on the two wings (the Dawnlancers together on the left with Clea Halvorsen), the guns and engines are spread along the whole line, wings included, and each army\'s commander stands in the stretch that holds most of its troops. Rhegar commands the whole field; nobody else commands a stretch. The cost: more messengers, more signals, more languages, so the Undying Colors lanterns and the Crystal Relay carry his orders.',
+      'The Iron Tide\'s main body splits in three: 20 tanks stay with Cain in the hammer and 20 stand behind each mixed centre. The 4th stays together behind the centre as the line\'s reserve, and the Primal Vanguard waits as one body with Thorin. The rest of the hammer, the camp and everything left off the field are as on Formation 9.',
     ] : [
       'Hover a gold marker for the officer; Starhaven officers are the same as on Formations 1–8. Every unit stands where its own army map put it. Two reserve rows: each army keeps its own, and Rhegar\'s direct reserve, the 4th, the Gauntlet Army, the Primal Vanguard, the Broken Crown and the Ironveil corps wait behind the hammer.',
       'Allies send what can reach the field: Stonemark and the Vanari and the Coalition all they brought; Ironmere landed part of its army by sea; the Elderwood sent Vessari Veydrith\'s field host (the Grove Wardens stay in the trees, where their magic works); Karath its alliance contingent. Not here: Eldridge (across the southern sea), the Golden Coast, the sea allies (Thalassian League, Coral Archipelago, Mirren, Kethravai) and Sea Command, which hold the coasts.',
@@ -1604,14 +1607,29 @@ function remix(S) {
   const front = byRow.front || [], wall = front.filter(([, it]) => it.name === 'The Ironwall');
   wall.forEach(e => add('C', 'front', e));
   deal('front', ['LC', 'C', 'RC'], front.filter(e => !wall.includes(e)));
-  for (const r of ['screen', 'ranged', 'guns', 'res', 'res2']) deal(r, ['LC', 'C', 'RC']);
+  // kept together by doctrine: the Dawnlancers ride as one (Point and Wings first, Depth behind), each Silver Swan on its own side,
+  // the 4th is the line's reserve behind the centre with Veyra Tal, the Primal Vanguard waits as one body with Thorin
+  const PIN = [[it => /^(Point|Wings) · /.test(it.name) || it.name === 'Silver Swan North', 'LW', 'wing'], [it => it.name.startsWith('Depth · '), 'LW', 'res'], [it => it.name === 'Silver Swan South', 'RW', 'wing'],
+    [it => /^(4th · |Veyra Tal)/.test(it.name), 'C', 'res'], [it => /Thorin Blackroot|Primal Vanguard/.test(it.who || ''), 'C', 'res2']];
+  for (const r in byRow) if (r !== 'cmd') byRow[r] = byRow[r].filter(e => { const p = PIN.find(([f]) => f(e[1])); if (!p) return true; add(p[1], p[2], e); return false; });
+  for (const r of ['screen', 'ranged', 'res', 'res2']) deal(r, ['LC', 'C', 'RC']);
+  // guns, engines and batteries spread along the whole line, wings included; mages stay with the infantry
+  const isGun = ([, it]) => ['gun', 'xbow', 'wheel'].includes(it.icon);
+  deal('guns', ['LW', 'LC', 'C', 'RC', 'RW'], (byRow.guns || []).filter(isGun));
+  deal('guns', ['LC', 'C', 'RC'], (byRow.guns || []).filter(e => !isGun(e)));
   deal('second', ['LC', 'RC']);
-  deal('wing', ['LW', 'RW']); // first echelon
-  for (const z of ['LW', 'RW']) { const w = Z[z].rows.wing; Z[z].rows.res = w.splice(Math.ceil(w.length / 2)); } // second echelon rides behind
+  // first echelon: each rider block goes to the lighter wing, so the pinned Dawnlancers don't tip the balance
+  const horse = z => [...(Z[z].rows.wing || []), ...(Z[z].rows.res || [])].reduce((a, it) => a + (it.men || 0), 0);
+  for (const e of mix(byRow.wing || [])) add(horse('LW') <= horse('RW') ? 'LW' : 'RW', 'wing', e);
+  for (const z of ['LW', 'RW']) { const w = Z[z].rows.wing; Z[z].rows.res = [...(Z[z].rows.res || []), ...w.splice(Math.ceil(w.length / 2))]; } // second echelon rides behind
   deal('air', ['LW', 'LC', 'C', 'RC', 'RW']);
+  // the Iron Tide main body splits in three: one third stays with Cain in the hammer, one behind each mixed centre
+  const mb = H.rows.second.find(it => it.name === 'Iron Tide, main body');
+  Object.assign(mb, { count: 20, cols: 10, w: 147, sub: '20 of 60 tanks + Cain on Mournfang', who: 'Iron Tide main body, the hammer\'s third (20 tanks, Cain Drakhar on Mournfang); 20 more behind each mixed centre, and 180 hold Ironpass and the other fronts' });
+  for (const [z, side] of [['LC', 'left'], ['RC', 'right']]) { const row = Z[z].rows.second; row.splice(Math.floor(row.length / 2), 0, { t: 'k', count: 20, cols: 10, w: 147, name: 'Iron Tide, main body', sub: `20 of 60 tanks · ${side} third`, who: `Iron Tide main body, ${side} third (20 tanks): breaks whatever holds in front of the ${side} centre · Iron Legion: Cain Drakhar, Iron-Marshal Bane Crux`, men: 0 }); }
   for (const [r, [n, it]] of pillars) { const m = home.get(n); const z = m ? [...m].sort((a, b) => b[1] - a[1])[0][0] : 'C'; (Z[z].rows[r] ||= []).unshift(it); }
   deal('cmd', ['LW', 'LC', 'C', 'RC', 'RW'], (byRow.cmd || []).filter(([, it]) => it.t === 's')); // Solo Legends go where the fighting is
-  for (const [n, it] of (byRow.cmd || []).filter(([, it]) => it.t !== 's')) { if (it.t === 'b') it.who += ' · under Rhegar Thorne\'s single command: takes his orders and passes them to this army\'s blocks along the line'; const m = home.get(n); const z = m ? [...m].sort((a, b) => b[1] - a[1])[0][0] : 'C'; (Z[z].rows.cmd ||= []).push(it); }
+  for (const [n, it] of (byRow.cmd || []).filter(([, it]) => it.t !== 's')) { if (it.t === 'b') it.who += ' · under Rhegar Thorne\'s single command: takes his orders and passes them to this army\'s blocks along the line'; const m = home.get(n); const z = it.name.startsWith('Clea Halvorsen') ? 'LW' /* forward with the Dawnlancers, by doctrine */ : m ? [...m].sort((a, b) => b[1] - a[1])[0][0] : 'C'; (Z[z].rows.cmd ||= []).push(it); }
   return [Z.LW, Z.LC, Z.C, H, Z.RC, Z.RW];
 }
 const f9 = grandLine(false), f9b = grandLine(true);
