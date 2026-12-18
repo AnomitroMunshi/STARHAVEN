@@ -739,7 +739,7 @@ a.ht-name:hover{text-decoration:underline}
       <div class="s-stats">
         <div class="stat-box"><span class="stat-v">461,000+</span><span class="stat-l">Active Forces</span></div>
         <div class="stat-box"><span class="stat-v">2.1M+</span><span class="stat-l">With Allies</span></div>
-        <div class="stat-box"><span class="stat-v">80,000</span><span class="stat-l">Standing Army</span></div>
+        <div class="stat-box"><span class="stat-v">~200,000</span><span class="stat-l">Five Field Armies</span></div>
         <div class="stat-box"><span class="stat-v">11</span><span class="stat-l">Pillar Armies</span></div>
         <div class="stat-box"><span class="stat-v">40</span><span class="stat-l">Dragons</span></div>
       </div>
@@ -61565,7 +61565,7 @@ const ARMIES = [
     ],
     "desc": "Queen Ishvaya leads the company in person. About 2,600 people live across the four basalt islands south of the coast near the border between Karath and Zharak. Kethravai has a harbor and rescue agreement with Karath.",
     "units": [
-      "Breakwater Gadas (120 soldiers) / Bavresh Durkavan",
+      "Breakwater Gadas (120 soldiers) / Bavresh Durkavan † (killed at the Zharak Crossing, winter 1059)",
       "White Mantle Poleaxes (140 soldiers) / Navresh Kodalvi",
       "Bitter Tide Circle (60 mages and ward attendants) / Talqorin Merudesh",
       "Cliffwind Archers (100 soldiers) / Mahesvri Oshvani",
@@ -61623,6 +61623,8 @@ const ARMIES = [
       'Ninth Sky Battlemages & Countermages — Dael Ashe · 3,500 · Arcane bombardment + countermage suppression',
       'Arcane Artillery Corps — Kai (Arch-Battlemage) · 1,875 · Synchronized elemental casting · Sub: Arcane Cannon Corps Vaelmark (875)',
       'Skymark Corps (NEW · Lead Mage Aigerim Bekova) — 12–18 mages · Target designation for Skyhunter Lance Battery · Velkan Drake auth · Speed drake mounts',
+      "Ninth Sky Corps: Drake Riders (216 · Dragon Riders · Arcane Drake Cavalry · Captain Sorin Vael)",
+      "Ninth Sky Battlemages / Countermages (3,500 · Battle Mage · Counter-Mage · Commander Dael Ashe)",
     ],
     note:'Pyrewing (Velkan\'s bond mount) is a legendary drake-dragon hybrid — 40ft wingspan, blue dragonfire emission, unique in the coalition. Standard corps mounts are Sky Drakes (18–24ft), bond-paired 1:1 with riders.',
   },
@@ -61647,6 +61649,7 @@ const ARMIES = [
     motto:'"The Wild Endures."',
     tier:'eleven', strength:'8,000+ Warriors · 3,000 War Beasts', color:'#407820',
     commander:'Thorin Blackroot · Mount: Grond (alpha dire bear)', hq:'Greenveil · Greywood Sanctuary',
+    units:["Woodborn Guardians (1,000 · Frontline Infantry · Primal Vanguard · Shield-Captain Ketevan Deepbark)","Stoneclaw Brutes (2,500 · Stoneborn Shock Troops · Primal Vanguard)","Feral Hunters (345 · Skirmishers · Primal Vanguard)","The RootFang (180 · Elite Beast Cavalry · Primal Vanguard)","War Bear Corps (250 handlers / 1,250 bears · Beast Handler Unit)","Mosshorn Rhino Corps (75 handlers / 75 rhinos · Beast Handler Unit)","Thornfang Cat Corps (188 handlers / 188 cats · Beast Handler Unit)","Forest Golems (28–29 · Ancient Forest Construct · Greenveil Guardian)","Rootcaller Shamans (138 · Battle Mage · Primal Vanguard)"],
     roles:['War-Beast Command','Terrain Manipulation','Primal Assault','Monster Suppression'],
     desc:'First mixed beast-and-cavalry formation in Starhaven\'s history. The Ironmane horses are not afraid of the war beasts — raised alongside them from birth. What the old world theorized, Starhaven built.',
     note:'War beasts: Dire Wolves, War Bears, Mosshorn Rhinos, Thornfang Cats, Great Elk — each fights as a unit member.',
@@ -61715,6 +61718,7 @@ const ARMIES = [
       'Combat Healers (Healer-Captain Fatou Diallo) — Core purification and curse-breaking unit · Void Purifiers & Curse-Breakers · Sealed Ashen Helm · Purification sigils at every joint',
       'Mercy Riders — 2,000 mounted medics · Ashen cross non-combatant protocol · 3-minute treatment guarantee, never broken in 6 years',
       'Ashen Exorcists — Captain Tomás Rael · Entity removal & deep curse purification · Last-resort intervention beyond Combat Healer scope · Sancthaven Restricted Quarter',
+      "Ashen Battle Wardens (unknown · Battle-Warden · Advance-Line Healing · Commander Lena Crest)",
     ],
     note:'Sub-units: Battle Wardens (advance-line, Lena Crest) · Combat Healers (purification core) · Mercy Riders (mounted medics, 3-min guarantee) · Ashen Exorcists (Tomás Rael, entity removal).',
   },
@@ -61735,6 +61739,7 @@ const ARMIES = [
     motto:'"Iron does not break. It is reforged."',
     tier:'eleven', strength:'3,000 Soldiers · 280 Tanks · Ironframe Corps', color:'#A03010',
     commander:'Cain Drakhar · Sub: Bane Crux (Iron-Marshal)', hq:'Forgehaven Tidegate Arsenal',
+    units:["Titanbreaker Crews (Ordered 1059 — no more than twelve crews can ever be fielded, one for each Wrought · Anti-Titan Crew · Winter Council Order Seven ⚙️)","The Fort Titan Battery (Ordered 1059 · first battery at Ironpass (two barrels) · Fixed Anti-Titan Gun · Wall-Mounted · Winter Council Order Seven ⚙️)"],
     image:'',
     roles:['Heavy Siege','Mechanized Warfare','Augmented Assault','Iron Tide Tanks'],
     desc:'Won the Valdenmor War in 4 days alone. 9 tanks lost total — Cain spent 6 days redesigning the slope-angle plating afterward. Never lost a fortress he was assigned to hold.',
@@ -61753,6 +61758,8 @@ const ARMIES = [
       'Veil Hunters — Shade Arren (Void-Hunter) · Active entity response and pursuit arm · Void-null blade specialists',
       'Veil Seers — Ayesha Fael (Psion-Lead) · Psionic detection array · Reality monitoring · S+ dungeon threshold alert',
       'Void Siege Battery — 8 platforms · ~40 operators · Joint auth: Elysia Nocturne + Zareth Kull · S-level classified',
+      "The Magmafall Guardian (1 · Ancient Construct · Starhaven Guardians · Magma-Touched)",
+      "The Grey Rite (~180 (36 Vigil Cells of 5) — 7 cells standing at named posts, 29 cells rotating reserve · Containment & Mercy Specialists · Joint Directive)",
     ],
     note:'AUTHORIZATION: Any deployment inside an active S+ dungeon event requires Elysia Nocturne present or direct authorization. Void Siege Battery requires additional co-authorization from Zareth Kull. No exceptions documented. CLASSIFICATION: Veil Watch operational records are held under a separate filing system not accessible through standard Starhaven military registry.',
   },
@@ -61793,6 +61800,7 @@ const ARMIES = [
       '— Iron Road Corps Supply Column (Logistics · Senn Aldric — deployed)',
       '— Apothecary Corps (Field Medical · Isolde Cren — embedded)',
       '— Ashen Guard Detachment (Combat Healing · Seraphine Mire — deployed)',
+      "Doran Ashe — Elite Cavalry Guard (96 · Commander Guard · 1st Field Army · Commander Doran Ashe)",
     ],
     note:'',
   },
@@ -61814,10 +61822,13 @@ const ARMIES = [
       'Light Cavalry (Captain Aziz Rahimov)',
       'Dawnlancers (Heavy Cavalry · Aera Coldwind)',
       'Windlance Cavalry (Mounted Archers · Irae Duskwind — independent, attached)',
+      'Battlemage Company (Captain Lucília Branco)',
       '— Skywarden Corps · Veilwatch Aerie (Aerial Recon · Ryn Vael — embedded)',
       '— Iron Talon Batteries × 6 (Anti-Aerial · Bogdan Ashvane — embedded)',
       '— Iron Road Corps Supply Column (Logistics · Senn Aldric — deployed)',
       '— Apothecary Corps (Field Medical · Isolde Cren — embedded)',
+      "Northern Slingers (2,500 · Slingers · First Strike Corps)",
+      "Clea Halvorsen — Elite Cavalry Guard (96 · Commander Guard · 2nd Field Army · Commander Clea Halvorsen)",
     ],
     note:'',
   },
@@ -61847,6 +61858,7 @@ const ARMIES = [
       '— Iron Road Corps Supply Column (Logistics · Senn Aldric — deployed)',
       '— Apothecary Corps (Field Medical · Isolde Cren — embedded)',
       '— Mountain Engineers (Fortification Support · Brokk Graniteborn — deployed on request)',
+      "Brek Tane — Elite Infantry Guard (96 · Commander Guard · 3rd Field Army · Captain Wairimu Kagwe)",
     ],
     note:'',
   },
@@ -61872,6 +61884,7 @@ const ARMIES = [
       '— Iron Talon Batteries × 6 (Anti-Aerial · Bogdan Ashvane — embedded)',
       '— Iron Road Corps Supply Column (Logistics · Senn Aldric — deployed)',
       '— Apothecary Corps (Field Medical · Isolde Cren — embedded)',
+      "Veyra Tal — Elite Cavalry Guard (96 · Commander Guard · 4th Field Army · Commander Veyra Tal)",
     ],
     note:'Halberdiers cover anti-armor, anti-cavalry, and anti-beast simultaneously — the only unit in Starhaven doing all three. Embeds its own medical and supply element to operate before Iron Road Corps supply lines are established. Silver Swan detachment rotates by Rhegar\'s order, never permanently assigned.',
   },
@@ -61912,6 +61925,7 @@ const ARMIES = [
       '— Skywarden Corps · Sunwatch Aerie (12 Ashwing riders · Aerie-Captain Wulan Santoso — embedded)',
       '— The Undying Colors (standard bearers · Sael Okoye — embedded)',
       '— The Last Fare (mercenary escort company · Saddlestone · standing Crown contract · Fare Captain Catalina Valcobre)',
+      "Southern Slingers (Unlisted · Slingers · Harvest Doctrine)",
     ],
     note:'Banner: a gold wheat sheaf crossed by a silver sword on a field of green, carried by the Undying Colors in the third rank under Starhaven\'s Starfield; every shield and pavise in the army bears the same wheat-and-sword badge. Harvest Doctrine: the line forms in front of the farms, not behind the walls. Spears stop the horses, pavise crossbows shoot them, the Grasswatch pins what is left against the Long Grass. Goldwake sits about 78 mi from Veilhold, 104 mi from Saddlestone and the Kessrin Marches, and 140 mi from the Saltreach Causeway.',
   },
@@ -62033,7 +62047,7 @@ const ARMIES = [
     id:'starhaven-command', name:'Starhaven Command',
     subtitle:'Grand Marshal Rhegar Thorne · Cross-Army Elite Reserve',
     motto:'"Not any army\'s. Mine."',
-    tier:'specialized', strength:'~1,800 · Three Elite Units + Cavalry Wing + Air Auth', color:'#3A2A18',
+    tier:'specialized', strength:'About 22,300 · Rhegar\'s direct reserve and the Grand Standing Army pool', color:'#3A2A18',
     commander:'Grand Marshal Rhegar Thorne · Sub: Ravza Dorn (Closing Wings)', hq:'Starhold Capital · Field Deployable',
     image:'',
     roles:['Grand Marshal Reserve','Cross-Army Elite Deployment','Encirclement Warfare','Morale Anchor'],
@@ -62046,6 +62060,21 @@ const ARMIES = [
       'The Closing Wings — 1,200 cavalry · Ravza Dorn · Encirclement doctrine · First deployed at Lowmere Field, 1058',
       'The Reedwalkers (Reed-Captain Laleh Sadeghi) — Wetland Infantry Reserve · Activated for delta/swamp/marsh campaigns only · Light spear and hide shield · Not on standard rotation',
       'Skyhammer Authorization — Air bombardment platform · Aurelia Vex auth required · Strategic use only',
+      "The Stormreach Guardian (1 · Ancient Construct · Starhaven Guardians · Storm-Rune Wrought)",
+      "The Ashveil Reapers (240 · Great Weapon Infantry · Anti-Cavalry Sweep · Void Border Doctrine)",
+      "The Doomcleavers (1,200 (3 Companies × 400) · Heavy Greatsword Infantry · Formation Breaker · Commander Fosho Tanachi)",
+      "Hammerguard — Shieldline (800 · Heavy Special Forces · Long Hammer & Shield · Breach-Anchor Doctrine)",
+      "Hammerguard — Cinderhand (400 · Heavy Special Forces · One-Handed Hammer · Single-Target Doctrine)",
+      "The Longmark (75 active / 25 reserve · Ironlock Longrifle Corps · Two-Man Teams · Extreme Range)",
+      "Bowmen of the Last Hollow (1,800 · Pure Archer Corps · Velhold Doctrine · Captain Harlan Stane)",
+      "Jade Crossbow Corps (6,250 · Rapid Crossbow · Greatsword Melee · Dual Role)",
+      "The Requiem Wardens (600 (Full Muster) · Heavy Shock Cavalry · Mercy Doctrine)",
+      "The Ashstride Warband (500 · Centaur Shock · Mobile Reserve · Rare Race · Anti-Cavalry)",
+      "Beastmen Berserkers of the East (720 · Beast Infantry · Boar-Bonded Hunters · Rare Race)",
+      "Starhaven Chariot Runners (250 chariots · War Chariot Corps · Open Terrain Strike)",
+      "The Aethran Colossi (27 riders / 27 Fangwalkers · Apex Predator Riders · Irreplaceable · War Refugees)",
+      "Drakekin Pyromancers (240 · Offensive Battle Mage · Innate Pyromancy · Flamewarden Riasa Tem)",
+      "Picket Scouts (150 (50 Three-Scout Cells) · Perimeter Watch · Early Warning · Captain Iva Renn)",
     ],
     note:'Rhegar does not publicize deployment locations. If you know where the Silver Shields are, Rhegar already has what he needed from that information.',
   },
@@ -62122,6 +62151,7 @@ const ARMIES = [
       'Halberdiers — anti-armor inner ring (600 per battalion)',
       'Pikemen — 18ft pike, extended reach outer ring (400 per battalion)',
       'Shield Wall Engineers — portable stake barriers & trench spikes (200 per battalion)',
+      "Ironveil Spear Corps — Halberdiers (10,000 · Halberdiers)",
     ],
     note:'IRONVEIL LOCK FORMATION: Pikemen outer ring (extended reach). Heavy Spearmen second ring, braced against planted stakes. Halberdiers inner ring engage disorganized riders after charge breaks. Shield Wall Engineers pre-deploy obstacles 40 yards forward before contact. Effective against cavalry, war-beasts, and any charge-based unit.',
   },
@@ -62356,6 +62386,7 @@ const ARMIES = [
       'Exorcist Knights (Knight-Captain Constance Whitlock) — Anti-Demon & Anti-Void specialists · Only order authorized to perform forced exorcism rites',
       'Relic Wardens — Sacred artifact & site protection · Vault Guard · Sancthaven White Citadel security detail',
       'Saintguard — Elite bodyguard order · Personal escort for Brynhild Voss & the Ashen Order elders · Last line of citadel defense',
+      "Holy Knights — Pyrelight Archers (600 · Paladin · Ranged)",
     ],
     note:'Orders: Dawn Templars (heavy holy infantry), Radiant Cavaliers (cavalry shock), Exorcist Knights (anti-demon), Relic Wardens, Saintguard.',
   },
@@ -62363,8 +62394,9 @@ const ARMIES = [
     id:'dawnfleet', name:'Dawnfleet',
     subtitle:'Naval · Oceanic Operations',
     motto:'',
-    tier:'naval', strength:'19 Warships', color:'#1A7070',
+    tier:'naval', strength:'19 warships · 248 auxiliary hulls · 100 Tideguard patrol vessels', color:'#1A7070',
     commander:'See naval registry', hq:'Dawncliff Sea Fortress',
+    units:["The Tideguard (100 patrol vessels · Coastal Patrol Fleet · Harbour Defence)","Swiftwake Scouts (40 hulls · Light Recon Vessel)","Dawncliff Ramships (60 hulls · Heavy Warship · Prow-Breaker)","Cinderwake Fireships (30 hulls · Expendable Vessel · Fleet-Breaker)","Stormcaller Bombards (50 hulls · Heavy Warship · Stand-Off Artillery)","Tideborn Transports (60 hulls · Landing Craft · Troop Carrier)","Lanthorn Squadron (8 hulls · Escort Frigates · Western Squadron)"],
     image:'',
     roles:['Oceanic Operations','Naval Superiority','Troop Transport'],
     desc:'Primary deep-water fleet. 240 warships covering oceanic operations from the Dawncliff Sea Fortress. The naval arm that Project Skyreach was designed to eventually replace for long-range operations.',
@@ -62406,6 +62438,11 @@ const ARMIES = [
       'Gate Guard — heaviest garrison infantry, gate complex only, last line of defence',
       'Siege Crew (Siege-Captain Seydou Touré) — fixed ballistae and catapult operators, pre-aimed firing arcs on all approaches',
       'Wall Sweeper Battery (Ballista-Commander Rania Drenn) — the Siege Crew operates the original four guns on the second ring. The design is now standard at every Starhaven fort.',
+      "The Stoneward Guardian (1 · Ancient Construct · Starhaven Guardians · Ward-Rune Bearer)",
+      "Ironpass Wall Guard (unknown · Garrison Infantry · Battlements)",
+      "Ironpass Bolt Corps (unknown · Garrison Crossbowmen · Battlement Fire)",
+      "Ironpass Gate Guard (unknown · Garrison Elite · Gate Defense)",
+      "Ironpass Siege Crew (unknown · Garrison Artillery · Fixed Emplacements)",
     ],
     note:'',
   },
@@ -62421,6 +62458,7 @@ const ARMIES = [
       'Shore Watch (Watch-Captain Demelza Trelawny) — cliff-path and sea-level approach infantry, know every scalable section by tide',
       'Sea Cannon Crew (Gun-Captain Ruben Dijkstra) — fixed cliff artillery facing the sea, pre-aimed on standard approach lanes',
       'Harbour Chain Guard (Chain-Captain Kerensa Mallory) — control the iron harbour boom, 12-man crew on standby at all hours',
+      "Dawncliff Shore Watch (unknown · Garrison Infantry · Cliff Patrol)",
     ],
     note:'',
   },
@@ -62440,6 +62478,8 @@ const ARMIES = [
       'Northern Militia (Militia-Captain Maja Frostvik) — 100 · Local conscript reserve · Emergency garrison reinforcement',
       'Highfold Mercy — 60 Snowtusk elk · Mercy Riders northern detachment under Ela Voss · Since the Long Winter',
       'Frosthold Void Company (Void-Captain Ansgar Ruud) — 300 · Void-specialist infantry, first company forming 1059 · Trained by Zareth Kull and Elysia Nocturne · Name not yet chosen',
+      "The Frostcleave Guardian (1 · Ancient Construct · Starhaven Guardians · Frost-Rune Wrought)",
+      "Polar Bear Riders (180 · Elite Polar Bear Cavalry ⚙️)",
     ],
     note:'',
   },
@@ -62458,6 +62498,8 @@ const ARMIES = [
       'Scout Corps',
       'War Beasts (Dire Wolves, War Bears, Mosshorn Rhinos, Thornfang Cats, Great Elk)',
       'Sentinel Guards',
+      "Dire Wolf Handler Corps (230 · Beast Handler Unit)",
+      "Great Elk — Forest Elk Cavalry (unknown · Forest Elk Cavalry ⚙️)",
     ],
     note:'',
   },
@@ -62502,6 +62544,7 @@ const ARMIES = [
       'Greymarch (Western Squadron · transport)',
       'Salt Rose (Western Squadron)',
       'Redvein (Western Squadron · command ship)',
+      "Ironmere Academy Battlemages (300 · Battlemages · King Aldric Vorn)",
     ],
     note:'Attended the Starhold Naming Ceremony in Year 1049. Queen Mira drafted the terms. Aldric signed.',
   },
@@ -62521,6 +62564,7 @@ const ARMIES = [
       'Naval Artillery',
       'Harbor Garrison Forces',
       'Sea-State Island Garrisons',
+      "Thalassian Naval Artillery (unknown · Naval Gun Crews · Admiral-King Crest Vane)",
     ],
     note:'Crest Vane was at the Starhold Naming Ceremony. He watched Valtor Crane\'s fleet hold formation in Saltmere harbor the way a teacher watches a student who has become what they were always going to become.',
   },
@@ -62542,6 +62586,11 @@ const ARMIES = [
       '10000 Desert Archers (light armor, mobile open-terrain warfare)',
       '12000 Desert medium Spearmen (medium armor, mobile open-terrain warfare)',
       '5000 Desert Heavy infantry (heavy armor, heavy two-handed execution axe )',
+      "Desert Sword & Shield Infantry (26,000 · Medium Infantry)",
+      "Karath Mammoths (50 · Mammoth Riders)",
+      "War Elephants (50) (63 · War Elephants)",
+      "Karath Desert Chariots (250 chariots · Desert War Chariot · Speed Doctrine)",
+      "Samir al-Dusk Command Guard (48 · Commander Guard · Karath Sultanate · Commander Samir al-Dusk)",
     ],
     note:'"Marcus is going to need a larger field." — Rayden Cale, upon receiving 52 war beasts as an alliance gift. Sultan Rashid laughed. First laughter the court had heard in three weeks.',
   },
@@ -62564,6 +62613,14 @@ const ARMIES = [
       'Cannon Crews: Dwarven Artillery Operators',
       'Ironwhirl Squadron: Experimental Aerial Bombardment (20 Gyrocopters)',
       'Kuku Gunriders: Dwarven Gun Cavalry (3,000) — Kuku-mounted, pistol and spear',
+      "Deepwell Wellwardens (1,200 · Heavy Rune-Hammer Infantry · Cistern Guard · Hold-Lord Tsegaye Deepwell)",
+      "Lanternhold Lamp-Guard (900 · Shock Infantry · Axe and Lamp · Deep-Road Fighters · Hold-Lord Amaru Lanternhold)",
+      "Highcairn Oathguard (1,500 · Very Heavy Infantry · Ancestral Rune-Plate · Never Retreat · Lord Brondrith Thrennox)",
+      "Coldhollow Ice-Sappers (700 · Glacier Sappers · Tunnel Freezers · Ice-Pick Fighters · Hold-Lady Yaroslava Coldhollow)",
+      "Brightseam Deep-Miners (1,800 · Tunnel Assault · Blasting Crews · Pick-and-Shield · Hold-Lord Nnamdi Brightseam)",
+      "The Old Forge Runewrights (24 · Runesmiths · Ward-Gates · Battle Runes · Runemaster Sindri Hammerseal)",
+      "Ironfort War Wagons (50 wagons · Mobile Fortress · Wagon Combat · Captain Thrak Flintjaw)",
+      "Brokk Graniteborn Command Guard (36 · Commander Guard · Stonemark Holds · Captain Fenna Stoutkeg)",
     ],
     note:'Grand Marshal Rhegar added one line to the mobilization order that was not in any draft version: "The kingdom asks for your best. The kingdom will remember what you send." Brokk Graniteborn kept it for the rest of his career.',
   },
@@ -62596,6 +62653,8 @@ const ARMIES = [
       'Bull War Riders — Drokha Bloodtusk · Heavy beast cavalry · Shock charge',
       'Blackfang Clan — Kethra Blackfang · Spear-and-shield + polearm · Coalition defensive anchor',
       'Red-Skinned Troll Tribe — Kaszrek · Reckless vanguard · Absorb initial fire before berserkers hit',
+      "Blackfang Shieldguards (1,500 · Shieldwall · Orc Defensive Formation)",
+      "Blue Skinned Orc Clan (5,200 · Berserker · Barely Contained)",
     ],
     note:'Alliance is operational, not political. Do not attempt unified command structures — the clans will not accept them. Coordinate objectives, let each commander execute independently. The Stonefang Clan integration is the largest single reinforcement the Coalition has received.',
   },
@@ -62658,6 +62717,10 @@ const ARMIES = [
       'Reach Rangers (8,000)',
       'Emirate Siege Corps (12,000)',
       'Well and Caravan Service (12,000)',
+      "The Emir's Bronze Guard (8,000 · Heavy Spear Infantry · Rival Power)",
+      "Zharak Hill Riders (3,000+ · Light Horse · Raiders · Rival Power)",
+      "Zharak Glass-Slingers (unknown · Slingers · Rival Power)",
+      "Dune Kite Riders (120 · Sand-Ray Riders · Zharak Emirates)",
     ],
     note:'Emberglass Compact, a company of 240 Desert Elves led by Serevath Mazqiren. Zharak retains it on a paid contract outside the 126,000-person wartime muster. Its veterans come from the glass flats and old caravan shrines, and serve under their own captain. The Gilded Standard Company is a second contracted force outside the muster: 200 soldiers under the Golden One, with 80 crossbow troops under Reshmara Tulqesh and 120 shield infantry under Vorzadin Khessamar. Sultana Aria on Zharak: "Rashid negotiates with people who want something from him. Zahid does not want anything from us. He wants what was already his." Unconfirmed intent — no engagement on record yet.',
   },
@@ -62707,25 +62770,38 @@ const ARMIES = [
   // ══ MERCENARY ════════════════════════════════════════
   {
     id:'iron-reavers', name:'The Iron Reavers',
-    subtitle:'Mercenary · Ashfield Standing Contract',
+    subtitle:'Mercenary · HQ Reserve · Shock & Pursuit',
     motto:'',
-    tier:'merc', strength:'See contract', color:'#604020',
-    commander:'See contract registry', hq:'Ashfield',
+    tier:'merc', strength:'1,000 infantry', color:'#604020',
+    commander:'Warlord Grena Vashk', hq:'HQ Reserve under Rhegar Thorne · field deployable',
     image:'',
     roles:['Ashfield Contract','Heavy Combat','Anti-Corruption Clearance'],
-    desc:'Ashfield standing contract — the mercenary force that holds the Ashfield southern border while Starhaven\'s own forces rotate. Experienced in Void-adjacent combat.',
+    desc:'Grena Vashk\'s mercenary infantry, held in the HQ reserve at Rhegar Thorne\'s direct call. Their contract names them a shock and pursuit force, and Vashk turns down garrison work. They have also stood guard over the Ashfield frontier farms. Kael Varric calls them "expensive but honest".',
     note:'',
   },
   {
     id:'void-hounds', name:'Void Hounds',
     subtitle:'Mercenary · Monster Hunting Specialists',
     motto:'',
-    tier:'merc', strength:'See contract', color:'#502850',
-    commander:'See contract registry', hq:'Varies',
+    tier:'merc', strength:'69 hunters', color:'#502850',
+    commander:'Cren Voss', hq:'Varies',
     image:'',
     roles:['Monster Hunting','Void Entity Tracking','Contract Clearance'],
-    desc:'Professional monster hunters on standing contract with the Void Breakers for overflow situations. Classified threat-clearance down to B-tier Void events.',
+    desc:'Professional monster hunters on standing contract with the Void Breakers for overflow situations, cleared down to B-tier Void events. No two look alike; every one carries a silver-edged blade. In autumn 1060 Cren Voss and eleven Hounds walked the Ironpass counter-tunnels with the tunnel-bell crews, on Cren\'s terms: no Titans.',
     note:'',
+  },
+  {
+    id:'the-last-fare', name:'The Last Fare',
+    subtitle:'Mercenary · Free Company · Escort & Rescue · All-Women',
+    motto:'',
+    tier:'merc', strength:'About 60 (five officers and their escort crew)', color:'#8A5A6A',
+    commander:'Fare Captain Catalina Valcobre', hq:'Saddlestone Keep',
+    atlasLocation:'Saddlestone Keep',
+    image:'',
+    roles:['Escort','Rescue','Evacuation'],
+    desc:'An all-women free company that grew out of a caravan escort crew. They write down every passenger by name and take half the fee only when the last one arrives. From 1060 they work from Saddlestone Keep for the 5th Field Army on a standing Crown contract: when the Kessrin ride, they bring the Marches farms and the Bridlewick families inside the walls.',
+    units:['Officers: Catalina Valcobre (Fare Captain) · Zurra Keldruk (Doorbreaker) · Nerilda Tavrel (Lamplighter) · Iscara Moltren (Waymarker) · Ruzena Kestovar (Last Seat)'],
+    note:'Also listed under the 5th Field Army.',
   },
   {
     id:'cinderguard', name:'Cinderguard',
@@ -62752,6 +62828,23 @@ const ARMIES = [
     desc:'Catapults, trebuchets, and ballista batteries on mobile siege trains. Hybrid Vaelmark-Havenfire system: arcane stabilization for accuracy, mechanical redundancy for reliability under fire. Payload types: standard stone (280 lb), incendiary, and Voidbane compound for corruption clearance.',
     note:'The hybrid artillery system Vera designed is the most integrated urban artillery network on the continent. Both Vaelmark and Havenfire called it a success.',
   },
+  { "id":"frostspire-dominion","name":"Frostspire Dominion","subtitle":"Allied Nation · The Far North · Frost Magic","tier":"allied","strength":"About 20,500","color":"#7FB8D8","commander":"Sovereign Eirathra Veyl Frostborne · Marshal Oskari Talvela","hq":"Frostspire (far north)","roles":["Winter Warfare","Ice Walls","Frost Magic","Northern Relief"],"desc":"Sovereign Eirathra Veyl Frostborne's realm in the far north. She keeps a standing Winter Guard of 12,000 and answers Starhaven's calls without terms.","units":["The Icecrown Guard (1,000 · Elite Heavy Infantry · Frostspire Dominion)","The Hoarbacks (~150 · Monster Infantry · Frostspire Dominion)","Snowwing Riders (60 · Owl Riders · Frostspire Dominion)","Rimeguard Axe-Bows (4,000 · Line Infantry · Frostspire Dominion)","Frostlock Gunners (1,500 · Gun-Halberdiers · Frostspire Dominion)","Aurora Lancers (800 · Winged Shock Cavalry · Frostspire Dominion)","Rime-Mortar War-Sleds (30 · War Sleds · Frostspire Dominion)","Whitecoat Stalkers (400 · Snow Hunters · Frostspire Dominion)","The Glacierwalkers (24 · Ice Constructs · Frostspire Dominion)","Frostspire Winter Guard (12,000 · Standing Army · Frostspire Dominion)","Frostspire Ice-Mages (300 · Battle Mages · Frostspire Dominion)","The Frostborn Wardens (200 · Sovereign's Guard · Frostspire Dominion)"],"note":"Units from the unit wiki." },
+  { "id":"elderwood-sovereignty","name":"Elderwood Sovereignty","subtitle":"Allied Nation · Moon Elf Realm · Capital Highbough","tier":"allied","strength":"About 15,800","color":"#4E8A4A","commander":"Elder-Queen Vaela Brightleaf · field command: Vessari Veydrith","hq":"Highbough, the Elderwood","roles":["Forest Warfare","Longbow","Void Border","Grove Keeping"],"desc":"The Moon Elf realm of the Elderwood. It joined the alliance in spring 1060 with the acorn. In spring 1061 its southern seal broke, and Starhaven's army came by sea to fight beside it (The Elderwood Arrives). The Elderwood Council has agreed to build a rift gate to Starhaven later; the place and date are open.","units":["Moonblade Guard (5,000 · Elite Infantry)","Thornblade Dancers (1,200 · Wild Elf Blade-Dancers)","Grove-Titans (unknown · Treefolk Monstrous Infantry)","Coppice Shields (unknown · Woodland Spear-and-Shield Infantry)","Elderwood Longbows (6,000 · Sentinel Archers)","Silverbough Pikes (unknown · Defensive Pike Infantry)","Moonhorn Riders (1,600 · Elk Cavalry)","Moon Saber Riders (unknown · Moon Saber Cavalry)","Moonhorn Bowriders (unknown · Silver Moon Elk Mounted Archers)","Highbough Watch (unknown · Great-Eagle Reconnaissance)","Glasswing Blades (unknown · Flying Greatsword Infantry)","Grove Wardens (400 · Druids · Elder-Queen Vaela Brightleaf)","The Starreaders (200 · Star-Lore Mages · Elder-Queen Vaela Brightleaf)","Whitebough Circle (5 · High Elf Archmage Circle · Elder-Queen Vaela Brightleaf)","Branchline Engines (unknown · Portable Bolt-Engine Crews)","Greybough Bearers (unknown · Forest Engineers and Evacuation Crews)","Elderwood Leafwalkers (1,400 · Scouts)"],"note":"Units from the unit wiki." },
+  { "id":"house-sanguinar","name":"House Sanguinar","subtitle":"Allied House · Karvossa · Vampire Realm","tier":"allied","strength":"About 2,000","color":"#7A1020","commander":"Princess Ilyana Sanguinar","hq":"Karvossa","roles":["Night Warfare","Heavy Cavalry","Blood Magic"],"desc":"Karvossa's vampire house. Princess Ilyana Sanguinar came north herself to judge the young kingdom, stayed as Rayden's partner and married him in 1060. She led Starhaven in the Karvossan War for the Sable Isles (1060).","units":["The Ebon Shieldwall (800 · Vampire Heavy Infantry · Disciplined Main Line)","The Nightlance Cohort (450 · Vampire Polearm Infantry · Anti-Cavalry)","The Sanguine Lancers (300 · Vampire Heavy Cavalry · Elite Shock Force)","Duskbow Corps (300 · Vampire Archers & Crossbowmen · Night Marksmen)","Moonfang Pack (150 · Werewolf Shock Troops · Flankers & Trackers)"],"note":"Units from the unit wiki." },
+  { "id":"varathos","name":"Varathos","subtitle":"Allied Nation · The Island of the Giants","tier":"allied","strength":"About 2,800","color":"#8A7A60","commander":"Elder Dravan · Kira (representative at Starhold)","hq":"Varathos (far west coast)","roles":["Giant Infantry","Stone-Throwing","Heavy Carry"],"desc":"The island of the giants off the far west coast, hidden behind the Varathos Veil for four thousand years until the civil war in which Rayden fought beside them. Kira speaks for them at Starhold.","units":["Varathos Giant Warriors (120 · Giant Line Infantry · Alliance of Varathos · Elder Dravan)","Varathos Stone-Throwers (30 · Living Artillery · Alliance of Varathos · Elder Dravan)","Kira's Household (12 · Embassy Guard · The Varathos Hall, Starhold · Elder Dravan)","Basalt Causeway Blades (2,000 · Giant Infantry)","The Hush-Keepers (40 giants and their kelp pens · Kelp-Mist Keepers · Elder Marevon)","The Long Carry (600 · Giant Porters and Bridgers)"],"note":"Units from the unit wiki." },
+  { "id":"golden-coast","name":"Golden Coast Federation","subtitle":"Allied Federation · Guild Ports · Guns and Ships","tier":"allied","strength":"About 30,200","color":"#C8A030","commander":"Teshara Zynthera · Fleet-Governor Solen Aure","hq":"The Golden Coast","roles":["Marines","Handguns","Bombards","Naval Power"],"desc":"A federation of guild ports, strongest at sea (the Golden Current, 180 ships) and in guns (the Guild Arquebusiers and the Gun Guild's bombards).","units":["Federation Harbour Marines (22,000 · Marine Infantry)","Guild Arquebusiers (8,000 · Gunpowder Infantry)","Gun Guild Bombard Batteries (60 bombards · 1,400 crew · Heavy Bombard Battery)","The Golden Current (180 ships · Merchant-War Fleet · Fleet-Governor Solen Aure)"],"note":"Units from the unit wiki." },
+  { "id":"coral-archipelago","name":"Coral Archipelago","subtitle":"Allied Nation · The Reef Thrones","tier":"allied","strength":"About 5,500","color":"#2A9A9A","commander":"King Taneo Reefcrown · Zenveth Kharvess","hq":"The Great Reef","roles":["Reef Warfare","Underwater Scouting","Harbour Pilots"],"desc":"The Reef Thrones. King Taneo Reefcrown lost the Great Reef to the Nullborn Empire and held his people on the outer atolls for two years; in 1056 his call for help reached Saltmere, and he took the reef back with the Dawnfleet. Allied since 1057.","units":["Crown Reef Guard (2,400 · Royal Guard Infantry)","Undertide Spears (1,800 · Underwater Warriors)","Hippo-Kin Breakwater Guard (unknown · Breakwater Infantry)","Reef Lancers (400 riders · Shark-Mounted Underwater Cavalry)","Tidecallers (90 · Tide Mages · King Taneo Reefcrown)","Reef Wardens (300 · Reef Healers)","Seal-Kin Channel Pilots (unknown · Harbour Pilots and Rescue Crews)","Lantern Swimmers (500 · Underwater Guides and Scouts · King Taneo Reefcrown)"],"note":"Units from the unit wiki." },
+  { "id":"eldridge-kingdom","name":"Eldridge Kingdom","subtitle":"Allied Nation · The Southern Realms","tier":"allied","strength":"About 68,000","color":"#A08A40","commander":"Chancellor-Queen Vera Solenne","hq":"Across the Southern Ocean","roles":["Line Infantry","Rangers","Cavalry","Harvest Relief"],"desc":"A kingdom of the Southern Realms. Seraphine Mire's purification corps crossed the Southern Ocean to save its farmland from the Void, the first big link between Starhaven and the south.","units":["Eldridge Infantry (36,000 · Line Infantry)","Eldridge Rangers (12,000 · Archers and Scouts)","Eldridge Cavalry (16,000 · Heavy Lancers and Light Horse)","The Harvest Corps (4,000 (from the reserve) · Land-Recovery Corps · Chancellor-Queen Vera Solenne)"],"note":"Units from the unit wiki." },
+  { "id":"isles-of-mirren","name":"Isle-States of Mirren","subtitle":"Allied Nation · Island Muster","tier":"allied","strength":"About 16,600","color":"#3A6A8A","commander":"Keryndal Korvessa","hq":"The Isle-States of Mirren","roles":["Island Muster","Harpooners","Fast Cutters"],"desc":"Allied island states: a muster of island levies, harpooners and fast cutters.","units":["The Island Muster (14,000 · Sea-Lifted Infantry)","Mirren Harpooners (2,500 · Anti-Sea-Beast Ranged)","Mirren Cutters (70 fast cutters · 1,500 crew · Fast Transport Squadron)"],"note":"Units from the unit wiki." },
+  { "id":"skyward-isles","name":"The Skyward Isles","subtitle":"Allied · Avarakai Sky Realm","tier":"allied","strength":"About 578","color":"#6A8AC8","commander":"Jorveth Braveth · Velmira Xandrel","hq":"The Skyward Isles","roles":["Skyships","Air Raiders","Stormglass"],"desc":"Thirty great rocks floating above the sea inside a ring of storm, home of the Avarakai. In autumn 1059 Tharos Avarakai asked Rayden for help for the first time (The Eleventh Letter).","units":["Galehook Flight (300 · Skyship Flight Infantry)","Avarakai Skyships (18 skyships · ~900 crew · Skyship Squadron)","Stormglass Callers (60 · Stormglass Mages)","Reef-Clan Gannet Divers (200 · Scouts and Sea Rescue)"],"note":"Units from the unit wiki." },
+  { "id":"vaelmark-garrison","name":"Vaelmark Garrison","subtitle":"Garrison · The Arcane Capital","tier":"garrison","strength":"About 5,200","color":"#6A5AB0","commander":"Velkan Drake (patron)","hq":"Vaelmark","roles":["City Defence","Tower Crossbows","Disc Spotters","Healers"],"desc":"Vaelmark's own city garrison, with Velkan Drake as its patron.","units":["Tower Crossbowmen — Vaelmark (1,800 · Ward-Breaker Crossbowmen · Captain Senait Tesfaye)","The Spire Guard — Vaelmark (2,400 · Warded Pikemen · Captain Olumide Bankole)","Spire Disc Spotters — Vaelmark (140 riders · Disc Riders · Flight-Captain Kaveh Rostami)","Hearthveil Field Healers — Vaelmark (240 (60 mage-healers, 180 stretcher-bearers and dressers) · Mage-Healers · Battery Medics · Healer-Captain Losana Tuilagi)","Spire Pioneers — Vaelmark (600 · Battery Engineers · Stone-Mages · Pioneer-Master Isamu Sakamoto)"],"note":"Units from the unit wiki." },
+  { "id":"dunewatch-garrison","name":"Dunewatch Garrison","subtitle":"Garrison · The Singing Dunes","tier":"garrison","strength":"About 2,800","color":"#C89A50","commander":"Wall-Captain Kawika Mahoe · Sand-Captain Jurgis Valaitis","hq":"Dunewatch","roles":["Desert Fort","Dune Patrols","Camel Company"],"desc":"The new fort at the mouth of the Singing Dunes, watching the Karath Caravan Road and the Zharak hills. Its garrison was raised in 1061, the year its rail branch from Lumenfield opened.","units":["The Sandwake Riders (900 (650 horse, 250 camel) by the end of 1061 · Medium Cavalry · Sand-Captain Jurgis Valaitis)","Dunewatch Wall Guard (1,200 (raised 1061) · Garrison Infantry · Walls & Gate · Wall-Captain Kawika Mahoe)","Dunewatch Bolt Corps (600 (raised 1061) · Garrison Crossbowmen · Wall Fire · Bolt-Captain Sanjar Qodirov)","Dunewatch Healers' House (80 (16 mage-healers, 64 medics and dressers) · Fort Healers · Desert Medicine · Healer-Captain Chebet Kiprotich)"],"note":"Units from the unit wiki." },
+  { "id":"harbour-garrisons","name":"Harbour Garrisons","subtitle":"Garrison · Harbour Defence","tier":"garrison","strength":"About 3,800","color":"#2A6A9A","commander":"Admiral Valtor Crane · Admiral Syra Mael","hq":"Saltmere · Skerrow · Forgehaven · Saltreach Causeway","roles":["Harbour Defence","Seawalls","Patrol Boats"],"desc":"Harbour defence filled in after the Winter Council: a garrison for every harbour that had none, plus the Tideguard's patrol boats.","units":["Sealstone Harbor Watch (800 · Harbor Garrison · Seawall Gunners)","The Gold Quay Guard (1,600 · Harbour Garrison · Seawall Gunners · Treasure Guard · Admiral Valtor Crane)","Forgehaven Coastal Watch (1,400 · Harbour Garrison · Coastal Batteries)"],"note":"Units from the unit wiki." },
+  { "id":"siege-command","name":"Starhaven Siege Command","subtitle":"Siege & Assault · Artillery, Towers, Rams, Tunnels","tier":"siege","strength":"About 5,800","color":"#8A6A3A","commander":"Fortress, field and siege divisions under their own captains","hq":"All major fortresses · mobile siege trains","roles":["Field Artillery","Fortress Artillery","Siege Towers","Tunnelling"],"desc":"Starhaven's artillery and siege arm: fortress and field batteries, siege towers, rams, tunnellers and shield engineers, plus the Forgepact guns built with Stonemark.","units":["The Forgepact Battery (480 (12 Cannon Crews + 8 Mortar Crews) · Mobile Cannon & Mortar Corps · Joint Stonemark-Starhaven Engineering · Colonel Dessa Marrow & Brokk Graniteborn (Stonemark))","Mirelock Cannons (2 trial guns · existing Forgepact crews · Short-Range Field Artillery · Ground Control · Colonel Dessa Marrow)","Ironbolt Batteries (unknown · Fortress Ballista Network · Fixed Battery)","Ironveil Trebuchet Battery (75 crew · Siege Artillery · Long-Range Bombardment)","Stonecast Onager Battery (96 crew · Siege Artillery · Rapid Field Bombardment · Siege-Captain Hollis Oswick)","Rampart — Siege Tower Division (12 towers · Siege Engineering · Tower Assault)","Groundbreaker — Tunnel Assault Corps (1,000 · Siege Engineering · Subsurface Assault)","Redtunnel Corps (400 · Tunnel Combat · Red Goblin · Groundbreaker Sub-Unit · Commander Crex)","Pavise Shield Corps (2,000 · Siege Cover Infantry · Orc / Half-Orc · NEW)","Ramhead — Battering Ram Division (6 rams · Siege Engineering · Gate Breach)","Bastion Fang Division (unknown · Fixed Fortification Artillery · Anti-Siege Defense)","Scorpio Field Batteries (375 crew · Field Artillery · Light Torsion Bolt Thrower)","Carroballista Corps (250 crew · Field Artillery · Cart-Mounted Mobile Ballista)","Polybolus Repeater Corps (150 crews · Field Artillery · Repeating Bolt Thrower · High Volume)","Shield Wall Engineers Corps (1,000 · Field Fortification Corps · Commander Calla Brennick)"],"note":"Units from the unit wiki." },
+  { "id":"shields-of-lumenfield","name":"The Shields of Lumenfield","subtitle":"Mercenary · Standing Retainer","tier":"merc","strength":"About 1,300","color":"#8A7A5A","commander":"Petra Allus (founder) · day to day: Cova Drell","hq":"Lumenfield","roles":["Retained Infantry","Escort"],"desc":"Petra Allus's company, on standing retainer to Seraphine Mire.","units":["The Shields of Lumenfield (1,100 · Defensive Mercenary Infantry · Civilian Extraction)","Petra's Ashen Vanguard (150 · Defensive Mercenary Infantry · Personal Field Detachment)"],"note":"Units from the unit wiki." },
+  { "id":"skyspear-valkyries","name":"The Skyspear Valkyries","subtitle":"Mercenary · Free Company","tier":"merc","strength":"About 900","color":"#9A6A8A","commander":"Warqueen Lola Skyward","hq":"Free company","roles":["Hired Infantry","Spear"],"desc":"Warqueen Lola Skyward's free company.","units":["The Skyspear Valkyries (900 · Elite Mercenary Spear-Shield Infantry · Female Only ♀)"],"note":"Units from the unit wiki." },
+  { "id":"red-bone-cavalry","name":"Red Bone Cavalry","subtitle":"Mercenary · HQ Reserve","tier":"merc","strength":"About 1,500","color":"#8A3A2A","commander":"Commander Dusk Ferren","hq":"Coldmarch Plains","roles":["Hired Cavalry"],"desc":"Mercenary cavalry held in the HQ reserve.","units":["Red Bone Cavalry (1,500 · Mercenary Cavalry · HQ Reserve · Commander Dusk Ferren)"],"note":"Units from the unit wiki." },
+  { "id":"silverchain-mages","name":"Silverchain Mages","subtitle":"Mercenary · Standing Contract","tier":"merc","strength":"About 92","color":"#8A8AA0","commander":"See contract","hq":"Standing contract","roles":["Hired Mages"],"desc":"Battle mages on a standing Crown contract.","units":["Silverchain Mages (92 · Enchanter)"],"note":"Units from the unit wiki." },
 ];
 // ════════════════════════════════════════
 //  BALLADS  — tracks from Lores/Ballads/, shown by year
@@ -63052,7 +63145,7 @@ const LOCATIONS = [
       {name:'Emberwake House',kind:'Public cremation house',desc:'Starhold\'s public crematorium beside Lanternfield Cemetery. Families can hold a farewell in the front hall before attendants tend the furnace in the chamber behind it.',more:'The attendants return the ashes in a plain clay urn. Families can take it home or have it placed behind a bronze nameplate in the cemetery wall.'}
     ],
     tags:['Capital','Throne Seat','Rift Gate Terminus','Founding City'],
-  transport:{riftGates:4,trainStation:'Starhold Central'},
+  transport:{riftGates:6,trainStation:'Starhold Central'},
   },
 
   // ── CITIES ───────────────────────────
@@ -63191,7 +63284,7 @@ const LOCATIONS = [
     ],
     waterSupply:'Havenfire Beck via the Ironpass Rune Waterworks · separate ring wells and reserve cisterns',
     tags:['Eastern Anchor','Three-Ring System','Iron Tide Forward','Kael Varric'],
-  transport:{riftGates:0,trainStation:'Ironpass Military Terminus'},
+  transport:{riftGates:0,trainStation:'Ironpass Military Terminus · a military rift gate is planned inside the second ring'},
   },
   {
     id:'frosthold', name:'Frosthold Bastion',
@@ -63215,7 +63308,7 @@ const LOCATIONS = [
     lore:'The southern approaches to Veilhold have been mapped six times. Each new map shows small differences from the last. The territory is not geographically stable. Zareth Kull\'s office has seventeen versions of the same map — each one the newest current understanding.',
     places:[{name:'The Veil School',kind:'Military school · the Void border',desc:'Patrolling the mist border with the Veil Watch: purifying lamps, the signs of corruption, detection drills, and what to do when a comrade starts to go grey.',more:'The final test is to walk up to a Veilmarsh observation post at night without being seen. Nobody has yet got closer than Nyx Ravel\'s 340 yards.'},{name:'The Ashen Purification Station',kind:'Purification station',desc:'Where patrols returning from the Veilmarsh are cleansed by the Ashen Guard before they are allowed back inside the walls. The chambers are lit by purification sigils that hum as you walk through them.',more:'Every soldier walks through three chambers of purifying light and salve. It takes an hour and nobody skips it, not even the commanders; especially not the commanders.'},{name:'The Mistwell',kind:'Dungeon · B-rank',desc:'A sinkhole in the Veilmarsh mist with Void-taint at the bottom. An Ashen Guard escort is required by law.'},{name:'The Seventeen Maps',kind:'Cartographers\' hut',desc:'Beside Zareth Kull\'s office — mapping ground that will not stay the same.'},{name:'The Void Holding Cells',kind:'Containment prison',desc:'Warded cells beneath the keep for Void-touched prisoners too dangerous for Blackstone Gaol — watched by the Veil Watch and studied from the office of Zareth Kull next door.',keeper:'Zareth Kull'},{name:'The Southern Watch Wall',kind:'Fortress wall',desc:'The wall facing Lumenfield — the most watched stretch of stone in the kingdom.'},{name:'The Void Breakers Annex',kind:'Command annex',desc:'The Void Breakers\' Lumenfield annex, beside Zareth Kull\'s office.',keeper:'Zareth Kull'},{name:'Keep Crystal',kind:'Projection crystal',desc:'A projection crystal of the kingdom\'s broadcast network. In the keep courtyard, beside the southern watch wall.'},{name:'The Southern Lamp',kind:'Garrison tavern',desc:'The keep\'s only tavern — thin beer, thick stew and the best void-breach stories in the kingdom.'},{name:'The Keep Infirmary',kind:'Infirmary',desc:'Treats wall wounds and void-touch, with a direct line to the Sancthaven Restricted Quarter.'},{name:'The Wall Forge',kind:'Fortress smithy',desc:'The best known of Veilhold Keep\'s fortress smithies. Keeps the Southern Frontier Guard\'s blades and wall fittings in repair.'}],
     tags:['Southern Border','Void Watch','Zareth Kull','Lumenfield'],
-  transport:{riftGates:2,trainStation:'Veilhold Southern Halt'},
+  transport:{riftGates:1,trainStation:'Veilhold Southern Halt'},
   },
   {
     id:'dawncliff-fort', name:'Dawncliff Sea Fortress',
@@ -63227,7 +63320,7 @@ const LOCATIONS = [
     lore:'The cliff fortress was not designed by a military architect. It was designed by a maritime cartographer who looked at the cliffs and asked what a fortress would do differently from what the cliffs already did. The answer was: not much. The fortress fills in the gaps. Signature dish: Cliff crab with lemon, eaten on the Chain-Tower Walk. Rumours on the boards: the dawn salute misfired for the first time in years; something large swam through the Glass Shallows at night; the Figurehead has a new figurehead nobody hung.',
     places:[{name:'The Dawn Arch',kind:'Natural wonder',desc:'A great sea arch off Dawncliff’s cliffs; on midsummer morning the sun rises exactly through it as the salute is fired.',more:'Boats gather beneath the arch on midsummer dawn. When the sun fills the arch and the cannon fires, the whole harbour cheers.'},{name:'The Chain-Tower Walk',kind:'Fortress walk',desc:'A public walkway along the harbour chain towers, with views over the Glass Shallows.',keeper:'Caspian Wavecrest',more:'The chain is raised every night at dusk and lowered at dawn after the salute. Families walk the wall at sunset to watch it go up, link by link, with a sound like a slow landslide.'},{name:'The Figurehead',kind:'Ship-themed tavern',desc:'The best known of Dawncliff Sea Fortress\' ship-themed taverns. A clifftop tavern hung with salvaged ship figureheads — mermaids, lions, saints and one very ugly duck.',more:'Every figurehead on the walls came off a ship that is no longer sailing, and each has a story the landlord will tell for the price of a drink. The ugly duck came off a Golden Coast pleasure barge. Sailors touch its beak for luck.'},{name:'Glass Shallows Boat Rides',kind:'Activity',desc:'Glass-bottomed boats over the coral of the Glass Shallows.'},{name:'The Clifftop Cannon Salute',kind:'Tradition',desc:'Every dawn the sea cannons fire one salute as the sun rises out of the sea — the moment that gave Dawncliff its name.'},{name:'The Cliff Forge',kind:'Naval smithy',desc:'The best known of Dawncliff Sea Fortress\' naval smithies. Iron-shod prows for the Dawncliff Ramships and shot for the sea cannons, forged in a forge cut into the cliff face.'},{name:'Clifftop Crystal',kind:'Projection crystal',desc:'A projection crystal of the kingdom\'s broadcast network. On the cliff above the harbour chain.'},{name:'The Merchant Berths',kind:'Docks',desc:'Trading berths inside the fortress channel, under the cover of its cannon.'},{name:'The Ship\'s Chandlery',kind:'Chandlery',desc:'The best known of Dawncliff Sea Fortress\' chandleries. Rope, sailcloth, lamp-oil, tar and biscuit for every ship that berths below the cliff.'},{name:'The Cliff Infirmary',kind:'Infirmary',desc:'The fort\'s infirmary, built into the cliff, for marines, gunners and the town below.'},{name:'The Dawncliff Customs House',kind:'Customs house',desc:'Customs for the eastern coast and the merchant berths.'},{name:'The Ironmere Wharf',kind:'Ally trade wharf',desc:'Where Ironmere ships unload iron and northern timber and load rice, wine and medicine.'}],
     tags:['Coastal Fortress','Dawnfleet','Naval Operations','Eastern Coast'],
-  transport:{riftGates:2,trainStation:'Dawncliff Coastal Stop · spur in final testing'},
+  transport:{riftGates:1,trainStation:'Dawncliff Coastal Stop (the Dawncliff spur)'},
   },
   {
     id:'lumenfield-hq', name:'Lumenfield HQ',
@@ -63420,7 +63513,7 @@ const LOCATIONS = [
     lore:'Marcus Ironmane has never explained how he breeds horses that don\'t fear dire wolves. The accepted theory is: exposure from birth. The actual answer, which Marcus has given three times and nobody has quite believed, is that he asks the horses what they need and then provides it. This is apparently sufficient. The breeding fields are the heart of the Ironmane holdings, but not the whole of them: the Ironmane Grainlands in the south, the Highgrass Ranges in the uplands and the Riverbend Market Gardens outside Starhold make up most of the kingdom\'s food. The breeding programme reaches further still — the Tusk Grounds for the mammoths and elephants, the Eyrie Crags Rookery for griffins and eagles, and the Wildmarch Preserve for the Beast Corps. Marcus and Helna chose Greenveil because Garruk Blackroot told Marcus he belonged somewhere. They built twelve paddocks on the volcanic shelf, whose soil raises animals with a bone density ordinary cavalry breeding never reaches, and a mixed-beast training programme alongside Greenveil\'s war beasts. Its newest direction was the armored war rhino — Helna\'s veterinary work applied to raising natural armor from birth. The first, Dreadmaw, Marcus gave to Kael Varric. In the field, Marcus commands the kingdom\'s beast regiment himself: twenty-two of the gift mammoths and the thirty war elephants, with Sira at their centre.',
     places:[{name:'The Ironmane Riding School',kind:'Military school · heavy cavalry',desc:'Lance, charge and horse-care on the Lance Run, on Ironmane-bred horses. Cavalry officers learn to ride before they learn to command riders.',more:'First lesson: muck out a stall. Last lesson: the same stall. Dresh Ironmane says the horse remembers which cadets did it properly.',keeper:'Dresh Ironmane'},{name:'The Charger Stud',kind:'Breeding stud',desc:'Home of the Ironmane Charger bloodline — the heavy warhorse the Ironmane Lancers ride, bred over decades to fear nothing.',keeper:'Marcus Ironmane'},{name:'The Dawnrunner Stable',kind:'Breeding stable',desc:'The best known of Ironmane Fields\' breeding stables. Marcus\'s eighteen-month purpose-breeding project for the Dawnlancers\' three roles. Aera Coldwind considers it the most important place in her command.'},{name:'The Wolf Paddocks',kind:'Paddocks',desc:'Where Ironmane foals grow up beside Greenveil\'s dire wolves — the reason Ironmane horses fear nothing a horse should fear.'},{name:'Helna\'s Infirmary',kind:'Beast infirmary',desc:'The stables-hospital where no horse has ever died from a preventable cause.',keeper:'Helna Ironmane'},{name:'The Twelve Paddocks',kind:'Paddocks',desc:'Twelve paddocks on the volcanic shelf — the soil gives Ironmane animals their bone density.'},{name:'The Rhino Pens',kind:'Breeding pens',desc:'Where the armored war rhino line began. Dreadmaw was born here.'},{name:'The Lance Run',kind:'Cavalry training ground',desc:'A long charging run where the Ironmane Lancers, the Black Charge and the Windlance Cavalry practise.',keeper:'Dresh Ironmane'}],
     tags:['Cavalry Breeding','Ironmane','Starhaven Cavalry','Marcus Ironmane'],
-  transport:{riftGates:1,trainStation:'Greenveil Forest Gate (shared)'},
+  transport:{riftGates:0,gateAt:'Greenveil',trainStation:'Greenveil Forest Gate (shared)'},
   },
   {
     id:'tidegate-arsenal', name:'Tidegate Arsenal',
@@ -63432,7 +63525,7 @@ const LOCATIONS = [
     lore:'The Arsenal runs 24 hours. There is a shift change at 0400 that the city block around it has simply adjusted to. Cain Drakhar has not missed a monthly inspection in eleven years. He once arrived twelve minutes late due to a structural emergency at the SKYREACH-III site. He filed the twelve minutes in the inspection log.',
     places:[{name:'The Ministry of Industry & the Arsenal',kind:'Ministry',desc:'Cain Drakhar’s ministry, a soot-dark office above the Arsenal floor — foundry licences, mine quotas, Arsenal contracts and the barge schedule to Bargemouth.',keeper:'Cain Drakhar',more:'The windows look straight down onto the manufacturing floor. Cain reads production numbers standing up, and the clerks have learned to do the same.'},{name:'The Furnace Floor',kind:'Workshop floor',desc:'The best known of Tidegate Arsenal\'s workshop floors. Where the Iron Tide tanks are built — the furnaces have not cooled since the first stone was laid.'},{name:'The 0400 Shift Bell',kind:'Tradition',desc:'The shift change the whole city block has adjusted to. The singing starts as the bell stops.'},{name:'The SKYREACH Wing',kind:'Classified wing',desc:'Where Cyrus Vexley\'s SKYREACH prototypes were built. No visitors.'},{name:'The Inspection Office',kind:'Office',desc:'Cain Drakhar\'s monthly inspection log — eleven years without a miss, and one entry of twelve minutes late.',keeper:'Cain Drakhar'}],
     tags:['Arsenal','Iron Tide','Project Skyreach','Manufacturing'],
-  transport:{riftGates:2,trainStation:'Forgehaven Iron Yards (shared)'},
+  transport:{riftGates:0,gateAt:'Forgehaven',trainStation:'Forgehaven Iron Yards (shared)'},
   },
   {
     id:'skyperch', name:'Skyperch',
@@ -63458,7 +63551,7 @@ const LOCATIONS = [
     lore:'The Null Ward exists on three official records: Rayden\'s, Kael\'s, and one sealed document in the Royal Athenaeum requiring two signatories to open. Nyx has read all three. Nobody asked how. The Starhold City Watch has standing orders not to follow anyone into the looping streets.',
     places:[{name:'The Looping Streets',kind:'Streets',desc:'Streets that seem to loop back on themselves to anyone who does not belong there.'},{name:'The Unlit Hall',kind:'Training hall',desc:'Where the Null Blades train in total darkness.'}],
     tags:['Classified','Nyx Ravel','Null Blades','Umbral Web','Intelligence'],
-  transport:{riftGates:1,trainStation:'Classified'},
+  transport:{riftGates:0,gateAt:'Starhold',trainStation:'Classified'},
   },
   {
     id:'star-market', name:'Star Market District',
@@ -63470,7 +63563,7 @@ const LOCATIONS = [
     lore:'Iron Star Festival attendance generates enough revenue in one week to fund two months of Tiber Oswick\'s infrastructure budget. He marks it in a specific color in the ledger. It is the only color other than black and red he uses. Every trader\'s scales are checked at the Weighhouse; a trader caught with false weights is barred from the market for a year.',
     places:[{name:'The Covered Arcade',kind:'Shopping arcade',desc:'The best known of Star Market District\'s shopping arcades. A glass-roofed arcade of jewellers, booksellers, perfumers and toy-makers — Starhold\'s favourite rainy-day stroll.'},{name:'Cloth Row',kind:'Tailors\' street',desc:'Tailors, dyers and cobblers; every uniform in the capital is cut here.'},{name:'The Spice Steps',kind:'Market stair',desc:'The best known of Star Market District\'s market stairs. A stepped street of spice and tea stalls — Karath caravan spices, Saltmere pepper and Saffron Terraces saffron.',keeper:'Zubeida Pepperwell'},{name:'The Iron Star Exhibition Grounds',kind:'Exhibition grounds',desc:'The permanent grounds of the Iron Star Festival — pavilions for the kingdom\'s forges, farms and workshops.'},{name:'The Weighhouse',kind:'Trade office',desc:'Where every trader\'s scales are checked and sealed. Tiber Oswick\'s inspectors work here.'},{name:'The Southern Realms Exchange',kind:'Ally trade hall',desc:'The Eldridge and Silverhorn pacts\' hall — Eldridge grain and horses and Silverhorn yew and bows, traded for crystals and steel.'}],
     tags:['Commerce','Star Market','Iron Star Festival','Tiber Oswick','Starhold'],
-  transport:{riftGates:2,trainStation:'Starhold Central (Festival Halt, seasonal)'},
+  transport:{riftGates:0,gateAt:'Starhold',trainStation:'Starhold Central (Festival Halt, seasonal)'},
   },
   {
     id:'athenaeum-quarter', name:'Athenaeum Quarter',
@@ -63482,7 +63575,7 @@ const LOCATIONS = [
     lore:'Senna Ash\'s after-action chronicle for the Ashen Throne War was filed within 48 hours of the column\'s return. The entry for Nyx Ravel\'s undercroft operations reads: "Classified pending further documentation." It has been that way for two years. Anyone in the kingdom may read here for free; only the Sealed Archive needs two signatures.',
     places:[{name:'The Ministry of Knowledge',kind:'Ministry',desc:'Velkan Drake’s ministry, in a tall wing of the Athenaeum — Arcanum permits, the Unwritten Archive’s unsealing, research grants and the kingdom’s maps of what happens next. Its maps redraw themselves faintly as new reports come in — Velkan’s own enchantment.',keeper:'Velkan Drake',more:'The waiting room is lined with maps that are still being drawn. Every permit for the Crater Floor and the Unwritten Archive is signed here, and refused here more often.'},{name:'The Royal Athenaeum',kind:'Archive',desc:'The kingdom\'s primary archive, research institution and Codex collection.',more:'The Old Map hangs under glass beside the door of the long reading room: the land before the crown, c. Year 1000, drawn by Theo Ash in late autumn 1060 from the testimony of the last people who remembered it. Children stop at the lamps on the bridges.',keeper:'Senna Ash'},{name:'The Sealed Archive',kind:'Restricted archive',desc:'Records that need two signatories to open — including one of the three that mention the Null Ward.'},{name:'Scribes\' Row',kind:'Street',desc:'Copyists, bookbinders and ink-makers. The quietest street in the quietest district in the capital.'},{name:'Chronicle Hall',kind:'Reading hall',desc:'Where Senna Ash\'s chronicles are read aloud on the first day of each season.'},{name:'The Reading Gardens',kind:'Public garden',desc:'Silent gardens where anyone may read Athenaeum copies in the open air.'},{name:'Inkwright\'s',kind:'Copy shop',desc:'The best known of Athenaeum Quarter\'s copy shops. Scribes who copy, bind and translate anything for a fee — except the Sealed Archive.'}],
     tags:['Scholarly','Athenaeum','Senna Ash','Archive','Research'],
-  transport:{riftGates:1,trainStation:'Starhold Central (shared)'},
+  transport:{riftGates:0,gateAt:'Starhold',trainStation:'Starhold Central (shared)'},
   },
   {
     id:'tidewatch-quarter', name:'Tidewatch Quarter',
@@ -63494,7 +63587,7 @@ const LOCATIONS = [
     lore:'Pren Vane\'s sea charts are the most accurate in the known world — a fact that makes Valtor Crane\'s fleet the safest navigating fleet on the Ashen Sea. Pren retired to Saltmere when Valtor was posted there. He has never explained whether this was coincidence. Every new Dawnfleet officer collects their first posting at the Fleet Office and drinks their first coffee at the Salt Lantern.',
     places:[{name:'The Shipwrights\' Yards',kind:'Shipyards',desc:'Where the Dawnfleet\'s ships are built and repaired.'},{name:'Chandlers\' Row',kind:'Market street',desc:'Rope, canvas, lamps, tar and every other thing a ship needs.'},{name:'The Thalassian League Embassy',kind:'Embassy',desc:'The League\'s permanent offices on the Saltmere waterfront.'},{name:'Pren Vane\'s Chart House',kind:'Chart house',desc:'Where the most accurate sea charts in the known world are drawn — and where Pren annotates them very specifically.'},{name:'The Fleet Office',kind:'Naval office',desc:'Dawnfleet\'s shore office — postings, pay and shore leave.'},{name:'The Salt Lantern',kind:'Coffee house',desc:'The best known of Tidewatch Quarter\'s coffee houses. A sailors\' coffee house where captains, chartmakers and League envoys trade news.'}],
     tags:['Harbor','Saltmere','Waterfront','Thalassian Embassy','Valtor Crane'],
-  transport:{riftGates:2,trainStation:'Saltmere Harbour Gate (shared)'},
+  transport:{riftGates:0,gateAt:'Saltmere',trainStation:'Saltmere Harbour Gate (shared)'},
   },
   {
     id:'arcanum-sanctum', name:'Arcanum Inner Sanctum',
@@ -63506,7 +63599,7 @@ const LOCATIONS = [
     lore:'The Arcanum has an ongoing investigation into whether Zareth Kull\'s research annex was properly archived or partially redacted before he left. The investigation has been ongoing for three years. Progress is not being announced. The Lantern Rite: each first-year holds an unlit lantern in the Hall of First Light, and the colour it lights with decides their House — crimson for Emberlyn, green for Thornwake, blue for Mirrowen, amber for Hearthveil. Houses earn points all year; the Lantern Cup goes to the winner. The House sport is Wardball — riders on levitating discs driving a glowing orb through the rival House\'s ward-ring.',
     places:[{name:'Hall of First Light',kind:'Great hall',desc:'The great hall, lit by a thousand floating lanterns. The Lantern Rite is held here every autumn.',keeper:'Corisande Hale'},{name:'House Emberlyn',kind:'House · crimson & black · flame',desc:'Courage and elemental force. The common room sits above the forge-labs and is always too warm.',keeper:'Halvard Embrecht'},{name:'House Thornwake',kind:'House · moss green & bone · thorned stag',desc:'Ambition, will and beast-bonding. The common room opens onto the menagerie gardens.',keeper:'Ashi Thorncall'},{name:'House Mirrowen',kind:'House · midnight blue & silver · eye in a crescent',desc:'Wisdom, runes and foresight. The common room is a tower full of star-charts.',keeper:'Yvaine Coldbrook'},{name:'House Hearthveil',kind:'House · amber & cream · hand holding a flame',desc:'Loyalty, healing and care. The common room is beside the infirmary kitchens and smells of bread.',keeper:'Lucan Weir'},{name:'The Shifting Stair',kind:'Staircase',desc:'A staircase that rearranges itself with the grid\'s 3am hum. Only the Keeper of Keys knows where it will go.',keeper:'Hamid Dusthollow'},{name:'The Sealed Wing',kind:'Forbidden wing',desc:'Zareth Kull\'s redacted research annex. Out of bounds to every student, and most staff.'},{name:'Skyglass Lake',kind:'Lake',desc:'A still, mirror-clear lake behind the Arcanum. Something very old lives at the bottom; it has never harmed a student.'},{name:'The Familiar Cloister',kind:'Cloister',desc:'Where familiars rest and the message-ravens come and go.'},{name:'The Duelling Circle',kind:'Duelling hall',desc:'A rune-lit circular hall for formal student duels.'},{name:'The Ward Pitch',kind:'Wardball pitch',desc:'The high stone pitch where Houses play Wardball for the Lantern Cup.',keeper:'Saskia Updale'},{name:'The Arcanum Library',kind:'Library',desc:'Six floors of books, and the chained Restricted Shelves.',keeper:'Odalys Fernquill'}],
     tags:['Arcanum','Velkan Drake','Restricted','Research','Vaelmark'],
-  transport:{riftGates:2,trainStation:'Vaelmark Arcane Station (shared)'},
+  transport:{riftGates:0,gateAt:'Vaelmark',trainStation:'Vaelmark Arcane Station (shared)'},
   },
   {
     id:'skyperch-landing', name:'Skyperch Landing',
@@ -63518,7 +63611,7 @@ const LOCATIONS = [
     lore:'The altitude record board lists Tessa Skarne at 14,000 feet on griffin-back. Aurelia Vex\'s name is directly below it. The gap between the numbers is 200 feet. Neither of them discusses this. Both of them look at it every morning.',
     places:[{name:'The Altitude Record Board',kind:'Record board',desc:'Tessa Skarne at 14,000 feet; Aurelia Vex two hundred feet below. Both look at it every morning.'},{name:'The Griffin Roost Halls',kind:'Roosts',desc:'Roost halls for the Stormriders\' war griffins on the cliff plateau.'},{name:'The Griffin Pads',kind:'Landing pads',desc:'Landing pads for the Stormwing Brotherhood\'s 120 griffins.'},{name:'Stormwing Hall',kind:'Brotherhood hall',desc:'The Stormwing Brotherhood\'s hall and mess.',keeper:'Tessa Skarne'}],
     tags:['Aerial','Stormriders','Aurelia Vex','Griffins','Skyperch Landing'],
-  transport:{riftGates:1,trainStation:'Skyperch Aerial Halt (shared)'},
+  transport:{riftGates:0,gateAt:'Starhold',trainStation:'Skyperch Aerial Halt (shared)'},
   },
 
   // ── FACILITIES (Distributed) ──────────
@@ -63528,11 +63621,11 @@ const LOCATIONS = [
     population:'N/A', founded:'Year 1044 (the first gate)',
     governor:'Cyrus Vexley (infrastructure) · Regional military commanders (operational)',
     military:'All-army mobilization infrastructure · 18-minute emergency deployment to any settlement',
-    desc:'31 rift gate installations across the kingdom — reserved for government, military, and emergency use. In wartime, field armies can deploy anywhere in the kingdom in 18 minutes. Parallel arcane railway (6 civilian lines) connects every city for public transport.',
-    lore:'Six arcane railway lines. 31 rift gates. 18-minute emergency response time to any settlement. Cyrus Vexley administers all of it from a desk in Starhold with four assistants. He has requested more assistants twice. Approved both times. He has not hired anyone yet. He says he is reviewing candidates. The network is still growing: a seventh line — the frontier line to Westreach and Oaksmane — is open, the Dawncliff spur is in testing, the Dome Gate line runs every hour, and a rift gate is being built at Veynehold.',
-    places:[{name:'The Starhold Terminus',kind:'Rift gate hub',desc:'The central gate terminus at the heart of Starhold.'},{name:'Cyrus Vexley\'s Desk',kind:'Office',desc:'From which all six railway lines and thirty-one gates are run, with four assistants and two unfilled vacancies.',keeper:'Cyrus Vexley'},{name:'The Eighteen-Minute Drill',kind:'Exercise',desc:'The emergency deployment drill — any army, any settlement, eighteen minutes.'},{name:'The Frontier Line',kind:'Railway expansion',desc:'The seventh arcane railway line, out to Westreach and Oaksmane.'},{name:'The Dawncliff Spur',kind:'Railway expansion',desc:'The spur line to Dawncliff, in final testing.'},{name:'The Dome Gate Line',kind:'Railway expansion',desc:'Hourly trains between the Dome Gate, Learnstead, Vaelmark and Starhold.'},{name:'The Veynehold Gate',kind:'Rift gate · under construction',desc:'A rift gate for the Fortified Mint, under construction.'}],
+    desc:'31 rift gate installations across the kingdom — reserved for government, military, and emergency use. In wartime, field armies can deploy anywhere in the kingdom in 18 minutes. Parallel arcane railway (six civilian lines, and a seventh now open) connects every city for public transport.',
+    lore:'Six arcane railway lines. 31 rift gates. 18-minute emergency response time to any settlement. Cyrus Vexley administers all of it from a desk in Starhold with four assistants. He has requested more assistants twice. Approved both times. He has not hired anyone yet. He says he is reviewing candidates. The network is still growing: a seventh line — the frontier line to Westreach and Oaksmane — is open, the Dawncliff spur is open, the Dome Gate line runs every hour, and a rift gate is being built at Veynehold.',
+    places:[{name:'The Starhold Terminus',kind:'Rift gate hub',desc:'The central gate terminus at the heart of Starhold.'},{name:'Cyrus Vexley\'s Desk',kind:'Office',desc:'From which all seven railway lines and thirty-one gates are run, with four assistants and two unfilled vacancies.',keeper:'Cyrus Vexley'},{name:'The Eighteen-Minute Drill',kind:'Exercise',desc:'The emergency deployment drill — any army, any settlement, eighteen minutes.'},{name:'The Frontier Line',kind:'Railway expansion',desc:'The seventh arcane railway line, out to Westreach and Oaksmane.'},{name:'The Dawncliff Spur',kind:'Railway expansion',desc:'The spur line to Dawncliff, now open.'},{name:'The Dome Gate Line',kind:'Railway expansion',desc:'Hourly trains between the Dome Gate, Learnstead, Vaelmark and Starhold.'},{name:'The Veynehold Gate',kind:'Rift gate · under construction',desc:'A rift gate for the Fortified Mint, under construction.'}],
     tags:['Rift Gates','Infrastructure','Cyrus Vexley','Rapid Deployment','Transport'],
-  transport:{riftGates:31,trainStation:'All 6 arcane railway lines'},
+  transport:{riftGates:31,trainStation:'All 7 arcane railway lines'},
   },
   {
     id:'resonance-network', name:'Resonance Mage Network',
@@ -63556,7 +63649,7 @@ const LOCATIONS = [
     lore:'The Arcanum and Learnstead have a formal referral agreement since Year 1046: arcane-ability applicants go to the Arcanum, non-magical applicants go to Learnstead. The foreign student fee funds three domestic scholarships per international student enrolled. This has never been publicly announced. It is simply present in the budget every intake, without ceremony. Students live in four residential Colleges — Founders\' Hall (history and law), Bridgewater (engineering and architecture), Lantern College (medicine) and Stonebank (sciences, mathematics and trade) — which compete in everything, above all the Learnstead Regatta. On Gown Day every graduate throws a gown into the river.',
     places:[{name:'The Cadet Hall',kind:'Military school',desc:'The Starhold Military Academy\'s junior school, lodged at Learnstead so cadets of ten to fifteen get the University\'s teachers in the morning and the drill-yard in the afternoon.',more:'Cadets wear grey and are called by their surnames only, which caused trouble in autumn 1060 when a first-year called Frostmere turned out to be the Frosthold commander\'s daughter. Commandant Ilsa Garrow inspects the hall once a month and fails somebody every time.'},{name:'The Ministry of Education',kind:'Ministry',desc:'Althea Sorn’s ministry at Learnstead — every school in the kingdom, the literacy rolls and the scholarship lists.',keeper:'Althea Sorn',more:'Althea settles arguments by quoting the original document from memory. Her office has no books in it; she does not need them.'},{name:'Faculty of Fine Arts & Crafts',kind:'Faculty',desc:'Sculpture, carving, casting and painting.',keeper:'Sigrid Chiselmere'},{name:'The Dog-Eared Page',kind:'Student pub',desc:'Every faculty has its own table; the back room becomes a silent study hall before exams.',keeper:'Marten Pagewright'},{name:'The Porters\' Lodge',kind:'Gatehouse',desc:'The gate, the post and the keys — and the man who knows every student\'s name.',keeper:'Barnaby Thistlewick'},{name:'Founders\' Hall',kind:'College',desc:'History and law. The oldest college — its students never let anyone forget it.'},{name:'Bridgewater College',kind:'College',desc:'Engineering and architecture. Two Regatta wins running.',keeper:'Asha Rennick'},{name:'Lantern College',kind:'College',desc:'Medicine. Its lamp burns all night; somebody is always studying.'},{name:'Stonebank College',kind:'College',desc:'Sciences, mathematics and trade.'},{name:'The Long Library',kind:'Library',desc:'A quarter-mile hall of two hundred thousand volumes.',keeper:'Mireille Dunmore'},{name:'The Learnstead Regatta',kind:'Boat race',desc:'The colleges race eights down the river every spring.'},{name:'Gown Day',kind:'Tradition',desc:'Graduation, when every graduate throws a gown into the river.'},{name:'The Debating Chamber',kind:'Debating hall',desc:'Where students argue the kingdom\'s questions before the kingdom does.'},{name:'The Bridgewater Workshops',kind:'Engineering forge',desc:'Where Bridgewater College students forge, cast and test every part of the bridges they design.'},{name:'Learnstead Quad Crystal',kind:'Projection crystal',desc:'A projection crystal of the kingdom\'s broadcast network. In the great quad; graduation is broadcast from here on Gown Day.'},{name:'Learnstead Town',kind:'Residential town',desc:'The town around the university — boarding houses, families and shops.'},{name:'The Riverside Meadows',kind:'Park & playground',desc:'Meadows by the regatta river with playgrounds and an open-air training ground.'},{name:'Learnstead Town Market',kind:'Fruit & veg market',desc:'Rootholm vegetables and Henhallow eggs for the town and the student halls.'}],
     tags:['University','Education','Engineering','Medicine','Foreign Students'],
-  transport:{riftGates:1,trainStation:'Learnstead Halt'},
+  transport:{riftGates:0,gateAt:'Starhold',trainStation:'Learnstead Halt'},
   },
 
   // ── OUTPOSTS (additional) ─────────────
@@ -63570,7 +63663,7 @@ const LOCATIONS = [
     lore:'Nyx Ravel visited one post unannounced before visiting Veilhold itself. Virel\'s personnel detected him at 340 yards. The Veilhold detection record of 200 yards is the worse score between the two.',
     places:[{name:'The Mist-Line Towers',kind:'Watchtowers',desc:'Watchtowers along the Veilmarsh edge, staring into the mist border.'},{name:'The 340-Yard Post',kind:'Observation post',desc:'The post that detected Nyx Ravel at 340 yards — Veilhold\'s own record is 200.'},{name:'The Mist-Hound Kennels',kind:'Kennels',desc:'The best known of Veilmarsh Observation Post\'s kennels. Kennels for the hound units that patrol the mist line.'}],
     tags:['Southern Border','Veilmarsh','Observation','Nyx Ravel','Virel Ashmark'],
-  transport:{riftGates:1,trainStation:'Veilhold Southern Halt (shared)'},
+  transport:{riftGates:0,gateAt:'Veilhold Keep',trainStation:'Veilhold Southern Halt (shared)'},
   },
   {
     id:'ironpass-forward', name:'Ironpass Forward Post',
@@ -63578,11 +63671,11 @@ const LOCATIONS = [
     population:'~1,200 rotating garrison', founded:'Year 1045',
     governor:'Brek Stonefall (Ironpass Citadel)',
     military:'Forward garrison elements · Signal relay chain · Cavalry screening units',
-    desc:'The network of forward observation and early-warning posts extending beyond the Ironpass Citadel into the mountain corridor — the first eyes on anything moving through the eastern approach. Overrun at dusk in the first week of winter 1059; its rift gate, the only one in the eastern mountains, is in Nullborn hands, but dead: Renzo Fal cut it out of the network from Renzport the minute it fell.',
+    desc:'The network of forward observation and early-warning posts extending beyond the Ironpass Citadel into the mountain corridor — the first eyes on anything moving through the eastern approach. Overrun at dusk in the first week of winter 1059; its rift gate, the only one in the eastern mountains, is in Nullborn hands, but dead: Renzo Fal cut it out of the network from Renzport the minute it fell. In early spring 1061, the night before the outer ring was retaken, Emeka Fenhallow split its core with Renzo\'s rune-hammer; the Post itself is still the enemy\'s.',
     lore:'Brek Stonefall identified a theoretical weakness in Kael\'s three-ring fortification system and resolved it through a protocol change rather than a rebuild in Year 1053. Kael reviewed this response and said "correct."',
     places:[{name:'The Beacon Chain',kind:'Signal relay',desc:'A chain of signal beacons from the corridor back to the citadel.'},{name:'Stonefall\'s Post',kind:'Forward post',desc:'The furthest post up the corridor, where Brek Stonefall rewrote the protocol instead of the walls.',keeper:'Brek Stonefall'},{name:'The Screen Camp',kind:'Cavalry camp',desc:'Cavalry screening units camped in the high corridor.'}],
     tags:['Eastern Border','Forward Post','Brek Stonefall','Kael Varric','Mountain Corridor'],
-  transport:{riftGates:1,trainStation:'Ironpass Military Terminus (shared)'},
+  transport:{riftGates:1,riftGatesDead:1,trainStation:'Ironpass Military Terminus (shared)'},
   },
 
   // ── LANDMARKS ────────────────────────
@@ -63596,7 +63689,7 @@ const LOCATIONS = [
     lore:'The Founding Stone reads: "We saw it fall. We built where it landed." Senna Ash has spent three years arguing this is the most important seven words in the kingdom\'s history. She is probably right. The Arcanum has studied the crater glow four times. Their most recent report concluded: "Source: indeterminate. Risk: none. Character: permanent." Filed under acceptable mysteries — a category Velkan Drake created specifically for phenomena he intends to revisit.',
     places:[{name:'The Starborn Crater Concert',kind:'Concert · festival night',desc:'Dren Solm and Starborn playing the Iron Star Grand Arena after the Iron Star Open — crystal-tower light beams across the crater, eighty thousand hands in the air, petals and rune-glass falling from the Stormriders, fireworks over the bowl.',keeper:'Dren Solm',more:'Broadcast by Bob Vale\'s Projection Crystal Relay to every town square in Starhaven and to every ally that owns a crystal. It ended with Lyra Ashfen singing The Second Fire, and the whole world singing the last verse back.'},{name:'Iron Star Grand Arena',kind:'Colosseum · 80,000 seats',desc:'The Starhold Trial, exhibition bouts between units and the final of the Proving Yard circuit.',keeper:'Cato Brightmantle'},{name:'The Starfall Path',kind:'Walking circuit',desc:'A two-mile walk around the crater rim with heritage markers every two hundred yards.'},{name:'The Founding Stone',kind:'Monument',desc:'"We saw it fall. We built where it landed." — seven words Senna Ash calls the most important in the kingdom.'},{name:'Glow Nights',kind:'Tradition',desc:'On clear nights the crater glows faintly. Families bring blankets to the rim to watch.'}],
     tags:['Heritage','Iron Star Festival','Founding Site','Starfall Path','Starstone'],
-  transport:{riftGates:2,trainStation:'Starhold Festival Halt'},
+  transport:{riftGates:0,gateAt:'Starhold',trainStation:'Starhold Festival Halt'},
   },
   {
     id:'thornwall-ruins', name:'Thornwall Ruins',
@@ -63769,7 +63862,7 @@ const LOCATIONS = [
     lore:'For eight years after the Five Thrones War the Kessrin border had no fort, only the Picket Scouts and a road. The stones were laid in 1057. The outer ring was rushed to completion in the autumn of 1059, after forty Kessrin riders sat on the Watching Hill during the Lantern Night emergency and nobody had walls to stand on. The keep has one standing order, called Khulan\'s Rule after the Kessrin tale: when the field armies march away, Saddlestone\'s garrison doubles, and at harvest it never drops below full strength, whatever else is burning. The second ring is still scaffolding. The warden\'s room at the top of the keep has a desk, a chair and a map of the steppe, and nobody has sat in the chair yet: the Crown has not named a commander. The garrison has a bet running on who it will be. At the end of autumn 1060 the Fifth Field Army held its first field drill here, with the Grasswatch playing Kessrin raiders. It went badly: the raiders reached the red-flag rick that stood for the harvest, and nineteen were hurt.',
     places:[{name:'The Answering Braid',kind:'Gate token',desc:'A braid of white horse-hair hanging inside the Saddle Gate. In the spring of 1059, the lone Kessrin rider left it tied to the Border Road marker — the first thing any Kessrin had given Starhaven since the war.',keeper:'Iva Renn',more:'The scouts tied a braid of their own back on the Night Cairn in answer, in Starhaven green. In the autumn it was gone, and a second white braid was on the marker. Nobody has said what it means. Nobody has dared stop.'},{name:'The Saddle Gate',kind:'Main gate',desc:'The western gate, facing the Border Road and the steppe beyond. Wide enough for a cavalry column four abreast.',keeper:'Iva Renn'},{name:'The Long Stables',kind:'Cavalry stables',desc:'Stables for a thousand horses along the inside of the outer wall — the keep is built around horses, because the Kessrin fight from the saddle.'},{name:'The Picket Tower',kind:'Watchtower',desc:'The tallest tower, with a great brass spyglass trained on the Watching Hill. Someone is always at it. A translated copy of Khulan\'s tale is nailed to the wall beside it.',keeper:'Iva Renn',more:'On the morning in 1059 when forty riders appeared on the hill, the scout on the spyglass counted them three times before she believed it.'},{name:'The Last Fare\'s Hall',kind:'Company hall',desc:'The escort company\'s hall inside the outer ring since 1060. One wall is covered in the names of every passenger they have carried since, in the quartermaster\'s hand.',keeper:'Catalina Valcobre',more:'The first nineteen names are the Kettlebys and their hands. Seven have a small mark beside them, so nobody forgets which seven somebody once meant to leave behind.'},{name:'The Unfinished Ring',kind:'Wall under construction',desc:'The second wall, still scaffolding and half-cut stone. Masons work on it every day the weather allows — and everyone on the steppe can see it is not finished.'},{name:'The Warden\'s Room',kind:'Commander\'s quarters',desc:'A room at the top of the keep with a desk, a chair and a map of the steppe. Nobody has sat in the chair yet.'}],
     tags:['South-west Frontier','Kessrin Border','New Fort','Picket Scouts','Cavalry'],
-  transport:{riftGates:0,trainStation:'None yet — supply by road from Sugarbrook'},
+  transport:{riftGates:0,trainStation:'None yet — the Southern Line from Sugarbrook is still being laid; supply by road; a rift gate is planned'},
   },
   {
     id:'dunewatch', name:'Dunewatch',
@@ -63798,10 +63891,10 @@ const LOCATIONS = [
   },
   {
     id:'longride', name:'Longride',
-    type:'fort', fedBy:'The Longride Supply Farms (oats, vegetables, hay, chicken and eggs) · The West Depot hay farms (fodder) · Rookthorn (grain) · Highgrass Ranges (beef) · Acornholt (pork) · carts on the Westreach–Marblecombe road', region:'Western Frontier — open grassland between Westreach and Marblecombe',
+    type:'fort', fedBy:'The Longride Supply Farms (oats, vegetables and hay) · The Longride Poultry Yard (chicken and eggs) · The West Depot hay farms (fodder) · Rookthorn (grain) · Highgrass Ranges (beef) · Acornholt (pork) · carts on the Westreach–Marblecombe road', region:'Western Frontier — open grassland between Westreach and Marblecombe',
     population:'The Second Field Army when it is not in the field (about 45,000 on the rolls, never all at home), with farriers, grooms and the camp\'s market',
     governor:'Field Marshal Clea Halvorsen, Second Field Army',
-    military:'Second Field Army HQ · Dawnlancers · Windlance Cavalry (attached) · winter drill at the Second Army Winter Camp on the Coldmarch',
+    military:'Second Field Army HQ · Dawnlancers · Battlemage Company · Windlance Cavalry (attached) · winter drill at the Second Army Winter Camp on the Coldmarch',
     desc:'The Second Field Army\'s home camp: timber barracks, long horse lines and a parade ground on open grass on the western frontier, about 50 miles from Westreach and 50 from Marblecombe, beside the small lake called Hoofwater. The ground is flat and firm for miles in every direction, which is why the Second chose it: a speed army needs room to gallop.',
     lore:'The Second was raised and hardened on the Coldmarch and still sends its companies north to winter drill there, but an army that must reach any front first cannot live in a pass that is open eleven weeks a year. Longride puts it on the western roads, a day\'s hard ride from the Silver Swan West Depot\'s remounts and within reach of the Stonemark border and Lowmere.',
     places:[
@@ -63811,17 +63904,21 @@ const LOCATIONS = [
       {name:'The Remount Yard',kind:'Remount stables',desc:'Fresh horses from the Silver Swan West Depot are broken to the Second\'s drills here.'},
       {name:'The Longride Parade Ground',kind:'Infantry training ground',desc:'A broad field of packed turf between the timber barracks and the horse lines. Malia Kahale\'s medium infantry, Tiago Carvalho\'s light infantry and Ulrik Lund\'s Coldmarch Ironline drill here.',more:'The Ironline practises closing ranks after a forced march. On joint drill days the light infantry clears the field for the cavalry and has to be back in formation before the riders come around again.'},
       {name:'The Turf Butts',kind:'Missile training range',desc:'Earth banks beyond the last barrack catch the shafts of Meenakshi Raghunathan\'s archers and the clay practice shot of Ezra Ben-Ami\'s Northern Slingers.',more:'The foot companies use the near marks. When the Windlance Cavalry is attached at Longride, its mounted archers use the grass track along the far bank.'},
+      {name:'The Longride Mage Yard',kind:'Battlemage training ground',desc:'An earth-banked yard beyond the parade ground, where Captain Lucília Branco’s battlemages practise raising wards while infantry and stretcher teams move through marked lanes.',more:'Low rune-stones mark the lanes, and straw targets stand at the far end for practice spells. On joint drill days the mages walk the full length of the yard beside a stretcher cart, handing the ward from one pair to the next while the cart keeps moving.',keeper:'Lucília Branco'},
       {name:'The Longride Infantry Barracks',kind:'Barracks',desc:'Long shingled bunkhouses for the Second\'s medium and light infantry, the Coldmarch Ironline, the foot archers and the Northern Slingers when they are at camp.',more:'Each company has its own drying room and kit racks. Bunks stand empty when the army is out, and the units that go north for winter drill take their blankets with them.'},
       {name:'Saddle Row',kind:'Cavalry barracks',desc:'Timber bunkhouses behind the horse lines for the Dawnlancers and the Second\'s light cavalry. The riders on stable watch sleep within earshot of the stalls.',more:'A spare bunkhouse and picket line take the Windlance riders and their mounts during attachments. The Windlance keeps its own home base at Ironmane Fields.'},
       {name:'The Longride Grooms\' Cottages',kind:'Residential quarter',desc:'Small timber houses off the camp market lane, home to resident grooms, farriers and their families.',more:'The cottages share a washhouse and a pump. On remount days the families keep the lane clear for the new horses going through to the yard.'},
       {name:'The Green Stirrup',kind:'Tavern',desc:'A low timber pub at the camp market, with small beer, cider and mutton stew for off-duty soldiers, grooms and rail crews.',more:'The kitchen keeps a pot hot for the late stable watch. The long bench by the hearth is where riders and infantry settle who owes whom after a timed drill.'},
+      {name:'The Copper Ribbon',kind:'Licensed pleasure house',desc:'A lively timber house at the far end of Longride’s market lane. Off-duty soldiers, grooms and rail crews come for fiddlers, dancing and paid adult companionship arranged through the hosts.',more:'Copper ribbons hang from the rafters above the dance floor. On pay nights a caller teaches a country reel before the fiddler quickens the pace. The hosts run the house together and take private bookings at a side desk.'},
+      {name:'The Amber Comb',kind:'Licensed pleasure house',desc:'A quiet house in a side lane behind the Longride market, with amber lamps, tea and screened booths for conversation. The hosts take appointments for private adult companionship.',more:'The early tables fill with riders waiting to go back on stable watch and rail crews between trains. Regulars leave the carved wooden comb on the mantel where it belongs, though nobody agrees which host brought it to Longride.'},
       {name:'The Oakfall Pool',kind:'Natural wonder · swimming hole',desc:'A spring-fed pool tucked below the grassland on the Marblecombe side of Longride. Two small falls spill over pale limestone beneath an old oak. Off-duty soldiers and grooms come to swim, picnic and play rope quoits on the gravel bank.',more:'A footpath leaves the quarry road at a split boulder and drops through a natural stone arch. Camp regulars leave a smooth wooden peg on the bank for the next game. On warm afternoons, the oak throws enough shade for both sides to sit down between rounds.'},
-      {name:'The Longride Supply Farms',kind:'Supply farms',desc:'Oat and barley fields, pea strips, kitchen gardens and hay meadows share the flat ground beyond Longride’s barracks. Farm families keep hens by the barns for eggs and raise chickens for the Second Field Army’s kitchens.',more:'The quartermasters keep the gallop course clear of ploughs and fences. The West Depot hay farms help feed the horses, and Rookthorn sends grain. Beef from Highgrass Ranges and pork from Acornholt reach Longride on the Frontier Line. The kitchens use fresh cuts at camp and draw salt beef, bacon and dried peas for companies on the move.'},
+      {name:'The Longride Supply Farms',kind:'Supply farms',desc:'Oat and barley fields, pea strips, kitchen gardens and hay meadows share the flat ground beyond Longride’s barracks. The Longride Poultry Yard beside the barns supplies the Second Field Army’s kitchens with chicken and eggs.',more:'The quartermasters keep the gallop course clear of ploughs and fences. The West Depot hay farms help feed the horses, and Rookthorn sends grain. Beef from the Highgrass Cattle Pastures and pork from Acornholt reach Longride on the Frontier Line. The kitchens use fresh cuts at camp and draw salt beef, bacon and dried peas for companies on the move.'},
+      {name:'The Longride Poultry Yard',kind:'Poultry farm',desc:'Low henhouses and wattle-fenced runs beside the Longride Supply Farms. Farm families keep laying hens for the camp kitchens and raise separate flocks of table chickens.',more:'The cooks collect baskets of eggs in the morning. After the grain has been cut, the birds are let into the stubble to forage. Broken grain from the threshing barns makes up part of their feed.'},
       {name:'The Hoofwater Rune Waterworks',kind:'Civic works · rune waterworks',desc:'A long timber pump house and broad stone settling basins take lake water from the quiet end of Hoofwater. Rune-powered filter bays fill covered reservoirs for the Second Field Army’s kitchens, infirmary and drinking-water points.',more:'The intake is set away from the trampled horse-washing shore. A separate lake-fed branch serves the stable troughs so the horse lines can water after drill without drawing down the camp’s drinking reserve.',keeper:'Second Field Army quartermasters'},
       {name:'The Longride Smithy',kind:'Blacksmith & farrier',desc:'An open-sided forge between the Remount Yard and the horse lines. Farriers shoe the cavalry mounts while blacksmiths repair stirrups, buckles, armour and wagon fittings.',more:'The smiths keep spare shoes sorted by size for remount days. Harness and leather repairs go back to the tack sheds.',keeper:'Second Field Army farriers'},
       {name:'The Longride Healers\' House',kind:'Healer house · clinic',desc:'A timber walk-in clinic near the camp market. Apothecary Corps medics see soldiers, grooms and their families for everyday illness, minor wounds and follow-up dressings.',more:'An herb bed and a sheltered waiting bench face the lane. Patients who need surgery, overnight care or observation are sent to the Longride Field Hospital.',keeper:'Apothecary Corps'},
       {name:'The Longride Field Hospital',kind:'Military hospital',desc:'A long timber ward and surgery off the camp road, away from the dust of the horse lines. Army surgeons and healers take serious injuries from cavalry drill, rail work and returning deployments.',more:'Covered bays take patients straight from carts. The Hoofwater Rune Waterworks feeds the ward and washroom, and a separate room holds patients with fever while the healers assess them.',keeper:'Second Field Army medical staff'},
-      {name:'The Longride Ration Stores',kind:'Military ration stores',desc:'Raised timber storehouses beside the Frontier Line goods siding. Quartermasters receive flour, salt beef, cured pork and dried peas here and load marching rations into covered wagons.',more:'The kitchens draw fresh food separately. Bulk hay goes to its own sheds by the horse lines so the marching stores stay dry and easy to count.',keeper:'Second Field Army quartermasters'},
+      {name:'The Longride Ration Stores',kind:'Military ration stores',desc:'Raised timber storehouses beside the Frontier Line goods siding. Quartermasters receive flour, salt beef, cured pork and dried peas here and load marching rations into covered wagons.',more:'Barrels of salt beef from the Highgrass Cattle Pastures come through Starhold Central. The kitchens draw fresh cuts and eggs separately. Bulk hay goes to its own sheds by the horse lines so the marching stores stay dry and easy to count.',keeper:'Second Field Army quartermasters'},
     ],
     waterSupply:'Hoofwater via the Hoofwater Rune Waterworks',
     tags:['Western Frontier','Second Field Army','Field Army HQ','Cavalry','Speed Doctrine'],
@@ -64233,7 +64330,7 @@ const LOCATIONS = [
     governor:'Marcus Ironmane · Herd-Mistress Tallis Greymeadow',
     desc:'Upland summer pastures where the Ironmane warhorse herds, cattle and dairy flocks graze before winter. Young cavalry horses learn hills here before they learn battle.',
     lore:'The herds come down in a single day every autumn — a river of horses across the hills that people travel to watch.',
-    places:[{name:'The Table Stone',kind:'Stone circle · ancient',desc:'A ring of standing stones in a grove on the uplands, round a great flat stone resting on smaller ones like a table, with a path of flagstones leading in.',more:'The herders on the Autumn Drive stop here and leave a cup of milk on the table for luck. Nobody knows who set the stones up. Athenaeum scholars think it may be one of the old ring of stones that ran round the west before the Sundering. The grass inside the ring is always cut short, though nobody admits to cutting it.'},{name:'The Old Beasts\' Meadow',kind:'Retirement meadow',desc:'A sheltered green valley where retired war-mounts live out their days: old Ironmane chargers, a lame war rhino, a grey dire wolf with a white muzzle. Veterans come and sit with the animals that carried them.',more:'Every war-beast that served ten years, or was wounded in service, has a place here for life, by order of the Ironmane family and paid for by the Crown. Veterans walk up on Sundays with apples. Children are allowed to feed them if they ask the old horses first. There is a bench by the gate with a brass plate on it, and the old soldiers fight over who gets to sit there.'},{name:'Highgrass Ranges',kind:'Pasture estate',desc:'Summer pastures for warhorses, cattle and dairy herds.',keeper:'Tallis Greymeadow'},{name:'The Autumn Drive',kind:'Event',desc:'The day the herds come down off the uplands — a river of horses across the hills.'},{name:'The Windrunner Stud',kind:'Breeding stud',desc:'Speed-bred Windrunners for Irae Duskwind\'s Windlance Cavalry — the fastest horses in the kingdom.'},{name:'The Endurance Line',kind:'Breeding stud',desc:'The lean Ironmane Endurance Warhorse — bred to march for days, not charge once.'}],
+    places:[{name:'The Table Stone',kind:'Stone circle · ancient',desc:'A ring of standing stones in a grove on the uplands, round a great flat stone resting on smaller ones like a table, with a path of flagstones leading in.',more:'The herders on the Autumn Drive stop here and leave a cup of milk on the table for luck. Nobody knows who set the stones up. Athenaeum scholars think it may be one of the old ring of stones that ran round the west before the Sundering. The grass inside the ring is always cut short, though nobody admits to cutting it.'},{name:'The Old Beasts\' Meadow',kind:'Retirement meadow',desc:'A sheltered green valley where retired war-mounts live out their days: old Ironmane chargers, a lame war rhino, a grey dire wolf with a white muzzle. Veterans come and sit with the animals that carried them.',more:'Every war-beast that served ten years, or was wounded in service, has a place here for life, by order of the Ironmane family and paid for by the Crown. Veterans walk up on Sundays with apples. Children are allowed to feed them if they ask the old horses first. There is a bench by the gate with a brass plate on it, and the old soldiers fight over who gets to sit there.'},{name:'Highgrass Ranges',kind:'Pasture estate',desc:'Summer pastures for warhorses, cattle and dairy herds.',keeper:'Tallis Greymeadow'},{name:'The Highgrass Cattle Pastures',kind:'Cattle pasture',desc:'Separate summer paddocks in the Highgrass Ranges where beef herds graze the central uplands. Stone folds, watering troughs and drove paths run down toward Starhold.',more:'Drovers bring cattle down to the Drover\'s Yards at Starhold. Beef for Longride goes west through Starhold Central on the Frontier Line, including salt beef packed for the Second Field Army\'s marching stores.',keeper:'Tallis Greymeadow'},{name:'The Autumn Drive',kind:'Event',desc:'The day the herds come down off the uplands — a river of horses across the hills.'},{name:'The Windrunner Stud',kind:'Breeding stud',desc:'Speed-bred Windrunners for Irae Duskwind\'s Windlance Cavalry — the fastest horses in the kingdom.'},{name:'The Endurance Line',kind:'Breeding stud',desc:'The lean Ironmane Endurance Warhorse — bred to march for days, not charge once.'}],
     tags:['Agriculture','Marcus Ironmane','Horses','Cattle'],
   transport:{riftGates:0,trainStation:'Nearest: Starhold Central'},
   },
@@ -64375,7 +64472,7 @@ const LOCATIONS = [
     governor:'Ministry of Trade · Open Visa Office (Visa-Mistress Hesper Quillon)',
     desc:'A great glass dome over a ring of rift-gate arches linked to foreign capitals — the kingdom\'s front door. Students bound for Learnstead and the Veilborn Arcanum, traders, envoys and families arriving under the Open Visa all come through here.',
     lore:'The Open Visa — three years\' free residency, work rights and access to every Starhaven city, with no obligation and no penalty for leaving — is the sixth founding policy. The Dome Gate is where it is stamped. Learnstead and the Arcanum both keep admissions desks under the dome, and a train leaves for each every hour.',
-    places:[{name:'The Open Visa Hall',kind:'Immigration hall',desc:'Where newcomers receive their three-year Open Visa.',keeper:'Hesper Quillon'},{name:'The Students\' Concourse',kind:'Admissions hall',desc:'Learnstead and Veilborn Arcanum admissions desks for foreign students.'},{name:'The Foreign Arches',kind:'Rift gates',desc:'Rift-gate arches linked to allied capitals — the Thalassian League, Karath, the Frostspire Dominion and others.'},{name:'Dome Gate Station',kind:'Railway station',desc:'Trains every hour to Learnstead, Vaelmark and Starhold.'},
+    places:[{name:'The Open Visa Hall',kind:'Immigration hall',desc:'Where newcomers receive their three-year Open Visa.',keeper:'Hesper Quillon'},{name:'The Students\' Concourse',kind:'Admissions hall',desc:'Learnstead and Veilborn Arcanum admissions desks for foreign students.'},{name:'The Foreign Arches',kind:'Rift gates',desc:'Rift-gate arches linked to allied capitals — the Thalassian League, Karath, the Frostspire Dominion and others. They open abroad only, so they are not counted among the kingdom\'s thirty-one.'},{name:'Dome Gate Station',kind:'Railway station',desc:'Trains every hour to Learnstead, Vaelmark and Starhold.'},
       {name:'The Left-Luggage Hall',kind:'Lost property office',desc:'Shelves of trunks, parcels and other belongings that came through the arches ahead of their owners.',more:'A teacher sent an entire classroom ahead. Her family never arrived. The staff set one of the desks by the door and keep the class register open on it. Former pupils leave addresses in the margins. On her last shift, departure clerk Paloma Vestrin found her own trunk here, with the coat she had packed three years before still inside.'}],
     tags:['Open Visa','International','Rift Gates','Learnstead','Veilborn Arcanum'],
     transport:{riftGates:6,trainStation:'Dome Gate International Station'},
@@ -64848,7 +64945,7 @@ const LOCATIONS = [
     lore:'Sugarbrook makes half the kingdom\'s sugar; Golden Coast cane sugar fills the rest. The Southern Line to Saddlestone Keep is being laid south from here. In the autumn of 1060 the ground froze with the track sixty-one miles out, and the railhead waits for the thaw.',
     places:[{name:'The Sugar Kettle',kind:'Sweet shop',desc:'Boiled sweets, toffee and spun sugar, made in copper kettles in the window.'},{name:'The Beet Harvest Fair',kind:'Festival',desc:'Autumn fair with the kingdom\'s biggest sweet stall.'},{name:'The Sugar Mill',kind:'Sugar mill',desc:'The best known of Sugarbrook\'s sugar mills. Where beet is boiled down to sugar.'},{name:'The Beet Fields',kind:'Fields',desc:'Rows of sugar beet.'},{name:'Sweetwater Sugar Mill',kind:'Sugar mill',desc:'The best known of Sugarbrook\'s sugar mills. The village\'s biggest sugar mill, fed by the beet farms around it — thirty workers.',keeper:'Clementine Sweetwater'}],
     tags:['Sugar'],
-  transport:{riftGates:0,trainStation:'Nearest: Rookthorn Halt'},
+  transport:{riftGates:0,trainStation:'Sugarbrook Halt · start of the Southern Line (61 miles laid south toward Saddlestone when the frost stopped it, autumn 1060)'},
   },
   {
     id:'restwater', name:'Restwater',
@@ -66895,7 +66992,7 @@ const PLACE_CATS = [
 ];
 function placeCat(p) {
   const s = ((p.kind || '') + ' ' + p.name).toLowerCase();
-  if (/natural wonder/.test(s)) return 'nature';
+  if (/natural wonder|\bpoultry farm\b/.test(s)) return 'nature';
   if (/sweet shop|confection/.test(s)) return 'shop';
   if (/city watch|watch house|watch & fire|fire house|fire brigade|civic works/.test(s)) return 'gov';
   const hit = PLACE_CATS.find(([, , re]) => re.test(s));
@@ -66929,7 +67026,11 @@ function locCard(loc) {
   const stories = chronLinksHtml('Stories set here', chronsAbout(loc.name));
   const isCapital = loc.type === 'capital';
   const _riftVal = loc.transport
-    ? (loc.transport.riftGates === 0
+    ? (loc.transport.gateAt
+        ? `<span style="font-family:'JetBrains Mono',monospace;font-size:10px;padding:1px 8px;border-radius:10px;background:rgba(200,150,26,0.12);border:1px solid rgba(200,150,26,0.3);color:#C8961A;font-weight:600">Shared · ${loc.transport.gateAt}</span>`
+      : loc.transport.riftGatesDead
+        ? `<span style="font-family:'JetBrains Mono',monospace;font-size:10px;padding:1px 8px;border-radius:10px;background:rgba(50,50,50,0.3);border:1px solid rgba(80,80,80,0.4);color:#909090;font-weight:600">${loc.transport.riftGates} · dead</span>`
+      : loc.transport.riftGates === 0
         ? `<span style="font-family:'JetBrains Mono',monospace;font-size:10px;padding:1px 8px;border-radius:10px;background:rgba(50,50,50,0.3);border:1px solid rgba(80,80,80,0.4);color:#505050;font-weight:600">None</span>`
         : `<span style="font-family:'JetBrains Mono',monospace;font-size:10px;padding:1px 8px;border-radius:10px;background:rgba(200,150,26,0.12);border:1px solid rgba(200,150,26,0.3);color:#C8961A;font-weight:600">${loc.transport.riftGates}</span>`)
     : null;
@@ -69424,8 +69525,8 @@ function wTravel(from) {
   const loc = n => LOCATIONS.find(l => l.name === n) || {};
   // every location has coordinates; the table lists only places you can travel to
   const names = Object.keys(C).filter(n => !['river', 'route'].includes(loc(n).type) && !/^(Kingdom-Wide|Travelling|Classified)/.test(loc(n).region || ''));
-  const gate = n => ((loc(n).transport || {}).riftGates || 0) > 0;
-  const rail = n => !!((loc(n).transport || {}).trainStation) && !/^None|^Classified/.test((loc(n).transport || {}).trainStation);
+  const gate = n => { const t = loc(n).transport || {}; return !!t.gateAt || (t.riftGates || 0) - (t.riftGatesDead || 0) > 0; };
+  const rail = n => !!((loc(n).transport || {}).trainStation) && !/^None|^Classified|^Nearest|^Undisclosed/.test((loc(n).transport || {}).trainStation);
   const river = (a, b) => WORLD.RIVERS.find(([x, y]) => (x === a && y === b) || (x === b && y === a));
   const fmtH = h => h < 1 ? Math.round(h * 60) + ' min' : h < 24 ? (Math.round(h * 2) / 2) + ' h' : (Math.round(h / 12) / 2) + ' days';
   let html = `<p class="place-desc" style="margin-top:14px">How long it takes to get around, and what it costs. Distances are estimates in miles.</p>

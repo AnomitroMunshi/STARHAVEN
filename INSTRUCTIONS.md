@@ -141,7 +141,7 @@ Character portraits are AI-generated. Reference descriptions live in `more_charc
 - Dawncliff Sea Fortress — 300ft coastal cliff, 8 battery emplacements. Ela Seawall commands.
 - Lumenfield HQ — Void research region. Zareth Kull's domain.
 
-**Infrastructure:** Rift Gate network (4 in Starhold, 3 in Vaelmark, 2 each in Goldgate and others). Railway system built by Cyrus Vexley.
+**Infrastructure:** Rift Gate network: 31 gates, 30 working (6 in Starhold at the Renzport hub, 3 in Vaelmark, 2 each in Goldgate, Sancthaven, Forgehaven, Saltmere, Greenveil, Lumenfield and Ashfield, 1 each in Frosthold, Veilhold, Dawncliff, the Coldmarch, Bargemouth, Skyperch and Rootholm, and the dead one at the Ironpass Forward Post; districts share their city's gates; the Dome Gate's foreign arches are extra). Railway system built by Cyrus Vexley.
 
 **Allied Nations:**
 - **Thalassian League** — naval ally. Admiral-King Crest Vane (59yo). Seren Vane (Admiral-Consort). Embassy in Saltmere.
