@@ -173,6 +173,14 @@
 | Stormriders | War Griffin Shock Cavalry · Storm Elf Aerial Corps | Flying | Aurelia Vex |  |
 | Skyhammer | Aerial Bombardment Platform ⚙️ | Flying | Aurelia Vex Authorization |  |
 | The Ironwhirl Squadron | Experimental Aerial Bombardment · Mark I Ironwhirl Frame | Flying | Brokk Graniteborn |  |
+| SKYREACH | Ocean-Crossing Military Aircraft | Flying | Cyrus Vexley (pilot) · Arnav Thakkar since 1061 |  |
+| SKYREACH Flight Corps | Arcane Air Corps · Pilots and Core-Tenders (future, debut pending) | Flying | Arnav Thakkar |  |
+| SKYREACH-class Carrier | Ocean-Crossing Troop Carrier · Flying Gun Deck (future, debut pending) | Flying | Arnav Thakkar |  |
+| Dartwing | Scout and Skirmisher Craft (future, debut pending) | Flying | Arnav Thakkar |  |
+| Lancewing | Heavy Strike Craft · Giant-Breaker (future, debut pending) | Flying | Arnav Thakkar |  |
+| Mark II Ironwhirl Frame | Steam Gyrocopter · Second Generation (future, debut pending) | Flying | Brokk Graniteborn | Chief Engineer Torka Ironwhirl |
+| Thunderwhirl | Joint Gunship · Mark III · Stonemark and Starhaven (future, debut pending) | Flying | Arnav Thakkar · Brokk Graniteborn | Chief Engineer Torka Ironwhirl |
+| Thunderwhirl Heavy | Joint Lifter · Troops and Wounded (future, debut pending) | Flying | Arnav Thakkar · Brokk Graniteborn | Chief Engineer Torka Ironwhirl |
 | Arcane Artillery Corps | Battle Mage · Magical Artillery | Magic | Velkan Drake |  |
 | Ashen Battle Wardens | Battle-Warden · Advance-Line Healing | Magic | Lena Crest |  |
 | Combat Healers | Combat Healer · Void Purifier · Curse-Breaker | Magic | Seraphine Mire |  |
@@ -264,15 +272,28 @@
 | Titanbreaker Crews | Anti-Titan Crew · Winter Council Order Seven ⚙️ | Artillery | Cain Drakhar (design) · fort commanders |  |
 | The Fort Titan Battery | Fixed Anti-Titan Gun · Wall-Mounted · Winter Council Order Seven ⚙️ | Artillery | Cain Drakhar (design) · fort garrison |  |
 | Dawnfleet | Warship Fleet | Naval | Starhaven Naval Registry |  |
-| Tidebreaker Corps | Marines · Shore Defense | Naval | Caela Moreau |  |
+| Tidebreaker Corps | Marines · Shore Defense · Boarding | Naval | Odessa Kalina | Inés Ferreyra (Saltmere) · Harriet Godwin (Skerrow) · Rustam Davlatov (Swim-Master) |
 | Arcanum Tidewatch | Sea Mages | Naval | Arcanum Secondment |  |
 | Thalassian First Fleet | Warship Fleet | Naval | Thalassian League |  |
 | Marine Boarding Corps | Marines | Naval | Thalassian League |  |
+| Saltcrown First-Rates | First-Rate Galleon · Fleet Flagships (4: Dawnstar, Lodestar, Steadfast, Firstlight) | Naval | Valtor Crane | Caspian Wavecrest (Lodestar) |
+| The Dawnstar | First-Rate Galleon · Fleet Flagship | Naval | Valtor Crane | captain not named |
+| The Lodestar | First-Rate Galleon · Dawncliff Flagship | Naval | Caspian Wavecrest | captain not named |
+| The Steadfast | First-Rate Galleon · Saltmere Squadron Flagship | Naval | Dawnfleet | captain not named |
+| The Firstlight | First-Rate Galleon · Saltmere Squadron Flagship | Naval | Dawnfleet | captain not named |
+| Saltcrown Galleons | Ship of the Line · Battle-Line Galleon (48) | Naval | Valtor Crane |  |
 | Swiftwake Scouts | Light Recon Vessel | Naval | Dawnfleet Auxiliary |  |
 | Dawncliff Ramships | Heavy Warship · Prow-Breaker | Naval | Tidebreaker Corps Embarked |  |
 | Cinderwake Fireships | Expendable Vessel · Fleet-Breaker | Naval | Dawnfleet Auxiliary |  |
 | Stormcaller Bombards | Heavy Warship · Stand-Off Artillery | Naval | Arcanum Tidewatch Paired |  |
 | Tideborn Transports | Landing Craft · Troop Carrier | Naval | Dawnfleet Auxiliary |  |
+| The Saltmere Rose | Tideborn Transport · Troop Carrier | Naval | Dawnfleet Auxiliary | captain not named |
+| Lanthorn Squadron | Escort Frigates · Western Squadron (8) | Naval | Taavi Saar |  |
+| The Kittiwake | Lanthorn Frigate · Escort Frigate | Naval | Taavi Saar | captain not named |
+| The Brightmere | Lanthorn Frigate · Escort Frigate | Naval | Taavi Saar | captain not named |
+| Lanternkeel | Troop and Scout Submarine · joint with the Thalassian League (future, debut pending) | Naval | Dawnfleet Submarine Arm |  |
+| Hammerwake | Attack Submarine · Beast-Hunter · joint with the Thalassian League (future, debut pending) | Naval | Dawnfleet Submarine Arm |  |
+| Skipfin | Fast Attack Boat · Interceptor (future, debut pending) | Naval | Dawnfleet Auxiliary | Tidebreaker boarders |
 | Skeleton Infantry | Skeleton Warriors | Undead | Sorvane Nullis |  |
 | Revenant Knights | Death Knights | Undead | Sorvane Nullis |  |
 | Sable Bone Chariots | Skeleton Chariot Formation · Impact Wave | Undead | Sorvane Nullis |  |

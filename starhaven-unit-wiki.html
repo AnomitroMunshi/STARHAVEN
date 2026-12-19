@@ -4510,7 +4510,7 @@
                 "armorClass": "armor-badge a-m",
                 "location": "Dawncliff Sea Fortress",
                 "army": "Dawncliff Garrison",
-                "total": "unknown",
+                "total": "2,400",
                 "image": "unitImages/dawncliff-shore-watch.webp",
                 "imageAlt": "",
                 "notes": "The ground garrison of Dawncliff — infantry assigned to the cliff approaches, sea-level entry points, and the fortress's landward walls. The coastal geography makes Dawncliff hard to assault by land; the Shore Watch is the force that makes it hard to assault by sea approach. They patrol the cliff-face walkways and know which sections of the cliff are scalable at which tide levels — knowledge that took decades to accumulate and which no attacking force is going to have. Light enough to move on cliff paths, heavy enough to hold a chokepoint if one is forced.",
@@ -4545,7 +4545,7 @@
                 "armorClass": "armor-badge a-l",
                 "location": "Dawncliff Sea Fortress",
                 "army": "Dawncliff Garrison — Gun-Captain Ruben Dijkstra",
-                "total": "unknown",
+                "total": "64 sea cannon · ~900 crew",
                 "image": "unitImages/dawncliff-sea-cannon-crew.webp",
                 "imageAlt": "",
                 "notes": "The crews operating Dawncliff's sea-facing artillery emplacements — the fortress's primary naval interdiction capability. Fixed cannon positions on the upper cliffs covering the full approach arc into the harbour. Firing solutions are pre-calculated for standard approach lanes and tidal conditions; range adjustments for sea state are part of the crew's daily drill. A ship that enters Dawncliff's cannon range without clearance is in the kill zone before the crew needs to make a single decision. The Dawnfleet clears approach; the Sea Cannon Crew makes sure nothing that the fleet misses makes it to the harbour wall.",
@@ -4575,7 +4575,7 @@
                 "armorClass": "armor-badge a-m",
                 "location": "Dawncliff Sea Fortress",
                 "army": "Dawncliff Garrison — Chain-Captain Kerensa Mallory",
-                "total": "unknown",
+                "total": "120 (ten twelve-man chain crews in shifts)",
                 "image": "unitImages/dawncliff-harbour-chain.webp",
                 "imageAlt": "",
                 "notes": "The garrison unit controlling Dawncliff's harbour chain — the heavy iron boom stretched across the harbour mouth that determines what enters and what does not. In peacetime the chain stays lowered and the Harbour Chain Guard manages maritime traffic: inspections, clearance verification, movement logging. In wartime the chain goes up and stays up until the garrison commander personally orders it lowered. The chain mechanism requires a twelve-man crew to raise or lower under load; the Guard maintains a trained crew on standby at all hours. A ship that tries to force the chain does not do so a second time.",
@@ -12672,15 +12672,29 @@
                 "armorClass": "armor-badge a-na",
                 "location": "Tidegate Arsenal — Forgehaven",
                 "army": "Starhaven — Ministry of Technology",
-                "total": "1 operational aircraft · 60 aboard on the Elderwood voyage",
+                "total": "1 operational aircraft · carries up to ~60 (60 aboard on the Elderwood voyage)",
                 "image": "starhaven_scenes_image/skyreach-northern-fog.webp",
                 "imageAlt": "SKYREACH flying alongside Zephyros above the northern sea fog",
+                "artwork": {
+                  "image": "unitImages/skyreach-cyrus-landed.webp",
+                  "title": "View the Cyrus"
+                },
                 "notes": "SKYREACH carries troops and guns across open water and brings them to places beyond the reach of roads. Cyrus Vexley and Cain Drakhar build seven test airframes in the classified wing of the Tidegate Arsenal. The largest is the first to enter service. It makes its public debut at Dawncliff in spring 1061 and flies north with Ironmere's fleet on the Elderwood expedition. Cyrus pilots; Cain and eight Arsenal crew fly with two Iron Talon batteries, fifty gunners in all. In the Narrow Water, Zephyros throws the Breakwater Ray above the mastheads, where the batteries can engage it. Eight tracking bolts hit the Ray before Cyrus finishes it with the two bow cannons.",
                 "armor": [
                   {
                     "slot": "Airframe",
                     "name": "Brass and Iron Hull",
                     "desc": "— A long, narrow enclosed hull with a forward glass window and four iron landing legs. Two broad, rigid wings each carry a row of horizontal lift fans underneath."
+                  },
+                  {
+                    "slot": "Capacity",
+                    "name": "About Sixty Aboard",
+                    "desc": "— Carries up to about sixty people with their kit: the pilot, Cain Drakhar, eight Arsenal crew, and two Iron Talon batteries of fifty gunners with their ammunition. It is the largest of the seven airframes; the six prototypes left in the shed carry fewer."
+                  },
+                  {
+                    "slot": "Next Ship",
+                    "name": "The Cyrus",
+                    "desc": "— The next SKYREACH, rebuilt by Arnav Thakkar and the Arsenal crews from one of the smaller prototypes and named for Cyrus Vexley: armoured tail and rudder, two pilot seats, a belly ramp, guns that reach the sea, the first muffled cores. Carries up to about fifty. Story debut: pending (the Silver Isle War)."
                   },
                   {
                     "slot": "Primary",
@@ -12691,6 +12705,151 @@
                     "slot": "Secondary",
                     "name": "Twin Bronze Bow Cannons",
                     "desc": "— Two short cannons deploy from small hatches beneath the forward window. Cyrus fires both for the first time in combat against the Breakwater Ray."
+                  }
+                ]
+              },
+              {
+                "id": "skyreach-flight-corps",
+                "data-br": "Flying",
+                "data-src": "new",
+                "name": "SKYREACH Flight Corps",
+                "branch": "Flying",
+                "className": "Arcane Air Corps · Pilots and Core-Tenders",
+                "subtitle": "· ~700 Aircrew and Core-Tenders · Commander Arnav Thakkar · Future — story debut pending",
+                "srcPill": "🆕 New",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Tidegate Arsenal — Forgehaven (SKYREACH Wing)",
+                "army": "Starhaven — SKYREACH Flight Corps · Commander Arnav Thakkar",
+                "total": "~700 (about 300 aircrew, about 400 core-tenders and ground crew)",
+                "image": "unitImages/skyreach-flight-corps.webp",
+                "imageAlt": "SKYREACH Flight Corps",
+                "notes": "The corps that flies Starhaven's machines: the SKYREACH carriers, the Dartwings, the Lancewings and Starhaven's share of the Thunderwhirls. It grew out of Cyrus Vexley's project after his fall, and it is commanded by his student Arnav Thakkar, an engineer who flies, the way Torka Ironwhirl leads the Ironwhirl Squadron. Pilots are mage-trained and come from every people in the kingdom. The soldiers call them \"hummers\", after the note the crystal cores sing, and the ground crews who fill and tune the cores are the core-tenders. The corps keeps a friendly, loud and never-ending feud with the drake riders of the Ninth Sky Corps: tin dragonflies against sheep-eaters, and a race tally on a mess-hall wall that nobody is allowed to wipe. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Pilot",
+                    "name": "Hummer Flight Kit",
+                    "desc": "— Leather flight coat, cap and goggles, padded gloves, a rune-stitched harness that clips to the seat. Built to fly, not to fight on foot."
+                  },
+                  {
+                    "slot": "Ground",
+                    "name": "Core-Tender Kit",
+                    "desc": "— Insulated gauntlets, a tuning fork and a set of crystal gauges. Core-tenders fill, tune and quiet the crystal cores between flights."
+                  },
+                  {
+                    "slot": "Doctrine",
+                    "name": "Machines, Not Mounts",
+                    "desc": "— Every craft is a crew's work, never one hero's. Two pilots who can fly each large ship, a lesson paid for over the Elderwood."
+                  }
+                ]
+              },
+              {
+                "id": "skyreach-carrier",
+                "data-br": "Flying",
+                "data-src": "new",
+                "name": "SKYREACH-class Carrier",
+                "branch": "Flying",
+                "className": "Ocean-Crossing Troop Carrier · Flying Gun Deck",
+                "subtitle": "· 3–4 Carriers · Lead Ship the Cyrus line · Future — story debut pending",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Tidegate Arsenal — Forgehaven (SKYREACH Wing)",
+                "army": "Starhaven — SKYREACH Flight Corps · Commander Arnav Thakkar",
+                "total": "3–4 carriers · each carries ~300 soldiers + 6 Dartwings, ~40 crew",
+                "image": "unitImages/skyreach-carrier.webp",
+                "imageAlt": "SKYREACH-class Carrier",
+                "notes": "The machine Cyrus Vexley meant from the first: the answer to his 1052 argument with Cain Drakhar about moving soldiers over water. A colossal armoured hull of brass and iron, held up by rows of crystal-core lift fans, with decks of galleries, gun turrets and a long belly bay where Dartwings hang in racks. It crosses oceans with a company aboard and drops them by ramp and rope where no ship can land. Its cores still hum the old note, quieter than the first SKYREACH's, but the Void can hear a carrier coming from further than anyone likes. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Airframe",
+                    "name": "Ribbed Brass and Iron Hull",
+                    "desc": "— Many decks, galleries and walkways; huge lift fans in wide wings, glowing blue-white from the cores. No gas envelope: the fans hold it up."
+                  },
+                  {
+                    "slot": "Capacity",
+                    "name": "About Three Hundred Aboard",
+                    "desc": "— About 300 soldiers with their kit, six Dartwings in the belly racks, and about forty crew."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Iron Talon Turrets",
+                    "desc": "— Rune-etched ballista-cannons in turrets along the hull, with guns under the hull that can bear down to sea level."
+                  },
+                  {
+                    "slot": "Weakness",
+                    "name": "The Hum",
+                    "desc": "— The cores sing the Vrak note. Muffled since the Cyrus, but a carrier can still be heard by the Void and by anything that knows the note."
+                  }
+                ]
+              },
+              {
+                "id": "skyreach-dartwing",
+                "data-br": "Flying",
+                "data-src": "new",
+                "name": "Dartwing",
+                "branch": "Flying",
+                "className": "Scout and Skirmisher Craft",
+                "subtitle": "· ~40 Craft · SKYREACH Flight Corps · Future — story debut pending",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Tidegate Arsenal — Forgehaven (SKYREACH Wing)",
+                "army": "Starhaven — SKYREACH Flight Corps · Commander Arnav Thakkar",
+                "total": "~40 craft · carries 1–2 (pilot, or pilot + mage-gunner)",
+                "image": "unitImages/skyreach-dartwing.webp",
+                "imageAlt": "Dartwing",
+                "notes": "The smallest SKYREACH craft, shaped like a dragonfly: a slim brass body and four long wings of crystal panes in a brass lattice that glow while the core runs. One-seat Dartwings scout; two-seat ones carry a mage-gunner with a swivel rune-lance. Its quiet core is Arnav Thakkar's answer to the hum: the smallest and quietest in the fleet, so the enemy hears it late. Fast and fragile, and every pilot knows it. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Frame",
+                    "name": "Crystal-Wing Lattice",
+                    "desc": "— Four wings of thin crystal panes in brass. Light, quick and easily broken."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Swivel Rune-Lance",
+                    "desc": "— A short rune-carved lance-crossbow worked by the mage-gunner in two-seat Dartwings."
+                  },
+                  {
+                    "slot": "Core",
+                    "name": "The Quiet Core",
+                    "desc": "— The smallest crystal core in the fleet, muffled to barely a whisper."
+                  }
+                ]
+              },
+              {
+                "id": "skyreach-lancewing",
+                "data-br": "Flying",
+                "data-src": "new",
+                "name": "Lancewing",
+                "branch": "Flying",
+                "className": "Heavy Strike Craft · Giant-Breaker",
+                "subtitle": "· ~12 Craft · SKYREACH Flight Corps · Future — story debut pending",
+                "srcPill": "🆕 New",
+                "armorBadge": "Heavy",
+                "armorClass": "armor-badge a-h",
+                "location": "Tidegate Arsenal — Forgehaven (SKYREACH Wing)",
+                "army": "Starhaven — SKYREACH Flight Corps · Commander Arnav Thakkar",
+                "total": "~12 craft · carries 2 (pilot + lance-loader)",
+                "image": "unitImages/skyreach-lancewing.webp",
+                "imageAlt": "Lancewing",
+                "notes": "The heavy striker, built to hit what is too big for anything else: Walking Bastions, sky beasts, siege engines. Angular blackened-iron armour with brass edges, short swept wings with recessed lift fans, and four long rune-lance tubes under the wings that throw Iron Talon bolts driven by the crystal core. It makes one hard pass and comes round for another; it does not hover and it does not dogfight. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Airframe",
+                    "name": "Blackened Iron Strike Hull",
+                    "desc": "— Thick plate over the cockpit and core. Two seats, pilot in front, lance-loader behind."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Four Rune-Lance Tubes",
+                    "desc": "— Long brass-and-iron tubes with rune bands, firing core-driven Iron Talon bolts. Giant crossbows, not guns."
+                  },
+                  {
+                    "slot": "Role",
+                    "name": "One Hard Pass",
+                    "desc": "— Built for a straight run at a big target, then away. Vulnerable if caught turning."
                   }
                 ]
               }
@@ -12715,7 +12874,7 @@
                 "total": "20 gyrocopters (Mark I Ironwhirl Frame, hand-built, no two identical)",
                 "image": "unitImages/ironwhirl-squadron.webp",
                 "imageAlt": "",
-                "notes": "Stonemark's first aerial engineering unit — twenty Mark I Ironwhirl Frame gyrocopters, each hand-built by the Mountain Engineers over three years, no two perfectly identical because the design is still being refined between each construction. Every craft is crewed by one pilot-engineer, not a soldier taught to fly but the engineer who built the machine and refused to let anyone else operate it. Primary armament is a steam-pressure bomb-drop mechanism carrying four iron-cased incendiary bombs per craft; a forward-facing steam repeater crossbow handles strafing once the bombs are gone. The Mark I operates at only 80–120 feet — low enough to be lethal to siege equipment, formation concentrations, and artillery positions below, and low enough to be vulnerable to anything that can reach that height. It is loud, slow-turning, and grounded by strong mountain crosswinds, and as an early prototype it has no replacements — the Mountain Engineers hold the blueprints for a Mark II, but the squadron has to survive first. Chief Engineer Torka Ironwhirl designed the frame, built the first prototype, named the unit after herself the way dwarven engineers unselfconsciously do, and flies the lead craft — she always has, and no one has raised the idea of her not flying it twice. Brokk Graniteborn kept the squadron grounded for the first nine days of the siege rather than risk twenty irreplaceable machines on suppression runs against an enemy whose response to aerial craft was still unknown; he was saving them for a moment that justified the cost. The first Mark I frame flew over Stonemark Hold in midsummer 1054, during the Tied Moot, and came down sideways in a snowfield. Torka Ironwhirl calls it his teacher.",
+                "notes": "Stonemark's first aerial engineering unit — twenty Mark I Ironwhirl Frame gyrocopters, each hand-built by the Mountain Engineers over three years, no two perfectly identical because the design is still being refined between each construction. Every craft is crewed by one pilot-engineer, not a soldier taught to fly but the engineer who built the machine and refused to let anyone else operate it. Primary armament is a steam-pressure bomb-drop mechanism carrying four iron-cased incendiary bombs per craft; a forward-facing steam repeater crossbow handles strafing once the bombs are gone. The Mark I operates at only 80–120 feet — low enough to be lethal to siege equipment, formation concentrations, and artillery positions below, and low enough to be vulnerable to anything that can reach that height. It is loud, slow-turning, and grounded by strong mountain crosswinds, and as an early prototype it has no replacements — the Mountain Engineers hold the blueprints for a Mark II, but the squadron has to survive first. Chief Engineer Torka Ironwhirl designed the frame, built the first prototype, named the unit after himself the way dwarven engineers unselfconsciously do, and flies the lead craft — he always has, and no one has raised the idea of him not flying it twice. Brokk Graniteborn kept the squadron grounded for the first nine days of the siege rather than risk twenty irreplaceable machines on suppression runs against an enemy whose response to aerial craft was still unknown; he was saving them for a moment that justified the cost. The first Mark I frame flew over Stonemark Hold in midsummer 1054, during the Tied Moot, and came down sideways in a snowfield. Torka Ironwhirl calls it his teacher.",
                 "armor": [
                   {
                     "slot": "Pilot",
@@ -12736,6 +12895,111 @@
                     "slot": "Frame",
                     "name": "Mark I Ironwhirl Frame",
                     "desc": "— Early prototype gyrocopter frame, hand-built over three years per craft with the design still being refined between builds — no two are perfectly identical. Sustains 80–120 feet of altitude only. Loud enough to be heard roughly thirty seconds before arrival, slow turning radius, and grounded by strong mountain crosswinds. No spare frames exist; a Mark II is designed but not yet built."
+                  }
+                ]
+              },
+              {
+                "id": "ironwhirl-mark-ii",
+                "data-br": "Flying",
+                "data-src": "ally",
+                "name": "Mark II Ironwhirl Frame",
+                "branch": "Flying",
+                "className": "Steam Gyrocopter · Second Generation",
+                "subtitle": "· ~30 Gyrocopters · Chief Engineer Torka Ironwhirl · Stonemark Aerial Engineering · Future — story debut pending",
+                "srcPill": "🤝 Allied",
+                "armorBadge": "Light",
+                "armorClass": "armor-badge a-l",
+                "location": "Stonemark Holds — Experimental Aerial Engineering Division",
+                "army": "Stonemark Holds — Brokk Graniteborn · Chief Engineer Torka Ironwhirl",
+                "total": "~30 gyrocopters · carries 2 (pilot-engineer + bomb and crossbow hand)",
+                "image": "unitImages/ironwhirl-mark-ii.webp",
+                "imageAlt": "Mark II Ironwhirl Frame",
+                "notes": "The Mark II that Torka Ironwhirl kept in the blueprints until the first squadron had survived. Still Stonemark's own and still steam: an enclosed glass-and-iron cockpit, a side door with a steam repeater crossbow, a second rotor behind the first, and more lift than the Mark I. It is still loud and still struggles in strong mountain crosswinds, which is why the next frame is built with Starhaven. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Frame",
+                    "name": "Mark II Ironwhirl Frame",
+                    "desc": "— Riveted bronze and iron, bubble cockpit, two rotors, four iron skids. Hand-built, a little less different from one another than the Mark I."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Steam-Pressure Bomb-Drop",
+                    "desc": "— Incendiary bombs released by steam trigger, as on the Mark I."
+                  },
+                  {
+                    "slot": "Secondary",
+                    "name": "Door Steam Repeater",
+                    "desc": "— A steam repeater crossbow on a swivel in the side door."
+                  }
+                ]
+              },
+              {
+                "id": "thunderwhirl",
+                "data-br": "Flying",
+                "data-src": "new",
+                "name": "Thunderwhirl",
+                "branch": "Flying",
+                "className": "Joint Gunship · Mark III · Stonemark and Starhaven",
+                "subtitle": "· ~16 Gunships · Torka Ironwhirl and Arnav Thakkar · Future — story debut pending",
+                "srcPill": "🆕 New",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Stonemark Holds and the Tidegate Arsenal, Forgehaven",
+                "army": "Joint — Stonemark crews under Brokk Graniteborn · Starhaven crews in the SKYREACH Flight Corps",
+                "total": "~16 gunships, split between Stonemark and Starhaven · carries 2 (pilot + gunner)",
+                "image": "unitImages/thunderwhirl.webp",
+                "imageAlt": "Thunderwhirl",
+                "notes": "The first machine built by Stonemark and Starhaven together: a Stonemark frame with rune-forged rotor blades, turned by a Starhaven crystal core instead of steam. It hovers, which nothing else in either fleet can do well, and fires down from a pass, a wall or a clearing. Quieter than any steam frame, it climbs higher and flies through the mountain crosswinds that ground the Ironwhirls. Blue-white arcs crackle along its coils when the core runs hot. Torka wanted it called the Ironwhirl; Arnav wanted no person's name on a hull after the Cyrus; Thunderwhirl was the compromise and neither of them likes it. Stonemark's steam purists say glass is cheating. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Frame",
+                    "name": "Rune-Forged Rotor Frame",
+                    "desc": "— Stonemark bronze and iron with dwarven knotwork and Starhaven rune bands; one big main rotor of rune-etched blades."
+                  },
+                  {
+                    "slot": "Core",
+                    "name": "Starhaven Crystal Core",
+                    "desc": "— Turns the rotor without steam or smoke. The only Starhaven machine allowed rotors."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Rune-Repeaters and Nose Lance",
+                    "desc": "— Repeater crossbows on stub wings and a core-driven lance under the nose."
+                  }
+                ]
+              },
+              {
+                "id": "thunderwhirl-heavy",
+                "data-br": "Flying",
+                "data-src": "new",
+                "name": "Thunderwhirl Heavy",
+                "branch": "Flying",
+                "className": "Joint Lifter · Troops and Wounded",
+                "subtitle": "· ~8 Lifters · Stonemark and Starhaven · Future — story debut pending",
+                "srcPill": "🆕 New",
+                "armorBadge": "Medium",
+                "armorClass": "armor-badge a-m",
+                "location": "Stonemark Holds and the Tidegate Arsenal, Forgehaven",
+                "army": "Joint — Stonemark crews under Brokk Graniteborn · Starhaven crews in the SKYREACH Flight Corps",
+                "total": "~8 lifters · carries ~16 soldiers or 6 stretchers, 2 crew",
+                "image": "unitImages/thunderwhirl-heavy.webp",
+                "imageAlt": "Thunderwhirl Heavy",
+                "notes": "The lifter built on the same joint frame as the Thunderwhirl: a long cabin, a big sliding door, and two rotor pods on short wings, each turned by its own crystal core. It puts a squad where the carrier cannot land — cliff tops, islands, forest clearings — and lifts the wounded off walls. Soldiers call it the one that comes back for you. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Frame",
+                    "name": "Twin-Rotor Cabin Hull",
+                    "desc": "— Riveted bronze and iron, portholes, a sliding side door, two rotor pods on short wings."
+                  },
+                  {
+                    "slot": "Capacity",
+                    "name": "Sixteen or Six",
+                    "desc": "— About sixteen soldiers with kit, or six stretchers and two healers."
+                  },
+                  {
+                    "slot": "Defence",
+                    "name": "Door Repeater",
+                    "desc": "— One swivel rune-repeater at the door. It is not a gunship and does not pretend to be."
                   }
                 ]
               }
@@ -17537,12 +17801,12 @@
                 "srcPill": "🏰 Own",
                 "armorBadge": "Crew",
                 "armorClass": "armor-badge a-na",
-                "location": "Dawncliff Sea Fortress",
+                "location": "Saltmere Naval Capital (HQ) · Dawncliff Sea Fortress · Skerrow",
                 "army": "Starhaven Naval Registry",
-                "total": "unknown",
+                "total": "240 warships (140 at Saltmere, 92 at Dawncliff, 8 at Skerrow)",
                 "image": "unitImages/dawnfleet.webp",
                 "imageAlt": "",
-                "notes": "Starhaven's primary naval force — 240 warships operating from Dawncliff Sea Fortress. Vaelmark arcane navigation on flagships; Thalassian-chart coordination with allied fleets. Salt-resistant crew plate with quick-release at hip for sea emergency — a practical necessity that speaks to the fleet's design priorities. The ocean is the operational domain, not the coast.",
+                "notes": "Starhaven's primary naval force — 240 warships, headquartered at Saltmere Naval Capital, with its strike squadrons and ramships at Dawncliff Sea Fortress and the Western Squadron at Skerrow: 140 warships at Saltmere, 92 at Dawncliff, 8 frigates at Skerrow. Vaelmark arcane navigation on flagships; Thalassian-chart coordination with allied fleets. Salt-resistant crew plate with quick-release at hip for sea emergency — a practical necessity that speaks to the fleet's design priorities. The ocean is the operational domain, not the coast.",
                 "armor": [
                   {
                     "slot": "Crew",
@@ -17562,32 +17826,42 @@
                 "data-src": "new",
                 "name": "Tidebreaker Corps",
                 "branch": "Naval",
-                "className": "Marines · Shore Defense",
-                "subtitle": "· Shore Landing Defense · Marine Strike Force",
+                "className": "Marines · Shore Defense · Boarding",
+                "subtitle": "· 5,500 Marines · Shore Landing Defense · Ship-to-Ship Boarding · Commander Odessa Kalina",
                 "srcPill": "🆕 New",
                 "armorBadge": "Medium",
                 "armorClass": "armor-badge a-m",
-                "location": "Dawncliff (3,500) / Saltmere (1,500)",
-                "army": "New Unit — Odessa Kalina",
-                "total": "unknown",
+                "location": "Dawncliff Sea Fortress (3,500) / Saltmere Naval Capital (1,500) / Skerrow (500)",
+                "army": "Starhaven Naval Registry — Dawnfleet · Commander Odessa Kalina",
+                "total": "5,500 marines (3,500 at Dawncliff, 1,500 at Saltmere, 500 at Skerrow)",
                 "image": "unitImages/tidebreaker-c.webp",
-                "imageAlt": "",
-                "notes": "Odessa Kalina's shore defense and marine strike force — 3,500 at Dawncliff, 1,500 at Saltmere Naval Capital. Quick-release buckles on the chainmail for emergency water egress; the open-face coastal helm is not an oversight — enclosed helms fill with water in harbor breach scenarios. Shore grip boots for wet stone, sand, and ship decks.",
+                "imageAlt": "Tidebreaker marines boarding a ship",
+                "notes": "Starhaven's marines, under Odessa Kalina from the Dawncliff Sea Fortress: 3,500 at Dawncliff, 1,500 at Saltmere under Inés Ferreyra, and 500 at Skerrow under Harriet Godwin, raised in 1061 for the western sea and the Silver Isle War. They hold harbours, beaches and sea walls, ride the Dawncliff Ramships in to board, and go over an enemy's rail with hooks and short heavy blades. Their kit is built for falling in the sea: chainmail over salt-treated leather with quick-release buckles, so a marine knocked overboard can shed it in a breath, and open helms, because enclosed helms fill with water. They held the Saltreach Causeway against the Drowned Host in the dark, slipping on wet stone with cutlasses, short spears and boarding hooks, and lost six hundred and twelve; they sent burning fishing boats into the enemy line with the tillers tied; and in the Karvossan War every Tidebreaker blade was washed in silver. Kazra Tidewall, Warden of the Causeway, was one of their officers. In the future they also ride the Skipfins as boarders.",
                 "armor": [
                   {
                     "slot": "Body",
                     "name": "Tidebreaker Shore Plate",
-                    "desc": "— Medium chainmail over salt-treated leather. Quick-release buckles for …"
-                  },
-                  {
-                    "slot": "Boots",
-                    "name": "Shore Grip Boots",
-                    "desc": "— Studded sole for wet stone, sand, and ship decks."
+                    "desc": "— Medium chainmail over salt-treated leather, with quick-release buckles so a marine knocked into the sea can shed it in a breath."
                   },
                   {
                     "slot": "Helm",
                     "name": "Coastal Open Helm",
-                    "desc": "— Open-face — enclosed helms fill with water in harbor breach scenarios."
+                    "desc": "— Open-face on purpose: enclosed helms fill with water in a harbour breach."
+                  },
+                  {
+                    "slot": "Boots",
+                    "name": "Shore Grip Boots",
+                    "desc": "— Studded soles for wet stone, sand and ship decks."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Cutlass and Boarding Hook",
+                    "desc": "— A short heavy blade for close work on a deck, and an iron hook on a line to take a rail or pull a man off it."
+                  },
+                  {
+                    "slot": "Secondary",
+                    "name": "Short Spear and Crossbow",
+                    "desc": "— Short spears for holding steps and shallows; crossbows for the rail before boarding (silver-tipped bolts against the Void)."
                   }
                 ]
               },
@@ -17644,10 +17918,10 @@
                 "armorClass": "armor-badge a-l",
                 "location": "Saltmere Naval Capital",
                 "army": "New Unit — Arcanum Secondment",
-                "total": "unknown",
+                "total": "~300 sea mages",
                 "image": "unitImages/arcanum-tide.webp",
                 "imageAlt": "",
-                "notes": "Arcanum-seconded sea mages based at Saltmere Naval Capital. Weather control and hull warding are the primary capabilities — a fleet that can shape the weather it fights in has an advantage no amount of warships equalizes. Copper Tide Bracers attuned to water and weather elemental frequencies; deep navy oilskin overrobe for sustained sea deployment.",
+                "notes": "Arcanum-seconded sea mages based at Saltmere Naval Capital. Weather control and hull warding are the primary capabilities — a fleet that can shape the weather it fights in has an advantage no amount of warships equalizes. Copper Tide Bracers attuned to water and weather elemental frequencies; deep navy oilskin overrobe for sustained sea deployment. About three hundred mages: two aboard each of the fifty Stormcaller Bombards, the rest on the flagships and at the Saltmere tower.",
                 "armor": [
                   {
                     "slot": "Robes",
@@ -17907,6 +18181,97 @@
             "label": "Dawnfleet Ship Classes",
             "cards": [
               {
+                "id": "saltcrown-galleons",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "Saltcrown Galleons",
+                "branch": "Naval",
+                "className": "Ship of the Line · Battle-Line Galleon",
+                "subtitle": "· 48 Two-Decker Galleons · The Dawnfleet's Battle Line",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Saltmere Naval Capital (42) / Dawncliff Sea Fortress (6)",
+                "army": "Starhaven Naval Registry — Dawnfleet · Admiral Valtor Crane",
+                "total": "48 two-decker galleons · ~300 crew each",
+                "image": "unitImages/saltcrown-galleons.webp",
+                "imageAlt": "Saltcrown Galleons in the battle line",
+                "notes": "The backbone of the Dawnfleet: the ships that hold the battle line, fight broadside to broadside, escort the convoys and keep a sea lane open when everything else has done its one job and gone home. Built in the Saltmere yards of oak, iron and sailcloth, three-masted, with two gun decks of heavy cannon. There is nothing arcane in them: they are the plainest ships in the fleet. Forty-two lie at Saltmere and six at Dawncliff. They sail in squadrons behind the four Saltcrown First-Rates, which carry the flags.",
+                "armor": [
+                  {
+                    "slot": "Hull",
+                    "name": "Saltmere Oak Two-Decker",
+                    "desc": "— Three masts, two gun decks, iron-strapped oak hull, high stern castle. Slow to turn, very hard to sink."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Broadside Cannon",
+                    "desc": "— Two decks of heavy cannon, about fifty guns on a two-decker and over ninety on a first-rate, fired in full broadsides."
+                  },
+                  {
+                    "slot": "Secondary",
+                    "name": "Deck Crossbows and Marines",
+                    "desc": "— Swivel crossbows on the rails and a Tidebreaker detachment aboard for boarding and repelling boarders."
+                  },
+                  {
+                    "slot": "Command",
+                    "name": "Behind the Flags",
+                    "desc": "— Each squadron follows one of the four Saltcrown First-Rates: the Dawnstar, the Lodestar, the Steadfast or the Firstlight."
+                  }
+                ]
+              },
+              {
+                "id": "saltcrown-first-rates",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "Saltcrown First-Rates",
+                "branch": "Naval",
+                "className": "First-Rate Galleon · Fleet Flagships",
+                "subtitle": "· 4 Flagships · Dawnstar · Lodestar · Steadfast · Firstlight",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Saltmere Naval Capital (Dawnstar, Steadfast, Firstlight) / Dawncliff Sea Fortress (Lodestar)",
+                "army": "Starhaven Naval Registry — Dawnfleet · Admiral Valtor Crane",
+                "total": "4 first-rates · ~600 crew each · over 90 guns each",
+                "image": "unitImages/saltcrown-first-rates.webp",
+                "imageAlt": "The flagship Dawnstar",
+                "artwork": [{"image": "unitImages/ship-lodestar.webp", "title": "View the Lodestar"}, {"image": "unitImages/ship-steadfast.webp", "title": "View the Steadfast"}, {"image": "unitImages/ship-firstlight.webp", "title": "View the Firstlight"}],
+                "notes": "The four biggest ships in Starhaven: three-decker galleons built at Saltmere, each carrying over ninety guns and six hundred crew, and each carrying a flag. The Dawnstar is the fleet flagship, Admiral Valtor Crane's ship, and she sails wherever the Admiral goes; she is the ship the chronicles call \"the Dawnfleet's flagship\". The Lodestar flies Commodore Caspian Wavecrest's flag at Dawncliff. The Steadfast and the Firstlight lead the Saltmere squadrons of Saltcrown Galleons. Like the galleons they are oak, iron and sail, with nothing arcane in them except the Arcanum Tidewatch mages who sail aboard as guests.",
+                "armor": [
+                  {
+                    "slot": "Hull",
+                    "name": "Three-Decker",
+                    "desc": "— Three gun decks, a towering carved stern castle, three masts with the biggest sail plan in the fleet. Slow and immensely strong."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Ninety Guns",
+                    "desc": "— Over ninety heavy cannon on three decks; a single broadside can break a warship."
+                  },
+                  {
+                    "slot": "Dawnstar",
+                    "name": "Fleet Flagship · Admiral Valtor Crane",
+                    "desc": "— White-and-gold stern, a carved gilded rising sun at the bow, the Admiral's signal lanterns at the mizzen. Goes wherever the Admiral goes."
+                  },
+                  {
+                    "slot": "Lodestar",
+                    "name": "Dawncliff Flagship · Commodore Caspian Wavecrest",
+                    "desc": "— Dark blue stern with a carved silver star; leads the seven galleons and the ramships out of Dawncliff."
+                  },
+                  {
+                    "slot": "Steadfast",
+                    "name": "Saltmere Squadron Flagship",
+                    "desc": "— Black hull and a carved oak-and-anchor figurehead; the oldest of the four, never once taken out of the line."
+                  },
+                  {
+                    "slot": "Firstlight",
+                    "name": "Saltmere Squadron Flagship",
+                    "desc": "— Newest of the four, pale oak and copper sheathing; a lamp-bearing figurehead."
+                  }
+                ]
+              },
+              {
                 "id": "swiftwake-scouts",
                 "data-br": "Naval",
                 "data-src": "new",
@@ -18057,6 +18422,7 @@
                 "total": "60 hulls",
                 "image": "unitImages/tideborn-transports.webp",
                 "imageAlt": "Tideborn Transports",
+                "artwork": [{"image": "unitImages/ship-saltmere-rose.webp", "title": "View the Saltmere Rose"}],
                 "notes": "Unarmed by design — every yard of hull space not spent on weapons is spent on troop capacity and beach-landing ramps. A Tideborn never sails without escort; the doctrine assumes the warship classes around it have already secured the lane it's moving through.\n\nFlat-bottomed for beach approach, with drop-ramps at the bow for rapid disembarkation. The Tideborn is what makes a Tidebreaker Corps shore landing possible at scale — the marines fight, but the Tideborn is what got them there.",
                 "armor": [
                   {
@@ -18087,6 +18453,7 @@
                 "total": "8 hulls",
                 "image": "unitImages/lanthorn-squadron.webp",
                 "imageAlt": "Lanthorn Squadron",
+                "artwork": [{"image": "unitImages/ship-kittiwake.webp", "title": "View the Kittiwake"}, {"image": "unitImages/ship-brightmere.webp", "title": "View the Brightmere"}],
                 "notes": "Eight frigates based in Sealstone Basin at Skerrow, Starhaven's north-west corner on the Ashen Sea. Their job is the Sable gold. The Sable Gold Concession lies about 110 miles out, and its ships still land at Saltmere, but anything coming down from the north-west, from Karvossa's side of the sea, has to pass the Lanthorns first. So the squadron does two things: it escorts the gold convoys over open water, and it keeps a picket line north of the convoy route.\n\nNamed after the twin beacon towers at Skerrow's harbor mouth. Each frigate carries a rune-lamp tuned to the Lanthorns' light, which stays lit in any gale. On a dark night a convoy follows the lamp in front of it home. Saltmere is the naval capital and the Dawnfleet holds the east. The Lanthorn Squadron is small on purpose: the nearest Starhaven warships to Karvossa, close enough to be first, not strong enough to fight a war alone.",
                 "armor": [
                   {
@@ -18103,6 +18470,116 @@
                     "slot": "Signal",
                     "name": "Rune-Lamp",
                     "desc": "— Stern lamp tuned to the Lanthorns' light. Burns in any weather; a convoy keeps station by it at night."
+                  }
+                ]
+              },
+              {
+                "id": "dawnfleet-lanternkeel",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "Lanternkeel",
+                "branch": "Naval",
+                "className": "Troop and Scout Submarine",
+                "subtitle": "· A Handful of Boats · Dawnfleet Submarine Arm · Joint with the Thalassian League · Future — story debut pending",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Saltmere Naval Capital and the Thalassian yards; Reefborn guides from the Coral Archipelago",
+                "army": "Starhaven Naval Registry — Dawnfleet Submarine Arm (joint with the Thalassian League; Coral Archipelago guides)",
+                "total": "a handful of boats · carries ~10 crew + ~20 landing party or divers",
+                "image": "unitImages/dawnfleet-lanternkeel.webp",
+                "imageAlt": "Lanternkeel",
+                "notes": "The Dawnfleet's working submarine, built by Starhaven and the Thalassian League with help from the Reefborn of the Coral Archipelago. Starhaven gives the crystal core and the air-ward runes; the Thalassian yards give the hull; the Reefborn give guides who swim beside it, the deep routes, and living coral grown over the seams that seals its own holes. A big lit lantern-window at the bow, warm portholes along the side, no smoke and no propeller. It scouts, carries landing parties under the sea, and goes where the Nullborn's sea beasts hunt. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Hull",
+                    "name": "Thalassian Iron Hull, Coral-Sealed",
+                    "desc": "— Riveted iron and brass, with living coral grown over the seams that closes small holes on its own."
+                  },
+                  {
+                    "slot": "Core",
+                    "name": "Crystal Drive and Air-Ward Runes",
+                    "desc": "— A crystal-core drive at the stern; air-ward runes keep the air good below."
+                  },
+                  {
+                    "slot": "Capacity",
+                    "name": "Thirty Below",
+                    "desc": "— About ten crew and twenty soldiers or Reefborn divers."
+                  }
+                ]
+              },
+              {
+                "id": "dawnfleet-hammerwake",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "Hammerwake",
+                "branch": "Naval",
+                "className": "Attack Submarine · Beast-Hunter",
+                "subtitle": "· A Handful of Boats · Dawnfleet Submarine Arm · Joint with the Thalassian League · Future — story debut pending",
+                "srcPill": "🆕 New",
+                "armorBadge": "Heavy",
+                "armorClass": "armor-badge a-h",
+                "location": "Saltmere Naval Capital and the Thalassian yards",
+                "army": "Starhaven Naval Registry — Dawnfleet Submarine Arm (joint with the Thalassian League; Coral Archipelago guides)",
+                "total": "a handful of boats · carries ~8 crew",
+                "image": "unitImages/dawnfleet-hammerwake.webp",
+                "imageAlt": "Hammerwake",
+                "notes": "The Dawnfleet's attack submarine, shaped like a hammerhead shark: a wide iron ram-head with a glowing rune charge across its front, eye-ports at each end of the hammer, and a tail of hinged plates. Built to hunt what sank the Tarnbeck Maid — Breakwater Rays, and worse below them. Living coral grows into the joints of its ram edges like armour that grew there. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Hull",
+                    "name": "Hammerhead Ram Hull",
+                    "desc": "— Riveted dark iron with brass seams; heavy ram edges on the hammer."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Rune Charge",
+                    "desc": "— A rune band across the hammer that bursts on impact."
+                  },
+                  {
+                    "slot": "Core",
+                    "name": "Crystal Drive",
+                    "desc": "— Quiet crystal-core drive; no propeller, no smoke."
+                  }
+                ]
+              },
+              {
+                "id": "dawnfleet-skipfin",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "Skipfin",
+                "branch": "Naval",
+                "className": "Fast Attack Boat · Interceptor",
+                "subtitle": "· ~60 Boats · Dawnfleet Auxiliary · Tidebreaker Boarders · Future — story debut pending",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Saltmere Naval Capital / harbour and river patrol stations",
+                "army": "Starhaven Naval Registry — Dawnfleet Auxiliary (boarders from the Tidebreaker Corps)",
+                "total": "~60 boats · carries 6 (2 crew + 4 Tidebreaker boarders)",
+                "image": "unitImages/dawnfleet-skipfin.webp",
+                "imageAlt": "Skipfin",
+                "notes": "The Dawnfleet's fast boat: a narrow iron-and-brass hull shaped like a flying fish, driven by a small crystal-core water-jet, with no sails and no oars. At speed it rises onto two fin-foils and skims the tops of the waves, the way a flying fish leaves the water. Skipfins run down smugglers and slavers, patrol harbours and rivers, and put a boarding party on a deck before the crew has time to cut the ropes. They are fast and light, and one hit from a real warship's guns will sink them; a Skipfin that stops to trade shots has already been handled wrong. Story debut: pending (future; vault §0ac).",
+                "armor": [
+                  {
+                    "slot": "Hull",
+                    "name": "Flying-Fish Hull",
+                    "desc": "— Narrow riveted iron and brass with two folding fin-foils that lift the hull clear of the water at speed."
+                  },
+                  {
+                    "slot": "Drive",
+                    "name": "Crystal-Core Water-Jet",
+                    "desc": "— A small crystal core pushes water out through the stern. No sails, no oars, no smoke, and quiet enough to come up on a ship at night."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Bow Rune-Repeater",
+                    "desc": "— A swivel rune-repeater crossbow at the bow for clearing a deck before boarding."
+                  },
+                  {
+                    "slot": "Capacity",
+                    "name": "Six Aboard",
+                    "desc": "— Two crew, pilot and core-tender, and four Tidebreaker boarders with hooks and short blades."
                   }
                 ]
               }
@@ -19943,6 +20420,7 @@
          <span class="army-tag">${escapeHtml(card.army || '')}</span>
          ${card.total && card.total !== 'unknown' ? `<span class="total-tag">${escapeHtml(card.total)}</span>` : ''}
          ${card.chronicle ? `<a class="chronicle-link" href="starhaven_wiki.html#chronicle=${encodeURIComponent(card.chronicle.id)}" onclick="event.stopPropagation()">${escapeHtml(card.chronicle.title)}</a>` : ''}
+         ${[].concat(card.artwork || []).map(a => `<a class="chronicle-link" href="${escapeHtml(a.image)}" onclick="event.stopPropagation()">${escapeHtml(a.title)}</a>`).join('')}
          ${VIDEO_UNITS.has(card.id) ? `<a class="video-link" href="unitVideos/${escapeHtml(card.id)}.mp4" onclick="event.preventDefault();event.stopPropagation();window.handleVideoLinkClick(this)">Watch Video</a>` : ''}
         </div>
        </div>
@@ -20453,3 +20931,279 @@ window.addEventListener('load', goHashUnit); window.addEventListener('hashchange
 </body>
 
 </html>
+,
+              {
+                "id": "ship-dawnstar",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "The Dawnstar",
+                "branch": "Naval",
+                "className": "First-Rate Galleon · Fleet Flagship",
+                "subtitle": "· Admiral Valtor Crane's Flag · Saltmere",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Saltmere Naval Capital",
+                "army": "Starhaven Naval Registry — Dawnfleet · Saltcrown First-Rates",
+                "total": "1 ship · ~600 crew · over 90 guns",
+                "image": "unitImages/saltcrown-first-rates.webp",
+                "imageAlt": "The Dawnstar",
+                "notes": "The fleet flagship of the Dawnfleet and the biggest ship in Starhaven. Admiral Valtor Crane flies his flag in her and she sails wherever he goes; when the chronicles say \"the Dawnfleet's flagship\", this is the ship they mean, though no chronicle has named her yet.\n\nA three-decker galleon of oak, iron and sail, white and gold at the stern, with a gilded rising sun carved at her bow. Her captain is not named.",
+                "armor": [
+                  {
+                    "slot": "Hull",
+                    "name": "Three-Decker",
+                    "desc": "— Three gun decks, white-and-gold stern castle, three masts with the biggest sail plan in the fleet."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Ninety Guns",
+                    "desc": "— Over ninety heavy cannon; a single broadside can break a warship."
+                  },
+                  {
+                    "slot": "Flag",
+                    "name": "Admiral Valtor Crane",
+                    "desc": "— The Admiral's signal lanterns hang at the mizzen; the whole fleet reads its orders from them."
+                  },
+                  {
+                    "slot": "Story",
+                    "name": "The Dawnfleet's Flagship",
+                    "desc": "— Already in the chronicles without her name; name her on the page in the next fleet scene."
+                  }
+                ]
+              },
+              {
+                "id": "ship-lodestar",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "The Lodestar",
+                "branch": "Naval",
+                "className": "First-Rate Galleon · Dawncliff Flagship",
+                "subtitle": "· Commodore Caspian Wavecrest's Flag · Dawncliff",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Dawncliff Sea Fortress",
+                "army": "Starhaven Naval Registry — Dawnfleet · Saltcrown First-Rates",
+                "total": "1 ship · ~600 crew · over 90 guns",
+                "image": "unitImages/ship-lodestar.webp",
+                "imageAlt": "The Lodestar",
+                "notes": "The only first-rate based at Dawncliff. She flies Commodore Caspian Wavecrest's flag and leads the Dawncliff galleons and ramships out of the sea fortress. Dark blue hull and stern, gold trim, and a big carved silver star on the stern. Her captain is not named.",
+                "armor": [
+                  {
+                    "slot": "Hull",
+                    "name": "Three-Decker",
+                    "desc": "— Three gun decks, dark blue stern with a carved silver star."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Ninety Guns",
+                    "desc": "— Over ninety heavy cannon on three decks."
+                  },
+                  {
+                    "slot": "Flag",
+                    "name": "Commodore Caspian Wavecrest",
+                    "desc": "— Leads the six Dawncliff galleons and the ramships."
+                  },
+                  {
+                    "slot": "Story",
+                    "name": "Debut pending",
+                    "desc": "— Not yet named in a chronicle."
+                  }
+                ]
+              },
+              {
+                "id": "ship-steadfast",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "The Steadfast",
+                "branch": "Naval",
+                "className": "First-Rate Galleon · Saltmere Squadron Flagship",
+                "subtitle": "· Oldest of the Four · Saltmere",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Saltmere Naval Capital",
+                "army": "Starhaven Naval Registry — Dawnfleet · Saltcrown First-Rates",
+                "total": "1 ship · ~600 crew · over 90 guns",
+                "image": "unitImages/ship-steadfast.webp",
+                "imageAlt": "The Steadfast",
+                "notes": "The oldest of the four first-rates, and the proudest boast in Saltmere: she has never once been taken out of the line. A weathered black hull with faded gold trim and a carved figurehead of an oak tree wrapped round an anchor. She leads one of the Saltmere squadrons of Saltcrown Galleons. Her captain is not named.",
+                "armor": [
+                  {
+                    "slot": "Hull",
+                    "name": "Three-Decker",
+                    "desc": "— Old black hull, patched sails, an oak-and-anchor figurehead."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Ninety Guns",
+                    "desc": "— Over ninety heavy cannon on three decks."
+                  },
+                  {
+                    "slot": "Record",
+                    "name": "Never Out of the Line",
+                    "desc": "— The oldest ship in the battle line and never once pulled out of it."
+                  },
+                  {
+                    "slot": "Story",
+                    "name": "Debut pending",
+                    "desc": "— Not yet named in a chronicle."
+                  }
+                ]
+              },
+              {
+                "id": "ship-firstlight",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "The Firstlight",
+                "branch": "Naval",
+                "className": "First-Rate Galleon · Saltmere Squadron Flagship",
+                "subtitle": "· Newest of the Four · Saltmere",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Saltmere Naval Capital",
+                "army": "Starhaven Naval Registry — Dawnfleet · Saltcrown First-Rates",
+                "total": "1 ship · ~600 crew · over 90 guns",
+                "image": "unitImages/ship-firstlight.webp",
+                "imageAlt": "The Firstlight",
+                "notes": "The newest of the four first-rates, pale golden oak with bright copper sheathing below the waterline, and a carved figurehead of a robed woman holding a lit lantern high. She leads the other Saltmere squadron of Saltcrown Galleons. Her captain is not named.",
+                "armor": [
+                  {
+                    "slot": "Hull",
+                    "name": "Three-Decker",
+                    "desc": "— Pale new oak, copper sheathing, a lamp-bearing figurehead."
+                  },
+                  {
+                    "slot": "Primary",
+                    "name": "Ninety Guns",
+                    "desc": "— Over ninety heavy cannon on three decks."
+                  },
+                  {
+                    "slot": "Build",
+                    "name": "Newest of the Four",
+                    "desc": "— The last first-rate built at Saltmere; the fastest of the four."
+                  },
+                  {
+                    "slot": "Story",
+                    "name": "Debut pending",
+                    "desc": "— Not yet named in a chronicle."
+                  }
+                ]
+              },
+              {
+                "id": "ship-kittiwake",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "The Kittiwake",
+                "branch": "Naval",
+                "className": "Lanthorn Frigate · Escort Frigate",
+                "subtitle": "· Taken and Retaken · Skerrow",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Skerrow — Sealstone Basin",
+                "army": "Starhaven Naval Registry — Dawnfleet Western Squadron · Lanthorn Squadron",
+                "total": "1 frigate · marine detachment · surgeon",
+                "image": "unitImages/ship-kittiwake.webp",
+                "imageAlt": "The Kittiwake",
+                "notes": "One of the eight Lanthorn frigates that guard the Sable gold convoys. In late summer 1060 she was escorting four gold ships when black-sailed Karvossan galleys came out of the fog and boarded her. Her crew were set adrift in their own boats, alive, with water and a compass; her captain was picked up by a fishing smack two days later, sunburned and furious (The Long Night). The fleet found her in Thyrandel's bay at Crnovrat with her lamp smashed, beside the four missing gold ships, and brought her home to Skerrow.\n\nThat autumn, still smelling of new paint, she was lent to Captain Yetunde Balogun's Tideguard cutters for the trap at Gullwreck Cove. She came round the headland under oars, opened her rune-lamp across the cove and blinded every slaver on the beach (The Ice Carts). Her captain is not named.",
+                "armor": [
+                  {
+                    "slot": "Ship",
+                    "name": "Lanthorn Frigate",
+                    "desc": "— Fast three-masted frigate, two gun decks, a carved seabird figurehead."
+                  },
+                  {
+                    "slot": "Signal",
+                    "name": "Rune-Lamp",
+                    "desc": "— Tuned to the Lanthorns' light; can be opened up for a short time to throw a beam like the noon sun."
+                  },
+                  {
+                    "slot": "Crew",
+                    "name": "Marines and Surgeon",
+                    "desc": "— A marine detachment for boarding and a ship's surgeon."
+                  },
+                  {
+                    "slot": "Story",
+                    "name": "Taken and Retaken",
+                    "desc": "— Boarded and taken in The Long Night; won back at Crnovrat; the lamp at Gullwreck Cove in The Ice Carts."
+                  }
+                ]
+              },
+              {
+                "id": "ship-brightmere",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "The Brightmere",
+                "branch": "Naval",
+                "className": "Lanthorn Frigate · Escort Frigate",
+                "subtitle": "· Holed at the Sable Isles · Skerrow",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Skerrow — Sealstone Basin",
+                "army": "Starhaven Naval Registry — Dawnfleet Western Squadron · Lanthorn Squadron",
+                "total": "1 frigate · marine detachment",
+                "image": "unitImages/ship-brightmere.webp",
+                "imageAlt": "The Brightmere",
+                "notes": "One of the eight Lanthorn frigates. In the fog fight off the Sable Isles at the start of the Karvossan War she was in Commodore Taavi Saar's line that broke the Karvossan galleys; by midnight she was holed below the waterline and limping. She made it back to Skerrow under jury sails (The Short Night). Her captain is not named.",
+                "armor": [
+                  {
+                    "slot": "Ship",
+                    "name": "Lanthorn Frigate",
+                    "desc": "— Fast three-masted frigate, two gun decks."
+                  },
+                  {
+                    "slot": "Signal",
+                    "name": "Rune-Lamp",
+                    "desc": "— Tuned to the Lanthorns' light; stays lit in any gale."
+                  },
+                  {
+                    "slot": "Record",
+                    "name": "Home Under Jury Sails",
+                    "desc": "— Holed below the waterline and still brought home."
+                  },
+                  {
+                    "slot": "Story",
+                    "name": "The Short Night",
+                    "desc": "— Holed in the fog fight off the Sable Isles, summer 1060."
+                  }
+                ]
+              },
+              {
+                "id": "ship-saltmere-rose",
+                "data-br": "Naval",
+                "data-src": "new",
+                "name": "The Saltmere Rose",
+                "branch": "Naval",
+                "className": "Tideborn Transport · Troop Carrier",
+                "subtitle": "· Unarmed · The Sable Isles",
+                "srcPill": "🆕 New",
+                "armorBadge": "Crew",
+                "armorClass": "armor-badge a-na",
+                "location": "Dawncliff Sea Fortress / Saltmere",
+                "army": "Starhaven Naval Registry — Dawnfleet Auxiliary · Tideborn Transports",
+                "total": "1 transport · unarmed",
+                "image": "unitImages/ship-saltmere-rose.webp",
+                "imageAlt": "The Saltmere Rose",
+                "notes": "A Tideborn transport, broad and unarmed, with a carved red rose on her bow. She carried troops to the Sable Isles in the first act of the Karvossan War; a Doomcleaver watched the fight from her deck through a spyglass. When it was over, her crew rigged a black awning over the quay to shade the princess while Tobin of the Dawnguard held his cloak over her (The Short Night). Her captain is not named.",
+                "armor": [
+                  {
+                    "slot": "Ship",
+                    "name": "Tideborn Hull",
+                    "desc": "— Flat-bottomed, bow drop-ramps, gangplanks; no guns at all."
+                  },
+                  {
+                    "slot": "Crew",
+                    "name": "Dawnfleet Auxiliary",
+                    "desc": "— A small sailing crew; every spare yard of hull is for troops."
+                  },
+                  {
+                    "slot": "Story",
+                    "name": "The Short Night",
+                    "desc": "— Troop ship at the Sable Isles; the black awning on the quay, summer 1060."
+                  }
+                ]
+              }

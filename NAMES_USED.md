@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-1242 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+1271 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -50,6 +50,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Anselmo Pardal | card: Guild & Citizens |
 | Ansgar Ruud | card: Commander, unit commander |
 | Anwen Tull | card: Guild & Citizens |
+| Apothecary Corps | Atlas keeper |
 | Araba Gyasi | card: Officer |
 | Aram Derian | card: Officer |
 | Aranyak | card: Tribes & Clans |
@@ -58,7 +59,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Aria al-Kavar | card: Allied Nations |
 | Arjun Ashby | card: Guild & Citizens, Atlas keeper |
 | Arkady Volkov | card: Commander, unit commander |
-| Arnav Thakkar | card: Court & Scholars |
+| Arnav Thakkar | card: Court & Scholars, unit commander |
 | Arslan the Night-Runner | card: Dummy Legends |
 | Aruksha | card: Mercenaries & Legends, Atlas keeper |
 | Arvela Thornnettle | card: Officer |
@@ -90,6 +91,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Barek Kade | card: Mercenaries & Legends |
 | Barnaby Thistlewick | card: Court & Scholars, Atlas keeper |
 | Bartek | card: Known Names |
+| Bartholomew Ashcombe | card: Commander |
 | Bashir Rahmani | card: Officer |
 | Bastian Orrel | card: Court & Scholars |
 | Bastien Osei | card: Known Names |
@@ -97,6 +99,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Bavresh Durkavan | card: Allied Nations |
 | Bayarmaa Tsend | card: Guild & Citizens, Atlas keeper |
 | Bayram Aksoy | card: Commander |
+| Bayu Tirtayasa | card: Mercenaries & Legends |
 | Beatrix Lune | card: Guild & Citizens, Atlas keeper |
 | Benedek Sorrel | card: Guild & Citizens, Atlas keeper |
 | Benji Tallowmere | card: Guild & Citizens |
@@ -108,6 +111,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Bjarni Redcrest | card: Allied Nations |
 | Bjorn Axeholt | card: Guild & Citizens, Atlas keeper |
 | Blackfang Clan | unit commander |
+| Boat-Lt. Soyeon Ryu) | unit commander |
 | Bob Vale | card: The Eleven, Atlas keeper, unit commander |
 | Bogdan Ashvane | card: Commander |
 | Bojan Trifunović | card: Officer |
@@ -150,7 +154,6 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Bryony Applewhite | card: Guild & Citizens, Atlas keeper |
 | Burak Demirci | card: Officer |
 | Caedran Morveil | card: Mercenaries & Legends |
-| Caela Moreau | unit commander |
 | Caelen Voss | card: Commander, Atlas keeper |
 | Caelith Veydran | card: Dummy Legends |
 | Caelthir Fernward | card: Dummy Legends |
@@ -187,6 +190,8 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Colonel Stojan Radović | unit commander ⚠ shared first name |
 | Colonel Thandiwe Ngcobo | unit commander ⚠ shared first name |
 | Colonel Tiago Carvalho | unit commander ⚠ shared first name |
+| Commodore Caspian Wavecrest | unit commander ⚠ shared first name |
+| Commodore Taavi Saar | unit commander ⚠ shared first name |
 | Conan Greymantle | card: Dummy Legends |
 | Constance Whitlock | card: Commander |
 | Coran Hale | card: Commander |
@@ -211,7 +216,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Csilla Baranyi | card: Mercenaries & Legends |
 | Custodian: Rhegar Thorne | unit commander |
 | Cyren | card: Guild & Citizens |
-| Cyrus Vexley | card: Court & Scholars, Atlas keeper |
+| Cyrus Vexley | card: Court & Scholars, Atlas keeper, unit commander |
 | Dace Merrow | card: Guild & Citizens |
 | Dael Ashe | card: Commander |
 | Dagna Klev | card: Officer |
@@ -232,6 +237,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Daven Holt | card: Commander, unit commander |
 | Dawa Tamang | card: Known Names |
 | Dawncliff Garrison | unit commander |
+| Dawncliff) | unit commander |
 | Dawnsteel Attachment | unit commander |
 | Day-to-Day: Cova Drell | unit commander |
 | Deepak Sivaram | card: Officer |
@@ -298,6 +304,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Eliska Hrubá | card: Officer |
 | Elodie Brightpane | card: Guild & Citizens, Atlas keeper |
 | Elowen Sunspire | card: Allied Nations |
+| Elsie Kettleby | card: Guild & Citizens |
 | Eluned Brightfacet | card: Guild & Citizens, Atlas keeper |
 | Elyndra Valeheart | card: Mercenaries & Legends |
 | Elyra Stormfen | card: Officer |
@@ -319,6 +326,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Eulalie Anstey | card: Early Years |
 | Evaren Neralune | card: Officer |
 | Evaris Ovarith | card: Dummy Legends |
+| Ezana Ghebre | card: Mercenaries & Legends |
 | Ezra Ben-Ami | card: Commander |
 | Ezran Korr | card: Officer |
 | Ezrin Quell | card: Guild & Citizens |
@@ -357,6 +365,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Garrick Cale | card: Early Years |
 | Garruk Blackroot | card: Commander |
 | Gaspard Levesque | card: Commander, unit commander |
+| Gaukhar | card: Known Names |
 | Gavel | card: Guild & Citizens |
 | Gerd | card: Known Names |
 | Gervase Wrexham | card: Early Years |
@@ -410,6 +419,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Handler Vex | card: Commander |
 | Haris al-Nadim | card: Allied Nations |
 | Harlan Stane | card: Commander, Atlas keeper |
+| Harriet Godwin | card: Commander, unit commander |
 | Haruka Velisandre | card: Dummy Legends |
 | Haruto Ishikawa | card: Commander, unit commander |
 | Hasini Perera | card: Court & Scholars |
@@ -456,6 +466,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ildikó Sárközi | card: Officer |
 | Ilhavri Tessamar | card: Dummy Legends |
 | Ilinca Popa | Atlas keeper |
+| Ilir Gashi | card: Guild & Citizens |
 | Ilka \ | card: Guild & Citizens |
 | Illen | card: Commander, unit commander |
 | Ilmari Routasalo | card: Officer |
@@ -471,6 +482,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Imra Asherby | card: Court & Scholars, Atlas keeper |
 | Independent — Answers to Rayden Cale in Battle | unit commander |
 | Indra Bluehand | card: Guild & Citizens, Atlas keeper |
+| Inés Ferreyra | card: Commander, unit commander |
 | Inês Valente | card: Officer |
 | Inga Snowmantle | card: Guild & Citizens, Atlas keeper |
 | Ingeborg Dahlvik | card: Officer |
@@ -482,7 +494,8 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Iorven Cindervale | card: Dummy Legends |
 | Irae Duskwind | card: Commander, unit commander |
 | Irena Aliev | card: Officer |
-| Ironpass Garrison | unit commander |
+| Ironpass engineers | Atlas keeper ⚠ shared first name |
+| Ironpass Garrison | unit commander ⚠ shared first name |
 | Isamu Sakamoto | card: Commander, unit commander |
 | Isaura Delvane | card: Guild & Citizens, Atlas keeper |
 | Iscara Moltren | card: Mercenaries & Legends |
@@ -579,6 +592,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Korrun Ashvein | card: Allied Nations |
 | Korvus Drey | card: Commander |
 | Kosei Aramaki | card: Officer |
+| Kourosh Jahangiri | card: Mercenaries & Legends |
 | Kraag Half-Ear | card: Known Names |
 | Kragh Skullsplitter | card: Tribes & Clans, unit commander |
 | Krazheth Cairneater | card: Known Enemies |
@@ -590,10 +604,12 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Laleh Mehrabi | card: Officer ⚠ shared first name |
 | Laleh Sadeghi | card: Commander, unit commander ⚠ shared first name |
 | Lark Pennywhistle | card: Guild & Citizens |
+| Lead Engineer Arnav Thakkar | unit commander |
 | Leda Barone | card: Officer |
 | Leilani Sunmere | card: Court & Scholars, Atlas keeper |
 | Lena Crest | card: Commander |
 | Leontina Botez | card: Officer |
+| Lerato | card: Guild & Citizens |
 | Lethira Fenwillow | card: Officer |
 | Lev Cray | card: Commander |
 | Levan Ashkeel | card: Officer ⚠ shared first name |
@@ -616,7 +632,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Lucan Weir | card: Court & Scholars, Atlas keeper |
 | Lucía Paredes | card: Commander |
 | Lucien Varga | card: Guild & Citizens, Atlas keeper |
-| Lucília Branco | card: Officer |
+| Lucília Branco | card: Officer, Atlas keeper |
 | Lucjan Sobczak | card: Known Enemies |
 | Ludmila Horáková | card: Commander |
 | Ludovic Grisholt | card: Early Years |
@@ -676,6 +692,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Mateo Dunewheel | card: Commander, Atlas keeper |
 | Mavri Reedscar | card: Officer |
 | Meenakshi Raghunathan | card: Commander, unit commander |
+| Mehwish Anjum | card: Guild & Citizens |
 | Mei Lotusreach | card: Guild & Citizens, Atlas keeper |
 | Mele Fifita | card: Guild & Citizens |
 | Mereana Te Rito | card: Officer |
@@ -683,6 +700,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Merithae Coralweft | card: Allied Nations |
 | Meryem Aksu | card: Officer |
 | Michael Nom | card: Dummy Legends |
+| Michele Zayani | card: Mercenaries & Legends |
 | Mihaela Bradeanu | card: Officer ⚠ shared first name |
 | Mihaela Popescu | card: Commander, unit commander ⚠ shared first name |
 | Mike | card: Guild & Citizens, Atlas keeper |
@@ -759,6 +777,8 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Nuala Maguire | card: Officer |
 | Nuno Barros | card: Guild & Citizens |
 | Nuray Demirel | card: Officer |
+| Nuri Kemal | card: Mercenaries & Legends |
+| Nyakim Gatwech | card: Mercenaries & Legends |
 | Nymora Dralvessa | card: Dummy Legends |
 | Nyota Kilonzo | card: Officer |
 | Nyssa Veil | card: Early Years |
@@ -767,7 +787,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Obinna Greyne | card: Allied Nations |
 | Odalys Fernquill | card: Court & Scholars, Atlas keeper |
 | Odda Brask | card: Guild & Citizens |
-| Odessa Kalina | card: Commander, Atlas keeper |
+| Odessa Kalina | card: Commander, Atlas keeper, unit commander |
 | Odette Saltwhite | card: Guild & Citizens, Atlas keeper |
 | Odile Fenn | card: Guild & Citizens, Atlas keeper |
 | Odo Mossgrove | card: Guild & Citizens, Atlas keeper |
@@ -855,7 +875,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Qelvara Ashmoren | card: Dummy Legends |
 | Qenthari Morthalis | card: Dummy Legends |
 | Qiao Lanying | card: Officer |
-| Qiraya Morqalen | card: Dummy Legends |
+| Qiraya Morqalen | card: Mercenaries & Legends |
 | Qoradin Orelvane | card: Dummy Legends |
 | Qorveth Zandryll | card: Known Enemies |
 | Quentin Reamer | card: Guild & Citizens, Atlas keeper |
@@ -924,6 +944,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Rurik Stonedelve | card: Guild & Citizens, Atlas keeper |
 | Rusk | card: Known Names |
 | Ruslan Brightmoor | card: Known Names |
+| Rustam Davlatov | card: Commander, unit commander |
 | Ruusa Brambleclaw | card: Commander |
 | Ruzena Kestovar | card: Mercenaries & Legends |
 | Ryn Vael | card: Guild & Citizens, unit commander |
@@ -958,6 +979,9 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Saule Tamm | Atlas keeper |
 | Savitri Menon | card: Officer |
 | Saya Ironpaw | card: Tribes & Clans |
+| Second Field Army farriers | Atlas keeper ⚠ shared first name |
+| Second Field Army medical staff | Atlas keeper ⚠ shared first name |
+| Second Field Army quartermasters | Atlas keeper ⚠ shared first name |
 | Sefaya Windhollow | card: Commander |
 | Sela Ashbark | card: Mercenaries & Legends ⚠ shared first name |
 | Sela Ironbone | unit commander ⚠ shared first name |
@@ -1016,10 +1040,12 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Sorvane Nullis | card: Allied Nations, Atlas keeper, unit commander |
 | Sova Blacktide | card: Mercenaries & Legends |
 | Sovan Rathana | card: Officer |
+| Soyeon Ryu | card: Commander |
 | Starhaven Crown — Directly Attached to Rayden Cale | unit commander ⚠ shared first name |
 | Starhaven Crown — Independent Royal Overwatch | unit commander ⚠ shared first name |
 | Starhaven Siege Command | unit commander ⚠ shared first name |
 | Stavros Kallis | card: Known Names |
+| Steadfast and Firstlight | unit commander |
 | Sten Coldhearth | card: Guild & Citizens, Atlas keeper |
 | Stojan Radović | card: Commander |
 | Stonemark Holds | unit commander |
@@ -1037,6 +1063,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Sylwen Vorrath | card: Guild & Citizens, Atlas keeper |
 | Syra Mael | card: Commander |
 | Taavi Saar | card: Commander |
+| Tadesse Alemu | card: Guild & Citizens |
 | Tafsut Ameziane | card: Known Names |
 | Takko Frostwick | card: Guild & Citizens |
 | Talar Sevag | card: Officer |
@@ -1082,6 +1109,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Thessaly Arkwright | card: Mercenaries & Legends |
 | Thezriv Splitgrin | card: Known Enemies |
 | Third Field Army | Atlas keeper ⚠ shared first name |
+| Third Field Army medical staff | Atlas keeper ⚠ shared first name |
 | Third Field Army quartermasters | Atlas keeper ⚠ shared first name |
 | Thorin Blackroot | card: The Eleven, unit commander |
 | Thornak Oskiran | card: Dummy Legends |
@@ -1118,6 +1146,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Tsegaye Deepwell | card: Allied Nations |
 | Tupaq Condori | Atlas keeper |
 | Tuuli Veil | card: Early Years |
+| Ubi | card: Mercenaries & Legends |
 | Ugo Ferrante | card: Commander |
 | Ulfrid Hammergrip | card: Allied Nations |
 | Ulla Rimefang | card: Guild & Citizens, Atlas keeper |
@@ -1138,7 +1167,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Vaelric Morvayne | card: Dummy Legends ⚠ shared first name |
 | Vailea Fonua | Atlas keeper |
 | Valdran Ironholt | card: Dummy Legends |
-| Valtor Crane | card: Commander, Atlas keeper |
+| Valtor Crane | card: Commander, Atlas keeper, unit commander |
 | Vantelor Veldrath | card: Dummy Legends |
 | Varek Sond | card: Court & Scholars, Atlas keeper |
 | Varg Ironfrost | card: Commander, Atlas keeper |
@@ -1668,3 +1697,8 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Aleksi Mäkinen † | Honour Roll, spring 1061 — Brand Order tracker killed by the fortress's beam (While It Runs) |
 | Zhu Wenhui | Honour Roll, spring 1061 — Combat Healer who healed Zephyros's burns |
 | Jurgita Vaitkutė | Honour Roll, spring 1061 — Mercy Rider on the night rescues in the dead forest |
+| Dunstan | The Meadow — "Old Dunstan", supply-cart driver at Starhold, the bench rival |
+| Sparrow | The Meadow / Beacon Night — small grey Ironmane colt who followed Thimble; ridden south by the young Lancer Pita (19) |
+| Pita | Beacon Night — young Ironmane Lancer, 19, rides Sparrow |
+| Hanne | Beacon Night — retired miller, keeper of the second Harvest Beacon |
+| Thimble | The Meadow — Tadesse Alemu's Ironmane mare (mount on his card), 20 in 1061, sabre scar from Eastern Crossing, cloudy left eye; Old Beasts' Meadow |

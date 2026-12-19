@@ -49,8 +49,8 @@
 - **Northern Militia** — unknown — Commander: Frosthold Garrison Forces
 - **Ironpass Wall Guard** — unknown — Commander: Ironpass Garrison
 - **Ironpass Gate Guard** — unknown — Commander: Ironpass Garrison
-- **Dawncliff Shore Watch** — unknown — Commander: Dawncliff Garrison
-- **Harbour Chain Guard** — unknown — Commander: Dawncliff Garrison
+- **Dawncliff Shore Watch** — 2,400 — Commander: Dawncliff Garrison
+- **Harbour Chain Guard** — 120 — Commander: Dawncliff Garrison
 - **Woodborn Guardians** — 1,000 — Commander: Thorin Blackroot
 - **Stoneclaw Brutes** — 2,500 — Commander: Thorin Blackroot
 - **Iron Reavers** — 1,000 (reserved) — Commander: Mercenary · Commander Grena Vashk
@@ -176,17 +176,36 @@
 - **Skywarden Corps** — 104 — Commander: Ren Dael · 1 Aerie Embedded per Field Army
 - **Stormriders** — 96 — Commander: Aurelia Vex
 - **Skyhammer** — 60 (16 escort griffins + 40 heavy drakes + 4 reserve) — Commander: Aurelia Vex Authorization
+- **SKYREACH Flight Corps** — ~700 (future, debut pending) — Commander: Arnav Thakkar
+- **SKYREACH-class Carrier** — 3–4 carriers (future, debut pending) — Commander: Arnav Thakkar
+- **Dartwing** — ~40 craft (future, debut pending) — Commander: Arnav Thakkar
+- **Lancewing** — ~12 craft (future, debut pending) — Commander: Arnav Thakkar
+- **Thunderwhirl** — ~16 gunships, joint with Stonemark (future, debut pending) — Commander: Arnav Thakkar · Brokk Graniteborn
+- **Thunderwhirl Heavy** — ~8 lifters, joint with Stonemark (future, debut pending) — Commander: Arnav Thakkar · Brokk Graniteborn
 
 ### Naval
 
-- **Dawnfleet** — unknown — Commander: Starhaven Naval Registry
-- **Tidebreaker Corps** — unknown — Commander: Caela Moreau
-- **Arcanum Tidewatch** — unknown — Commander: Arcanum Secondment
+- **Dawnfleet** — 240 warships (140 Saltmere, 92 Dawncliff, 8 Skerrow) — Commander: Starhaven Naval Registry
+- **Tidebreaker Corps** — 5,500 (3,500 Dawncliff, 1,500 Saltmere, 500 Skerrow from 1061) — Commander: Odessa Kalina
+- **Arcanum Tidewatch** — ~300 sea mages — Commander: Arcanum Secondment
+- **Saltcrown First-Rates** — 4 flagships (Dawnstar, Steadfast, Firstlight at Saltmere; Lodestar at Dawncliff) — Commander: Valtor Crane
+  - **The Dawnstar** — 1 first-rate, Saltmere, fleet flagship — Commander: Valtor Crane
+  - **The Lodestar** — 1 first-rate, Dawncliff — Commander: Caspian Wavecrest
+  - **The Steadfast** — 1 first-rate, Saltmere — Commander: captain not named
+  - **The Firstlight** — 1 first-rate, Saltmere — Commander: captain not named
+- **Saltcrown Galleons** — 48 galleons (42 Saltmere, 6 Dawncliff) — Commander: Valtor Crane
 - **Swiftwake Scouts** — 40 hulls — Commander: Dawnfleet Auxiliary
 - **Dawncliff Ramships** — 60 hulls — Commander: Tidebreaker Corps Embarked
 - **Cinderwake Fireships** — 30 hulls — Commander: Dawnfleet Auxiliary
 - **Stormcaller Bombards** — 50 hulls — Commander: Arcanum Tidewatch Paired
 - **Tideborn Transports** — 60 hulls — Commander: Dawnfleet Auxiliary
+  - **The Saltmere Rose** — 1 transport — Commander: captain not named
+- **Lanthorn Squadron** — 8 frigates, Skerrow — Commander: Taavi Saar
+  - **The Kittiwake** — 1 frigate — Commander: captain not named
+  - **The Brightmere** — 1 frigate — Commander: captain not named
+- **Lanternkeel** — a handful of boats, joint with the Thalassian League (future, debut pending) — Commander: Dawnfleet Submarine Arm
+- **Hammerwake** — a handful of boats, joint with the Thalassian League (future, debut pending) — Commander: Dawnfleet Submarine Arm
+- **Skipfin** — ~60 boats (future, debut pending) — Commander: Dawnfleet Auxiliary
 
 ### Command
 
@@ -259,7 +278,7 @@
 ### Artillery
 
 - **Ironpass Siege Crew** — unknown — Commander: Ironpass Garrison
-- **Sea Cannon Crew** — unknown — Commander: Dawncliff Garrison
+- **Sea Cannon Crew** — 64 guns · ~900 crew — Commander: Dawncliff Garrison
 - **Orvin Slate** — 1 — Commander: Field Artillery Division
 - **Stonethrow Corps** — 75 crews — Commander: Vera Holt
 - **Iron Talon Batteries** — 150 crew — Commander: Dorn Ashvane · 6 Batteries Embedded per Field Army
@@ -500,6 +519,7 @@
 ### Flying
 
 - **The Ironwhirl Squadron** — 20 gyrocopters (Mark I Ironwhirl Frame, hand-built, no two identical) — Commander: Brokk Graniteborn · Chief Engineer Torka Ironwhirl
+- **Mark II Ironwhirl Frame** — ~30 gyrocopters (future, debut pending) — Commander: Brokk Graniteborn · Chief Engineer Torka Ironwhirl
 
 ### Command
 

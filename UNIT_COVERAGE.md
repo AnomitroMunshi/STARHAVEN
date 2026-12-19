@@ -160,7 +160,7 @@ Every other card made in those days has already appeared (APPEARANCES.md) or is 
 | Northern Slingers | 2nd Field Army, first-strike slingers | The Rout She Walked Out Of (2nd/4th Army) |
 | Southern Slingers | 5th Field Army, Saddlestone | ✅ *Ready Enough* (1060–61) (the Fifth's first drill); Khulan's Raid |
 | Jorgen Skarde · Selim Aydın · Stavros Kallis | Graduated to Known Names | ✅ *Ready Enough* (1060–61) |
-| Akosua Boateng | Grass-Captain, the Grasswatch | ✅ *Ready Enough* (1060–61) (plays the Kessrin at the Fifth's drill); Khulan's Raid |
+| Akosua Boateng | Grass-Captain, the Grasswatch | ✅ *Ready Enough* (1060–61) (plays the Kessrin at the Fifth's drill); ✅ *Beacon Night* (1061, stops Dresh's charge); Khulan's Raid |
 | Jurgis Valaitis | Sand-Captain, Sandwake Riders, Dunewatch | ✅ *Ready Enough* (1060–61) (kills the Dune Mother); the Zharak-front arc with Bahadur |
 | Enkhjin Batsaikhan | Captain, the Cairn Riders | Khulan's Raid (they see it coming) |
 | Uzma Qureshi | Captain, the Pale Dust Company | ✅ *Ready Enough* (1060–61) (52 pots to Ironpass); a Veilmarsh patrol later |
@@ -289,6 +289,42 @@ Raised through 1061 so the fort is held before the 4th Field Army arrives (vault
 | Dunewatch Healers' House | Fort healers, 80, Healer-Captain Chebet Kiprotich + Tafsut Ameziane | The Dunewatch population arc (refugees arrive sick and thirsty) |
 | Kawika Mahoe, Sanjar Qodirov, Chebet Kiprotich | Captains (character cards) | Same arcs as their units |
 
+## 1j. Dunewatch Solo Legends (added 2026-12-20): none has appeared yet
+
+They come with the Zharak exiles and Sulvarra settlers in *The Oasis That Said No* (row 14d, vault §0ab) and stay at Dunewatch as Starhaven Solo Legends. Arcs [Suggested].
+
+| Card | Kind / where | Arc |
+|---|---|---|
+| Michele Zayani | Squirrel-kin runner (speed costs food and water) | The Oasis That Said No: warns the columns; the Zharak war 1062 as messenger |
+| Ezana Ghebre | Sulvarran scarab-shifter (beetle-small / twenty feet) | The Oasis That Said No: finds water in the rock under the Old Cistern; the Zharak war 1062 |
+| Kourosh Jahangiri | Former Bronze Guard sergeant, shadow copies (most at dawn and dusk) | The Oasis That Said No: holds the oasis gate at sunset; papers-check suspicion at Dunewatch |
+| Ubi | Caracal-kin rain-witch; the Thirsty Watch (100 dead), bitter rain, pale rain (anti-Void) | The Oasis That Said No: Dust Veil hides the columns, the widows see the Watch; Pale Rain in a later Void arc |
+| Nyakim Gatwech | Sulvarran water-shaper, Damwight hunter | The Oasis That Said No: new wells, the rationing eases; a Vareth's Drowned Dam dungeon chronicle |
+| Nuri Kemal | Karath halfling poison-taster, eats anything | The Oasis That Said No: poisoned wells on the Caravan Road, catches one of Nessa's Hundred |
+| Bayu Tirtayasa | Sea elf arcane archer from the Tidewater Confederacy, ex-Sulvarra; Stillwater, the drowned bow (seeking light-arrows) | The Oasis That Said No: wild dune kites on the Caravan Road; the Cisternback night |
+| Qiraya Morqalen | Karath goblin bombardier (Dummy Legend, graduated) | The Oasis That Said No (Camelknight escort); Durezan's charge at the dunes, 1062 |
+
+## 1i. SKYREACH fleet, joint rotorcraft and submarines (added 2026-12-19): future, story debut pending
+
+Planned in vault §0ac; staged so the fleet grows on the page and is complete before the final battle with the Void. Arcs [Suggested] unless marked.
+
+| Card | Kind / where | Arc |
+|---|---|---|
+| SKYREACH (Next Ship: the *Cyrus*) | Slot on the SKYREACH card, up to ~50 aboard | The Silver Isle War (harvest 1061, row 13) |
+| SKYREACH Flight Corps | Air corps, ~700, Commander Arnav Thakkar | Founded after the *Cyrus*; first named in the middle years; the drake-rider rivalry as light beats |
+| Dartwing | Scout craft, ~40 | Middle years: a first scouting flight (the quiet core) |
+| Lancewing | Heavy strike craft, ~12 | Before the final battle: first pass at a Walking Bastion |
+| SKYREACH-class Carrier | Troop carrier, 3–4 | Before the final battle: the full fleet's first crossing |
+| Mark II Ironwhirl Frame | Stonemark steam gyrocopter, ~30 (Allied) | Middle years (~1062–64), a Stonemark beat |
+| Thunderwhirl | Joint gunship, ~16 | Before the final battle: first joint flight (Torka flies it; test pilot = the Ironwhirl pilot Sefaya caught) |
+| Thunderwhirl Heavy | Joint lifter, ~8 | Before the final battle: lifting wounded off a wall |
+| Lanternkeel | Joint submarine, a handful | **The Iron Fish (row 14f, ~1063)** — the first, half-finished boat goes into the trench [Ano] |
+| Hammerwake | Attack submarine, a handful | After the iron fish: hunts a sea beast in the south-east |
+| Saltcrown First-Rates (*Dawnstar*, *Lodestar*, *Steadfast*, *Firstlight*) | 4 flagships (added 2026-12-19; the unnamed "Dawnfleet's flagship" of past chronicles is the *Dawnstar*) | Name the *Dawnstar* on the page in the next fleet scene; the Silver Isle War |
+| Ship cards (added 2026-12-19): *Dawnstar*, *Lodestar*, *Steadfast*, *Firstlight*, *Kittiwake*, *Brightmere*, *Saltmere Rose* | One card each; captains not named | *Lodestar* at Dawncliff in the Silver Isle War; *Kittiwake* back on convoy duty; *Saltmere Rose* carries troops again |
+| Saltcrown Galleons | Battle line, 48 (added 2026-12-19) | The Silver Isle War: the battle line that escorts the landing fleet west |
+| Skipfin | Fast attack boat, ~60 | The Silver Isle War or after: runs down the slavers' black sea-ship (*The Ice Carts*) |
+
 ## 1g. Vaelmark ground, disc and support units (added 2026-12-10): none has appeared yet
 
 | Card | Kind / where | Arc |
@@ -314,7 +350,7 @@ Raised through 1061 so the fort is held before the 4th Field Army arrives (vault
 | The Wrought + Iron Tide | twice / 8× | The night siege of Ironpass — iron that does not need light |
 | ✅ Skyhammer + The Ironwhirl Squadron | once each | The Elderwood Arrives — against the flying fortress, beside SKYREACH (done in *While It Runs*, 2026-12-17) |
 | The Requiem Wardens | never | The Kessrin raid — Rhegar's heavy shock cavalry |
-| Bowmen of the Last Hollow | never | The Kessrin raid — the only unit Kael exempted from melee |
+| Bowmen of the Last Hollow | 1 (small) | Beacon Night (a Bowman keeps the Picket Tower beacon; company stands to on the walls); still the Kessrin raid — the only unit Kael exempted from melee |
 | The Grey Rite | twice | Take It Alive |
 | The Unbroken Line | once | The Kessrin raid — the Long Gallop veterans on open grass again |
 | The Longmark | 3 times | When the Thread Breaks ✅ (blinded the Bonecage Cyclops); The Short Night ✅ (Kwasi and Zaid, the frigate forecastle) |
@@ -377,7 +413,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Grond | 4 | Fenrik's Watch; Grond and the Skybridges; The Silent Root; The Siege of Vael'Dorum |
 | Radiant Cavaliers | 3 | The Siege of Vael'Dorum; The Long Winter; The Crown's Shadow |
 | The Greymark | 3 | The Siege of Vael'Dorum; The Silent Games; The Shadow Court |
-| Picket Scouts | 3 | The Rider Who Would Not Dismount; The Crown's Shadow; The Rookie Season |
+| Picket Scouts | 4 | The Rider Who Would Not Dismount; The Crown's Shadow; The Rookie Season; Beacon Night (Hob's halfway post, the knotted braid) |
 | Barek Kade | 3 | The Man Who Arrives With the Storm; The Siege of Vael'Dorum; Forty Sails |
 | Talon & Hex | 3 | The Twilight War; The Duo Has Arrived; Forty Sails |
 | Roland Ashguard | 3 | The Shield That Stayed; Forty Sails; The Crown's Shadow |
@@ -437,7 +473,7 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | 2nd Field Army — Archers | 1 | The Long Winter |
 | Ashbow Archers | 1 | The Long Winter |
 | The Slingers | 1 | Lowmere, Again |
-| Ironmane Lancers | 1 | The Five Thrones War |
+| Ironmane Lancers | 3 | The Five Thrones War; The Meadow (the green chargers, the lance-dip custom); Beacon Night (120 ride out; Dresh's duel) — big moment still Khulan's Raid |
 | The Closing Wings | 1 | Lowmere, Again |
 | Fang Order | 2 | The Long Winter; Walk North (Gulnaz Tursunova severs the Pale's spike) |
 | Snowtusk Cavalry | 1 | The Long Winter |
@@ -490,6 +526,17 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 **Before the Thaw (late winter 1060–61)** — ✅ written 2026-12-14 (`before-the-thaw`). A solo-training story for the Pillars, so units are few by design. Used: Ninth Sky Corps: Drake Riders (Sorin and his drake, burned in the Silver Arena), the Floor Watch (root-listeners, bells rung for Thorin's First Beast), Ironpass Wall Guard (kills the climber beside Kael), the Third Field Army (300 at the Yard), the Ashen Exorcists (Tomás Rael's cistern drill), the Dawnguard (Daven). Enemies: one Nullborn daily climber; the third Titan's rider (feels Lyria's mark). No new units.
 
 **Take Back the Outer Ring (early spring 1061)** — ✅ written 2026-12-14 (`ring-little-bell` + `answer-when-i-call`). Used: Third Field Army (every colonel; "Open!"/"Wall!"), First Field Army (Doran, Dagny, Ifor, Thandiwe, Henrik, Bayram), Ironpass Wall Guard, Gate Guard, Bolt Corps, Ironbolt Batteries, Fort Titan Battery (first fire), Wall Sweeper Battery, Void Siege Battery, Titanbreaker Crews (first live kill), Iron Tide (60 tanks + Duarte's engineer tank and carrier), Ironwall, Void Hounds, tunnel bells, Null Blades, Dusk Corps, Starshot Rangers, Runebreakers, Warbreakers, Ashrunners, Ironbreaker Mace Corps, Black Bastions, Ember Company, Oath-Axes, Reedwalkers, Ashstride Warband, Skywarden Corps (Sola Dren), Relic Wardens, Bastion Fang Division, Ashen Guard, a Grey Rite Vigil Cell. Enemies: Hrafnkel † (Gerd), Ankush captured (Shrinkhal), Mother Chittra and Asena escaped, Nodar Kordathi watched and sent two more Titans (graduated), Signal Keepers, a Coordinator grown downward (killed unwoken), Sumpkin Lamplifters, Void Burrowers, Hollow Crawlers, Void Mutts, Gloom Screechers, Graveplate Orcs, Tuskhorn Banner-Hosts, the Branded Host, the third, fourth and fifth Void Titans † (the 4th by three Titanbreaker crews + Bramm Calder, the 5th by the Void Siege Battery, Elyndra's roots, Lyria's Voidbane arrow and Caedran Morveil). Rayden watches and does not fight. Not used on purpose: Biret Gaup, Ozrund Hollowanvil, Sootwake.
+
+**The Meadow + Beacon Night (spring 1061, vault row 12)** — ✅ written 2026-12-19 (`the-meadow`, `beacon-night`). Short quiet arcs. Used: Ironmane Lancers (300 in The Meadow; 120 in Beacon Night), Ironmane Charger (the green four-year-olds; Sparrow), the Old Beasts' Meadow (war rhino, old dire wolf), the Grasswatch (Akosua; rider Gaukhar wounded), Picket Scouts (Hob, the halfway post), Bowmen of the Last Hollow (beacon keeper, walls), the Last Fare (Catalina, Zurra), the Fifth's Saddlestone companies (stand to), Saddlestone's 4 Iron Tide tanks (behind the gate). No Rayden, no Void unit (no Void threat; a border patrol, not an army sent out).
+
+| New card (The Meadow / Beacon Night) | Kind / where | Arc |
+|---|---|---|
+| Tadesse Alemu (+ mount Thimble) | Retired rider, Old Beasts' Meadow, Highgrass | [Suggested] a Dawnlancers story (Aera visits the Meadow); Thimble's last spring (1062) |
+| Lerato | Herd-girl, Highgrass Ranges | [Suggested] the Lancers' lance-dip, spring 1062 |
+| Elsie Kettleby | Farm girl, Kettleby Farm | ✅ Beacon Night; Khulan's Raid (the Last Fare bring the farm in) |
+| Mehwish Anjum | Eleventh beacon keeper, Sugarbrook | Khulan's Raid (the chain lit for real) |
+| Ilir Gashi | Seventh beacon keeper | Khulan's Raid (his wood is dry this time) |
+| Gaukhar | Grasswatch rider (Known Names), Saddlestone | Khulan's Raid (back in the saddle, limping) |
 
 | New card (Ready Enough) | Kind / where | Arc |
 |---|---|---|

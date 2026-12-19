@@ -251,6 +251,14 @@
 | Skyhammer | Aurelia Vex |
 | Feral Hunters | Thorin Blackroot |
 | **The Ironwhirl Squadron** | **Brokk Graniteborn · Chief Engineer Torka Ironwhirl** |
+| SKYREACH | Cyrus Vexley (pilot, in a coma since 1061) · Lead Engineer Arnav Thakkar |
+| **SKYREACH Flight Corps** *(future)* | **Arnav Thakkar** |
+| **SKYREACH-class Carrier** *(future)* | **Arnav Thakkar** |
+| **Dartwing** *(future)* | **Arnav Thakkar** |
+| **Lancewing** *(future)* | **Arnav Thakkar** |
+| **Mark II Ironwhirl Frame** *(future)* | **Brokk Graniteborn · Chief Engineer Torka Ironwhirl** |
+| **Thunderwhirl** *(future)* | **Arnav Thakkar · Brokk Graniteborn · Chief Engineer Torka Ironwhirl** |
+| **Thunderwhirl Heavy** *(future)* | **Arnav Thakkar · Brokk Graniteborn · Chief Engineer Torka Ironwhirl** |
 | **Ironwing Ornithopters** | **Kadrin Emberforge** |
 | **Forge Raven Scouts** | **Kadrin Emberforge** |
 | **Steam Gunships** | **Kadrin Emberforge** |
@@ -357,7 +365,7 @@
 | Unit | Commander / Captain |
 |---|---|
 | Dawnfleet | — (none named) |
-| Tidebreaker Corps | Caela Moreau |
+| Tidebreaker Corps | Odessa Kalina · Marine-Captain Inés Ferreyra (Saltmere) · Marine-Captain Harriet Godwin (Skerrow; Lt. Bartholomew Ashcombe, Boat-Lt. Soyeon Ryu) · Swim-Master Rustam Davlatov |
 | Arcanum Tidewatch | — (Arcanum Secondment) |
 | Thalassian First Fleet | Admiral-King Crest Vane |
 | Marine Boarding Corps | — (Thalassian League) |
@@ -366,6 +374,19 @@
 | Cinderwake Fireships | — (Naval Registry) |
 | Stormcaller Bombards | — (Naval Registry) |
 | Tideborn Transports | — (Naval Registry) |
+| The Saltmere Rose | — captain not named |
+| **Lanthorn Squadron** | **Commodore Taavi Saar** (Skerrow) |
+| The Kittiwake | — captain not named |
+| The Brightmere | — captain not named |
+| **Saltcrown First-Rates** | **Admiral Valtor Crane** (Dawnstar) · Commodore Caspian Wavecrest (Lodestar, Dawncliff) · Steadfast and Firstlight (Saltmere squadrons) |
+| The Dawnstar | Admiral Valtor Crane (flag) · captain not named |
+| The Lodestar | Commodore Caspian Wavecrest (flag) · captain not named |
+| The Steadfast | — captain not named |
+| The Firstlight | — captain not named |
+| **Saltcrown Galleons** | **Admiral Valtor Crane** |
+| **Lanternkeel** *(future)* | — (Dawnfleet Submarine Arm, joint with the Thalassian League) |
+| **Hammerwake** *(future)* | — (Dawnfleet Submarine Arm, joint with the Thalassian League) |
+| **Skipfin** *(future)* | — (Dawnfleet Auxiliary; boarders from the Tidebreaker Corps) |
 
 ---
 

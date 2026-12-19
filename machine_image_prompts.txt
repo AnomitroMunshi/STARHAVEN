@@ -1,0 +1,19 @@
+STARHAVEN — SKYREACH FLEET & DAWNFLEET MACHINES IMAGE PROMPTS (for ChatGPT / Grok image generation)
+========================================================================
+
+Still to generate: 8
+
+HOW TO USE
+- Size: 1024 x 1536 pixels, portrait 2:3 (same as the unit cards).
+- Upload the INSPIRED BY picture with the prompt as a loose reference for shape only. The prompt wins wherever they differ.
+  The reference pictures are on this PC only, in  _originals/machine_refs/  (not in git; they are other people's art).
+- Save each image as PNG into  unitImages/  with the exact file name after "Save as". Then run  python tools/optimize_images.py
+- Plan and lore: starhaven_idea_vault.md §0ac. Cards exist for every machine (marked "story debut pending"); the *Cyrus* is a slot on the SKYREACH card.
+
+FAMILY LOOK (every Starhaven machine shares it, so they read as one fleet):
+- Riveted brass and dark iron plate, like the first SKYREACH (starhaven_scenes_image/skyreach-northern-fog.webp).
+- Rows of horizontal lift fans under rigid wings; pale blue-white crystal cores glowing through vents and grilles.
+- Arcane, NOT steam: no smoke, no steam, no exhaust flames, no propellers, no jet engines.
+- No portals or swirling vortex holes anywhere. No modern military markings, numbers, text or logos.
+- Dark-fantasy medieval world: crews in leather flight coats and goggles, ropes, lanterns, hand-painted details.
+
