@@ -205,7 +205,7 @@ Arcs are [Suggested] unless the vault says so.
 | ✅ Grigor Sargsyan (Breach Engineers), Adwoa Mensah (Medical Surge Teams) | The Warbreakers (Starhold) | Take Back the Outer Ring (breaching the ring; surge medics) — ✅ used in Take Back the Outer Ring (spring 1061) |
 | ✅ Kunal Mehta (Reading Corps), Lucía Paredes (Medical Dash Teams) | The Ashrunners (Starhold) | Take Back the Outer Ring — ✅ used in Take Back the Outer Ring (spring 1061) |
 | ✅ Elif Demir (Signal Corps), Shaevra Nightsong (Dusk Scouts) | The Dusk Corps (Starhold) | Take Back the Outer Ring (the night work); later the Zharak frontier — ✅ used in Take Back the Outer Ring (spring 1061) |
-| Chiara Benedetti (Medium Infantry), Joon-ho Park (Halberdiers), Ludmila Horáková (Heavy Crossbowmen), Wahid Noorzai (Light Infantry) | Fourth Field Army (Starhold) | Get-ready Part 2 (companies marching south to the 5th); the Starhold attack |
+| ✅ Chiara Benedetti (Medium Infantry), Joon-ho Park (Halberdiers), Ludmila Horáková (Heavy Crossbowmen), Wahid Noorzai (Light Infantry) | Fourth Field Army (Starhold) | Get-ready Part 2 (companies marching south to the 5th); the Starhold attack — ✅ used in The Song Under the Mountain (Silver Isle beach, harvest 1061) |
 | Ulrik Lund (Coldmarch Ironline), Malia Kahale (Medium Infantry), Tiago Carvalho (Light Infantry), Aziz Rahimov (Light Cavalry), Meenakshi Raghunathan (Archers), Ezra Ben-Ami (Slingers) | Second Field Army (The Coldmarch) | Get-ready Part 2 (the winter rehearsal) |
 | Nilufar Saidova (Wings), Rasmus Kask (Depth) | The Dawnlancers (The Coldmarch) | Get-ready Part 2 (the cavalry work, vault §0c2) |
 | Hekla Torfadóttir (North), Omar Benali (East), Margaux Marchand (West), Andres Dimaculangan (South) | Silver Swan Cavalry Corps | Get-ready Part 2 (cavalry, §0c2); Andres also The Last Fare / the Kessrin raid at Saddlestone (1061); Hekla the Velmora patrols |
@@ -310,7 +310,7 @@ Planned in vault §0ac; staged so the fleet grows on the page and is complete be
 
 | Card | Kind / where | Arc |
 |---|---|---|
-| ✅ SKYREACH (Next Ship: the *Cyrus*) | Slot on the SKYREACH card, up to ~50 aboard | Debut in One Ship Short (2026-12-20): ramp-waters from the *Dawnstar*, runs down a black ship, Kusi burned; next: the landing (part two) |
+| ✅ SKYREACH (Next Ship: the *Cyrus*) | Slot on the SKYREACH card, up to ~50 aboard | Debut in One Ship Short (2026-12-20): ramp-waters from the *Dawnstar*, runs down a black ship, Kusi burned; ✅ part two (The Song Under the Mountain): Eitan drops the King's party on the sea-fort; part three next |
 | SKYREACH Flight Corps | Air corps, ~700, Commander Arnav Thakkar | Founded after the *Cyrus*; first named in the middle years; the drake-rider rivalry as light beats |
 | Dartwing | Scout craft, ~40 | Middle years: a first scouting flight (the quiet core) |
 | Lancewing | Heavy strike craft, ~12 | Before the final battle: first pass at a Walking Bastion |
@@ -322,7 +322,7 @@ Planned in vault §0ac; staged so the fleet grows on the page and is complete be
 | Hammerwake | Attack submarine, a handful | After the iron fish: hunts a sea beast in the south-east |
 | ✅ Saltcrown First-Rates (*Dawnstar*, *Lodestar*, *Steadfast*, *Firstlight*) | 4 flagships | *Dawnstar* (Valtor's flag) and *Steadfast* named in One Ship Short (2026-12-20); *Lodestar* and *Firstlight* still to come |
 | Ship cards (added 2026-12-19): *Dawnstar*, *Lodestar*, *Steadfast*, *Firstlight*, *Kittiwake*, *Brightmere*, *Saltmere Rose* | One card each; captains not named | *Lodestar* at Dawncliff in the Silver Isle War; *Kittiwake* back on convoy duty; *Saltmere Rose* carries troops again |
-| ✅ Saltcrown Galleons | Battle line, 48 | 18 escort the fleet west in One Ship Short (2026-12-20); their fight is in part two |
+| ✅ Saltcrown Galleons | Battle line, 48 | 18 escort the fleet west in One Ship Short (2026-12-20); the dawn broadside on the sea-fort in The Song Under the Mountain |
 | Skipfin | Fast attack boat, ~60 | The Silver Isle War or after: runs down the slavers' black sea-ship (*The Ice Carts*) |
 
 ## 1g. Vaelmark ground, disc and support units (added 2026-12-10): none has appeared yet
@@ -340,7 +340,7 @@ Planned in vault §0ac; staged so the fleet grows on the page and is complete be
 | Unit | Appeared | Its limelight |
 |---|---|---|
 | Starhaven Guardians (Stormreach, Stoneward, Frostcleave, Magmafall) | once each | The Built Thing under the Drowned Edge — the SS+ dungeon recovery team is the only unit built for it |
-| The Aethran Colossi / Aethran Fangwalkers | once | The Silver Isle War — titans wading ashore from the Saltmere fleet |
+| ✅ The Aethran Colossi / Aethran Fangwalkers | once | ✅ Used in The Song Under the Mountain (2026-12-20): 12 land, charge the Charter line; the oldest killed by a storm-shell, 26 left |
 | Varathos Giant Warriors · Stone-Throwers · Kira's Household | never (new) | Zharak Crossing, the Kessrin raid, the Wedding |
 | The Ashstride Warband | once | The Kessrin raid — rare-race riders against the steppe |
 | Beastmen Berserkers of the East | never | Not used in When the Thread Breaks (Northern Wilds / Frosthold, too far) — The Rout She Walked Out Of, on the Frosthold road |
@@ -438,7 +438,9 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | Holy Knights — Dawn Templars | 2 | The Long Winter; The Crown's Shadow |
 | Yami Holloway | 2 | The Twice-Returned; The Siege of Vael'Dorum |
 | Mirova | 2 | The Smell of Ash; The Siege of Vael'Dorum |
-| Lyss Anven | 2 | The War of the Long Gallop; The Siege of Vael'Dorum |
+| Lyss Anven | 4 | The War of the Long Gallop; The Siege of Vael'Dorum; One Ship Short; The Song Under the Mountain |
+| Garek Tyrant | 3 | When the Thread Breaks; One Ship Short; The Song Under the Mountain |
+| Esmat Deepwake · Wanjira Saltglass | 3 | The King Under the Reef; One Ship Short; The Song Under the Mountain |
 | Bramm Calder | 2 | The Factory Shot; Forty Sails |
 | Cassian Silverhorn | 2 | The Unicorn in the Dark; The Crown's Shadow |
 | Iron Road Corps | 3 | The Second Ashen Passage War; The First Hot Meal; Two Hours on the Left |
@@ -545,3 +547,12 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | ✅ Dawa Tamang | Void Hound, Ironpass counter-tunnels | ✅ Take Back the Outer Ring, underground phase (killed a Void Burrower with Cren Voss) |
 | Tafsut Ameziane | Mage-healer, Dunewatch | [Suggested] The cistern's secret / the Zharak war (1062) out of Dunewatch |
 | ✅ Duarte Seabra | Crew-chief, second tank workshop, Forgehaven | [Suggested] Take Back the Outer Ring (the carriers' and engineer tanks' debut in the field); after Cyrus's fall — ✅ used in Take Back the Outer Ring (spring 1061) |
+| Pua | Four-armed diver, 14, Silver Isle / Pearlstrand | ✅ One Ship Short; ✅ The Song Under the Mountain; [Suggested] Silver Isle part three (opening the low galleries) |
+| Ahulani | Four-armed smith, Dante's hill fighters | ✅ The Song Under the Mountain; [Suggested] part three (the mine forge, breaking the cuffs) |
+| Kekoa | Four-armed hill fighter, 17 | ✅ The Song Under the Mountain; [Suggested] part three |
+| Kusi Condori | SKYREACH first pilot (hands burned, grounded for 1061) | ✅ One Ship Short; [Suggested] her return to the seat (1062) |
+| Eitan Shalev | SKYREACH pilot of the *Cyrus* | ✅ One Ship Short; ✅ The Song Under the Mountain; [Suggested] part three (the skyship) |
+| Ixone Iturbe | Known Enemies, Governor of the Silver Charter | ✅ The Song Under the Mountain; [Suggested] part three (escapes) |
+| Unai Garmendia | Known Enemies, Charter harbour commander (prisoner) | ✅ The Song Under the Mountain; [Suggested] part three (a prisoner's view of the Charter) |
+| Aitor Zubiri | Known Enemies, Charter black-ship captain (dead) | ✅ One Ship Short (card added 2026-12-20 after the rewrite) |
+| Charter units (Rival, added 2026-12-20): Counted-Free Line, Deck-Wardens, Bound Mages, Storm-Gunners, Chain-Wardens, Tally Crossbows, Hound-Keepers | Unit wiki, "The Silver Charter (Sardaun)" groups | ✅ One Ship Short / The Song Under the Mountain; [Suggested] part three (the mine-town siege: Counted-Free Line on the walls, Hound-Keepers in the hills, the skyship's crew) |

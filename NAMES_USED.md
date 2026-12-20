@@ -5,7 +5,7 @@ Before naming anyone new: check the first name here AND grep it as a whole word 
 
 Rules: names from cultures all over the world · no shared first names · no look-alike starts (Lyra/Lyria, Maeve/Mael, Teo/Teodor) · Vorn Ashcaller is the only Vorn; only Mira Vorn and Mira Voss are Miras · never rename chapter names.
 
-1290 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
+1298 names. ⚠ marks a first name used by more than one person (mostly canon families — leave them).
 
 | Name | Where |
 |---|---|
@@ -20,10 +20,12 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Afonso Saltire | card: Guild & Citizens |
 | Agatha Thresh | card: Guild & Citizens, Atlas keeper |
 | Agnieszka Wójcik | card: Officer |
+| Ahulani | card: Known Names |
 | Aigerim Bekova | card: Commander ⚠ shared first name |
 | Aigerim Kusain | card: Officer ⚠ shared first name |
 | Ailsa MacRae | card: Commander |
 | Aisling Mac Ruaidhrí | card: Officer |
+| Aitor Zubiri | card: Known Enemies |
 | Akosua Boateng | card: Commander ⚠ shared first name |
 | Akosua Nyarko | card: Officer ⚠ shared first name |
 | Alder Thornbury | card: Court & Scholars, Atlas keeper |
@@ -298,6 +300,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Eirathra Veyl Frostborne | card: Allied Nations |
 | Eirik Stensrud | card: Officer ⚠ shared first name |
 | Eirik Svalheim | card: Officer ⚠ shared first name |
+| Eitan Shalev | card: Known Names |
 | Ela Seawall | card: Commander ⚠ shared first name |
 | Ela Voss | card: Commander, Atlas keeper, unit commander ⚠ shared first name |
 | Elarion Ves | card: Commander, unit commander |
@@ -528,6 +531,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ivo Castellane | card: Guild & Citizens, Atlas keeper |
 | Ivranel Saqorin | card: Dummy Legends |
 | Ivrine Helm | card: Guild & Citizens |
+| Ixone Iturbe | card: Known Enemies |
 | Jabari Kestrane | card: Known Enemies |
 | Janek Sobotka | card: Officer |
 | Jarek Stannard | card: Early Years |
@@ -573,6 +577,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Kavita Deshpande | card: Officer |
 | Kawika Mahoe | card: Commander |
 | Kazra Tidewall | card: Commander, Atlas keeper |
+| Kekoa | card: Known Names |
 | Keldrissa Khorveth | card: Dummy Legends |
 | Keoni Slowstone | card: Dummy Legends |
 | Kerensa Mallory | card: Commander, unit commander |
@@ -607,6 +612,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Kragh Skullsplitter | card: Tribes & Clans, unit commander |
 | Krazheth Cairneater | card: Known Enemies |
 | Kunal Mehta | card: Commander |
+| Kusi Condori | card: Known Names |
 | Kwabena Owusu | card: Commander |
 | Kwadwo Baah | card: Officer |
 | Kwame Croft | unit commander |
@@ -884,6 +890,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Priya Arden | card: Guild & Citizens |
 | Prof. Sonku | card: Mercenaries & Legends, Atlas keeper ⚠ shared first name |
 | Prof. Sonku; guarded by the Brek Tane Elite Infantry Guard | Atlas keeper ⚠ shared first name |
+| Pua | card: Known Names |
 | Pukiq | card: Tribes & Clans |
 | Qalvior Dalverin | card: Allied Nations |
 | Qara the Berserker | card: Dummy Legends |
@@ -1171,6 +1178,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Ulla Rimefang | card: Guild & Citizens, Atlas keeper |
 | Ulrik Lund | card: Commander |
 | Ulvaris Qadoreth | card: Dummy Legends |
+| Unai Garmendia | card: Known Enemies |
 | Urghast Ash-Rein | card: Known Enemies |
 | Urgran Ashmaw | card: Commander |
 | Ursha Flintmane | card: Officer |
@@ -1726,3 +1734,5 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Kusi Condori | One Ship Short — first pilot of the *Cyrus*, ex-Ninth Sky drake rider from the Highgrass country; hands burned by stormglass lightning |
 | Eitan Shalev | One Ship Short — second pilot of the *Cyrus*, from Learnstead; flew her home from the second seat |
 | Aitor Zubiri | One Ship Short — captain of a Silver Charter black ship (counted-free); broke his stormglass and went down with her (dead) |
+| Lehua | The Song Under the Mountain — Pua's mother, a four-armed islander in the low galleries; sings the blue-bird song |
+| Sardaun | The Song Under the Mountain — the empire behind the Long Wind (named by Riva Trid) |
