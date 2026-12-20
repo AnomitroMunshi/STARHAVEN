@@ -73767,7 +73767,7 @@ const MP_GEO = {
   lakes: [['Lake Starmere',32,-2,16,8],['The Mirror Lakes',-185,-172,11,6],['Lake Stillmere',55,-87,10,6],['Moonfall Lake',-246,18,7,5],['Sunvale Lake',14,214,9,5],['Lake Bridlewick',-180,198,8,5],['Hoofwater',-289,-55,6,4]],
   mountains: [[-200,-232,46],[-205,-198,30],[-300,-152,30],[-280,-118,18],[0,-322,58],[60,-262,30],[-330,-172,20],[326,-26,40],[262,2,26],[100,-512,40]],
   forests: [[-228,42,40],[-190,62,26],[-100,-196,30],[22,128,16],[-105,282,22],[168,338,22],[110,372,13]],
-  names: [['THE ASHEN SEA',-470,140,15],['THE SALTREACH STRAIT',-20,462,10],['THE SOUTHERN SEA',600,830,12],['STARHAVEN',-120,-250,22]],
+  names: [['THE ASHEN SEA',-470,140,15],['THE LONG WIND',-800,-12,9],['THE SALTREACH STRAIT',-20,462,10],['THE SOUTHERN SEA',600,830,12],['STARHAVEN',-120,-250,22]],
 };
 // Where each WORLD.NATIONS entry sits around the kingdom, from its direction text; land: shares a border (tints that stretch of the frontier)
 const MP_NAT = {
@@ -73812,6 +73812,9 @@ const MP_EXTRA = [
   {n:'UNKNOWN CONTINENT', sub:'uncharted · beyond the eastern realms', c:'#8c8c8c', tip:'A coastline seen from far out at sea, beyond the Jade Coast and the Windward Reaches. No Starhaven ship has landed there, and no map shows what is inside. Unknown.',
    pts:[[1262,-350],[1330,-392],[1420,-372],[1475,-420],[1580,-398],[1660,-438],[1760,-405],[1850,-432],[1960,-410],[2060,-440],[2180,-418],[2275,-438],[2262,-360],[2205,-300],[2240,-230],[2175,-150],[2120,-90],[2160,-30],[2105,40],[2030,30],[2050,95],[2010,150],[2040,230],[2005,310],[2050,390],[2120,450],[2200,500],[2270,560],[2290,620],[2235,605],[2150,575],[2060,600],[1985,660],[1920,700],[1850,740],[1800,690],[1770,640],[1700,610],[1640,640],[1560,690],[1470,700],[1400,650],[1360,580],[1385,500],[1450,460],[1520,430],[1470,390],[1390,360],[1330,300],[1360,235],[1300,180],[1265,100],[1290,30],[1245,-40],[1270,-120],[1240,-200],[1280,-270]],
    islets:[[[1190,250],[1225,232],[1250,255],[1238,292],[1200,298],[1182,275]],[[2140,250],[2190,230],[2235,262],[2225,320],[2170,335],[2135,300]],[[1700,-500],[1740,-512],[1770,-490],[1745,-470],[1705,-475]]], at:[1720,-60]},
+  // the Silver Isle, far west past the Varathos Veil and into the Long Wind (user, 2026-12-20): Makoa's people's island, held by the Silver Charter of Sardaun
+  {n:'THE SILVER ISLE', sub:'the Silver Charter (Sardaun) · past the Long Wind', c:'#C9D3DC', ter:'mtn', tip:'The Silver Isle — a long rocky island with a great grey mountain veined with silver, home of Makoa\'s four-armed people. Held by the Silver Charter of Sardaun, who dug the mountain with four hundred and twelve counted people. Six days west of Gullwreck Cove on stormglass; eight days for the fleet, against the Long Wind. Harbour and sea-fort on the sheltered east side; the black beach behind its reef to the south of the harbour. Starhaven landed in harvest 1061.',
+   pts:[[-962,-50],[-948,-68],[-922,-80],[-893,-84],[-866,-76],[-846,-60],[-840,-42],[-852,-28],[-878,-19],[-910,-20],[-938,-28],[-955,-38]], at:[-905,-46]},
 ];
 // the story layer: where the great wars and legends happened (click to read), live threats on the borders, sea lanes and rift links
 const MP_STORY = {
@@ -73819,6 +73822,8 @@ const MP_STORY = {
     [-195,-63,'legend','the-birth-of-pyrewing','The Birth of Pyrewing','1033–37','On a ledge above old Vaelmark, a drake lowered his shoulder for Velkan Drake.'],
     [320,-20,'war','ironpass-design','The Siege of Havenfire','1041','The frontier town that held the eastern roads, rebuilt as Ironpass.'],
     [702,34,'legend','the-shield-that-stayed','The Shield That Stayed','1056','Roland Ashguard held the bridge alone for six hours.'],
+    [-785,-55,'war','one-ship-short','One Ship Short','1061','In the Long Wind the Cyrus runs down a Charter black ship. Its captain knew the fleet was coming, and gives the count.'],
+    [-848,-36,'war','the-song-under-the-mountain','The Song Under the Mountain','1061','The Dawnsteel drop on the sea-fort, Wanjira holds back the sea for the Fangwalkers, and Pua hears her mother singing under the mountain.'],
     [-700,-100,'legend','giants-of-varathos','The Giants of Varathos','1050','Kira’s Door opened on an island alone for four thousand years.'],
     [-235,345,'war','five-thrones-war','The Five Thrones War','1050–51','Five kingdoms declared war on one morning. Nyx had known for fourteen months.'],
     [520,120,'war','ashen-throne-war','The Ashen Throne War','1051','Kira walked to the wall of Sulvarra alone and held up a lantern.'],
@@ -73854,12 +73859,14 @@ const MP_STORY = {
     [[330,-250],[225,-205],'#E0A040','war-mages on the hills','Forty Velmoran war-mages on the border hills, hands glowing stormglass blue. Thirty blocks of Skyward stormglass went over those hills.'],
     [[520,392],[398,438],'#E0A040','Zharak riders','For a year Zharak riders sat on the hills above the Karath caravan road, told only to be seen. In 1059 Zharak crossed the Reach and lost at the Seven Wells. The riders are back on the hills, watching.'],
     [[-400,300],[-265,280],'#E05A4A','a rider on the hill','Every spring one Kessrin rider watches the border road for a day. In the emergency of 1059 there were forty. In spring 1060 she watched the Goldwake road crew instead.'],
+    [[-1090,-50],[-968,-50],'#E05A4A','Sardaun · beyond the wind','Nobody knows what lies west of the Silver Isle. The Charter\'s black ships and skyships come down the Long Wind from there; the old and the broken are sent west to "the counting place" and never come back. Riva Trid: "In the name of Sardaun, you are counted."'],
     [[360,-640],[30,-420],'#E05A4A','Vel’Nathar never sleeps','The second Void power, far to the north. The Wardspan is the only crossing wide enough for an army.'],
   ],
   lanes: [ // sea lanes, drawn under the land
     [[-312,24],[-450,120],[-590,290]], [[-313,16],[-520,-10],[-690,-90]], [[272,172],[480,260],[700,320]], [[274,162],[470,110],[620,70]],
     [[270,190],[520,420],[800,550]],
     [[712,-14],[700,-150],[655,-290]], // Saltkeel to the Elderwood's southern shore
+    [[-332,-62],[-520,-48],[-700,-42],[-838,-46]], // the straight line on the drowned chart: Gullwreck Cove to the Silver Isle, south of the Veil
   ],
   // roads and highways (2026-12-11): [name, 'high'|'road'|'planned', points, note]; named ones come from the stories, the rest are plain "A–B road"
   // shortcut: no build years, so the timeline slider doesn't hide them; add a year field if a story needs a road that isn't built yet
