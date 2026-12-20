@@ -37,16 +37,19 @@ Planning notes only. Nothing here is canon until built and added to the wiki. Ma
 | 9b ✅ DONE 2026-12-10 (`what-the-road-found`) | **Set spring 1060** (after The Long Remembering, before The Long Night); written now, like *The Fall of Ashveil Hold* | **What the Road Found** (working title) — Goldwake is found and chosen (see §0v) | Why the Fifth lives where it lives: the road crew breaks into a buried city, water is found, gold is found, Lazarev picks it, the charter is argued out | Goldwake (Atlas card added 2026-12-06) |
 | 10 ✅ DONE 2026-12-10 (`the-ice-carts`) | Autumn 1060 | *The Ice Carts* (§0f #9; user decisions 2026-12-10: the Silver Isle lies WEST across the Ashen Sea, six days by ship (so the 1061 war sails from Saltmere/Skerrow: Saltmere fleet + Lanthorn Squadron); the ice carts were the slavers' network — the same black sea-ship carried Velmora's stormglass (bought from Bassano) and buys paperless people via Lucjan Sobczak's Saltreed yard; spy story + one night fight. New cards Makoa, Yetunde Balogun, Cormac Dunphy, Lucjan Sobczak; Anselmo Pardal + Ligaya Brightladle graduated; chronicle-only: Teuila (Kittiwake marine sergeant), the man who counted (unnamed). Rival kingdom still unnamed.) | Tolliver's first field story; follows the refugees toward the Silver Isle | — |
 | 10b | Any time during the get-ready arc (winter 1059 → winter 1060–61) or earlier (user, 2026-12-06); #1 and #2 are autumn 1060 | **Delving leave** — seven short dungeon chronicles (§0u) | Captains with plain kit win (or are lent) named weapons and armour | Fogwake, Keepsake, Wardlight, Debtcollector, Rimehide, Coldwitness, Giantsloan, Mournlight, Eightfold |
-| 11 | Late spring 1061 (after the retake) | **The Rout She Walked Out Of** ⚠️ TO REWORK (user, 2026-12-05): Edda is in the south now, so the northern-retreat story and most of this plan will change; Bjorr still comes. Discuss with the user when it's time; don't plan or write from the old outline. | Bjorr and the Bearkin; ends with Edda Rensh named Field Marshal of the new 5th Field Army (HQ Goldwake; Saddlestone is hers) | — |
+| 11 | Late spring 1061 (after the retake) | **The Rout She Walked Out Of** — **proposed 2026-12-20: merged into Khulan's Raid (row 14, §0ah)**: the retreat from Saddlestone is the Rout; Bjorr arrives on the retreat road and is knocked out for days. Old note: ⚠️ TO REWORK (user, 2026-12-05): Edda is in the south now, so the northern-retreat story and most of this plan will change; Bjorr still comes. Discuss with the user when it's time; don't plan or write from the old outline. | Bjorr and the Bearkin; ends with Edda Rensh named Field Marshal of the new 5th Field Army (HQ Goldwake; Saddlestone is hers) | — |
 | 12 | Spring 1061 | ✅ DONE 2026-12-19: *The Meadow* (`the-meadow`, §0f #12), *Beacon Night* (`beacon-night`, §0f #8) — open: the eleven-knot braid; Iva's promised harvest test; Thimble failing; Sparrow at Saddlestone | Ironmane Lancers' quiet moment; the first beacon test | — |
-| 13 | Harvest 1061 | **The Silver Isle War** | §1; the armies go overseas | Dante; the Architect hinted |
-| 14 | Harvest 1061 | **Khulan's Raid** | The Kessrin ride while the armies are away; the Last Fare bring the farms home; giants rise out of the Long Grass; Edda commands; **Saddlestone is lost to the Kessrin** (changed 2026-12-13, user: it no longer holds; when and how it falls is open) | — |
+| 13 (part one ✅ WRITTEN 2026-12-20 as `one-ship-short`) | Harvest 1061 | **The Silver Isle War** | §1; the armies go overseas; enemy = the Sardaun Empire's Silver Charter outpost (§0af) | Dante; the Architect hinted; first Sardauni seen; Riva Trid reveals the Aethran Collapse |
+| 14 | Harvest 1061 | **Khulan's Raid** | The Kessrin ride while the armies are away; the Last Fare bring the farms home; giants rise out of the Long Grass; Edda commands; **Saddlestone is lost to the Kessrin** (changed 2026-12-13, user: it no longer holds; when and how it falls is open). **Fixed by *Ricks and Riders* (user, 2026-12-20, §0ag):** Ayelén Painemal's warning (old mares at the spring fair, a Kessrin family that stopped coming, "they'll come again at harvest, more of them") reached Rhegar in Dresh's own hand; Rhegar filed it among forty frontier warnings. The Ironmane Lancers are at the keep (posted for 1061) and Dresh survives. **Plan 2026-12-20 (§0ah):** two hosts, the second by the ford; Starhaven is losing and Edda retreats intact to Goldwake; Iva Renn dies holding the keep; Sardaun paid the Kessrin; proposed merge with the Rout (row 11), needs the user's OK | — |
 | 14d | Late 1061 (after harvest; the armies still away) | **The Oasis That Said No** (working title; user 2026-12-18) | §0ab; Dunewatch gets its first people: Zharak refugees and good lords, sent on by the Sultan's council; Sulvarra settlers; leads into the summer 1062 Zharak civil war (§0n) | Morthane Kenzovar (Dummy Legend → Allied); Kharveth Aelvarin [Suggested] |
-| 14c | Later (date open; after Khulan's Raid) | **Saddlestone retaken** (working title; user 2026-12-13) | Starhaven wins Saddlestone back from the Kessrin by siege. **Confirmed again (user, 2026-12-19): keep the siege planned — the new keep is lost in Khulan's Raid and must be besieged to take it back.** Details open: discuss with the user before planning | — |
+| 14c | Later (date open; after Khulan's Raid) | **Saddlestone retaken** (working title; user 2026-12-13) | Starhaven wins Saddlestone back from the Kessrin by siege. **Confirmed again (user, 2026-12-19): keep the siege planned — the new keep is lost in Khulan's Raid and must be besieged to take it back.** Details open: discuss with the user before planning. **Use Ayelén Painemal** (Commander card; strategist to Rhegar and the Fifth from 1062, §0ag): her first real campaign | — |
 | 14b | 1061–62 (after the Silver Isle War; date open) | **Take Back the Walls** — march on **Ashveil Hold** (the outer ring was already retaken in spring 1061, row 5c; the Forward Post is still the enemy's; see §0l) | Revenge for Brek Tane and Varn Ashclaw; Brek's key opens Ashveil's gate and the Undercroft | the keeper of Brek's key |
 | 14e | 1061–62, a background thread through the arcs above (added 2026-12-18, user) | **Gates to the frontiers** (build beats, not its own arc; list in §0c2) | Network now: 31 built, 30 working (Forward Post gate dead, core split in *Answer When I Call*). Planned: **Saddlestone** (top priority; still being tuned at Khulan's Raid, done after) · **Dunewatch** (goes in with the fort; ready for the 1062 war) · **Goldwake** (5th Field Army HQ) · **Eastlamp** (3rd Field Army to Ironpass and the Velmora gap) · **Veynehold** (under construction; finish it) · **Saltreach Causeway** · **The Wardspan** · **Greypeak Foothills** (low priority) · **Ironpass military gate** (second ring, opens only from Starhold or Eastlamp, kill-rune; §0c2) · **the Elderwood Council's gate to Starhaven** (place and date open) · **Forward Post rebuild?** (open: decide at *Take Back the Walls*, row 14b). Up to 11 new → ~41. When a story finishes one, update the place's Atlas `transport` field | — |
 | 14f | ~1063 (after the Silver Isle War, Khulan's Raid and the Windward Reaches fortress remake) [Suggested 2026-12-19, user: "you decide"] | **The Iron Fish** (working title, §0ac) | The first submarine (Dawnfleet + Thalassian League + Reefborn) goes down into the trench east of the Great Reef; Cain needs the rest of the Vrak song learned in the Reaches to wake it; doubles as the §0k gap-2 Nullborn sea fight in the south-east (Abyss Leviathans, Bone Dreadnoughts) | the trial submarine; the iron fish |
 | 14g | Before the final Void battle (date open) [Ano, 2026-12-19] | **The War of the South** (working title, §0ad) | The Verdant Crown falls to Drakenhold, Korvash and Irondeep and migrates to Starhaven; then the whole south and its allies against Starhaven; the machine fleet's first great war | the full fleet in battle |
+| 14h | Spring 1062 | ✅ DONE 2026-12-20: *Ricks and Riders* (`ricks-and-riders`, §0ag) — Dresh Ironmane marries Ayelén Painemal; Rhegar and Edda hire her as a strategist | Ironmane Lancers; the Fifth | Ayelén Painemal, Lautaro Painemal (cards) |
+| 14i | 1062–1063 [Ano, 2026-12-20] | **The King's children** (§0ae) — Vespera pregnant 1062; the Windward Reaches arc in 1063; then Rayden's child is born (Ilyana's too, a three-month vampire pregnancy, 1063); Torak and Elysia kiss in public at the birth; Cain and Neve's child 1063. Which arc carries the births is open | — | — |
+| 14j | Late summer 1061 (before the armies sail) [Ano, 2026-12-20] | **The Graduates** (working title, §0ah) — Dorian Fenwick to the Fifth's Mage Company, Asha Rennick to the SKYREACH Flight Corps; the next year's students introduced | — | new student cards |
 | 15 | 1062 on | *(offstage / wiki-era results)* | Saddlestone Citadel, the north-east city, Goldwake, the silver cold war with Silverhorn | — |
 | — | Later | #2 Malgrath / The Pale General's Document; The Lantern Siege; #4 next generation; contacting the Vrak; **Chapter 10** (1050–51 is already mostly told by chronicles, so it stitches them together) | — |
 
@@ -510,7 +513,7 @@ Dunewatch's water is why a third go on to Goldwake: the Old Cistern cannot carry
 - Pay-off in a real fight: a drake rider pulls a downed hummer out of the sea, or a carrier's guns cover the drakes; afterwards the insults go on, a little fonder.
 - Rules: keep it light (WRITING_GUIDE tone); a beat or two per chronicle, not a whole story; no history recaps in the banter.
 
-**Open for the user:** the Long Lens (everything: if, when, where); the Windward Reaches arc's date (the iron-fish arc, row 14f, follows it).
+**Open for the user:** the Long Lens (everything: if, when, where); the Windward Reaches arc's date (the iron-fish arc, row 14f, follows it). **Decided 2026-12-20: the Reaches arc is in 1063, before Rayden's first child is born (§0ae).**
 
 **Checks before cards:** Arnav's and Duarte's cards; SKYREACH and Tidegate Arsenal wiki entries; Dawnfleet and Arcanum Tidewatch cards; the Silver Isle War plan (§1) for the *Cyrus*'s debut; NAMES_USED for any crew names; new cards go into UNIT_COVERAGE.md.
 
@@ -535,6 +538,131 @@ Dunewatch's water is why a third go on to Goldwake: the Old Cistern cannot carry
 **Open:** date (before the final Void battle; after the iron-fish arc?); who betrays the secret; Southwatch Marches' side; which allies the south gets; where the Verdant people settle; Cassian's fate; whether it is one arc or several.
 
 **Checks before planning:** Cassian Silverhorn's and House Veldrath's cards; the Silverhorn chronicles; Irondeep's units (unit wiki, Rival Powers); the Five Thrones War entries; COORDS distances (Verdant Crown → Starhaven's south border); Velmora, Zharak, Kessrin and Karvossa status; NAMES_USED for new names.
+
+### §0ag. Dresh Ironmane's wedding ✅ WRITTEN 2026-12-20 as `ricks-and-riders` (spring 1062)
+
+**Decided [Ano]:** Dresh marries in 1061–62 (spring 1062 chosen); bride a new, simple woman from the grasslands where he was posted, a genius strategist who was never in the military; she joins Starhaven as a strategist after Rhegar and a field army commander see what she can do (character type inspired by a cheerful, always-hungry genius strategist; archetype only, no name or look borrowed).
+**As written:** Ayelén Painemal of the Two Saddles, Bridlewick; the field army commander is Edda Rensh (Fifth). She warned in summer 1061 that more Kessrin would come at harvest: **hook for Khulan's Raid. Decided (user, 2026-12-20): Dresh wrote her warning to Rhegar in his own hand with her name in it; Rhegar read it and filed it among forty other frontier warnings, and lost Saddlestone that autumn.** He says so aloud at the wedding ("read the ones with horse fairs first"). Khulan's Raid must keep this: the warning reached the Grand Marshal and was not acted on. Use her in the Saddlestone retake siege (row 14c) and later wars (War of the South). Ages: Dresh 35 in 1061. Ayelén's card is a Commander; her father Lautaro Painemal has a Guild & Citizens card.
+**Card conflict to fix (ask the user):** Helna Ironmane's card says age 44 and married 29 years, which cannot fit a son born ~1026.
+
+### §0ah. Khulan's Raid — how Saddlestone falls (user, 2026-12-20; details [Suggested] unless marked [Ano])
+
+**Decided [Ano]:** Starhaven is **losing** and **retreats**: no shame in a retreat. The keep's commander may die. The rest was left to Claude.
+
+**The keep's commander is Iva Renn** (Picket Scouts commander, acting warden of Saddlestone since autumn 1059, who has always refused to sit in the warden's chair). **She dies** holding the keep so the retreat can get out: she sits in the warden's chair for the first and last time. **Who holds the gate with her (user, 2026-12-20: scouts holding a gate is "meh"):** volunteers from the **5th Field Army — Heavy Infantry** and **5th Field Army — Spearmen** (both unit cards) stay behind with her as the keep's last garrison. Her **Picket Scouts do their real job and go out with the column**: they find the road north-east, watch for the second host's riders, and warn the rearguard. She orders them out; [Suggested] Hob Fennick (who kept her knife) leads the scouts on the road. The Picket Scouts need a new commander afterwards (card update when written).
+
+**How it goes:**
+1. **Two hosts, not one.** "More of them" (Ayelén's warning, §0ag): the clans have united behind a new war-leader in Khulan's mould. The old mares at the horse fair were sold because every clan was keeping its young horses for war.
+2. **The first host is the raid everyone expected.** The Harvest Beacons work, the Last Fare bring the farms in, and the Fifth, the Lancers and the Varathos giants meet it in the Long Grass (the giants' scene, row 14). It is a hard fight, and Starhaven is holding.
+3. **The second host comes by the ford** (Ayelén's first clue; nobody watches it). The family that stopped coming to the inn are its guides. It crosses by night and comes in behind the Fifth and the keep. Khulan's Rule kept the garrison "full", but full was sized for the old raid.
+4. **Starhaven is losing.** Caught between two hosts, Edda orders the retreat. The column, with the soldiers, the farm families the Last Fare brought in and the wounded, walks out north-east toward Goldwake in order. The Grasswatch and Dresh's Lancers hold the rear, the Picket Scouts ride ahead as the column's eyes, and Iva holds the keep's gate behind them with the infantry volunteers. Edda's line bends but never breaks.
+5. **The keep falls.** Iva dies in the warden's chair. The war-leader takes a stone keep on Starhaven's border, which sets up row 14c (the siege; Ayelén plans the retake).
+6. **The cost:** the Marches' crops burn (Khulan's tale comes true there), but the Beacons save the corridor's people, and the Fifth comes out whole. Dresh survives (canon) and brings the Lancers home without the keep ("came home without the keep they had been sent to hold", *Ricks and Riders*).
+
+**Sardaun paid for it.** Sardaun does not command the Kessrin; it **sponsors** them through middlemen (Lisseran buyers). Sardaun knew from 1060 that Starhaven had the chart (the Ice Carts). It paid in silver from the Silver Isle for steel and horses over the year, and told the clans **which harvest** Starhaven's fleet would sail. The Kessrin fight for their own reasons (Khulan's legend, the Marches); Sardaun only paid and told them when. So Starhaven's own attack on the outpost was expected and answered. [Suggested] reveal: a Lisseran coin or a silver ingot with the island's mark, found in the war-leader's camp or on a dead rider, recognised later (by Tolliver, or by Makoa's people).
+
+**New Kessrin war-leader:** a woman, like Khulan; new card. Name open: Kessrin names are Mongolic in style (Khulan, Ganbold, Gaukhar); check NAMES_USED.
+
+**The keep is taken (user, 2026-12-20: "I want the keep to be taken by the Kessrin at least"):** the Kessrin take Saddlestone and hold it. Nothing saves the keep: Bjorr arrives only **after** it has fallen, on the retreat road, and saves the column, not the keep.
+
+**Bjorr on the road (user asked whether he ends half dead or knocked out):** a day or two out from the keep, the second host's riders catch the column in open grass. The rearguard is worn down, and Dresh is hurt. Bjorr and the Bearkin come out of the grass unsummoned. Bjorr takes wound after wound (his card's **Runeblood**), then uses **Wrath of the Runebear**: the shockwave panics the horses and breaks the pursuit. Then his card's own weakness, **The Body Still Bleeds**, takes him: he falls **unconscious for days**, badly hurt but alive. Too big for any cart, he is carried to Goldwake by a **Varathos giant** [Suggested]. He wakes at Goldwake and asks where he is. The Bearkin hold the rear the rest of the way.
+
+**⚠ Merge with the Rout (the user's "so Bjorr will come" reads as a yes; confirm when planning):** row 11 *The Rout She Walked Out Of* is Edda's intact retreat, and it needed rework because Edda is in the south. **Proposal:** Khulan's Raid *is* the Rout. The retreat from Saddlestone is "the rout she walked out of". Bjorr Runebane and the Bearkin arrive unsummoned at the worst moment of the retreat and open the road (he still settles on the Coldmarch afterwards). The **Warband of the Dawnplate** is founded from the retreat's rearguard survivors (growing from Edda's 96-strong Dawnplate Guard). Edda is already Field Marshal from spring 1061, so the Rout's old "named Field Marshal at the end" ending is dropped. If the user says no, row 11 stays open.
+
+**Card conflicts to fix when written:** the Grasswatch commander's card says "Edda Rensh commands Saddlestone after Khulan's raid" (the keep is lost); Iva Renn's card (dies); the Picket Scouts' commander; Saddlestone's Atlas entry (held by the Kessrin from harvest 1061).
+
+**Checks before writing:** Iva Renn, Edda Rensh, Fyodor Lazarev, Dresh, Catalina Valcobre and the Grasswatch commander's cards; the Fifth's unit list (§0c2); Saddlestone and Kessrin Marches Atlas entries; the Marchwater on the map for the ford; COORDS Saddlestone → Goldwake for the retreat; the Formation 5 battle map; *Beacon Night*, *The Last Fare* and *Ricks and Riders* for what's already shown.
+
+### §0ah. The Graduates (user, 2026-12-20; plan, chronicle not written yet)
+
+**Decided [Ano]:** genius students graduate, become Known Names and join the armies; add upcoming students in their final and second-to-last years.
+**The chronicle [Suggested]:** short, late summer 1061, just before the armies sail for the Silver Isle War: graduation day at the Veilborn Arcanum (Vaelmark) and Learnstead, with recruiters from the armies, the Flight Corps and the ministries fighting over the best students. One POV per scene; a real duel in the Duelling Circle (Dorian vs Rojin, whose ward holds) fits the tone checklist. Ask the user before writing.
+**Graduated 1061 (cards updated to Known Names, new-role portrait prompts kept to the old face):**
+- **Dorian Fenwick** (Arcanum, Thornwake; he): top of Dael Ashe's battlemage exam; asked for the Ninth Sky Corps, posted to the **Fifth Field Army's Mage Company** (Ugo Ferrante) on the Kessrin border before harvest: so he is at Khulan's Raid.
+- **Asha Rennick** (Learnstead, Bridgewater; she): engineer and crew chief in the **SKYREACH Flight Corps** under Arnav; crews the *Cyrus* in the Silver Isle War.
+**Final year 1061–62 (graduate summer 1062):** Benji Tallowmere (Arcanum healer → Ashen Guard Combat Healers [Suggested]); **Nomvula Dube** (Lantern College medicine; every healer service wants her); **Dalisay Ocampo** (Gunnery School, Forgehaven; Tessara Flint's Flints vs the Iron Tide); **Aputsiaq Lynge** (Veil School; Veil Watch vs Grey Rite); **Arpi Hakobyan** (Founders' Hall law; her thesis traces the anti-Crown papers: a hook for that open thread, keep the answer unknown); **Réka Szalai** (Ironmane Riding School; Ironmane Lancers vs Aera's Dawnlancers).
+**Second-to-last year (graduate 1063):** **Rojin Kılıç** (War Wing; held a ward against Dorian a whole bout); **Ploy Chaiyasit** (Stonebank maths; hears crystal frequencies; Resonance Corps vs SKYREACH).
+**The democracy thesis (user, 2026-12-20):** **Hery Andrianina** (Founders' Hall, second-to-last year, graduates 1063; card) writes "On a Kingdom That Outlives Its King": a leader chosen by vote, for a term. It grows out of the Winter Council line "if the King falls, the Eleven rule together". Someone in Starhold asked for a copy (left unnamed). Seed only.
+**Younger seeds:** Kestrel Ashby, Noor Halvaren, Lyra Ashfen; the Pillars' children (§0ae); Maija Frostmere.
+**Portraits:** prompts for all new cards are in character_portrait_prompts.txt.
+
+### §0ai. The end of the King (user, 2026-12-20) — SEALED, never hint on the page
+
+**Decided [Ano]:** **Rayden dies in the final battle, killing Malgrath.** After him there is no king: Starhaven moves to a **leader chosen by vote**, like the modern world (Hery Andrianina's thesis, §0ah, is its seed). That change comes **later, after Rayden's death**, not before.
+**Rules:** never foreshadow his death with certainty (no prophecies that come true, no "last time" lines; see the no-recap / warnings-stay-guesses rule). The succession thread (Winter Council, the heir comedy, his children §0ae) keeps going as if he will live. Open: who leads first, how the vote works, what becomes of the Eleven and the children.
+
+### §0ae. The King's children, Torak × Elysia revealed, Cain's child (user, 2026-12-20)
+
+**Decided [Ano]:**
+- **1062: Vespera is pregnant** (Rayden's first child).
+- **1063: Ilyana is pregnant too.** She is a vampire, so her pregnancy lasts **three months**, not nine.
+- **The Windward Reaches arc is in 1063** (before the birth), so the iron-fish arc (row 14f, ~1063) comes after it.
+- **At the birth of Rayden's child (1063, after the Reaches arc), Torak and Elysia kiss in front of everyone** and their secret is out (until then only Lyria suspects; see the Wedding). No wedding for them.
+- **Cain's child is born in 1063 too.** Cain is already married to Neve Drakhar (his card), so there is no wedding story (confirmed by the user 2026-12-20: the child is Neve's).
+
+**Children's gifts (user, 2026-12-20):** every child gets some gifts from the mother, some from the father and one of their own (babies show signs only). Done for the existing children's cards: Roen, Tarin Varric, Leo and Liana Holt, Maija Frostmere, Çınar and Kōwhai Blackroot; birthdays and ages (late spring 1061) are in their cards' age line. Do the same for Rayden's and Cain's children when they are born. **These children are future powerhouses (user):** seed it only (gifts no other has, mentors noticing), never say it on the page; like Maija, a future member of the Eleven.
+
+**Open:** which child is born first and when in 1063 (Vespera's from a 1062 pregnancy; Ilyana's three-month one); names and sexes of the children; whether Ilyana's child is a vampire, a dhampir or human; where the birth happens (Starhold?); which arc carries the births and the reveal.
+
+**Checks before writing:** Vespera's, Ilyana's, Torak's, Elysia's, Cain's and Neve's cards; the Winter Council heir comedy and The King's Wedding (Ilyana's private sign); Sanguinar lore in the wiki before writing anything about vampire births; NAMES_USED for the children's names.
+
+### §0af. The Sardaun Empire — the great western threat (user, 2026-12-20; details [Suggested] unless marked [Ano])
+
+**Decided [Ano]:** a new, very powerful country, a huge threat for the future. Name **Sardaun** (checked: not used). Ruled by an **Empress** (name open; pick from Persian, Byzantine or Ethiopian naming traditions and check NAMES_USED; avoid real empresses' names). The reason nobody found it is **the Long Wind** (not a storm wall: Varathos already hides behind its own kelp mist, so no second "hidden by weather" land). Its people are **a race of their own**. **Governor Ixone Iturbe escapes** the Silver Isle War. **Sardaun destroyed the Aethran Dominion** (the Collapse Riva Trid never explains).
+
+**Not a copy (checked against the big fantasy empires):** not elves and not cruel for fun (Warhammer's dark elves and their black arks); no leashed mages (Wheel of Time's Seanchan); no blood magic (Dragon Age's Tevinter); no dragons of their own (Valyria); not a "superior elves" story (the Thalmor).
+
+**The Long Wind:**
+- West of Varathos the wind blows from the west all year, strong and steady, with no islands for water for weeks of open sea.
+- Sailing **east** is easy; sailing **west** is close to impossible. Eastern ships that try it spend their water and turn back, or are never seen again (some were taken by Sardaun and counted). Nobody in the known world has a chart of the far west.
+- Sardaun rides the wind east for free. It sails home **against** the wind with **stormglass** (stone that holds a storm, pushing a ship into the wind). This is why Bassano cut Low Reef flat, and why he tried to buy the eleven Avarakai navigators in 1051.
+- Matches The Ice Carts: Makoa's open boat drifted east with the wind (19 days to Gullwreck Cove); the chart raised by the Pearlstrand divers is Starhaven's first chart of a route west.
+- Sardaun also hides on purpose: no flags, no envoys, only middlemen (the free city of **Lisseran** is its front door to the known world; Lucjan Sobczak's ice yard at Saltreed was one of its buyers).
+- Map: the Silver Isle is the first land inside the Long Wind, about six days past Pearlstrand, around (-920,-40). The Sardaun continent is weeks further west (beyond about x -1050), mirroring the uncharted continent in the east. Draw it on the Kingdom plan only when the arc is written; check COORDS first.
+
+**The Sardauni (the ruling race):**
+- **Few and long-lived:** live about 300 years and have children slowly. Perhaps two million Sardauni in an empire of tens of millions.
+- **Why they use chains:** their Void border kills people faster than they can replace their own, so long ago they chose to **spend other peoples' lives instead**. They count everyone. The slavers' counting-word, "all of them, and no more", is the empire's creed. They are not cruel for fun; they see themselves as the accountants of survival, and think Starhaven's open doors are foolish and dangerous.
+- **Looks:** about 7 feet tall, hairless, smooth grey-bronze skin; fine pale lines grow on the skin one each decade, so their age reads like a tally; a second, clear eyelid (from a people that once lived in wind and salt).
+- **Magic:** contract runes. A bargain is written into the skin, and breaking it hurts. Bound mages are held by debt and oath, not leashes. Bassano's "debts, not chains" trick was learned from them.
+- **Ranks:** Sardauni at the top; the **counted-free** (humans and other peoples who earned citizenship; they fill the legions and the offices); the **bound** (auxiliaries and labourers, spent on the Void front).
+
+**Army (about 1.4 million under arms; Starhaven has about 200,000 in its five field armies, Karath 300,000):**
+| | Strength |
+|---|---|
+| Sardauni warriors | about 80,000 (each trained a century or more; every one an elite) |
+| The Empress's guard | 10,000, all Sardauni |
+| Legions of the counted-free | about 520,000 |
+| Bound auxiliaries | about 700,000 |
+| Bound mages | about 12,000 |
+| Warships | about 900 |
+| Black skyships | about 40 (they have flown for decades; SKYREACH has only just begun) |
+
+**Why they have not rolled over everyone:**
+- Most of the army is tied down at home, holding a continent of counted peoples; the bound can't be trusted far from their chains. In one war they could send **about 150,000–250,000** east.
+- Supplies must go back **against** the Long Wind: every army sent east is cut off unless it wins.
+- **Stormglass is running out** (Low Reef is gone), and the Silver Isle's silver pays the legions. The Silver Isle War hits both at once.
+- The bound peoples hate them; every chain is a crack.
+- When Sardaun comes in force, Starhaven will need every ally (the Elderwood, Ironmere, the Vanari, even old enemies).
+
+**Sardaun's Void front:**
+- A Void border on the far side of their continent, fought far longer than Starhaven has fought the Void. They hold it with people: the bound are marched up, used up, counted, replaced. This is why Sardaun always needs more people.
+- The four-armed islanders' first island "went down into the dark" in Sardaun's waters: an early western Void incursion. [Suggested] The Severim were grown in the islanders' shape there and the Void carried the shape east to Ashfield. The registry's "no documented ancestor" stays true (nobody in Starhaven had recorded the islanders). The unreadable book from The Ice Carts' chart case could be a Sardaun ledger that records it. Hint only.
+- Sardaun does NOT serve or bargain with the Void; it fights it the cruel way. The Void stays the main enemy. Endgame hook: at the final Void battle Sardaun must choose whether to stand with the world it has been counting; Starhaven may need something Sardaun knows.
+- Keep the Void front off the page for now: at most one line in the Silver Isle War (an islander says the counted who are "sent west" never come back).
+
+**Sardaun destroyed the Aethran Dominion (Ano's idea, 2026-12-20):**
+- Fits the canon: Riva Trid "has never explained the Collapse"; the Compendium marks the Dominion "Fallen?"; the Colossi fought for Starhaven at Vael'Dorum in 1055, so the fall was **before 1055** ([Suggested] about 1053–54). The Dominion sits at (-720,100), inside the known sea, downwind of Sardaun: the Long Wind carried the black ships straight to it.
+- Shows Sardaun's power: the Dominion had the world's largest dragon force (180 combat dragons, 96,000 soldiers, High Empress Sera Vayne) and still fell.
+- [Suggested] Why Riva never told: the ships came without flags, by night, with black skyships; she believed nobody would believe an empire beyond the Long Wind, and feared they would follow her riders. **Payoff in the Silver Isle War:** Riva sees the black skyship or the Sardauni overseer, recognises them, and finally speaks: Starhaven learns the Collapse and Sardaun's name in the same moment. (The Colossi can be shipped: they crossed the ocean in cargo holds.)
+- [Suggested, open] Sera Vayne's fate: missing, maybe alive in hiding with some dragons (a future government in exile; the dragons come back in the great war). Some dragons killed, some taken; whether Sardaun holds **bound dragons** (contract runes on a dragon) is open, ask before using. **Card conflict to fix later:** Sera Vayne's card reads as if she still rules (status alive, 180 dragons); Riva's card, the unit wiki and the Compendium say the Dominion fell. Update Sera's card and the Aethran Dominion map entry when the arc is written.
+- The Aethran eyrie papers in *The Birth of Pyrewing* (the Pyrewing egg was laid in an Aethran cliff roost) came over before the fall; no conflict.
+
+**In the Silver Isle War (row 13, harvest 1061):** Starhaven meets only the outpost: **the Silver Charter**, a Sardaun company garrison of about 3,000 under **Governor Ixone Iturbe** (human, counted-free), with two black sea-ships, one black skyship and some bound mages. A single silent **Sardauni overseer** stands behind Iturbe: the first Sardauni Starhaven sees. Iturbe escapes on the black skyship. At the end a Sardaun envoy (through Lisseran) arrives, threatens nobody, and only remarks how many of them there were ("You have taken something that was counted"). The empire stays mostly a name until later arcs.
+
+**Later (date open):** small clashes first (black ships off the coast, a counted village, spies with perfect papers), then one day the fleets come down the Long Wind. Could follow the War of the South (§0ad) or come before the final Void battle. [Possible, not decided] Sardaun also bought the sold Reach Review date, or paid Starhaven's other enemies at arm's length (Velmora's stormglass already came through its ships).
+
+**Checks before writing:** Riva Trid's and Sera Vayne's cards, the Aethran Colossi unit entry, the Compendium nations table; Bassano's and Lucjan Sobczak's cards; Varathos (Veil of Deep Water); the Severim entry and The Long Remembering's "builders"; COORDS for the Silver Isle and the continent; NAMES_USED for the Empress, the overseer and any new names; new cards go into UNIT_COVERAGE.md.
 
 ### §0y. Four small sites for the inland gaps ✅ ADDED to the Atlas + COORDS 2026-12-11
 
@@ -1057,13 +1185,16 @@ Severim: only in the Nullborn registry (3 mentions, no chronicles or chapters). 
 
 **Decided 2026-12-10 (The Ice Carts):** the island lies west across the Ashen Sea, six days by ship from Gullwreck Cove (nineteen in an open boat); the slavers run a black sea-ship that also carried Velmora's stormglass and bought paperless people through Saltreed; the four-armed headman is **Makoa**; ~400 still in the mine.
 
-**Open questions:**
-- Island name (no "Ash"; check the wiki).
-- New rival kingdom's name, ruler and slave system.
-- How the Architect connects to the Severim (the island people corrupted by the Void? A separate origin that Starhaven mistakes for them?). The Severim "appeared at Ashfield with no documented ancestor" in the registry, so one of those two wordings would need to change.
-- Does the sunken island connect to the Vrak? (Possible, not decided.)
-- Does Tolliver come from Treasury (Astrya Lenn) or from Nyx's Web?
-- Is House Silverhorn told? It is an ally and the current silver supplier.
+**Settled 2026-12-20 (user gave a free hand; [Suggested] unless marked):**
+- **The enemy [Ano]:** the **Sardaun Empire** (full plan in §0af). On the island: the Silver Charter garrison (~3,000) under Governor **Ixone Iturbe**, who **escapes [Ano]** on a black skyship; one silent Sardauni overseer; a Sardaun envoy through Lisseran at the end. **Riva Trid** recognises them and reveals the Aethran Collapse.
+- **Island name:** the islanders' own name can't be spelled (The Ice Carts); Starhaven calls it **the Silver Isle**; the Charter's papers give it a cold company name. No new name needed.
+- **The Architect and the Severim:** the Void grew its builders *in the islanders' shape* when their first island "went down into the dark"; no registry wording changes ("no documented ancestor" stays true). Ashfield veterans react to four arms and Dante stands between them and his people. The Architect = the missing king's title (their people built in humming stone); a carving in the mine of a four-armed figure facing *down*. Hint only.
+- **Vrak link:** no (the Vrak carry the Windward Reaches reveals).
+- **Tolliver:** Treasury agent under Astrya Lenn, working with Nyx's Umbral Web (his card).
+- **House Silverhorn:** yes, Rayden tells Cassian Silverhorn himself before the fleet sails; Greymantle silver keeps first place for the Crown's mint.
+- **Rough shape:** part 1 The Crossing (Cassian; the western squadron formed at Saltmere, giving "the Saltmere fleet" a card; Makoa aboard; the *Cyrus* above; first sight of the silver mountain); part 2 The Mountain (Tidebreaker landing; natives already fighting with Dante; 400 still inside the mine as a hostage problem); part 3 The Deal (mine freed, Iturbe escapes, Veyra's treaty, Rayden asks Dante to join, the envoy). Khulan's Raid is its own arc right after (how Saddlestone falls is still open: ask the user).
+
+**Part one written 2026-12-20 as *One Ship Short*** (`one-ship-short`, tlOrder 1.95; first called "The Crossing", then "The Long Wind"; renamed by the user because too many titles start with "Long"; the wind keeps the name the Long Wind). Force chosen: the **Fourth Field Army** (~9,000: Chiara, Wahid, Ludmila, Joon-ho, Koren's Dawnsteel Order, Sylara's Silverleaf, Wenna Voss's aerie, 450 Runebreakers) + 2 companies of Combat Healers + 1,200 Tidebreakers; fleet *Dawnstar* (Valtor), *Steadfast* + 18 galleons, 8 Stormcallers + Tidewatch, 4 Lanthorn frigates, 30 Tideborn, 2 Colossus hulls (12 Fangwalkers); the *Cyrus*. Rhegar stays home. Decided on the page: Cassian signs the Greymantle paper at the Royal Mint; **the Long Wind is crossed by the Tidewatch leaning a wind for two days** (and the *Cyrus*, which ignores wind); **Sardaun expected the fleet**: Captain Aitor Zubiri (dead) knew the numbers and the date, and a Lisseran-sealed letter adds "the King goes himself" (the date leaked through the victualling contracts; who leaked the King's movements is OPEN, ask before answering); Charter mages are bound by contract writing that burns when broken (the captured mage won't give his name; Runebreakers and curse-breakers can't loosen it); the counted "sent west" (one line, as planned). New named people: **Pua** (14, Ice Carts diver, knows the mine's **drain caves under the sea** — the way in for the 400 in part two; her mother sings to the miners), **Kusi Condori** (pilot, hands burned, out for the year) and **Eitan Shalev** (second pilot) of the *Cyrus*; Teuila is back (from the *Kittiwake*). Elyndra keeps a white streak. Ends on Riva Trid recognising the black skyship ("Over Aethran. The night the Dominion fell"): **part two opens with her story** (the Collapse + Sardaun's name), then the Tidebreaker landing, Dante on the slopes, the drain caves. Part three: the Deal (mine freed, Iturbe escapes, Veyra's treaty with a hand-wide blank for the island's name, Rayden asks Dante, the envoy).
 
 ---
 

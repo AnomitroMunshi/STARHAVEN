@@ -121,7 +121,7 @@ Units, villains, Dummy Legends and beasts made from the user's image batch (plac
 | Lichenwisp (D, harmless) | The northern fir hollows of the Elderwood | The Elderwood Arrives — B-roll only if the story goes north of Highbough (elf scouts' joke: look for the ears); otherwise a later Elderwood story |
 | Palespine (B) | Pine tarns above Ironpass | Take Back the Walls (row 14b) — a den on the march road above Ironpass; the Wall Guard clear it, or leave it a way out |
 | Winter Rook (A, field boss) | The old winter trail above the Frostrun | Eleven Weeks (Coldmarch) or a Wyld Frostmere story — his walk to the sealed Rimehold door; it knocks from the uphill side |
-| Mirebulk (C) | Reed fens inland from Saltmere | The Silver Isle War — the muster at Saltmere: one wades onto the supply causeway and sinks it into a ditch |
+| ✅ Mirebulk (C) | Reed fens inland from Saltmere | Used in One Ship Short (2026-12-20): sits on the Saltmere supply causeway, moved by carters with gravel |
 | Crownfang (B) | The wooded foothills of the Verdant Crown | No arc planned there yet — a Verdant Crown story (Cassian Silverhorn's foresters, a livestock bounty) |
 | The Crescent Warden (SS) | Windward Reaches, unconfirmed | With Keoni on a Reaches trip (not planned) |
 | Fourfist (A) | Golden Coast pits | Rin's or Nodar's backstory (escaped the night Nodar was freed) |
@@ -310,7 +310,7 @@ Planned in vault §0ac; staged so the fleet grows on the page and is complete be
 
 | Card | Kind / where | Arc |
 |---|---|---|
-| SKYREACH (Next Ship: the *Cyrus*) | Slot on the SKYREACH card, up to ~50 aboard | The Silver Isle War (harvest 1061, row 13) |
+| ✅ SKYREACH (Next Ship: the *Cyrus*) | Slot on the SKYREACH card, up to ~50 aboard | Debut in One Ship Short (2026-12-20): ramp-waters from the *Dawnstar*, runs down a black ship, Kusi burned; next: the landing (part two) |
 | SKYREACH Flight Corps | Air corps, ~700, Commander Arnav Thakkar | Founded after the *Cyrus*; first named in the middle years; the drake-rider rivalry as light beats |
 | Dartwing | Scout craft, ~40 | Middle years: a first scouting flight (the quiet core) |
 | Lancewing | Heavy strike craft, ~12 | Before the final battle: first pass at a Walking Bastion |
@@ -320,9 +320,9 @@ Planned in vault §0ac; staged so the fleet grows on the page and is complete be
 | Thunderwhirl Heavy | Joint lifter, ~8 | Before the final battle: lifting wounded off a wall |
 | Lanternkeel | Joint submarine, a handful | **The Iron Fish (row 14f, ~1063)** — the first, half-finished boat goes into the trench [Ano] |
 | Hammerwake | Attack submarine, a handful | After the iron fish: hunts a sea beast in the south-east |
-| Saltcrown First-Rates (*Dawnstar*, *Lodestar*, *Steadfast*, *Firstlight*) | 4 flagships (added 2026-12-19; the unnamed "Dawnfleet's flagship" of past chronicles is the *Dawnstar*) | Name the *Dawnstar* on the page in the next fleet scene; the Silver Isle War |
+| ✅ Saltcrown First-Rates (*Dawnstar*, *Lodestar*, *Steadfast*, *Firstlight*) | 4 flagships | *Dawnstar* (Valtor's flag) and *Steadfast* named in One Ship Short (2026-12-20); *Lodestar* and *Firstlight* still to come |
 | Ship cards (added 2026-12-19): *Dawnstar*, *Lodestar*, *Steadfast*, *Firstlight*, *Kittiwake*, *Brightmere*, *Saltmere Rose* | One card each; captains not named | *Lodestar* at Dawncliff in the Silver Isle War; *Kittiwake* back on convoy duty; *Saltmere Rose* carries troops again |
-| Saltcrown Galleons | Battle line, 48 (added 2026-12-19) | The Silver Isle War: the battle line that escorts the landing fleet west |
+| ✅ Saltcrown Galleons | Battle line, 48 | 18 escort the fleet west in One Ship Short (2026-12-20); their fight is in part two |
 | Skipfin | Fast attack boat, ~60 | The Silver Isle War or after: runs down the slavers' black sea-ship (*The Ice Carts*) |
 
 ## 1g. Vaelmark ground, disc and support units (added 2026-12-10): none has appeared yet
