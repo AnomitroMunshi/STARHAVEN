@@ -642,7 +642,7 @@ Dunewatch's water is why a third go on to Goldwake: the Old Cistern cannot carry
 | Bound auxiliaries | about 700,000 |
 | Bound mages | about 12,000 |
 | Warships | about 900 |
-| Black skyships | about 40 (they have flown for decades; SKYREACH has only just begun) |
+| Black skyships | about 40 (they have flown for decades; SKYREACH has only just begun). **Look decided (user, 2026-12-20; image `starhaven_scenes_image/sardaun-black-skyship.webp`):** a long black galley hull of tarred planks with brass-riveted iron bands and a sharp ram prow; **no sails, no gas envelope, no flag**; three tall iron cages on the spine each hold a great stormglass crystal with lightning inside (these lift it); caged crystal lanterns hang under the keel and throw the lightning down. Crew in grey coats and oxblood sashes stand in silent rows at the rails. Write every skyship this way (Iturbe's escape in Part 3 included). The sea ships: black hull, black sails, oars, one stormglass cage at the mainmast (`sardaun-black-ship.webp`). |
 
 **Why they have not rolled over everyone:**
 - Most of the army is tied down at home, holding a continent of counted peoples; the bound can't be trusted far from their chains. In one war they could send **about 150,000–250,000** east.
