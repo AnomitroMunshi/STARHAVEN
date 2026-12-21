@@ -274,7 +274,7 @@ The seventeen Elderwood formations are awaiting their story debut in *The Elderw
 | Thalassian League | Thalassian Naval Artillery | Artillery |
 | Thalassian League | Harbor Garrison Forces | Infantry |
 | Thalassian League | Sea-State Island Garrisons | Infantry |
-| Varathos | Basalt Causeway Blades | Infantry |
+| Varathos | ✅ Basalt Causeway Blades (The Count Stops, 2026-12-21: the mine-town terraces under Thamorin Rethvane, now the island gate's garrison) | Infantry |
 | Varathos | The Hush-Keepers | Support |
 | Varathos | The Long Carry | Support |
 
@@ -310,7 +310,7 @@ Planned in vault §0ac; staged so the fleet grows on the page and is complete be
 
 | Card | Kind / where | Arc |
 |---|---|---|
-| ✅ SKYREACH (Next Ship: the *Cyrus*) | Slot on the SKYREACH card, up to ~50 aboard | Debut in One Ship Short (2026-12-20): ramp-waters from the *Dawnstar*, runs down a black ship, Kusi burned; ✅ part two (The Song Under the Mountain): Eitan drops the King's party on the sea-fort; part three next |
+| ✅ SKYREACH (Next Ship: the *Cyrus*) | Slot on the SKYREACH card, up to ~50 aboard | Debut in One Ship Short (2026-12-20): ramp-waters from the *Dawnstar*, runs down a black ship, Kusi burned; ✅ part two (The Song Under the Mountain): Eitan drops the King's party on the sea-fort; ✅ part three (The Count Stops): carries Renzo and a gate core west, first air fight vs the black skyship (left wing's fans dead), chases it into the Long Wind |
 | SKYREACH Flight Corps | Air corps, ~700, Commander Arnav Thakkar | Founded after the *Cyrus*; first named in the middle years; the drake-rider rivalry as light beats |
 | Dartwing | Scout craft, ~40 | Middle years: a first scouting flight (the quiet core) |
 | Lancewing | Heavy strike craft, ~12 | Before the final battle: first pass at a Walking Bastion |
@@ -341,7 +341,7 @@ Planned in vault §0ac; staged so the fleet grows on the page and is complete be
 |---|---|---|
 | Starhaven Guardians (Stormreach, Stoneward, Frostcleave, Magmafall) | once each | The Built Thing under the Drowned Edge — the SS+ dungeon recovery team is the only unit built for it |
 | ✅ The Aethran Colossi / Aethran Fangwalkers | once | ✅ Used in The Song Under the Mountain (2026-12-20): 12 land, charge the Charter line; the oldest killed by a storm-shell, 26 left |
-| Varathos Giant Warriors · Stone-Throwers · Kira's Household | never (new) | Zharak Crossing, the Kessrin raid, the Wedding |
+| Varathos Giant Warriors · Stone-Throwers · Kira's Household | ✅ Zharak Crossing; ✅ The Count Stops (Warriors + Stone-Throwers through the Silver Isle gate; the Household load the pay barrels) | Zharak Crossing, the Kessrin raid, the Wedding |
 | The Ashstride Warband | once | The Kessrin raid — rare-race riders against the steppe |
 | Beastmen Berserkers of the East | never | Not used in When the Thread Breaks (Northern Wilds / Frosthold, too far) — The Rout She Walked Out Of, on the Frosthold road |
 | Kuku Gunriders | once | When the Thread Breaks ✅ |
@@ -547,12 +547,13 @@ Named in *Still Here* (`still-here`, winter 1059): Dawncliff Shore Watch and Sea
 | ✅ Dawa Tamang | Void Hound, Ironpass counter-tunnels | ✅ Take Back the Outer Ring, underground phase (killed a Void Burrower with Cren Voss) |
 | Tafsut Ameziane | Mage-healer, Dunewatch | [Suggested] The cistern's secret / the Zharak war (1062) out of Dunewatch |
 | ✅ Duarte Seabra | Crew-chief, second tank workshop, Forgehaven | [Suggested] Take Back the Outer Ring (the carriers' and engineer tanks' debut in the field); after Cyrus's fall — ✅ used in Take Back the Outer Ring (spring 1061) |
-| Pua | Four-armed diver, 14, Silver Isle / Pearlstrand | ✅ One Ship Short; ✅ The Song Under the Mountain; [Suggested] Silver Isle part three (opening the low galleries) |
-| Ahulani | Four-armed smith, Dante's hill fighters | ✅ The Song Under the Mountain; [Suggested] part three (the mine forge, breaking the cuffs) |
-| Kekoa | Four-armed hill fighter, 17 | ✅ The Song Under the Mountain; [Suggested] part three |
-| Kusi Condori | SKYREACH first pilot (hands burned, grounded for 1061) | ✅ One Ship Short; [Suggested] her return to the seat (1062) |
-| Eitan Shalev | SKYREACH pilot of the *Cyrus* | ✅ One Ship Short; ✅ The Song Under the Mountain; [Suggested] part three (the skyship) |
-| Ixone Iturbe | Known Enemies, Governor of the Silver Charter | ✅ The Song Under the Mountain; [Suggested] part three (escapes) |
-| Unai Garmendia | Known Enemies, Charter harbour commander (prisoner) | ✅ The Song Under the Mountain; [Suggested] part three (a prisoner's view of the Charter) |
+| Pua | Four-armed diver, 14, Silver Isle / Pearlstrand | ✅ One Ship Short; ✅ The Song Under the Mountain; ✅ The Count Stops (the iron door, the long-water song, the bowstring, the twentieth knot) |
+| Ahulani | Four-armed smith, Dante's hill fighters | ✅ The Song Under the Mountain; ✅ The Count Stops (the shaft lock, the humming stone, the island's name) |
+| Kekoa | Four-armed hill fighter, 17 | ✅ The Song Under the Mountain; ✅ The Count Stops (31 children through the long water) |
+| Kusi Condori | SKYREACH first pilot (hands burned, grounded for 1061) | ✅ One Ship Short; ✅ The Count Stops (saves the *Cyrus* in the air fight; grounded another year); [Suggested] her return to the seat (1062) |
+| Eitan Shalev | SKYREACH pilot of the *Cyrus* | ✅ One Ship Short; ✅ The Song Under the Mountain; ✅ The Count Stops (the first air fight) |
+| Ixone Iturbe | Known Enemies, Governor of the Silver Charter | ✅ The Song Under the Mountain; ✅ The Count Stops (escapes west, forearm pinned by Lyss) |
+| Unai Garmendia | Known Enemies, Charter harbour commander (prisoner) | ✅ The Song Under the Mountain; ✅ The Count Stops (warns of closing the count) |
 | Aitor Zubiri | Known Enemies, Charter black-ship captain (dead) | ✅ One Ship Short (card added 2026-12-20 after the rewrite) |
-| Charter units (Rival, added 2026-12-20): Counted-Free Line, Deck-Wardens, Bound Mages, Storm-Gunners, Chain-Wardens, Tally Crossbows, Hound-Keepers | Unit wiki, "The Silver Charter (Sardaun)" groups | ✅ One Ship Short / The Song Under the Mountain; [Suggested] part three (the mine-town siege: Counted-Free Line on the walls, Hound-Keepers in the hills, the skyship's crew) |
+| Charter units (Rival, added 2026-12-20): Counted-Free Line, Deck-Wardens, Bound Mages, Storm-Gunners, Chain-Wardens, Tally Crossbows, Hound-Keepers | Unit wiki, "The Silver Charter (Sardaun)" groups | ✅ One Ship Short / The Song Under the Mountain; ✅ The Count Stops (mine-town siege: night raid, Tally-Master duel, close of the count; Storm-Gunners and Deck-Wardens not used) |
+| Thamorin Rethvane | Allied Nations (graduated from Dummy Legends 2026-12-21), Basalt Causeway Blades | ✅ The Count Stops; [Suggested] the island gate garrison in later Sardaun arcs |

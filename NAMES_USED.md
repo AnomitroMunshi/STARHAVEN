@@ -1163,7 +1163,7 @@ Rules: names from cultures all over the world · no shared first names · no loo
 | Tessa Skarne | card: Mercenaries & Legends, Atlas keeper |
 | Tessara Flint | card: Mercenaries & Legends, Atlas keeper |
 | Thabo Molefe | card: Known Names |
-| Thamorin Rethvane | card: Dummy Legends |
+| Thamorin Rethvane | card: Allied Nations |
 | Thandiwe Ngcobo | card: Commander |
 | Thane Langford | card: Dummy Legends |
 | Tharel Ethen | card: Early Years |
@@ -1775,3 +1775,7 @@ Names that appear only inside chronicles (no card). Add new ones here by hand; t
 | Aitor Zubiri | One Ship Short — captain of a Silver Charter black ship (counted-free); broke his stormglass and went down with her (dead) |
 | Lehua | The Song Under the Mountain — Pua's mother, a four-armed islander in the low galleries; sings the blue-bird song |
 | Sardaun | The Song Under the Mountain — the empire behind the Long Wind (named by Riva Trid) |
+| Nkosana Ndlovu † | The Count Stops — sergeant of Chiara Benedetti's second company (Fourth Field Army), the "They're people. I've checked." sergeant of The Song Under the Mountain; died at the mine mouth shielding a child (harvest 1061) |
+| The Tally-Master † | The Count Stops — the Silver Charter's best crossbow shot (unnamed); killed by Lyss Anven on the mine-town wall |
+| The king's house | The Count Stops — the islanders' name for the ruin of old humming stone on the Silver Isle's harbour headland, built by their first king (the Architect); its stone was used for the island rift gate |
+| The wave mark | The Count Stops — the islanders' sign for their island's name, cut by Ahulani in humming stone for the treaty seal; stamped on the island's silver |
